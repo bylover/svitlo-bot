@@ -2192,7 +2192,6 @@ CONTENT_FEEDS = [
     ("Hey Epiphora", "https://heyepiphora.com/feed/", "review", 60, False),
     ("Girl on the Net", "https://www.girlonthenet.com/feed/", "experience", 45, False),
     ("LELO", "https://www.lelo.com/blog/feed/", "review", 60, False),
-    ("Good Vibrations", "https://www.goodvibes.com/blog/feed/", "review", 60, False),
     ("Self", "https://www.self.com/feed/rss", "article", 21, True),
     ("Mashable", "https://mashable.com/feeds/rss/all", "review", 21, True),
     ("Refinery29", "https://www.refinery29.com/en-us/sex/rss.xml", "article", 21, False),
@@ -2250,7 +2249,12 @@ def collect_content(st: dict, now: datetime) -> None:
     pool, titles, ok, bad_ = [], set(), [], []
     for src, url, kind, days, filt in feeds:
         try:
-            raw_x = http_text(url)
+            try:
+                raw_x = http_text(url)
+            except urllib.error.HTTPError as he:      # 403/429 — сайт блокує GitHub (Substack тощо): пробуємо через Cloudflare-бот
+                if he.code not in (403, 429) or not (SYNC_URL and SYNC_KEY):
+                    raise
+                raw_x = http_text(f"{SYNC_URL}/rssget?key={urllib.parse.quote(SYNC_KEY)}&u={urllib.parse.quote(url, safe='')}")
             try:
                 root = ET.fromstring(raw_x)
             except ET.ParseError:                     # «кривий» XML (керівні символи, голі &) — чистимо й пробуємо ще раз
@@ -5667,6 +5671,15 @@ def sb_map(st: dict, now: datetime) -> None:
         return                                        # раз на ~5 хв — частіше сервер мапи не оновлюється (кеш ~5 хв)
     st["sbm_at"] = _time.time()
     pts, raw_n, stat = [], 0, {}
+    off_t = float(st.get("sbm_off") or 0)            # ⛔ СвітлоБот закрив автоматичний доступ (401/403) — не обходимо; перевіряємо раз на 7 днів одним запитом
+    if off_t and _time.time() - off_t < 7 * 86400:
+        if not st.get("sbm_off_pushed"):
+            try:
+                http_json(f"{SYNC_URL}/filepush?key={urllib.parse.quote(SYNC_KEY)}&name=sb_map.json", {"at": now.strftime("%d.%m %H:%M"), "off": 1, "n": 0, "pts": []})
+                st["sbm_off_pushed"] = 1
+            except Exception as e:
+                print(f"Мапа світла → бот: {err_text(e)[:60]}")
+        return
     try:
         req = urllib.request.Request("https://api.svitlobot.in.ua/website/getChannelsForMap", headers={"User-Agent": "svitlo-bot (Telegram)", "Referer": "https://svitlobot.in.ua/maps"})
         txt = urllib.request.urlopen(req, timeout=30).read().decode("utf-8", "replace")
@@ -5687,6 +5700,19 @@ def sb_map(st: dict, now: datetime) -> None:
             pts.append({"n": f[3][:70], "la": round(lat, 5), "lo": round(lng, 5), "on": f[1] == "1", "s": f[2][:16], "g": grp, "f": f[:14], "src": "sb"})
         print(f"Мапа СвітлоБотів: записів {raw_n}, у Києві й області {len(pts)}"
               + (f" · ⚠️ мало! початок відповіді: {txt[:220]!r}" if len(pts) < 30 else ""))
+        if raw_n and st.get("sbm_off"):
+            st.pop("sbm_off", None); st.pop("sbm_off_pushed", None); print("Мапа СвітлоБотів: доступ знову відкрито ✅")
+    except urllib.error.HTTPError as e:
+        if e.code in (401, 403):                      # власник мапи закрив автоматичний доступ — поважаємо, не обходимо
+            st["sbm_off"] = _time.time(); st.pop("sbm_off_pushed", None)
+            print(f"Мапа СвітлоБотів: {e.code} — власник закрив автоматичний доступ. Збір вимкнено (повторна перевірка через 7 днів); у боті — посилання на svitlobot.in.ua/maps")
+            try:
+                http_json(f"{SYNC_URL}/filepush?key={urllib.parse.quote(SYNC_KEY)}&name=sb_map.json", {"at": now.strftime("%d.%m %H:%M"), "off": 1, "n": 0, "pts": []})
+                st["sbm_off_pushed"] = 1
+            except Exception:
+                pass
+            return
+        print(f"Мапа СвітлоБотів: {err_text(e)[:80]}")
     except Exception as e:
         print(f"Мапа СвітлоБотів: {err_text(e)[:80]}")
     try:                                              # 🕐 час зміни статусу: якщо мапа пише київський час із позначкою UTC — виправляємо (свіжі зміни «в майбутньому»)
@@ -7581,7 +7607,7 @@ SZ_RANGE = {"top": (60, 160), "bot": (55, 160), "shoe": (15, 34)}
 
 
 def sizes_build(st: dict, now: datetime) -> None:
-    if not (SYNC_URL and SYNC_KEY) or gemini_out() or _time.time() - float(st.get("szb_t") or 0) < 1500:
+    if not (SYNC_URL and SYNC_KEY) or gemini_out() or _time.time() - float(st.get("szb_t") or 0) < 3 * 3600:   # 1 бренд / 3 год — не з'їдати денний ліміт Gemini
         return
     done = st.setdefault("szb_at", {})
     due = [b for b in SZ_BRANDS if _time.time() - float(done.get(b) or 0) > 30 * 86400]
@@ -11273,6 +11299,8 @@ def main() -> None:
     STATE_FILE.write_text(json.dumps(st, ensure_ascii=False, indent=1), "utf-8")
     try:
         bj_save(st)                                   # 📋 журнал збірок → у бот (👑 → 📋 Журнал збірок)
+        for k_ in [k_ for k_, v_ in (st.get("upd") or {}).items() if _time.time() - float(v_.get("ts") or 0) > 30 * 86400]:
+            st["upd"].pop(k_, None)                   # підбірки, що не запускались понад 30 днів (вимкнені/замінені), — не «висять» збоєм
         push_to_worker(st)                            # репозиторій приватний — Cloudflare отримує дані від нас
         STATE_FILE.write_text(json.dumps(st, ensure_ascii=False, indent=1), "utf-8")
     except Exception as e:
