@@ -762,7 +762,7 @@
   "m1054867",
   "m290098"
  ],
- "gh_beat": "2026-11-29T14:45:50.099451+02:00",
+ "gh_beat": "2026-11-29T14:50:52.974798+02:00",
  "source": "dtek",
  "addr": {
   "active": true,
@@ -2992,14 +2992,14 @@
    "note": ""
   },
   "🥗 ПП-страви": {
-   "at": "29.11 14:47",
-   "ts": 1795956449,
+   "at": "29.11 14:52",
+   "ts": 1795956761,
    "ok": true,
    "note": ""
   },
   "пп-страви": {
-   "at": "29.11 14:47",
-   "ts": 1795956449,
+   "at": "29.11 14:52",
+   "ts": 1795956761,
    "ok": true,
    "note": ""
   },
@@ -3022,8 +3022,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "29.11 14:42",
-   "ts": 1795956174,
+   "at": "29.11 14:53",
+   "ts": 1795956828,
    "ok": true,
    "note": ""
   },
@@ -29789,10 +29789,34 @@
    null,
    33,
    "2026-11-29"
+  ],
+  "tt38828946": [
+   null,
+   null,
+   null,
+   "2026-11-29"
+  ],
+  "tt33204276": [
+   7.8,
+   null,
+   null,
+   "2026-11-29"
+  ],
+  "tt35304338": [
+   8.2,
+   null,
+   null,
+   "2026-11-29"
+  ],
+  "tt42543947": [
+   null,
+   null,
+   null,
+   "2026-11-29"
   ]
  },
  "pushed_h": {
-  "gs": "0dff38aebe7a",
+  "gs": "261ff08e772d",
   "quiz_pool.json": "c89ccd86b451",
   "fact.png": "e947f702cb32",
   "sexed.json": "0362ec7e46d4",
@@ -51973,6 +51997,53 @@
    ],
    "ov": "There's not a lot of fires to fight in one of the rainiest cities in America, leaving the crew at the Tacoma Fire Department tackling the less glamorous elements of the job. Light on blazes that need extinguishing, this ",
    "poster": "https://image.tmdb.org/t/p/w500/mH0d0dUdHYkmHLAkoTVXc1FUS9V.jpg"
+  },
+  "t94028": {
+   "title": "РІПЛІ",
+   "year": "2024",
+   "rating": 8.1,
+   "genres": [
+    "Драма"
+   ],
+   "g": [
+    18
+   ],
+   "ov": "Шахрай береться за унікальну роботу в Італії та потрапляє в привілейований світ розкоші. Але на шляху до бажаного життя йому доведеться створити павутиння брехні.",
+   "poster": "https://image.tmdb.org/t/p/w500/cKpyRupfBxyBSgmw00WPxqeirNb.jpg"
+  },
+  "t303143": {
+   "title": "Моя королівська суперниця",
+   "year": "2026",
+   "rating": 8.7,
+   "genres": [
+    "Драма",
+    "Комедія",
+    "Науково фантастичний"
+   ],
+   "g": [
+    18,
+    35,
+    10765
+   ],
+   "ov": "Лиходійка епохи Чосон, засуджена до смерті, приходить до тями в сучасному Сеулі, де отримує останній шанс змінити свою долю завдяки безжальному спадкоємцю чеболя.",
+   "poster": "https://image.tmdb.org/t/p/w500/u2cX3CVzUZLIGVwd9HB7bUhE7OP.jpg"
+  },
+  "t233347": {
+   "title": "스터디그룹",
+   "year": "2025",
+   "rating": 8.2,
+   "genres": [
+    "Екшн і Пригоди",
+    "Комедія",
+    "Драма"
+   ],
+   "g": [
+    10759,
+    35,
+    18
+   ],
+   "ov": "A struggling student at Korea's worst high school forms a study group while protecting his classmates with his fighting skills, hoping to overcome academic challenges and secure a spot in college.",
+   "poster": "https://image.tmdb.org/t/p/w500/rLrEtysTwvVZESavwufnoGIaq8j.jpg"
   }
  },
  "cofid_pushed": "24.11.2026",
@@ -52079,7 +52150,7 @@
  "silpo_snap": "2026-11-25",
  "live_day": "2026-11-29",
  "silpo_week": "2026-48",
- "sbm_at": 1795956353.8113768,
+ "sbm_at": 1795956657.7230024,
  "sbm_hist": [
   [
    "12:30",
@@ -55822,7 +55893,7 @@
   "ser_best": "2026-11-29T13:50:48.662533+02:00",
   "ser_gems": "2026-11-29T14:10:52.635599+02:00",
   "ser_hot": "2026-11-29T14:40:49.277477+02:00",
-  "ser_new": "2026-11-29T02:40:53.978606+02:00",
+  "ser_new": "2026-11-29T14:50:53.478179+02:00",
   "ser_crime": "2026-11-29T02:50:53.842861+02:00",
   "ser_comedy": "2026-11-29T03:05:53.199264+02:00",
   "ser_drama": "2026-11-29T03:10:51.088832+02:00",
@@ -55863,13 +55934,13 @@
    ]
   },
   "🥗 ПП-страви": {
-   "t": "29.11 14:47",
-   "ts": 1795956449,
+   "t": "29.11 14:52",
+   "ts": 1795956761,
    "ok": true,
-   "d": 88.3,
+   "d": 100.7,
    "l": [
     "ПП-страви (РФ): посилань 29, нових рецептів 0",
-    "Запасна модель: The read operation timed out",
+    "ПП-страви: прибрано з неправдоподібним КБЖВ — 1: ['Турmeric латте']",
     "ПП-страви: усього 258 (🌍 108, 🇺🇦 150, 🇷🇺 0), нових за запуск 1"
    ]
   },
@@ -55900,14 +55971,14 @@
   },
   "🍿 Кіно: пули": {
    "never": 1,
-   "t": "29.11 14:42",
-   "ts": 1795956174,
+   "t": "29.11 14:53",
+   "ts": 1795956828,
    "ok": true,
-   "d": 45.5,
+   "d": 66.6,
    "l": [
     "Кіно: Gemini не підсумував відгуки",
     "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
-    "Кіно: пул «ser_hot» — 11 кандидатів"
+    "Кіно: пул «ser_new» — 25 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
