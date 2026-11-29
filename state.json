@@ -762,7 +762,7 @@
   "m1054867",
   "m290098"
  ],
- "gh_beat": "2026-11-29T12:05:51.674933+02:00",
+ "gh_beat": "2026-11-29T12:10:53.031418+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -2987,14 +2987,14 @@
    "note": ""
   },
   "🥗 ПП-страви": {
-   "at": "29.11 12:08",
-   "ts": 1795946920,
+   "at": "29.11 12:12",
+   "ts": 1795947141,
    "ok": true,
    "note": ""
   },
   "пп-страви": {
-   "at": "29.11 12:08",
-   "ts": 1795946920,
+   "at": "29.11 12:12",
+   "ts": 1795947141,
    "ok": true,
    "note": ""
   },
@@ -3017,8 +3017,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "29.11 12:06",
-   "ts": 1795946762,
+   "at": "29.11 12:13",
+   "ts": 1795947214,
    "ok": true,
    "note": ""
   },
@@ -29664,10 +29664,94 @@
    null,
    81,
    "2026-11-29"
+  ],
+  "tt6402468": [
+   6.1,
+   null,
+   43,
+   "2026-11-29"
+  ],
+  "tt13375076": [
+   6.1,
+   null,
+   45,
+   "2026-11-29"
+  ],
+  "tt13560574": [
+   6.5,
+   null,
+   80,
+   "2026-11-29"
+  ],
+  "tt13345606": [
+   6.5,
+   null,
+   69,
+   "2026-11-29"
+  ],
+  "tt31728330": [
+   6.3,
+   null,
+   50,
+   "2026-11-29"
+  ],
+  "tt23172090": [
+   6.5,
+   null,
+   73,
+   "2026-11-29"
+  ],
+  "tt27599851": [
+   6.1,
+   null,
+   null,
+   "2026-11-29"
+  ],
+  "tt10800758": [
+   5.9,
+   null,
+   null,
+   "2026-11-29"
+  ],
+  "tt5774062": [
+   6.5,
+   null,
+   78,
+   "2026-11-29"
+  ],
+  "tt34494076": [
+   4.9,
+   null,
+   null,
+   "2026-11-29"
+  ],
+  "tt1316536": [
+   6.6,
+   null,
+   73,
+   "2026-11-29"
+  ],
+  "tt0468820": [
+   7.0,
+   null,
+   59,
+   "2026-11-29"
+  ],
+  "tt2630336": [
+   6.1,
+   null,
+   null,
+   "2026-11-29"
+  ],
+  "tt2309224": [
+   6.8,
+   null,
+   64,
+   "2026-11-29"
   ]
  },
  "pushed_h": {
-  "gs": "15b04f9ae4ef",
+  "gs": "f2a4017259de",
   "quiz_pool.json": "c89ccd86b451",
   "fact.png": "8d20e9b95db9",
   "sexed.json": "0362ec7e46d4",
@@ -51634,6 +51718,145 @@
    ],
    "ov": "Молодий чоловік вчиться виживати в постапокаліптичному світі, який населили страшні монстри, за допомогою вмілого мисливця.",
    "poster": "https://image.tmdb.org/t/p/w500/e9Vuh5uG5UwEVKN69EsZv776EDQ.jpg"
+  },
+  "m1084199": {
+   "title": "Компаньйон",
+   "year": "2025",
+   "rating": 6.9,
+   "genres": [
+    "Жахи",
+    "Фантастика",
+    "Трилер"
+   ],
+   "g": [
+    27,
+    878,
+    53
+   ],
+   "ov": "Таємничий напружений трилер, у якому історія кохання перетворюється на криваві та сповнені насилля стосунки.",
+   "poster": "https://image.tmdb.org/t/p/w500/vCn46j7PFy9rpwDr0SkjJev655E.jpg"
+  },
+  "m276624": {
+   "title": "アイアムアヒーロー",
+   "year": "2016",
+   "rating": 6.7,
+   "genres": [
+    "Бойовик",
+    "Жахи",
+    "Драма"
+   ],
+   "g": [
+    28,
+    27,
+    18
+   ],
+   "ov": "A man witnesses a fatal traffic accident on his way home from work, and the victim is clearly killed on impact. A moment later, when the corpse stands up and walks away, it could be a hallucination or something far more ",
+   "poster": "https://image.tmdb.org/t/p/w500/fro3ipm2FVUmbedORv0aDTfSt6A.jpg"
+  },
+  "m713704": {
+   "title": "Повстання зловісних мерців",
+   "year": "2023",
+   "rating": 6.5,
+   "genres": [
+    "Жахи",
+    "Трилер"
+   ],
+   "g": [
+    27,
+    53
+   ],
+   "ov": "Возз’єднання двох сестер перериває появу демонів, які втягують дівчат у боротьбу за життя.",
+   "poster": "https://image.tmdb.org/t/p/w500/hLE4eWgZh4yTJvNZIANsc8FMyy0.jpg"
+  },
+  "m1138194": {
+   "title": "Єретик",
+   "year": "2024",
+   "rating": 7.0,
+   "genres": [
+    "Трилер",
+    "Жахи"
+   ],
+   "g": [
+    53,
+    27
+   ],
+   "ov": "Двоє юних місіонерок змушені доводити свою віру, коли постукавши не в ті двері, їх зустрічає диявольський містер Рід, і вони потрапляють в пастку його смертоносної гри в кішки-мишки.",
+   "poster": "https://image.tmdb.org/t/p/w500/lPiZIfGu0xjRXYit0FI0YAkNu90.jpg"
+  },
+  "m760104": {
+   "title": "Ікс",
+   "year": "2022",
+   "rating": 6.5,
+   "genres": [
+    "Жахи"
+   ],
+   "g": [
+    27
+   ],
+   "ov": "1979 рік. Група людей приїжджає на ферму у Техасі, щоб знімати фільм для дорослих. Господарі будинку, літня пара, незабаром починають полювання на акторів.",
+   "poster": "https://image.tmdb.org/t/p/w500/s5rxfovOINRL1PGlY5vKekEd4Ub.jpg"
+  },
+  "m381283": {
+   "title": "Мати!",
+   "year": "2017",
+   "rating": 6.6,
+   "genres": [
+    "Жахи",
+    "Детектив"
+   ],
+   "g": [
+    27,
+    9648
+   ],
+   "ov": "Поява незнайомців порушує спокійний плин життя сімейної пари.",
+   "poster": "https://image.tmdb.org/t/p/w500/z0tsH8Lfj8FsZGcPoLMGhwKlBNX.jpg"
+  },
+  "m42041": {
+   "title": "紀子の食卓",
+   "year": "2005",
+   "rating": 7.0,
+   "genres": [
+    "Драма",
+    "Трилер",
+    "Жахи"
+   ],
+   "g": [
+    18,
+    53,
+    27
+   ],
+   "ov": "A teenager named Noriko Shimabara runs away from her family in Toyokawa, to meet Kumiko, the leader of an Internet BBS, Haikyo.com. She becomes involved with Kumiko's family circle, which grows darker after the mass suic",
+   "poster": "https://image.tmdb.org/t/p/w500/sbRzApxoAsShLdWkFmkVnlonw0d.jpg"
+  },
+  "m9871": {
+   "title": "Ginger Snaps",
+   "year": "2000",
+   "rating": 6.8,
+   "genres": [
+    "Жахи",
+    "Фентезі"
+   ],
+   "g": [
+    27,
+    14
+   ],
+   "ov": "The story of two outcast sisters, Ginger and Brigitte, in the mindless suburban town of Bailey Downs. On the night of Ginger's first period, she is savagely attacked by a wild creature. Ginger's wounds miraculously heal ",
+   "poster": "https://image.tmdb.org/t/p/w500/4NmAtQdttqG4d1jyIK3vJvuyMov.jpg"
+  },
+  "m120852": {
+   "title": "悪の教典",
+   "year": "2012",
+   "rating": 6.6,
+   "genres": [
+    "Трилер",
+    "Жахи"
+   ],
+   "g": [
+    53,
+    27
+   ],
+   "ov": "Seiji Hasumi is a popular English teacher in a private high school. He is also a violent and sociopathic killer who concocts an extreme plan to deal with the rise of bullying and bad behavior among the student body.",
+   "poster": "https://image.tmdb.org/t/p/w500/tRUivQK79nWisVbYKJZwYD3kzqR.jpg"
   }
  },
  "cofid_pushed": "24.11.2026",
@@ -51740,7 +51963,7 @@
  "silpo_snap": "2026-11-25",
  "live_day": "2026-11-29",
  "silpo_week": "2026-48",
- "sbm_at": 1795946756.9006271,
+ "sbm_at": 1795947057.279989,
  "sbm_hist": [
   [
    "12:30",
@@ -55473,7 +55696,7 @@
   "drama": "2026-11-29T11:00:59.314462+02:00",
   "thriller": "2026-11-29T11:45:48.676059+02:00",
   "comedy": "2026-11-29T12:00:50.942176+02:00",
-  "horror": "2026-11-29T00:10:50.426012+02:00",
+  "horror": "2026-11-29T12:10:53.232326+02:00",
   "scifi": "2026-11-29T00:20:50.267511+02:00",
   "romance": "2026-11-29T00:40:50.614669+02:00",
   "series": "2026-11-29T00:50:50.437548+02:00",
@@ -55524,13 +55747,13 @@
    ]
   },
   "🥗 ПП-страви": {
-   "t": "29.11 12:08",
-   "ts": 1795946920,
+   "t": "29.11 12:12",
+   "ts": 1795947141,
    "ok": true,
-   "d": 141.7,
+   "d": 80.5,
    "l": [
     "ПП-страви (РФ): посилань 29, нових рецептів 0",
-    "Запасна модель: The read operation timed out",
+    "ПП-страви: прибрано з неправдоподібним КБЖВ — 1: ['Куркума латте']",
     "ПП-страви: усього 258 (🌍 108, 🇺🇦 150, 🇷🇺 0), нових за запуск 1"
    ]
   },
@@ -55561,14 +55784,14 @@
   },
   "🍿 Кіно: пули": {
    "never": 1,
-   "t": "29.11 12:04",
-   "ts": 1795946647,
+   "t": "29.11 12:13",
+   "ts": 1795947214,
    "ok": true,
-   "d": 69.9,
+   "d": 73.2,
    "l": [
     "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
     "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
-    "Кіно: пул «comedy» — 25 кандидатів"
+    "Кіно: пул «horror» — 25 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
