@@ -5372,12 +5372,14 @@ def _km(a, b) -> float:
 NET_PROV = [("Triolan", "triolan"), ("SunNet", "sunnet"), ("Київстар", "kyivstar"), ("Воля", "volia"), ("Ланет", "lanet"), ("Датагруп", "datagroup"),
             ("Укртелеком", "ukrtelecom"), ("Vodafone", "vodafone"), ("lifecell", "lifecell")]
 NET_MSGS: list = []
-NET_ASN_KNOWN = {"triolan": "13188", "kyivstar": "15895", "volia": "25229", "datagroup": "3326", "ukrtelecom": "6849", "vodafone": "21497", "lifecell": "34058", "lanet": "39608"}
+NET_ASN_KNOWN = {"triolan": "13188", "kyivstar": "15895", "volia": "25229", "datagroup": "3326", "ukrtelecom": "6849", "vodafone": "21497", "lifecell": "34058", "lanet": "39608", "sunnet": "47889"}   # SunNet — AS47889 SUNNET LLC (sunnet.com.ua, Київ)
 
 
 def _asn_find(st: dict, name: str, q: str):
     cache = st.setdefault("net_asn", {})
-    if q in cache:
+    if q in NET_ASN_KNOWN and (not cache.get(q) or cache[q][1] != "довідник" and cache[q][0] != NET_ASN_KNOWN[q]):
+        cache[q] = [NET_ASN_KNOWN[q], "довідник"]     # перевірений довідник має пріоритет (і лікує закешоване «не знайдено»)
+    if cache.get(q):
         return cache[q]
     asn = None
     try:
@@ -5402,8 +5404,21 @@ def _asn_find(st: dict, name: str, q: str):
 def _ioda_ratio(asn: str):
     """Остання точка / медіана за 24 год для ping-slash24 і bgp (1.0 — норма)."""
     now_ = int(_time.time())
-    d = http_json(f"https://api.ioda.inetintel.cc.gatech.edu/v2/signals/raw/asn/{asn}?from={now_ - 86400}&until={now_}")
-    series = [s_ for grp in (d.get("data") or []) for s_ in (grp if isinstance(grp, list) else [grp]) if isinstance(s_, dict)]
+    base_u = f"https://api.ioda.inetintel.cc.gatech.edu/v2/signals/raw/asn/{asn}?from={now_ - 86400}&until={now_}"
+    series, errs = [], []
+    try:                                              # спершу один запит на всі джерела
+        d = http_json(base_u)
+        series = [s_ for grp in (d.get("data") or []) for s_ in (grp if isinstance(grp, list) else [grp]) if isinstance(s_, dict)]
+    except Exception as e:                            # 500 часто дає одне «зламане» джерело — пробуємо потрібні окремо
+        errs.append(e)
+        for ds_ in ("ping-slash24", "bgp"):
+            try:
+                d = http_json(base_u + f"&datasource={ds_}")
+                series += [s_ for grp in (d.get("data") or []) for s_ in (grp if isinstance(grp, list) else [grp]) if isinstance(s_, dict)]
+            except Exception as e2:
+                errs.append(e2)
+        if not series:
+            raise errs[-1]
     out = {}
     for s_ in series:
         src, vals = s_.get("datasource"), [v for v in (s_.get("values") or []) if isinstance(v, (int, float))]
@@ -5418,7 +5433,7 @@ def net_status(st: dict, now: datetime) -> None:
     if not WORKER_MODE or (st.get("net_at") and _time.time() - float(st.get("net_at")) < 870):
         return                                        # раз на ~15 хв
     st["net_at"] = _time.time()
-    prev, rows = st.get("net_prev") or {}, []
+    prev, rows, ioda_err = st.get("net_prev") or {}, [], ""
     for name, q in NET_PROV:
         a = _asn_find(st, name, q)
         if not a:
@@ -5426,11 +5441,18 @@ def net_status(st: dict, now: datetime) -> None:
         try:
             r = _ioda_ratio(a[0])
         except Exception as e:
-            rows.append({"n": name, "asn": a[0], "st": "?", "note": f"IODA: {err_text(e)[:40]}"}); continue
+            code = getattr(e, "code", None)
+            clean = re.sub(r"<[^>]*>|\s+", " ", err_text(e)).strip()[:40]
+            note = f"IODA тимчасово не відповідає ({code})" if code and int(code) >= 500 else "IODA: " + clean
+            lg = (st.get("net_good") or {}).get(name)       # останній успішний стан — показуємо з часом
+            rows.append({"n": name, "asn": a[0], "st": lg["st"] if lg else "?", "note": note + (f" · останні дані {lg['at']}: {'✅ норма' if lg['st'] == 'ok' else '🟡 погіршення' if lg['st'] == 'warn' else '🔴 збій'}" if lg else ""), "stale": 1})
+            ioda_err = note; continue
         p_, b_ = r.get("ping-slash24"), r.get("bgp")
         stt = "?" if p_ is None and b_ is None else "down" if (p_ is not None and p_ < 0.6) or (b_ is not None and b_ < 0.8) else "warn" if (p_ is not None and p_ < 0.85) else "ok"
         rows.append({"n": name, "asn": a[0], "st": stt, "ping": p_, "bgp": b_})
-        was = prev.get(name)
+        if stt != "?":
+            st.setdefault("net_good", {})[name] = {"st": stt, "at": now.strftime("%d.%m %H:%M")}
+        was = prev.get(name)                          # (сповіщення лише за свіжими даними — застарілі рядки сюди не доходять)
         if was in ("ok", "warn", "down") and stt in ("ok", "warn", "down") and was != stt and (stt == "down" or was == "down"):
             NET_MSGS.append((name, f"{'🔴 <b>' + esc(name) + ': масовий збій мережі</b>' if stt == 'down' else '🟢 <b>' + esc(name) + ': мережа відновилась</b>'}"
                                    f" · доступність {round((p_ or b_ or 0) * 100)}% від звичайної\n<i>Дані IODA (моніторинг мереж), оновлення ~15 хв.</i>"))
@@ -5440,6 +5462,8 @@ def net_status(st: dict, now: datetime) -> None:
         http_json(f"{SYNC_URL}/filepush?key={urllib.parse.quote(SYNC_KEY)}&name=net.json", {"at": now.strftime("%d.%m %H:%M"), "rows": rows})
     except Exception as e:
         print(f"Мережі → бот: {err_text(e)[:60]}")
+    if ioda_err:
+        print(f"Мережі: {ioda_err} — показано останній успішний стан; повтор через ~15 хв")
     print("Мережі: " + ", ".join(f"{r['n']} {r['st']}" + (f" (AS{r['asn']})" if r.get("asn") else "") for r in rows))
 
 
@@ -7052,10 +7076,25 @@ PL_UA_SET = {a.lower() for a in PL_UA_ART}
 PL_UA_Q = ["українська музика", "українські пісні", "українські хіти", "нове українське", "топ україна", "хіти україни", "українська попса", "укрпоп", "укр поп",
            "ukrainian music", "ukrainian hits", "ukrainian songs", "ukrainian pop", "ukraine music", "ukraine hits", "ukr pop", "ukrpop", "ukrainska muzyka", "ukrainski pisni",
            "ukrayinska muzyka", "ukrainski khity", "ua hits", "ua music", "music ukraine", "украинская музыка", "украинские песни", "украинские хиты", "top ukraine 2026", "хіти 2026 україна"]
-PL_FRESH = {"new", "e20", "uanew", "rap", "pop", "party", "dance", "edm", "house", "uarap", "kpop", "latin", "sport", "run", "us", "gb", "summer"}   # актуальні — ротація важлива
+PL_FIT = {"sport", "run", "motiv", "fit_hiit", "fit_box", "fit_dance", "fit_cycle", "fit_stretch", "fit_phonk", "fit_rap", "fit_rock", "fit_edm", "fit_pop", "uafit", "fit_retro"}
+PL_FRESH = {"fit_hiit", "fit_phonk", "fit_rap", "fit_edm", "fit_pop", "uafit", "motiv", "new", "e20", "uanew", "rap", "pop", "party", "dance", "edm", "house", "uarap", "kpop", "latin", "sport", "run", "us", "gb", "summer"}   # актуальні — ротація важлива
 PL_CATS = {   # ключ: (назва, група, пошукові фрази, ретро — не вимагаємо свіжих додавань, сезон)
     "new": ("🆕 Новинки", "top", ["new music friday", "new releases", "new hits", "новинки"], 0, ""),
-    "sport": ("💪 Спорт", "mood", ["workout", "gym", "gym phonk", "тренування"], 0, ""), "run": ("🏃 Біг", "mood", ["running", "running music", "cardio"], 0, ""),
+    # 🏋️ Для тренувань — за типом (fit) і за жанром (fitg); більші плейлисти (100–400 треків) і популярні треки в пріоритеті
+    "sport": ("💪 Силові й зал", "fit", ["workout", "gym", "gym hits", "gym motivation", "тренування"], 0, ""),
+    "run": ("🏃 Біг", "fit", ["running", "running music", "running hits", "running 170 bpm", "jogging"], 0, ""),
+    "fit_hiit": ("⚡ HIIT і кардіо", "fit", ["hiit", "cardio workout", "tabata", "fat burning workout", "cardio"], 0, ""),
+    "fit_box": ("🥊 Бокс і єдиноборства", "fit", ["boxing workout", "boxing training", "fight music", "mma training"], 0, ""),
+    "fit_dance": ("💃 Кардіо-денс і фітнес", "fit", ["dance workout", "fitness dance", "zumba", "aerobics hits"], 0, ""),
+    "fit_cycle": ("🚴 Вело й спінінг", "fit", ["indoor cycling", "spinning workout", "cycling music", "cycling"], 0, ""),
+    "fit_stretch": ("🧘 Розтяжка й заминка", "fit", ["stretching", "cool down", "post workout", "stretching music"], 0, ""),
+    "fit_phonk": ("😈 Gym Phonk", "fitg", ["gym phonk", "phonk workout", "aggressive phonk", "phonk gym"], 0, ""),
+    "fit_rap": ("🎤 Реп для залу", "fitg", ["gym rap", "workout rap", "hip hop workout", "rap gym"], 0, ""),
+    "fit_rock": ("🤘 Рок і метал для залу", "fitg", ["workout rock", "gym rock", "metal workout", "rock gym"], 0, ""),
+    "fit_edm": ("🔊 EDM і техно для тренувань", "fitg", ["workout edm", "techno workout", "edm gym", "cardio edm"], 0, ""),
+    "fit_pop": ("🎧 Поп-хіти для тренувань", "fitg", ["workout pop", "pop workout", "gym pop hits", "workout hits"], 0, ""),
+    "uafit": ("🇺🇦 Українське для тренувань", "fitg", ["українська музика для тренувань", "спорт українською", "тренування українське", "ukrainian workout", "українська для спортзалу"], 0, ""),
+    "fit_retro": ("📼 Ретро для тренувань (80–2000-ні)", "fitg", ["80s workout", "90s workout", "2000s workout", "retro workout"], 1, ""),
     "work": ("💼 Робота й фокус", "mood", ["focus", "deep focus", "work music", "concentration"], 0, ""), "party": ("🕺 Вечірка", "mood", ["party", "party hits", "вечірка"], 0, ""),
     "love": ("💞 Для двох", "mood", ["romantic", "love songs", "sensual", "romance"], 0, ""), "chill": ("😌 Чіл", "mood", ["chill", "chill vibes", "lounge"], 0, ""),
     "sleep": ("🌙 Сон", "mood", ["sleep", "deep sleep", "sleep music"], 0, ""), "road": ("🚗 В дорогу", "mood", ["road trip", "driving", "car music"], 0, ""),
@@ -7111,7 +7150,7 @@ PL_CATS = {   # ключ: (назва, група, пошукові фрази, 
     "read": ("📖 Читання", "mood", ["reading music", "music for reading", "book ambient", "reading lofi", "library vibes"], 1, ""),
     "rain": ("🌧 Дощ і затишок", "mood", ["rainy day", "cozy", "rainy mood", "autumn cozy", "cozy evening", "затишок"], 1, ""),
     "happy": ("😊 Гарний настрій", "mood", ["feel good", "happy songs", "good vibes", "happy hits", "позитив", "good mood"], 0, ""),
-    "motiv": ("🚀 Мотивація", "mood", ["motivation", "motivational songs", "beast mode", "workout motivation", "мотивація"], 0, ""),
+    "motiv": ("🚀 Мотивація / beast mode", "fitg", ["motivation", "motivational songs", "beast mode", "workout motivation", "мотивація"], 0, ""),
     "night": ("🌃 Нічне місто", "mood", ["night drive", "late night", "midnight city", "night vibes", "nocturnal"], 1, ""),
     "walk": ("🚶 Прогулянка", "mood", ["walking", "city walk", "walk songs", "sunday walk", "walking playlist"], 1, ""),
     "clean": ("🧹 Прибирання", "mood", ["cleaning music", "cleaning songs", "house cleaning", "chores playlist"], 1, ""),
@@ -7208,6 +7247,11 @@ def pl_rank(p: dict, retro: bool, prev: dict, cat: str = "") -> dict | None:
     fpy = fans / max(age / 365, 0.5) if age < 9999 else fans / 5   # 📈 підписники на рік
     pop = 0.55 * math.log10(fans + 50) + 0.45 * math.log10(fpy + 50)   # +50 — згладжування: 3 підписники не «стрибають» над 30
     size = 0.35 if 60 <= n <= 250 else 0.15 if n <= 500 else -0.2 if n <= 1000 else -0.5   # 🎵 найкраще — 60–250 треків (2,5–15 год)
+    if cat in PL_FIT:                                  # 🏋️ для тренувань: більше треків (100–400) і популярні треки — у пріоритеті
+        if n < (30 if ua else 50):
+            return None
+        size = 0.6 if 100 <= n <= 400 else 0.25 if n < 100 else 0.2 if n <= 700 else -0.3
+        size += 0.35 if med >= 500000 else 0.15 if med >= 250000 else 0
     mix = 0.4 if 0.15 <= hits <= 0.75 else 0 if hits < 0.15 and med >= 200000 else -0.35   # 💎 хіти + перлини; лише чарт — клон, лише невідоме — підозріло
     dv = 0.5 * min(1.0, div / 0.7) - (0.3 if top > 0.25 else 0)
     if retro:                                          # «вічні» категорії: дата й ротація не важливі
@@ -7251,7 +7295,7 @@ def pl_build(st: dict, now: datetime) -> None:
     done = st.setdefault("pl_done", {})
     if done.get("_wk") != wk or st.get("pl_v") != 5:   # новий тиждень або нова версія рейтингу — збираємо все заново
         done.clear(); done["_wk"] = wk; st["pl_v"] = 5
-    todo = sorted([k for k in PL_CATS if k not in done], key=lambda k: (not k.startswith("ua"), not k.startswith("x_")))[:4]   # українські й 18+ — першими
+    todo = sorted([k for k in PL_CATS if k not in done], key=lambda k: (k not in PL_FIT, not k.startswith("ua"), not k.startswith("x_")))[:4]   # 🏋️ тренування — першими   # українські й 18+ — першими
     if not todo:
         return
     try:
