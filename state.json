@@ -762,7 +762,7 @@
   "m1054867",
   "m290098"
  ],
- "gh_beat": "2026-12-01T23:05:56.163194+02:00",
+ "gh_beat": "2026-12-01T23:10:58.199426+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3085,14 +3085,14 @@
    "note": ""
   },
   "🥗 ПП-страви": {
-   "at": "01.12 23:02",
-   "ts": 1796158937,
+   "at": "01.12 23:13",
+   "ts": 1796159581,
    "ok": true,
    "note": ""
   },
   "пп-страви": {
-   "at": "01.12 23:02",
-   "ts": 1796158937,
+   "at": "01.12 23:13",
+   "ts": 1796159581,
    "ok": true,
    "note": ""
   },
@@ -3115,8 +3115,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "01.12 23:02",
-   "ts": 1796158937,
+   "at": "01.12 23:14",
+   "ts": 1796159682,
    "ok": true,
    "note": ""
   },
@@ -31432,10 +31432,22 @@
    null,
    null,
    "2026-12-01"
+  ],
+  "tt1069238": [
+   8.0,
+   null,
+   68,
+   "2026-12-01"
+  ],
+  "tt0363163": [
+   8.2,
+   null,
+   82,
+   "2026-12-01"
   ]
  },
  "pushed_h": {
-  "gs": "abc2ae6e6f39",
+  "gs": "8edd59eee773",
   "quiz_pool.json": "15d81e33f51f",
   "fact.png": "8450092e0cc6",
   "sexed.json": "2fbf07c89003",
@@ -46577,6 +46589,53 @@
    ],
    "ov": "Facing an existential threat that could bring down the Crime Lab, a brilliant team of forensic investigators must welcome back old friends and deploy new techniques to preserve and serve justice in Sin City.",
    "poster": "https://image.tmdb.org/t/p/w500/8DtOnaOQPiptM9umpV0Xntwv9t3.jpg"
+  },
+  "m553": {
+   "title": "Доґвіль",
+   "year": "2003",
+   "rating": 8.0,
+   "genres": [
+    "Кримінал",
+    "Драма",
+    "Трилер"
+   ],
+   "g": [
+    80,
+    18,
+    53
+   ],
+   "ov": "Дія фільму відбувається в 1930-ті роки у США (часи Великої депресії). Режисер використовує надзвичайно мінімальний набір декорацій, щоб висвітлити історію Ґрейс, утікачки від бандитів, котра прибуває до маленького містеч",
+   "poster": "https://image.tmdb.org/t/p/w500/mrC0GTdE91J4s70lTGNQ7acvxoS.jpg"
+  },
+  "m508": {
+   "title": "Реальне кохання",
+   "year": "2003",
+   "rating": 7.5,
+   "genres": [
+    "Комедія",
+    "Мелодрама",
+    "Драма"
+   ],
+   "g": [
+    35,
+    10749,
+    18
+   ],
+   "ov": "Фільм розповідає дев’ять реальних історій, які дивовижним чином переплітають між собою всіх героїв напередодні Різдва.",
+   "poster": "https://image.tmdb.org/t/p/w500/64ax8zNppSPFA7GopOf8yMfjrwL.jpg"
+  },
+  "t125935": {
+   "title": "Початкова школа \"Ебботт\"",
+   "year": "2021",
+   "rating": 8.2,
+   "genres": [
+    "Комедія"
+   ],
+   "g": [
+    35
+   ],
+   "ov": "In this workplace comedy, a group of dedicated, passionate teachers — and a slightly tone-deaf principal — are brought together in a Philadelphia public school where, despite the odds stacked against them, they are deter",
+   "poster": "https://image.tmdb.org/t/p/w500/eqc95mrb9tHQGGqtyEixTtpVwLc.jpg"
   }
  },
  "cofid_pushed": "24.11.2026",
@@ -46686,7 +46745,7 @@
  "silpo_snap": "2026-11-25",
  "live_day": "2026-12-01",
  "silpo_week": "2026-48",
- "sbm_at": 1796159161.207386,
+ "sbm_at": 1796159463.2948709,
  "sbm_hist": [
   [
    "12:30",
@@ -47274,7 +47333,7 @@
   }
  },
  "sbm_grp": {},
- "net_at": 1796158558.9849575,
+ "net_at": 1796159463.2948785,
  "net_asn": {
   "triolan": [
    "13188",
@@ -50447,7 +50506,7 @@
   "UCIM3d4ZGAiKtsOB2seEYHdg": "2026-11-30"
  },
  "kp_at": {
-  "mix": "2026-12-01T11:10:53.919828+02:00",
+  "mix": "2026-12-01T23:10:58.335222+02:00",
   "drama": "2026-12-01T11:31:00.914916+02:00",
   "thriller": "2026-12-01T11:55:59.002970+02:00",
   "comedy": "2026-12-01T15:35:51.701752+02:00",
@@ -50470,7 +50529,7 @@
  },
  "smm_last": "📈 <b>SMM І ТАРГЕТ · ДАЙДЖЕСТ ЗА ТИЖДЕНЬ</b> · 17.11–24.11\n<blockquote>🆕 <b>1. Редагування Stories в Instagram</b>\nInstagram додав можливість редагувати вже опубліковані Stories протягом 15 хвилин після їх створення.\n💡 Використовуйте цей час, щоб швидко виправити випадкові друкарські помилки або додати забутий стікер без видалення історії.\n🔗 <a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxOa21DZEdoeWZSZE1uVVZoY0VPREt5Mkw2S1d0cXZQS0tleGI0cVhWM2x3cG1GSC1scWRyZGFtRVBYaGFFbHFsdWI0ZlFTc0hvV3BWWkdPem96QWpQVUVHTVRSQm1WOFU0R0FxcXZ4UkROMm9mQmRRSVJSU09COXNDRnFFNFd3UFMwd2NRX2JRRHlyamFFM0VselNnMzVUdGdLdUJ3?oc=5\">Прямий</a></blockquote>\n<blockquote>🆕 <b>2. Запуск AI-агента Muse від Meta</b>\nMeta розширює географію запуску свого персонального AI-агента Muse, який інтегрується в екосистему платформи.\n💡 Слідкуйте за розгортанням інструменту для оптимізації рутинних SMM-завдань та роботи з контентом.\n🔗 <a href=\"https://about.fb.com/news/2026/11/muse-is-now-available-in-australia/\">Meta Newsroom</a></blockquote>\n<blockquote>🎯 <b>3. Партнерство Pinterest і Microsoft Ads</b>\nPinterest оголосив про офіційне партнерство з Microsoft Ads для розширення рекламних можливостей.\n💡 Очікуйте нових крос-платформних рекламних інструментів та розширення аудиторії для кампаній у Pinterest.\n🔗 <a href=\"https://www.socialmediatoday.com/news/pinterest-announces-partnership-with-microsoft-ads/875553/\">Social Media Today</a></blockquote>\n<blockquote>🎯 <b>4. Метрики спільного перегляду на YouTube CTV</b>\nYouTube додав підрахунок спільного перегляду (co-view counts) до аналітики Connected TV.\n💡 Враховуйте показники перегляду на великих екранах кількома глядачами при оцінці охоплення відеореклами.\n🔗 <a href=\"https://www.socialmediatoday.com/news/youtube-adds-co-view-counts-to-ctv-metrics/875425/\">Social Media Today</a></blockquote>\n<blockquote>🆕 <b>5. Оновлення для відео в X (Twitter)</b>\nПлатформа X додала нові параметри мініатюр та налаштування підписів для відеоконтенту.\n💡 Використовуйте кастомні мініатюри, щоб підвищити клікабельність (CTR) ваших відео у стрічці.\n🔗 <a href=\"https://www.socialmediatoday.com/news/x-adds-new-video-thumbnail-and-caption-options/875428/\">Social Media Today</a></blockquote>\n<blockquote>🆕 <b>6. Виявлення діпфейків у TikTok</b>\nTikTok впроваджує нові технології для автоматичного виявлення та маркування штучно створеного контенту й діпфейків.\n💡 Зважайте на суворішу модерацію AI-контенту при створенні креативів для платформи.\n🔗 <a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxNbGZ5UndxLVl5VTZLb3JfM1N0c3Vhdk93WjZ2ZGRVY1BzS3l0QkQ1aEpsMUx2TGRoR18wWlEyQ3hkVmo0b19zSFlyNnJVRmFndjFQb1liSGhON1RETVVVM3lMbXVHemtld1hKLUNOSFV1ZG1NS3pyenBBUjNoV0YtanhzSDluSDRmeF9DWVZLbktSRDg?oc=5\">UA.NEWS</a></blockquote>\n<blockquote>👀 <b>7. Анонс додатка Threads для iPad</b>\nКоманда Threads анонсувала швидкий вихід окремого додатку для планшетів iPad.\n💡 Готуйте контент-стратегію з урахуванням майбутнього зростання аудиторії планшетів на цій платформі.\n🔗 <a href=\"https://www.socialmediatoday.com/news/threads-teases-coming-ipad-app/875561/\">Social Media Today</a></blockquote>\n<blockquote>🆕 <b>8. Спрощення батьківського контролю в Pinterest</b>\nPinterest оновив і спростив налаштування батьківського контролю для безпечнішого користування платформою.\n💡 Пам'ятайте про вікові обмеження та безпеку бренду при налаштуванні таргетингу на молодшу аудиторію.\n🔗 <a href=\"https://www.socialmediatoday.com/news/pinterest-simplifies-parental-controls/875554/\">Social Media Today</a></blockquote>\n§§\n<blockquote>🆕 <b>9. Контроль нарізки файлів у Gemini API</b>\nGoogle додав нові функції керування нарізкою файлів (file slicing) до свого API Gemini для розробників.\n💡 Використовуйте оновлення для ефективнішої обробки великих масивів даних та документів через штучний інтелект.\n🔗 <a href=\"https://blog.google/innovation-and-ai/technology/developers-tools/file-slicing-controls/\">The Keyword (Google)</a></blockquote>\n<blockquote>🆕 <b>10. Інтеграція Instagram з Apple Music</b>\nInstagram додав функцію збереження аудіотреків із публікацій безпосередньо в плейлисти Apple Music.\n💡 Використовуйте популярну музику в Reels, щоб користувачі могли не лише взаємодіяти з відео, а й зберігати треки.\n🔗 <a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE1sZFE5cDI5WHJYS2lzTnZXTHVYMTdQWUp6NFkzSzBYRy1hdEFQTm1La3laSk1hYjN1RVJ6bV9uZ01IOUcyNDJTMGIwcW91MmRMV2N1Y1dPaEF1OWxwMkI4OUdTOEhlMmY0Rk4tTw?oc=5\">Ukr.net</a></blockquote>\n\n<i>🆕 нова функція · 🎯 реклама · 📊 алгоритми · 👀 тести й чутки</i>\n§RT:smm:202648",
  "kb_probe2": "2026-49",
- "fest_fail": 1796116391.4901822,
+ "fest_fail": 1796159641.2251976,
  "gtr_at": 1796149256.3498123,
  "gq_at": 1796052990.2719553,
  "ideas_at": {
@@ -50502,20 +50561,20 @@
    ]
   },
   "🥗 ПП-страви": {
-   "t": "01.12 23:02",
-   "ts": 1796158937,
+   "t": "01.12 23:13",
+   "ts": 1796159581,
    "ok": true,
-   "d": 75.2,
+   "d": 99.5,
    "l": [
     "ПП-страви (РФ): посилань 29, нових рецептів 0",
-    "ПП-страви: прибрано з неправдоподібним КБЖВ — 1: ['Турmeric латте']",
+    "ПП-страви (переклад): Expecting value: line 1 column 1 (char 0)",
     "ПП-страви: усього 258 (🌍 108, 🇺🇦 150, 🇷🇺 0), нових за запуск 1"
    ]
   },
   "🌐 Мережі провайдерів": {
    "never": 1,
-   "t": "01.12 22:56",
-   "ts": 1796158573,
+   "t": "01.12 23:11",
+   "ts": 1796159477,
    "ok": true,
    "d": 14.4,
    "l": [
@@ -50539,14 +50598,13 @@
   },
   "🍿 Кіно: пули": {
    "never": 1,
-   "t": "01.12 18:51",
-   "ts": 1796143915,
+   "t": "01.12 23:14",
+   "ts": 1796159682,
    "ok": true,
-   "d": 277.8,
+   "d": 101.1,
    "l": [
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_1244'}",
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_1233'}",
-    "Кіно: пул «ser_mystery» — 25 кандидатів"
+    "Wikidata: The read operation timed out",
+    "Кіно: пул «mix» — 20 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
@@ -50913,39 +50971,39 @@
  "net_good": {
   "Triolan": {
    "st": "ok",
-   "at": "01.12 22:55"
+   "at": "01.12 23:10"
   },
   "SunNet": {
    "st": "ok",
-   "at": "01.12 22:55"
+   "at": "01.12 23:10"
   },
   "Київстар": {
    "st": "ok",
-   "at": "01.12 22:55"
+   "at": "01.12 23:10"
   },
   "Воля": {
    "st": "ok",
-   "at": "01.12 22:55"
+   "at": "01.12 23:10"
   },
   "Ланет": {
    "st": "ok",
-   "at": "01.12 22:55"
+   "at": "01.12 23:10"
   },
   "Датагруп": {
    "st": "ok",
-   "at": "01.12 22:55"
+   "at": "01.12 23:10"
   },
   "Укртелеком": {
    "st": "ok",
-   "at": "01.12 22:55"
+   "at": "01.12 23:10"
   },
   "Vodafone": {
    "st": "ok",
-   "at": "01.12 22:55"
+   "at": "01.12 23:10"
   },
   "lifecell": {
    "st": "ok",
-   "at": "01.12 22:55"
+   "at": "01.12 23:10"
   }
  },
  "smm_fail_since": 1796018611.1660376,
