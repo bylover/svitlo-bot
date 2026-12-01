@@ -762,7 +762,7 @@
   "m1054867",
   "m290098"
  ],
- "gh_beat": "2026-12-01T10:00:51.147588+02:00",
+ "gh_beat": "2026-12-01T10:05:52.002944+02:00",
  "source": "dtek",
  "addr": {
   "active": true,
@@ -777,7 +777,7 @@
   "emergency": false,
   "city_emergency": false,
   "city_text": "Повідомити про аварійні ситуації",
-  "checked": "2026-12-01T09:52:55.920937+02:00",
+  "checked": "2026-12-01T10:03:01.145743+02:00",
   "address": "вул. Кульженків Сім’ї, 35",
   "street_ok": "вул. Кульженків Сім’ї",
   "planned": true
@@ -3058,8 +3058,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "01.12 10:03",
-   "ts": 1796112184,
+   "at": "01.12 10:06",
+   "ts": 1796112386,
    "ok": true,
    "note": ""
   },
@@ -3088,8 +3088,8 @@
    "note": ""
   },
   "🎓 Секс-освіта": {
-   "at": "01.12 09:56",
-   "ts": 1796111797,
+   "at": "01.12 10:07",
+   "ts": 1796112452,
    "ok": true,
    "note": ""
   },
@@ -3118,8 +3118,8 @@
    "note": ""
   },
   "🔥 Фільми 18+": {
-   "at": "01.12 10:03",
-   "ts": 1796112184,
+   "at": "01.12 10:06",
+   "ts": 1796112386,
    "ok": true,
    "note": ""
   },
@@ -3172,32 +3172,32 @@
    "note": ""
   },
   "youtube для вас": {
-   "at": "01.12 09:56",
-   "ts": 1796111762,
+   "at": "01.12 10:06",
+   "ts": 1796112385,
    "ok": true,
    "note": ""
   },
   "режисери": {
-   "at": "01.12 09:56",
-   "ts": 1796111762,
+   "at": "01.12 10:06",
+   "ts": 1796112385,
    "ok": true,
    "note": ""
   },
   "smm-інструменти": {
-   "at": "01.12 09:56",
-   "ts": 1796111762,
+   "at": "01.12 10:06",
+   "ts": 1796112385,
    "ok": true,
    "note": ""
   },
   "найкращі аромати й догляд": {
-   "at": "01.12 09:56",
-   "ts": 1796111763,
+   "at": "01.12 10:06",
+   "ts": 1796112386,
    "ok": true,
    "note": ""
   },
   "аромати": {
-   "at": "01.12 09:56",
-   "ts": 1796111762,
+   "at": "01.12 10:06",
+   "ts": 1796112385,
    "ok": true,
    "note": ""
   },
@@ -15913,12 +15913,12 @@
  },
  "subs": "iIja4nHufWu7m7s8iWBH5/nde81WrjQxl3xI+4YkXgowwmdQTz4ecF5Asb6X+ZmTwjjnsktRoz/OP53BRxHgFuAyp9aJs9ZVpHlVPZ4v3sdfCeOLPcUY6Ff6R4wwAWY7Em+ILVlvIP9aBLnWQZRuUhJPk7ngU7huCRT2FvztPo4a5MWkOzK8xe+P6oEwrxIu601ChyFX84K7O8hRcnKgpYE1GxSo3JUYpwQl1tU=",
  "gem_block": {
-  "Nz9lkQ:gemini-flash-latest": "2026-12-01T10:05:00+02:00",
-  "Nz9lkQ:gemini-3.8-flash": "2026-12-01T10:05:00+02:00",
-  "Nz9lkQ:gemini-flash-lite-latest": "2026-12-01T10:05:00+02:00",
-  "iDpywg:gemini-3.8-flash": "2026-12-01T10:05:00+02:00",
-  "iDpywg:gemini-flash-latest": "2026-12-01T10:05:00+02:00",
-  "iDpywg:gemini-flash-lite-latest": "2026-12-01T10:05:00+02:00"
+  "Nz9lkQ:gemini-flash-latest": "2026-12-02T10:05:00+02:00",
+  "Nz9lkQ:gemini-3.8-flash": "2026-12-02T10:05:00+02:00",
+  "Nz9lkQ:gemini-flash-lite-latest": "2026-12-02T10:05:00+02:00",
+  "iDpywg:gemini-3.8-flash": "2026-12-02T10:05:00+02:00",
+  "iDpywg:gemini-flash-latest": "2026-12-02T10:05:00+02:00",
+  "iDpywg:gemini-flash-lite-latest": "2026-12-02T10:05:00+02:00"
  },
  "omdb_cache": {
   "tt32499943": [
@@ -31295,10 +31295,10 @@
   ]
  },
  "pushed_h": {
-  "gs": "d00ae48b5d7f",
+  "gs": "63a2ec05b482",
   "quiz_pool.json": "15d81e33f51f",
   "fact.png": "6ab41fb0695a",
-  "sexed.json": "93aef23d4055",
+  "sexed.json": "97df8883bdba",
   "health.json": "1fcc7ac32962",
   "silpo/1ed43e73-051b-6842-a111-a5ad042eb496@dl.json": "36054c4df575",
   "silpo/1edb6b29-bf5c-6046-b60c-c3cf7b8c82cf.json": "b99a8f257f4c",
@@ -31422,7 +31422,9 @@
   "sx/17541849.png": "bd2203d0b087",
   "sx/17710524.png": "986334e9f44b",
   "sx/22840860.png": "a743e4d65977",
-  "sx/41661062.png": "fb76419212ed"
+  "sx/41661062.png": "fb76419212ed",
+  "sx/40490111.png": "c716581080a3",
+  "sx/41489193.png": "75d5006556bc"
  },
  "force_heavy": [],
  "rc_need": true,
@@ -44355,7 +44357,7 @@
  "silpo_snap": "2026-11-25",
  "live_day": "2026-12-01",
  "silpo_week": "2026-48",
- "sbm_at": 1796112056.7654665,
+ "sbm_at": 1796112356.336423,
  "sbm_hist": [
   [
    "12:30",
@@ -48157,7 +48159,7 @@
   "m": "2026-11",
   "usd": 4.08
  },
- "rad_at": 1796048258.5231233,
+ "rad_at": 1795529158.3894446,
  "rad_set": 5,
  "rad_wait": "2026-12-01",
  "bj": {
@@ -48350,14 +48352,13 @@
   },
   "🎓 Секс-освіта": {
    "never": 1,
-   "t": "01.12 09:56",
-   "ts": 1796111797,
+   "t": "01.12 10:07",
+   "ts": 1796112452,
    "ok": true,
-   "d": 33.8,
+   "d": 66.3,
    "l": [
-    "Секс-освіта (клітор: будова й чутливість): 429 {\"error\":\"API rate limit exceeded\",\"api-key\":\"20.171.39.152\",\"count\":\"4\",\"li",
     "Запасна модель: The read operation timed out",
-    "Секс-освіта: досліджень 254, опитувань 121, ілюстрацій 7"
+    "Секс-освіта: досліджень 258, опитувань 121, ілюстрацій 7"
    ]
   },
   "🔥 Фантазія тижня": {
@@ -48431,12 +48432,12 @@
   },
   "🎯 Радар болів бʼюті": {
    "never": 1,
-   "t": "01.12 00:00",
-   "ts": 1796076059,
+   "t": "01.12 10:05",
+   "ts": 1796112358,
    "ok": true,
-   "d": 0.3,
+   "d": 2.1,
    "l": [
-    "🎯 Радар: дані зібрано, чекаю ліміт Gemini (~10:00) для аналізу"
+    "🎯 Радар: замало постів (0) — повтор за 6 год"
    ]
   },
   "🔎 Тренди Google": {
@@ -48483,14 +48484,14 @@
   },
   "📏 Розміри брендів": {
    "never": 1,
-   "t": "30.11 10:06",
-   "ts": 1796026004,
+   "t": "01.12 10:06",
+   "ts": 1796112381,
    "ok": true,
-   "d": 30.6,
+   "d": 23.0,
    "l": [
+    "Gemini gemini-flash-latest: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
     "Gemini gemini-flash-lite-latest: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistu",
-    "Запасна модель: The read operation timed out",
-    "📏 Розміри «Reserved»: офіційну таблицю не зчитано (денний ліміт Gemini) — повтор за 3 дні"
+    "📏 Розміри «Uniqlo»: офіційну таблицю не зчитано (денний ліміт Gemini) — повтор за 3 дні"
    ]
   },
   "🧴 Аромати: розділи": {
@@ -48575,9 +48576,10 @@
   "Zara": 1793434635.7438996,
   "H&M": 1793520396.0546918,
   "Mango": 1793606787.8693974,
-  "Reserved": 1793693204.390542
+  "Reserved": 1793693204.390542,
+  "Uniqlo": 1793779581.3559515
  },
- "szb_t": 1796025973.7804105,
+ "szb_t": 1796112358.3895197,
  "sbm_off": 1795906553.5397966,
  "sbm_off_pushed": 1,
  "net_good": {
@@ -48619,12 +48621,5 @@
   }
  },
  "smm_fail_since": 1796018611.1660376,
- "rad_runs": [
-  {
-   "id": "HJ40Oidtu35rxhOLy",
-   "ds": "zSLqSbn5yPZ4E7WKR",
-   "t": 1796048258.5231225
-  }
- ],
  "gq_tr_off": 1796053026.087094
 }
