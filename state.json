@@ -3,7 +3,7 @@
  "group": "4.1",
  "fp": {
   "2026-12-01": "{\"s\": \"ScheduleApplies\", \"slots\": [{\"end\": 660, \"start\": 270, \"type\": \"Definite\"}, {\"end\": 1140, \"start\": 750, \"type\": \"Definite\"}, {\"end\": 1440, \"start\": 1320, \"type\": \"Definite\"}]}",
-  "2026-12-02": "{\"s\": \"ScheduleApplies\", \"slots\": [{\"end\": 390, \"start\": 0, \"type\": \"Definite\"}, {\"end\": 1140, \"start\": 570, \"type\": \"Definite\"}, {\"end\": 1440, \"start\": 1230, \"type\": \"Definite\"}]}",
+  "2026-12-02": "{\"s\": \"ScheduleApplies\", \"slots\": [{\"end\": 450, \"start\": 0, \"type\": \"Definite\"}, {\"end\": 1170, \"start\": 600, \"type\": \"Definite\"}, {\"end\": 1440, \"start\": 1260, \"type\": \"Definite\"}]}",
   "2026-12-03": "{\"s\": \"WaitingForSchedule\", \"slots\": []}"
  },
  "reminded": [],
@@ -762,7 +762,7 @@
   "m1054867",
   "m290098"
  ],
- "gh_beat": "2026-12-02T14:46:00.982224+02:00",
+ "gh_beat": "2026-12-02T14:51:04.498044+02:00",
  "source": "dtek",
  "addr": {
   "active": true,
@@ -890,7 +890,6 @@
   "396425365": "2026-12-02"
  },
  "log": [
-  "18.11 00:00 Завтра 2026-11-19 WaitingForSchedule: без відключень",
   "18.11 22:20 Завтра 2026-11-19 ScheduleApplies: 00:00–01:30, 08:30–13:30, 18:30–23:00",
   "19.11 00:00 Завтра 2026-11-20 WaitingForSchedule: без відключень",
   "19.11 20:40 Завтра 2026-11-20 ScheduleApplies: 06:30–10:30, 15:30–20:30",
@@ -929,7 +928,8 @@
   "02.12 00:00 Завтра 2026-12-03 WaitingForSchedule: без відключень",
   "02.12 08:25 Сьогодні 2026-12-02 ScheduleApplies: 00:00–06:30, 09:30–19:00, 20:30–24:00",
   "02.12 08:40 Сьогодні 2026-12-02 ScheduleApplies: 00:00–07:30, 10:00–19:30, 21:00–24:00",
-  "02.12 08:45 Сьогодні 2026-12-02 ScheduleApplies: 00:00–06:30, 09:30–19:00, 20:30–24:00"
+  "02.12 08:45 Сьогодні 2026-12-02 ScheduleApplies: 00:00–06:30, 09:30–19:00, 20:30–24:00",
+  "02.12 14:51 Сьогодні 2026-12-02 ScheduleApplies: 00:00–07:30, 10:00–19:30, 21:00–24:00"
  ],
  "week_fp": "{\"1\": [], \"2\": [], \"3\": [], \"4\": [], \"5\": [], \"6\": [], \"7\": []}",
  "we_sent": {},
@@ -3061,14 +3061,14 @@
    "note": ""
   },
   "🥗 ПП-страви": {
-   "at": "02.12 14:46",
-   "ts": 1796215615,
+   "at": "02.12 14:53",
+   "ts": 1796215999,
    "ok": true,
    "note": ""
   },
   "пп-страви": {
-   "at": "02.12 14:46",
-   "ts": 1796215615,
+   "at": "02.12 14:53",
+   "ts": 1796215999,
    "ok": true,
    "note": ""
   },
@@ -3091,8 +3091,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "02.12 14:42",
-   "ts": 1796215358,
+   "at": "02.12 14:53",
+   "ts": 1796215999,
    "ok": true,
    "note": ""
   },
@@ -3151,8 +3151,8 @@
    "note": ""
   },
   "🔥 Фільми 18+": {
-   "at": "02.12 14:42",
-   "ts": 1796215358,
+   "at": "02.12 14:53",
+   "ts": 1796216015,
    "ok": true,
    "note": ""
   },
@@ -15715,14 +15715,7 @@
    ]
   ]
  },
- "silpo_by": {
-  "1f0bae3d-2073-62f4-b14c-f9715721ce18": {
-   "week": "2026-11-26",
-   "text": "🛒 <b>АКЦІЇ СІЛЬПО</b> · актуально на 02.12 08:45 (оновлюється двічі на день)\n<i>🚚 Ціни — для доставки (як на сайті Сільпо). 🌐 «лише онлайн-замовлення» — ціна тільки при замовленні на сайті чи в застосунку. Великі знижки (від 50%) показуємо лише після підтвердження 2 дні поспіль.</i>\n<i>Сільпо, вул. Калнишевського, 2 · 🏪 самовивіз · 🔥 — «Ціна тижня»</i>\n<i>Реальна вигода — порівняно з мінімальною ціною за останні тижні</i>\n🔥 <b>Топ-10 найвигідніших тижня</b>\n<blockquote>1. 🛒 <code>Засіб для прання Perwoll Догляд та освіжаючий ефект</code> <a href=\"https://silpo.ua/product/zasib-dlia-prannia-perwoll-dogliad-ta-osvizhaiuchyi-efekt-949301\">🔗</a> — <b>399 ₴</b> <s>1099 ₴</s> · −64%\n2. 🛒 <code>Соус Асканія кисло-солодкий, пляшка</code> <a href=\"https://silpo.ua/product/sous-askaniia-kyslo-solodkyi-pliashka-935792\">🔗</a> — <b>44.99 ₴</b> <s>89.49 ₴</s> · −51%\n3. 🧼 <code>Серветка волога Smile Antibacterial з Д-пантенолом</code> <a href=\"https://silpo.ua/product/servetka-vologa-smile-antibacterial-z-d-pantenolom-639806\">🔗</a> — <b>59.99 ₴</b> <s>139 ₴</s> · −57%\n4. 🍫 🌐 лише онлайн-замовлення <code>Шоколад Milka зі шматочками печива Oreo</code> <a href=\"https://silpo.ua/product/shokolad-milka-zi-shmatochkamy-pechyva-oreo-728272\">🔗</a> — <b>139 ₴</b> <s>284 ₴</s> · −54%\n5. 🍫 <code>Мармелад жувальний Trolli Strawberry Kiss зефірний</code> <a href=\"https://silpo.ua/product/marmelad-zhuvalnyi-trolli-strawberry-kiss-zefirnyi-924078\">🔗</a> — <b>39.99 ₴</b> <s>72.49 ₴</s> · −47%\n6. 🍫 🌐 лише онлайн-замовлення <code>Шоколад Milka з арахісом і карамеллю</code> <a href=\"https://silpo.ua/product/shokolad-milka-z-arakhisom-i-karamelliu-728271\">🔗</a> — <b>139 ₴</b> <s>284 ₴</s> · −54%\n7. 🛒 <code>Соус Асканія Барбекю пляшка</code> <a href=\"https://silpo.ua/product/sous-askaniia-barbekiu-pliashka-935791\">🔗</a> — <b>42.99 ₴</b> <s>79.99 ₴</s> · −48%\n8. 🛒 <code>Папір туалетний NUA 3-шаровий</code> <a href=\"https://silpo.ua/product/papir-tualetnyi-nua-3-sharovyi-979770\">🔗</a> — <b>529 ₴</b> <s>999 ₴</s> · −47%\n9. 🛒 <code>Паста томатна «Королівський смак» «Власівська» 25%</code> <a href=\"https://silpo.ua/product/pasta-tomatna-korolivskyi-smak-vlasivska-25-753988\">🔗</a> — <b>9.99 ₴</b> <s>19.99 ₴</s> · −50%\n10. 🍿 <code>Чипси Lay's Oven Baked зі смаком йогурту з травами</code> <a href=\"https://silpo.ua/product/chypsy-lay-s-oven-baked-zi-smakom-iogurtu-z-travamy-944157\">🔗</a> — <b>64.99 ₴</b> <s>109 ₴</s> · −40%</blockquote>\n👇 <i>Оберіть категорію — покажу топ-5, далі «➕ ще 5»</i>\n§SN:s0_",
-   "built": "2026-12-02-am",
-   "at": "02.12 08:45"
-  }
- },
+ "silpo_by": {},
  "silpo_sent_by": {
   "1ed43e73-051b-6842-a111-a5ad042eb496@dl": "2026-11-05",
   "1edb6b54-d26b-681e-aa85-b5ff7ea46636": "2026-10-29",
@@ -31387,7 +31380,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "5cfb90363d79",
+  "gs": "534eb7eb7354",
   "quiz_pool.json": "15d81e33f51f",
   "fact.png": "0b9508b32c5b",
   "sexed.json": "2fbf07c89003",
@@ -48289,8 +48282,8 @@
   "new": "2026-12-02T14:20:57.120527+02:00",
   "best": "2026-12-02T14:31:00.358406+02:00",
   "women": "2026-12-02T14:31:00.358406+02:00",
-  "rom": "2026-12-02T08:40:59.213377+02:00",
-  "cpl": "2026-12-02T08:40:59.213377+02:00",
+  "rom": "2026-12-02T14:51:04.772105+02:00",
+  "cpl": "2026-12-02T14:51:04.772105+02:00",
   "mas": "2026-12-02T11:45:51.608911+02:00",
   "lin": "2026-12-02T11:45:51.608911+02:00",
   "wet": "2026-12-02T13:10:53.131752+02:00",
@@ -48387,7 +48380,7 @@
  "silpo_snap": "2026-11-25",
  "live_day": "2026-12-02",
  "silpo_week": "2026-48",
- "sbm_at": 1796215563.6786401,
+ "sbm_at": 1796215868.7232094,
  "sbm_hist": [
   [
    "12:30",
@@ -48975,7 +48968,7 @@
   }
  },
  "sbm_grp": {},
- "net_at": 1796214955.5496435,
+ "net_at": 1796215868.7232177,
  "net_asn": {
   "triolan": [
    "13188",
@@ -49026,24 +49019,7 @@
   "SunNet": "ok"
  },
  "sbm_tshift": 0,
- "yt_fb": {
-  "UCzKMx2J12XtHOCZiEbUpIYw": -1,
-  "UCfCVlxInB4VuaDFLGqEQqaA": -2,
-  "UCcn5oI0NF-kCO1vO0GoPQdg": -1,
-  "UC8e827ZUNj7vDESIUV2u_sg": 0,
-  "UC3NN4_qLpiOJynbeXvYHRIw": -2,
-  "UCBYvr4SqfGQd5fTmOXVQ4Zw": -2,
-  "UCwuzITdbxPSG_9PakpsKNwQ": 1,
-  "UCEGfICV92gmM5w2t3gYfQDw": -1,
-  "UCFPYWGlj1ugfWp_hH0ipx7g": 2,
-  "UCbam_IQ84ZKNN4t59MjOaFA": 1,
-  "UC_-jlf8gEFM4b4-IMcLSHmQ": 2,
-  "UCMiWy2TJ3MckIwuzyyleRcw": -1,
-  "UCzut6TUcB1DCt7_0WKH4TZw": -1,
-  "UC1qV4yg7rJJRk_zUv8JmC7w": -1,
-  "UCSbOqpZWlSqMmuOUbU0CD_g": 1,
-  "UC8AmKDLGaWrkJqflv7ZEsPQ": 0
- },
+ "yt_fb": {},
  "sbm_tshift_k": 0,
  "kc_week": "202648",
  "kc_force": false,
@@ -52203,22 +52179,22 @@
    ]
   },
   "🥗 ПП-страви": {
-   "t": "02.12 14:46",
-   "ts": 1796215615,
+   "t": "02.12 14:53",
+   "ts": 1796215999,
    "ok": true,
-   "d": 49.3,
+   "d": 75.8,
    "l": [
     "ПП-страви (РФ): посилань 29, нових рецептів 0",
-    "ПП-страви (переклад): Expecting value: line 1 column 1 (char 0)",
+    "ПП-страви: прибрано з неправдоподібним КБЖВ — 1: ['Турmeric латте']",
     "ПП-страви: усього 258 (🌍 108, 🇺🇦 150, 🇷🇺 0), нових за запуск 1"
    ]
   },
   "🌐 Мережі провайдерів": {
    "never": 1,
-   "t": "02.12 14:36",
-   "ts": 1796214968,
+   "t": "02.12 14:51",
+   "ts": 1796215884,
    "ok": true,
-   "d": 13.2,
+   "d": 16.1,
    "l": [
     "Мережі: Triolan ok (AS13188), SunNet ok (AS47889), Київстар ok (AS15895), Воля ok (AS25229), Ланет ok (AS39608), Датагруп ok (AS3326), Укртелеком ok (AS6849), Vodafone ok (AS21497), lifecell ok (AS34058)"
    ]
@@ -52273,14 +52249,14 @@
   },
   "🔥 Фільми 18+": {
    "never": 1,
-   "t": "02.12 14:32",
-   "ts": 1796214758,
+   "t": "02.12 14:53",
+   "ts": 1796216015,
    "ok": true,
-   "d": 13.5,
+   "d": 15.8,
    "l": [
-    "ThePornDB: 429 {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-10",
-    "ThePornDB: 429 {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-10",
-    "Фільми 18+: розділ women — 40 кандидатів"
+    "StashDB приклад полів: ['id', 'title', 'release_date', 'details', 'duration', 'urls', 'images', 'studio', 'performers', 'tags', '_date']",
+    "Фільми 18+: розділ rom — 2 кандидатів",
+    "Фільми 18+: розділ cpl — 5 кандидатів"
    ]
   },
   "▶️ YouTube тижня": {
@@ -52631,39 +52607,39 @@
  "net_good": {
   "Triolan": {
    "st": "ok",
-   "at": "02.12 14:35"
+   "at": "02.12 14:51"
   },
   "SunNet": {
    "st": "ok",
-   "at": "02.12 14:35"
+   "at": "02.12 14:51"
   },
   "Київстар": {
    "st": "ok",
-   "at": "02.12 14:35"
+   "at": "02.12 14:51"
   },
   "Воля": {
    "st": "ok",
-   "at": "02.12 14:35"
+   "at": "02.12 14:51"
   },
   "Ланет": {
    "st": "ok",
-   "at": "02.12 14:35"
+   "at": "02.12 14:51"
   },
   "Датагруп": {
    "st": "ok",
-   "at": "02.12 14:35"
+   "at": "02.12 14:51"
   },
   "Укртелеком": {
    "st": "ok",
-   "at": "02.12 14:35"
+   "at": "02.12 14:51"
   },
   "Vodafone": {
    "st": "ok",
-   "at": "02.12 14:35"
+   "at": "02.12 14:51"
   },
   "lifecell": {
    "st": "ok",
-   "at": "02.12 14:35"
+   "at": "02.12 14:51"
   }
  },
  "smm_fail_since": 1796018611.1660376,
@@ -52702,5 +52678,7 @@
  "ytpl_units": {
   "d": "2026-12-02",
   "n": 6099
- }
+ },
+ "cf_down_since": "2026-12-02T14:51:04.498068+02:00",
+ "cf_fails": 1
 }
