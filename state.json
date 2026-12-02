@@ -765,7 +765,7 @@
   "m1054867",
   "m290098"
  ],
- "gh_beat": "2026-12-02T23:35:53.055907+02:00",
+ "gh_beat": "2026-12-02T23:40:54.765264+02:00",
  "source": "dtek",
  "addr": {
   "active": true,
@@ -786,17 +786,17 @@
   "planned": false
  },
  "emerg": {
-  "on": true,
-  "since": "2026-12-02T09:50:54.956426+02:00",
+  "on": false,
+  "since": "2026-12-02T23:40:54.890306+02:00",
   "src": "yasno"
  },
  "emerg_src": {
-  "YASNO": true,
+  "YASNO": false,
   "сайт ДТЕК": false,
   "канал ЖК «Яскравий»": false
  },
  "fact": {
-  "last": 3050,
+  "last": 3053,
   "events": [
    [
     "2026-12-01T06:33:31+02:00",
@@ -3071,14 +3071,14 @@
    "note": ""
   },
   "🥗 ПП-страви": {
-   "at": "02.12 23:38",
-   "ts": 1796247520,
+   "at": "02.12 23:43",
+   "ts": 1796247787,
    "ok": true,
    "note": ""
   },
   "пп-страви": {
-   "at": "02.12 23:38",
-   "ts": 1796247520,
+   "at": "02.12 23:43",
+   "ts": 1796247787,
    "ok": true,
    "note": ""
   },
@@ -3101,8 +3101,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "02.12 23:32",
-   "ts": 1796247138,
+   "at": "02.12 23:44",
+   "ts": 1796247890,
    "ok": true,
    "note": ""
   },
@@ -3251,8 +3251,8 @@
    "note": "208 постів"
   },
   "🔥 Тренди Google": {
-   "at": "02.12 20:41",
-   "ts": 1796236877,
+   "at": "02.12 23:41",
+   "ts": 1796247682,
    "ok": true,
    "note": "10 у RSS"
   },
@@ -31626,7 +31626,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "f81732642cb8",
+  "gs": "54d7913f8518",
   "quiz_pool.json": "15d81e33f51f",
   "fact.png": "d9f682a7b7e5",
   "sexed.json": "2fbf07c89003",
@@ -49413,6 +49413,55 @@
    ],
    "ov": "Коли відбувається жорстоке вбивство одинадцятирічного хлопчика, то слідчі першим ділом починають підозрювати тренера місцевої бейсбольної команди Террі Мейтленда, так як багато непрямих доказів вказують на його причетніс",
    "poster": "https://image.tmdb.org/t/p/w500/riri5gMhHA1ADWJn9Gs4Wr62SKF.jpg"
+  },
+  "m331482": {
+   "title": "Маленькі жінки",
+   "year": "2019",
+   "rating": 7.7,
+   "genres": [
+    "Драма",
+    "Мелодрама"
+   ],
+   "g": [
+    18,
+    10749
+   ],
+   "ov": "Фільм розповідає про життя чотирьох сестер Марч, які дорослішають, розплутують сімейні проблеми і вчаться будувати стосунки на тлі Громадянської війни в США.",
+   "poster": "https://image.tmdb.org/t/p/w500/sik1pUjbJv4b7yIpupA9kHZm2iM.jpg"
+  },
+  "m12289": {
+   "title": "Битва під Червоною Скелею",
+   "year": "2008",
+   "rating": 7.3,
+   "genres": [
+    "Історичний",
+    "Військовий",
+    "Бойовик"
+   ],
+   "g": [
+    36,
+    10752,
+    28
+   ],
+   "ov": "208-й рік н.е., захід династії Хань. Перший міністр Цао Цао (Чжан Фен'і), оперетковий лиходій з розбитим серцем і грізними геополітичними амбіціями, прикриваючись волею імператора, йде притискати до нігтя південні князів",
+   "poster": "https://image.tmdb.org/t/p/w500/rSz4W70caojyBAIUaWQnifB8JXv.jpg"
+  },
+  "t43901": {
+   "title": "Longmire",
+   "year": "2012",
+   "rating": 8.3,
+   "genres": [
+    "Вестерн",
+    "Кримінал",
+    "Драма"
+   ],
+   "g": [
+    37,
+    80,
+    18
+   ],
+   "ov": "A Wyoming sheriff rebuilds his life and career following the death of his wife. Based on the “Walt Longmire” series of mystery novels written by best-selling author Craig Johnson.",
+   "poster": "https://image.tmdb.org/t/p/w500/yrdt5lscyJ5j5GSbhl99x3SRN66.jpg"
   }
  },
  "cofid_pushed": "24.11.2026",
@@ -49524,7 +49573,7 @@
  "silpo_snap": "2026-12-02",
  "live_day": "2026-12-02",
  "silpo_week": "2026-48",
- "sbm_at": 1796247356.9799948,
+ "sbm_at": 1796247659.888699,
  "sbm_hist": [
   [
    "12:30",
@@ -50112,7 +50161,7 @@
   }
  },
  "sbm_grp": {},
- "net_at": 1796246763.6164968,
+ "net_at": 1796247659.8887076,
  "net_asn": {
   "triolan": [
    "13188",
@@ -53287,7 +53336,7 @@
   "UCIM3d4ZGAiKtsOB2seEYHdg": "2026-11-30"
  },
  "kp_at": {
-  "mix": "2026-12-02T11:35:53.425495+02:00",
+  "mix": "2026-12-02T23:40:54.890306+02:00",
   "drama": "2026-12-02T11:40:54.922620+02:00",
   "thriller": "2026-12-02T12:05:56.240055+02:00",
   "comedy": "2026-12-02T15:45:54.085208+02:00",
@@ -53310,8 +53359,8 @@
  },
  "smm_last": "📈 <b>SMM І ТАРГЕТ · ДАЙДЖЕСТ ЗА ТИЖДЕНЬ</b> · 17.11–24.11\n<blockquote>🆕 <b>1. Редагування Stories в Instagram</b>\nInstagram додав можливість редагувати вже опубліковані Stories протягом 15 хвилин після їх створення.\n💡 Використовуйте цей час, щоб швидко виправити випадкові друкарські помилки або додати забутий стікер без видалення історії.\n🔗 <a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxOa21DZEdoeWZSZE1uVVZoY0VPREt5Mkw2S1d0cXZQS0tleGI0cVhWM2x3cG1GSC1scWRyZGFtRVBYaGFFbHFsdWI0ZlFTc0hvV3BWWkdPem96QWpQVUVHTVRSQm1WOFU0R0FxcXZ4UkROMm9mQmRRSVJSU09COXNDRnFFNFd3UFMwd2NRX2JRRHlyamFFM0VselNnMzVUdGdLdUJ3?oc=5\">Прямий</a></blockquote>\n<blockquote>🆕 <b>2. Запуск AI-агента Muse від Meta</b>\nMeta розширює географію запуску свого персонального AI-агента Muse, який інтегрується в екосистему платформи.\n💡 Слідкуйте за розгортанням інструменту для оптимізації рутинних SMM-завдань та роботи з контентом.\n🔗 <a href=\"https://about.fb.com/news/2026/11/muse-is-now-available-in-australia/\">Meta Newsroom</a></blockquote>\n<blockquote>🎯 <b>3. Партнерство Pinterest і Microsoft Ads</b>\nPinterest оголосив про офіційне партнерство з Microsoft Ads для розширення рекламних можливостей.\n💡 Очікуйте нових крос-платформних рекламних інструментів та розширення аудиторії для кампаній у Pinterest.\n🔗 <a href=\"https://www.socialmediatoday.com/news/pinterest-announces-partnership-with-microsoft-ads/875553/\">Social Media Today</a></blockquote>\n<blockquote>🎯 <b>4. Метрики спільного перегляду на YouTube CTV</b>\nYouTube додав підрахунок спільного перегляду (co-view counts) до аналітики Connected TV.\n💡 Враховуйте показники перегляду на великих екранах кількома глядачами при оцінці охоплення відеореклами.\n🔗 <a href=\"https://www.socialmediatoday.com/news/youtube-adds-co-view-counts-to-ctv-metrics/875425/\">Social Media Today</a></blockquote>\n<blockquote>🆕 <b>5. Оновлення для відео в X (Twitter)</b>\nПлатформа X додала нові параметри мініатюр та налаштування підписів для відеоконтенту.\n💡 Використовуйте кастомні мініатюри, щоб підвищити клікабельність (CTR) ваших відео у стрічці.\n🔗 <a href=\"https://www.socialmediatoday.com/news/x-adds-new-video-thumbnail-and-caption-options/875428/\">Social Media Today</a></blockquote>\n<blockquote>🆕 <b>6. Виявлення діпфейків у TikTok</b>\nTikTok впроваджує нові технології для автоматичного виявлення та маркування штучно створеного контенту й діпфейків.\n💡 Зважайте на суворішу модерацію AI-контенту при створенні креативів для платформи.\n🔗 <a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxNbGZ5UndxLVl5VTZLb3JfM1N0c3Vhdk93WjZ2ZGRVY1BzS3l0QkQ1aEpsMUx2TGRoR18wWlEyQ3hkVmo0b19zSFlyNnJVRmFndjFQb1liSGhON1RETVVVM3lMbXVHemtld1hKLUNOSFV1ZG1NS3pyenBBUjNoV0YtanhzSDluSDRmeF9DWVZLbktSRDg?oc=5\">UA.NEWS</a></blockquote>\n<blockquote>👀 <b>7. Анонс додатка Threads для iPad</b>\nКоманда Threads анонсувала швидкий вихід окремого додатку для планшетів iPad.\n💡 Готуйте контент-стратегію з урахуванням майбутнього зростання аудиторії планшетів на цій платформі.\n🔗 <a href=\"https://www.socialmediatoday.com/news/threads-teases-coming-ipad-app/875561/\">Social Media Today</a></blockquote>\n<blockquote>🆕 <b>8. Спрощення батьківського контролю в Pinterest</b>\nPinterest оновив і спростив налаштування батьківського контролю для безпечнішого користування платформою.\n💡 Пам'ятайте про вікові обмеження та безпеку бренду при налаштуванні таргетингу на молодшу аудиторію.\n🔗 <a href=\"https://www.socialmediatoday.com/news/pinterest-simplifies-parental-controls/875554/\">Social Media Today</a></blockquote>\n§§\n<blockquote>🆕 <b>9. Контроль нарізки файлів у Gemini API</b>\nGoogle додав нові функції керування нарізкою файлів (file slicing) до свого API Gemini для розробників.\n💡 Використовуйте оновлення для ефективнішої обробки великих масивів даних та документів через штучний інтелект.\n🔗 <a href=\"https://blog.google/innovation-and-ai/technology/developers-tools/file-slicing-controls/\">The Keyword (Google)</a></blockquote>\n<blockquote>🆕 <b>10. Інтеграція Instagram з Apple Music</b>\nInstagram додав функцію збереження аудіотреків із публікацій безпосередньо в плейлисти Apple Music.\n💡 Використовуйте популярну музику в Reels, щоб користувачі могли не лише взаємодіяти з відео, а й зберігати треки.\n🔗 <a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE1sZFE5cDI5WHJYS2lzTnZXTHVYMTdQWUp6NFkzSzBYRy1hdEFQTm1La3laSk1hYjN1RVJ6bV9uZ01IOUcyNDJTMGIwcW91MmRMV2N1Y1dPaEF1OWxwMkI4OUdTOEhlMmY0Rk4tTw?oc=5\">Ukr.net</a></blockquote>\n\n<i>🆕 нова функція · 🎯 реклама · 📊 алгоритми · 👀 тести й чутки</i>\n§RT:smm:202648",
  "kb_probe2": "2026-49",
- "fest_fail": 1796204242.7028193,
- "gtr_at": 1796236874.726292,
+ "fest_fail": 1796247847.781259,
+ "gtr_at": 1796247679.0306988,
  "gq_at": 1796226074.6421092,
  "ideas_at": {
   "wife": 1795188882.9780123,
@@ -53342,22 +53391,22 @@
    ]
   },
   "🥗 ПП-страви": {
-   "t": "02.12 23:38",
-   "ts": 1796247520,
+   "t": "02.12 23:43",
+   "ts": 1796247787,
    "ok": true,
-   "d": 160.1,
+   "d": 101.4,
    "l": [
-    "ПП-страви (РФ): посилань 0, нових рецептів 0",
-    "ПП-страви: прибрано з неправдоподібним КБЖВ — 1: ['Турmeric-латте']",
+    "ПП-страви (РФ): посилань 29, нових рецептів 0",
+    "ПП-страви: прибрано з неправдоподібним КБЖВ — 1: ['Турmeric латте']",
     "ПП-страви: усього 258 (🌍 108, 🇺🇦 150, 🇷🇺 0), нових за запуск 1"
    ]
   },
   "🌐 Мережі провайдерів": {
    "never": 1,
-   "t": "02.12 23:26",
-   "ts": 1796246777,
+   "t": "02.12 23:41",
+   "ts": 1796247679,
    "ok": true,
-   "d": 14.1,
+   "d": 19.1,
    "l": [
     "Мережі: Triolan ok (AS13188), SunNet ok (AS47889), Київстар ok (AS15895), Воля ok (AS25229), Ланет ok (AS39608), Датагруп ok (AS3326), Укртелеком ok (AS6849), Vodafone ok (AS21497), lifecell ok (AS34058)"
    ]
@@ -53379,14 +53428,13 @@
   },
   "🍿 Кіно: пули": {
    "never": 1,
-   "t": "02.12 19:17",
-   "ts": 1796231830,
+   "t": "02.12 23:44",
+   "ts": 1796247890,
    "ok": true,
-   "d": 63.9,
+   "d": 103.3,
    "l": [
-    "Запасна модель: The read operation timed out",
-    "Кіно: Gemini не підсумував відгуки",
-    "Кіно: пул «ser_mystery» — 25 кандидатів"
+    "Wikidata: The read operation timed out",
+    "Кіно: пул «mix» — 20 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
@@ -53615,12 +53663,12 @@
   },
   "🔎 Тренди Google": {
    "never": 1,
-   "t": "02.12 20:41",
-   "ts": 1796236877,
+   "t": "02.12 23:41",
+   "ts": 1796247682,
    "ok": true,
-   "d": 2.5,
+   "d": 3.4,
    "l": [
-    "🔥 Тренди Google: у RSS 10, нових 9 · за тиждень 413 · в архіві 413 · сфера від ШІ 0, за словами 60"
+    "🔥 Тренди Google: у RSS 10, нових 10 · за тиждень 423 · в архіві 423 · сфера від ШІ 0, за словами 60"
    ]
   },
   "🧵 Threads UA": {
@@ -53770,39 +53818,39 @@
  "net_good": {
   "Triolan": {
    "st": "ok",
-   "at": "02.12 23:25"
+   "at": "02.12 23:40"
   },
   "SunNet": {
    "st": "ok",
-   "at": "02.12 23:25"
+   "at": "02.12 23:40"
   },
   "Київстар": {
    "st": "ok",
-   "at": "02.12 23:25"
+   "at": "02.12 23:40"
   },
   "Воля": {
    "st": "ok",
-   "at": "02.12 23:25"
+   "at": "02.12 23:40"
   },
   "Ланет": {
    "st": "ok",
-   "at": "02.12 23:25"
+   "at": "02.12 23:40"
   },
   "Датагруп": {
    "st": "ok",
-   "at": "02.12 23:25"
+   "at": "02.12 23:40"
   },
   "Укртелеком": {
    "st": "ok",
-   "at": "02.12 23:25"
+   "at": "02.12 23:40"
   },
   "Vodafone": {
    "st": "ok",
-   "at": "02.12 23:25"
+   "at": "02.12 23:40"
   },
   "lifecell": {
    "st": "ok",
-   "at": "02.12 23:25"
+   "at": "02.12 23:40"
   }
  },
  "smm_fail_since": 1796018611.1660376,
