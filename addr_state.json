@@ -1,17 +1,17 @@
 {
- "active": false,
- "reason": "",
- "start": "",
- "end": "",
- "type": "",
+ "active": true,
+ "reason": "Аварійні ремонтні роботи",
+ "start": "22:30 02.12.2026",
+ "end": "02:32 03.12.2026",
+ "type": "2",
  "groups": [
   "GPV3.1"
  ],
- "updated": "22:36 02.12.2026",
+ "updated": "22:50 02.12.2026",
  "emergency": false,
  "city_emergency": false,
  "city_text": "Повідомити про аварійні ситуації",
- "checked": "2026-12-02T22:43:15.332306+02:00",
+ "checked": "2026-12-02T22:52:57.725359+02:00",
  "address": "вул. Кульженків Сім’ї, 35",
  "street_ok": "вул. Кульженків Сім’ї",
  "planned": false
