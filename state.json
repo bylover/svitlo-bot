@@ -762,7 +762,7 @@
   "m1054867",
   "m290098"
  ],
- "gh_beat": "2026-12-02T14:20:56.959100+02:00",
+ "gh_beat": "2026-12-02T14:25:51.104339+02:00",
  "source": "dtek",
  "addr": {
   "active": true,
@@ -3061,14 +3061,14 @@
    "note": ""
   },
   "🥗 ПП-страви": {
-   "at": "02.12 14:22",
-   "ts": 1796214167,
+   "at": "02.12 14:27",
+   "ts": 1796214473,
    "ok": true,
    "note": ""
   },
   "пп-страви": {
-   "at": "02.12 14:22",
-   "ts": 1796214167,
+   "at": "02.12 14:27",
+   "ts": 1796214473,
    "ok": true,
    "note": ""
   },
@@ -3085,8 +3085,8 @@
    "note": ""
   },
   "ігри PS5": {
-   "at": "02.12 11:06",
-   "ts": 1796202374,
+   "at": "02.12 14:26",
+   "ts": 1796214369,
    "ok": true,
    "note": ""
   },
@@ -3097,14 +3097,14 @@
    "note": ""
   },
   "🎵 Музика": {
-   "at": "02.12 10:56",
-   "ts": 1796201760,
+   "at": "02.12 14:26",
+   "ts": 1796214362,
    "ok": true,
    "note": ""
   },
   "❤️ Здоровʼя": {
-   "at": "02.12 10:56",
-   "ts": 1796201760,
+   "at": "02.12 14:26",
+   "ts": 1796214369,
    "ok": true,
    "note": ""
   },
@@ -3115,8 +3115,8 @@
    "note": ""
   },
   "аудіокниги": {
-   "at": "02.12 12:56",
-   "ts": 1796208979,
+   "at": "02.12 14:26",
+   "ts": 1796214369,
    "ok": true,
    "note": ""
   },
@@ -3145,8 +3145,8 @@
    "note": ""
   },
   "кіномэтч": {
-   "at": "02.12 12:56",
-   "ts": 1796208979,
+   "at": "02.12 14:26",
+   "ts": 1796214369,
    "ok": true,
    "note": ""
   },
@@ -31387,11 +31387,11 @@
   ]
  },
  "pushed_h": {
-  "gs": "15d6d5ef1600",
+  "gs": "7dbc3cb0f16f",
   "quiz_pool.json": "15d81e33f51f",
   "fact.png": "0b9508b32c5b",
   "sexed.json": "2fbf07c89003",
-  "health.json": "1fcc7ac32962",
+  "health.json": "93a3a8e84419",
   "silpo/1ed43e73-051b-6842-a111-a5ad042eb496@dl.json": "36054c4df575",
   "silpo/1edb6b29-bf5c-6046-b60c-c3cf7b8c82cf.json": "b99a8f257f4c",
   "silpo/1edb6b54-d26b-681e-aa85-b5ff7ea46636.json": "4b4279e7bcec",
@@ -48387,7 +48387,7 @@
  "silpo_snap": "2026-11-25",
  "live_day": "2026-12-02",
  "silpo_week": "2026-48",
- "sbm_at": 1796214061.0871935,
+ "sbm_at": 1796214355.0786147,
  "sbm_hist": [
   [
    "12:30",
@@ -51903,7 +51903,7 @@
  "aro_sub_s": 5,
  "aro_sub_k": 4,
  "jobs_last": 1796213453.866303,
- "nmt_last": 1796212561.6994233,
+ "nmt_last": 1796214355.5970695,
  "kino_v": 2,
  "yt_v": 4,
  "toycat_last": 1796213489.5936558,
@@ -52203,10 +52203,10 @@
    ]
   },
   "🥗 ПП-страви": {
-   "t": "02.12 14:22",
-   "ts": 1796214167,
+   "t": "02.12 14:27",
+   "ts": 1796214473,
    "ok": true,
-   "d": 70.5,
+   "d": 104.0,
    "l": [
     "ПП-страви (РФ): посилань 29, нових рецептів 0",
     "ПП-страви (переклад): Expecting value: line 1 column 1 (char 0)",
@@ -52315,14 +52315,14 @@
   },
   "🎵 Музика": {
    "never": 1,
-   "t": "02.12 10:56",
-   "ts": 1796201760,
+   "t": "02.12 14:26",
+   "ts": 1796214362,
    "ok": true,
-   "d": 2.8,
+   "d": 2.4,
    "l": [
-    "Last.fm (ost): 403 {\"message\":\"Pro Required - The owner of this API key must have an active Pro",
-    "Last.fm (reggae): 403 {\"message\":\"Pro Required - The owner of this API key must have an active Pro",
-    "Музика: жанрів зі знімком сьогодні 27, треків 3753"
+    "Last.fm (uapop): 403 {\"message\":\"Pro Required - The owner of this API key must have an active Pro",
+    "Last.fm (uarap): 403 {\"message\":\"Pro Required - The owner of this API key must have an active Pro",
+    "Музика: жанрів зі знімком сьогодні 30, треків 3755"
    ]
   },
   "🎧 Плейлисти Deezer": {
@@ -52431,7 +52431,16 @@
    ]
   },
   "❤️ Здоровʼя": {
-   "never": 1
+   "never": 1,
+   "t": "02.12 14:26",
+   "ts": 1796214369,
+   "ok": true,
+   "d": 7.0,
+   "l": [
+    "wger «cossack squat»: 404 {\"detail\":\"Not found.\"}",
+    "wger «hollow hold»: 404 {\"detail\":\"Not found.\"}",
+    "wger «burpee»: 404 {\"detail\":\"Not found.\"}"
+   ]
   },
   "📈 SMM: підбірка тижня": {
    "never": 1,
