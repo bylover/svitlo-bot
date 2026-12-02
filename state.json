@@ -3,7 +3,7 @@
  "group": "4.1",
  "fp": {
   "2026-12-01": "{\"s\": \"ScheduleApplies\", \"slots\": [{\"end\": 660, \"start\": 270, \"type\": \"Definite\"}, {\"end\": 1140, \"start\": 750, \"type\": \"Definite\"}, {\"end\": 1440, \"start\": 1320, \"type\": \"Definite\"}]}",
-  "2026-12-02": "{\"s\": \"ScheduleApplies\", \"slots\": [{\"end\": 450, \"start\": 0, \"type\": \"Definite\"}, {\"end\": 1170, \"start\": 600, \"type\": \"Definite\"}, {\"end\": 1440, \"start\": 1260, \"type\": \"Definite\"}]}",
+  "2026-12-02": "{\"s\": \"ScheduleApplies\", \"slots\": [{\"end\": 390, \"start\": 0, \"type\": \"Definite\"}, {\"end\": 1140, \"start\": 570, \"type\": \"Definite\"}, {\"end\": 1440, \"start\": 1230, \"type\": \"Definite\"}]}",
   "2026-12-03": "{\"s\": \"WaitingForSchedule\", \"slots\": []}"
  },
  "reminded": [],
@@ -762,7 +762,7 @@
   "m1054867",
   "m290098"
  ],
- "gh_beat": "2026-12-02T14:51:04.498044+02:00",
+ "gh_beat": "2026-12-02T14:55:57.349328+02:00",
  "source": "dtek",
  "addr": {
   "active": true,
@@ -890,7 +890,6 @@
   "396425365": "2026-12-02"
  },
  "log": [
-  "18.11 22:20 Завтра 2026-11-19 ScheduleApplies: 00:00–01:30, 08:30–13:30, 18:30–23:00",
   "19.11 00:00 Завтра 2026-11-20 WaitingForSchedule: без відключень",
   "19.11 20:40 Завтра 2026-11-20 ScheduleApplies: 06:30–10:30, 15:30–20:30",
   "20.11 00:00 Завтра 2026-11-21 WaitingForSchedule: без відключень",
@@ -929,7 +928,8 @@
   "02.12 08:25 Сьогодні 2026-12-02 ScheduleApplies: 00:00–06:30, 09:30–19:00, 20:30–24:00",
   "02.12 08:40 Сьогодні 2026-12-02 ScheduleApplies: 00:00–07:30, 10:00–19:30, 21:00–24:00",
   "02.12 08:45 Сьогодні 2026-12-02 ScheduleApplies: 00:00–06:30, 09:30–19:00, 20:30–24:00",
-  "02.12 14:51 Сьогодні 2026-12-02 ScheduleApplies: 00:00–07:30, 10:00–19:30, 21:00–24:00"
+  "02.12 14:51 Сьогодні 2026-12-02 ScheduleApplies: 00:00–07:30, 10:00–19:30, 21:00–24:00",
+  "02.12 14:55 Сьогодні 2026-12-02 ScheduleApplies: 00:00–06:30, 09:30–19:00, 20:30–24:00"
  ],
  "week_fp": "{\"1\": [], \"2\": [], \"3\": [], \"4\": [], \"5\": [], \"6\": [], \"7\": []}",
  "we_sent": {},
@@ -3055,8 +3055,8 @@
    "note": ""
   },
   "🛒 Сільпо (підписники)": {
-   "at": "02.12 08:47",
-   "ts": 1796194025,
+   "at": "02.12 14:57",
+   "ts": 1796216279,
    "ok": true,
    "note": ""
   },
@@ -3157,20 +3157,20 @@
    "note": ""
   },
   "🛍 Prom.ua": {
-   "at": "02.12 13:17",
-   "ts": 1796210260,
+   "at": "02.12 14:57",
+   "ts": 1796216263,
    "ok": true,
    "note": ""
   },
   "prom.ua": {
-   "at": "02.12 13:17",
-   "ts": 1796210260,
+   "at": "02.12 14:57",
+   "ts": 1796216263,
    "ok": true,
    "note": ""
   },
   "фантазія тижня": {
-   "at": "02.12 11:26",
-   "ts": 1796203561,
+   "at": "02.12 14:56",
+   "ts": 1796216168,
    "ok": true,
    "note": ""
   },
@@ -11829,7 +11829,7 @@
     "2. 🔥 <code>Суміш «Повна Чаша»® горіхово-фруктово-цукатова</code>, 150г — <b>49.99 ₴</b> <s>79.99 ₴</s> · заявлено −38% · <b>реально −33%</b> · ⭐ 4.1\n🔗 <a href=\"https://silpo.ua/product/sumish-povna-chasha-gorikhovo-fruktovo-tsukatova-942001\">відкрити</a>",
     "3. 🔥 <code>Насіння чіа</code>, 250г — <b>89.99 ₴</b> <s>154 ₴</s> · заявлено −42% · <b>реально −27%</b> · ⭐ 3.5\n🔗 <a href=\"https://silpo.ua/product/nasinnia-chia-875419\">відкрити</a>",
     "4. <code>Банан чіпси смажені</code>, 200г — <b>104.3 ₴/шт</b> <s>149 ₴</s> · 📦 від 2 шт — 104.30 ₴/шт −30% · ⭐ 4.2\n🔗 <a href=\"https://silpo.ua/product/banan-chipsy-smazheni-875389\">відкрити</a>",
-    "5. <code>Журавлина в'ялена «Премія»®</code>, 200г — <b>108 ₴</b> <s>120 ₴</s> · 🌐 лише онлайн-замовлення заявлено −10% · <b>реально −10%</b> · ⭐ 4.5\n🔗 <a href=\"https://silpo.ua/product/zhuravlyna-v-ialena-premiia-934211\">відкрити</a>"
+    "5. <code>Журавлина в'ялена «Премія»®</code>, 200г — <b>104.4 ₴</b> <s>116 ₴</s> · 🌐 лише онлайн-замовлення заявлено −10% · <b>реально −13%</b> · ⭐ 4.5\n🔗 <a href=\"https://silpo.ua/product/zhuravlyna-v-ialena-premiia-934211\">відкрити</a>"
    ],
    "rows": [],
    "par": "s0_1"
@@ -11880,9 +11880,10 @@
    ],
    "rows": [
     "6. <code>Курячий бульйонний набір, нижня частина</code>, 100г — <b>3.5 ₴</b> <s>4 ₴</s> · заявлено −12% · <b>реально −15%</b> · ⭐ 3.5\n🔗 <a href=\"https://silpo.ua/product/kuriachyi-bulionnyi-nabir-nyzhnia-chastyna-461746\">відкрити</a>",
-    "7. <code>Бургер індичий зі спеціями охолоджений</code>, 100г — <b>27.81 ₴</b> <s>30.9 ₴</s> · 🌐 лише онлайн-замовлення заявлено −10% · <b>реально −10%</b> · ⭐ 3.7\n🔗 <a href=\"https://silpo.ua/product/burger-indychyi-zi-spetsiiamy-okholodzhenyi-875706\">відкрити</a>",
-    "8. <code>Фарш домашній яловичина та свинина</code>, 100г — <b>27.96 ₴</b> <s>32.89 ₴</s> · 🌐 лише онлайн-замовлення заявлено −15% · <b>реально −15%</b> · ⭐ 2.5\n🔗 <a href=\"https://silpo.ua/product/farsh-domashnii-ialovychyna-ta-svynyna-32631\">відкрити</a>",
-    "9. 🔥 <code>Фарш свинячий</code>, 100г — <b>16.9 ₴</b> <s>20.9 ₴</s> · заявлено −19% · <b>реально −9%</b> · ⭐ 2.2\n🔗 <a href=\"https://silpo.ua/product/farsh-svyniachyi-32789\">відкрити</a>"
+    "7. <code>Свинячий стейк із грудинки в маринаді</code>, 100г — <b>27.96 ₴</b> <s>32.89 ₴</s> · 🌐 лише онлайн-замовлення заявлено −15% · <b>реально −15%</b> · ⭐ 3.5\n🔗 <a href=\"https://silpo.ua/product/svyniachyi-steik-iz-grudynky-v-marynadi-32724\">відкрити</a>",
+    "8. <code>Бургер індичий зі спеціями охолоджений</code>, 100г — <b>27.81 ₴</b> <s>30.9 ₴</s> · 🌐 лише онлайн-замовлення заявлено −10% · <b>реально −10%</b> · ⭐ 3.7\n🔗 <a href=\"https://silpo.ua/product/burger-indychyi-zi-spetsiiamy-okholodzhenyi-875706\">відкрити</a>",
+    "9. <code>Фарш домашній яловичина та свинина</code>, 100г — <b>27.96 ₴</b> <s>32.89 ₴</s> · 🌐 лише онлайн-замовлення заявлено −15% · <b>реально −15%</b> · ⭐ 2.5\n🔗 <a href=\"https://silpo.ua/product/farsh-domashnii-ialovychyna-ta-svynyna-32631\">відкрити</a>",
+    "10. 🔥 <code>Фарш свинячий</code>, 100г — <b>16.9 ₴</b> <s>20.9 ₴</s> · заявлено −19% · <b>реально −9%</b> · ⭐ 2.2\n🔗 <a href=\"https://silpo.ua/product/farsh-svyniachyi-32789\">відкрити</a>"
    ],
    "subs": [
     "s0_2x0",
@@ -11897,7 +11898,8 @@
    "first": [
     "1. 🔥 <code>Свиняча вирізка охолоджена</code>, 100г — <b>21.6 ₴</b> <s>29.9 ₴</s> · заявлено −28% · <b>реально −28%</b> · ⭐ 3.7\n🔗 <a href=\"https://silpo.ua/product/svyniacha-vyrizka-okholodzhena-32716\">відкрити</a>",
     "2. <code>Свинячий бекон нарізаний охолоджений в/у</code>, 100г — <b>29.93 ₴</b> <s>39.9 ₴</s> · 🌐 лише онлайн-замовлення заявлено −25% · <b>реально −25%</b> · ⭐ 3.7\n🔗 <a href=\"https://silpo.ua/product/svyniachyi-bekon-narizanyi-okholodzhenyi-v-u-869273\">відкрити</a>",
-    "3. 🔥 <code>Свинячий ошийок без кістки охолоджений</code>, 100г — <b>23.9 ₴</b> <s>29.9 ₴</s> · заявлено −20% · <b>реально −23%</b> · ⭐ 3.5\n🔗 <a href=\"https://silpo.ua/product/svyniachyi-oshyiok-bez-kistky-okholodzhenyi-32694\">відкрити</a>"
+    "3. 🔥 <code>Свинячий ошийок без кістки охолоджений</code>, 100г — <b>23.9 ₴</b> <s>29.9 ₴</s> · заявлено −20% · <b>реально −23%</b> · ⭐ 3.5\n🔗 <a href=\"https://silpo.ua/product/svyniachyi-oshyiok-bez-kistky-okholodzhenyi-32694\">відкрити</a>",
+    "4. <code>Свинячий стейк із грудинки в маринаді</code>, 100г — <b>27.96 ₴</b> <s>32.89 ₴</s> · 🌐 лише онлайн-замовлення заявлено −15% · <b>реально −15%</b> · ⭐ 3.5\n🔗 <a href=\"https://silpo.ua/product/svyniachyi-steik-iz-grudynky-v-marynadi-32724\">відкрити</a>"
    ],
    "rows": [],
    "par": "s0_2"
@@ -12247,7 +12249,7 @@
    "first": [
     "1. 🔥 <code>Смажені курячі ковбаски</code>, 100г — <b>29.9 ₴</b> <s>44.9 ₴</s> · заявлено −33% · <b>реально −36%</b> · ⭐ 4.8\n🔗 <a href=\"https://silpo.ua/product/smazheni-kuriachi-kovbasky-1042591\">відкрити</a>",
     "2. 🔥 <code>Люля-кебаб зі свинини та яловичини</code>, 100г — <b>39.9 ₴</b> <s>59.9 ₴</s> · заявлено −33% · <b>реально −33%</b>\n🔗 <a href=\"https://silpo.ua/product/liulia-kebab-zi-svynyny-ta-ialovychyny-1042590\">відкрити</a>",
-    "3. 🔥 <code>Шашлик смажений</code>, 100г — <b>34.9 ₴</b> <s>50.9 ₴</s> · заявлено −31% · <b>реально −34%</b> · ⭐ 2.8\n🔗 <a href=\"https://silpo.ua/product/shashlyk-smazhenyi-825976\">відкрити</a>",
+    "3. 🔥 <code>Шашлик смажений</code>, 100г — <b>34.9 ₴</b> <s>50.9 ₴</s> · заявлено −31% · <b>реально −34%</b> · ⭐ 2.9\n🔗 <a href=\"https://silpo.ua/product/shashlyk-smazhenyi-825976\">відкрити</a>",
     "4. ✅ <code>Червоний борщ зі свининою в упаковці</code>, 350г — <b>73.14 ₴</b> <s>94.99 ₴</s> · 🌐 лише онлайн-замовлення заявлено −23% · <b>реально −21%</b> · ⭐ 4.3\n🔗 <a href=\"https://silpo.ua/product/chervonyi-borshch-zi-svynynoiu-v-upakovtsi-967945\">відкрити</a>",
     "5. <code>Солянка зі свининою в упаковці</code>, 350г — <b>88.32 ₴</b> <s>128 ₴</s> · 🌐 лише онлайн-замовлення заявлено −31% · <b>реально −31%</b> · ⭐ 3.9\n🔗 <a href=\"https://silpo.ua/product/solianka-zi-svynynoiu-v-upakovtsi-967946\">відкрити</a>"
    ],
@@ -12277,7 +12279,7 @@
    "first": [
     "1. 🔥 <code>Смажені курячі ковбаски</code>, 100г — <b>29.9 ₴</b> <s>44.9 ₴</s> · заявлено −33% · <b>реально −36%</b> · ⭐ 4.8\n🔗 <a href=\"https://silpo.ua/product/smazheni-kuriachi-kovbasky-1042591\">відкрити</a>",
     "2. 🔥 <code>Люля-кебаб зі свинини та яловичини</code>, 100г — <b>39.9 ₴</b> <s>59.9 ₴</s> · заявлено −33% · <b>реально −33%</b>\n🔗 <a href=\"https://silpo.ua/product/liulia-kebab-zi-svynyny-ta-ialovychyny-1042590\">відкрити</a>",
-    "3. 🔥 <code>Шашлик смажений</code>, 100г — <b>34.9 ₴</b> <s>50.9 ₴</s> · заявлено −31% · <b>реально −34%</b> · ⭐ 2.8\n🔗 <a href=\"https://silpo.ua/product/shashlyk-smazhenyi-825976\">відкрити</a>",
+    "3. 🔥 <code>Шашлик смажений</code>, 100г — <b>34.9 ₴</b> <s>50.9 ₴</s> · заявлено −31% · <b>реально −34%</b> · ⭐ 2.9\n🔗 <a href=\"https://silpo.ua/product/shashlyk-smazhenyi-825976\">відкрити</a>",
     "4. <code>Курячий биток</code>, 100г — <b>44.33 ₴</b> <s>59.9 ₴</s> · 🌐 лише онлайн-замовлення заявлено −26% · <b>реально −18%</b> · ⭐ 4.0\n🔗 <a href=\"https://silpo.ua/product/kuriachyi-bytok-905030\">відкрити</a>",
     "5. <code>Курячі стегна гриль</code>, 100г — <b>31.01 ₴</b> <s>41.9 ₴</s> · 🌐 лише онлайн-замовлення заявлено −26% · <b>реально −16%</b> · ⭐ 4.3\n🔗 <a href=\"https://silpo.ua/product/kuriachi-stegna-gryl-742213\">відкрити</a>",
     "6. ✅ <code>Гіози з куркою</code>, 100г — <b>41.08 ₴</b> <s>48.9 ₴</s> · 🌐 лише онлайн-замовлення заявлено −16% · <b>реально −16%</b> · ⭐ 4.3\n🔗 <a href=\"https://silpo.ua/product/giozy-z-kurkoiu-794731\">відкрити</a>",
@@ -12340,8 +12342,8 @@
     "1. 🔥 ✅ <code>Напій Alpro соєвий банановий т/б</code>, 1л — <b>124 ₴</b> <s>184 ₴</s> · заявлено −33% · <b>реально −33%</b> · ⭐ 4.9\n🔗 <a href=\"https://silpo.ua/product/napii-alpro-soievyi-bananovyi-t-b-737704\">відкрити</a>",
     "2. 🔥 ✅ <code>Сир кисломолочний «Яготинський» 9%</code>, 350г — <b>84.99 ₴</b> <s>121 ₴</s> · заявлено −30% · <b>реально −31%</b> · ⭐ 4.4\n🔗 <a href=\"https://silpo.ua/product/syr-kyslomolochnyi-yagotynskyi-9-856423\">відкрити</a>",
     "3. ✅ <code>Десерт кисломолочний Деліссімо сінабон з корицею та мандарином 5%, стакан</code>, 180г — <b>42.99 ₴</b> <s>62.99 ₴</s> · 🌐 лише онлайн-замовлення заявлено −32% · <b>реально −33%</b> · ⭐ 4.5\n🔗 <a href=\"https://silpo.ua/product/desert-kyslomolochnyi-delissimo-sinabon-z-korytseiu-ta-mandarynom-5-stakan-1008223\">відкрити</a>",
-    "4. 🔥 <code>Вершки ультрапастеризировані Яготинські 15% т/б</code>, 500г — <b>79.99 ₴</b> <s>119 ₴</s> · заявлено −33% · <b>реально −34%</b> · ⭐ 4.2\n🔗 <a href=\"https://silpo.ua/product/vershky-ultrapasteryzyrovani-yagotynski-15-t-b-691798\">відкрити</a>",
-    "5. 🔥 <code>Сир кисломолочний Яготинський 5%</code>, 350г — <b>77.99 ₴</b> <s>109.49 ₴</s> · заявлено −29% · <b>реально −32%</b> · ⭐ 4.2\n🔗 <a href=\"https://silpo.ua/product/syr-kyslomolochnyi-yagotynskyi-5-802382\">відкрити</a>"
+    "4. 🔥 <code>Сир кисломолочний Яготинський 5%</code>, 350г — <b>77.99 ₴</b> <s>109.49 ₴</s> · заявлено −29% · <b>реально −32%</b> · ⭐ 4.2\n🔗 <a href=\"https://silpo.ua/product/syr-kyslomolochnyi-yagotynskyi-5-802382\">відкрити</a>",
+    "5. 🔥 <code>Вершки ультрапастеризировані Яготинські 15% т/б</code>, 500г — <b>79.99 ₴</b> <s>119 ₴</s> · заявлено −33% · <b>реально −34%</b> · ⭐ 4.2\n🔗 <a href=\"https://silpo.ua/product/vershky-ultrapasteryzyrovani-yagotynski-15-t-b-691798\">відкрити</a>"
    ],
    "rows": [
     "6. 🔥 <code>Вершки ПростоНаше 10% т/б</code>, 200г — <b>29.99 ₴</b> <s>42.49 ₴</s> · заявлено −29% · <b>реально −31%</b> · ⭐ 4.3\n🔗 <a href=\"https://silpo.ua/product/vershky-prostonashe-10-t-b-935820\">відкрити</a>",
@@ -13565,6 +13567,24 @@
    "rows": [],
    "par": "s0_22"
   },
+  "s0_23": {
+   "t": "🛒 <b>Сільпо PETS</b>",
+   "b": "🛒 Сільпо PETS",
+   "first": [
+    "1. 🔥 <code>Корм для котів Cat Chef м'ясо курки з кальмарами</code>, 80г — <b>49.99 ₴</b> <s>82.99 ₴</s> · заявлено −40% · <b>реально −43%</b> · ⭐ 4.9\n🔗 <a href=\"https://silpo.ua/product/korm-dlia-kotiv-cat-chef-m-iaso-kurky-z-kalmaramy-672483\">відкрити</a>",
+    "2. <code>Корм для кошенят Purina One з лососем у соусі</code>, 85г — <b>25.99 ₴/шт</b> <s>33.5 ₴</s> · 📦 від 3 шт — 25.99 ₴/шт −22% · ⭐ 4.9\n🔗 <a href=\"https://silpo.ua/product/korm-dlia-kosheniat-purina-one-z-lososem-u-sousi-819224\">відкрити</a>",
+    "3. <code>Корм для котів Gourmet Perle Duo курка-яловичина</code>, 85г — <b>21.99 ₴/шт</b> <s>27.7 ₴</s> · 📦 від 3 шт — 21.99 ₴/шт −21% · ⭐ 4.7\n🔗 <a href=\"https://silpo.ua/product/korm-dlia-kotiv-gourmet-perle-duo-kurka-ialovychyna-794146\">відкрити</a>",
+    "4. <code>Корм для котів Gourmet Gold соус де-люкс з куркою</code>, 85г — <b>35.99 ₴</b> <s>42.49 ₴</s> · заявлено −15% · <b>реально −17%</b> · ⭐ 4.7\n🔗 <a href=\"https://silpo.ua/product/korm-dlia-kotiv-gourmet-gold-sous-de-liuks-z-kurkoiu-792912\">відкрити</a>",
+    "5. <code>Корм Gourmet Gold мус з індичкою з/б</code>, 85г — <b>29.99 ₴</b> <s>33.99 ₴</s> · заявлено −12% · <b>реально −14%</b> · ⭐ 4.7\n🔗 <a href=\"https://silpo.ua/product/korm-gourmet-gold-mus-z-indychkoiu-z-b-94342\">відкрити</a>"
+   ],
+   "rows": [
+    "6. <code>Корм для котів Gourmet Gold паштет із кролика</code>, 85г — <b>29.99 ₴</b> <s>33.99 ₴</s> · заявлено −12% · <b>реально −14%</b> · ⭐ 4.6\n🔗 <a href=\"https://silpo.ua/product/korm-dlia-kotiv-gourmet-gold-pashtet-iz-krolyka-518041\">відкрити</a>",
+    "7. <code>Корм Gourmet Gold з лососем та курчам з/б</code>, 85г — <b>29.99 ₴</b> <s>33.99 ₴</s> · заявлено −12% · <b>реально −14%</b> · ⭐ 4.5\n🔗 <a href=\"https://silpo.ua/product/korm-gourmet-gold-z-lososem-ta-kurcham-z-b-431908\">відкрити</a>",
+    "8. <code>Корм для кошенят Gourmet Gold з телятиною паштет</code>, 85г — <b>35.99 ₴</b> <s>38.99 ₴</s> · заявлено −8% · <b>реально −10%</b> · ⭐ 4.8\n🔗 <a href=\"https://silpo.ua/product/korm-dlia-kosheniat-gourmet-gold-z-teliatynoiu-pashtet-749875\">відкрити</a>",
+    "9. <code>Корм Friskies для домашніх котів</code>, 1,5кг — <b>269 ₴</b> <s>299 ₴</s> · заявлено −10% · <b>реально −10%</b> · ⭐ 4.0\n🔗 <a href=\"https://silpo.ua/product/korm-friskies-dlia-domashnikh-kotiv-558292\">відкрити</a>"
+   ],
+   "subs": []
+  },
   "s0_98": {
    "t": "⭐ <b>Хіти покупців</b> — оцінка ≥4,4★, багато оцінок, знижка від 10%",
    "b": "⭐ Хіти покупців",
@@ -13638,8 +13658,8 @@
     "65. ✅ <code>Вино Levity Vinho Verde біле</code>, 0,75л <i>(Добрі промо)</i> — <b>239 ₴</b> <s>299 ₴</s> · заявлено −20% · <b>реально −20%</b> · ⭐ 4.7\n🔗 <a href=\"https://silpo.ua/product/vyno-levity-vinho-verde-bile-983671\">відкрити</a>",
     "66. ✅ <code>Грудинка «Глобино» «Банкетна» к/в в/ґ нарізка</code>, 120г <i>(Ковбаси і м'ясні д)</i> — <b>83.9 ₴/шт</b> <s>104 ₴</s> · 📦 від 2 шт — 83.90 ₴/шт −19% · ⭐ 4.6\n🔗 <a href=\"https://silpo.ua/product/grudynka-globyno-banketna-k-v-v-g-narizka-725871\">відкрити</a>",
     "67. ✅ <code>Ряжанка ПростоНаше 3,2% пет</code>, 750г <i>(Молочні продукти т)</i> — <b>70.9 ₴</b> <s>83.49 ₴</s> · 🌐 лише онлайн-замовлення заявлено −15% · <b>реально −15%</b> · ⭐ 4.6\n🔗 <a href=\"https://silpo.ua/product/riazhanka-prostonashe-3-2-pet-935133\">відкрити</a>",
-    "68. ✅ <code>Сирок глазурований «Волошкове поле» з наповнювачем «лісова ягода» без лактози 26%</code>, 36г <i>(Молочні продукти т)</i> — <b>19.9 ₴/шт</b> <s>23.49 ₴</s> · 📦 від 3 шт — 19.90 ₴/шт −15% · ⭐ 4.8\n🔗 <a href=\"https://silpo.ua/product/syrok-glazurovanyi-voloshkove-pole-z-napovniuvachem-lisova-iagoda-bez-laktozy-26-906988\">відкрити</a>",
-    "69. ✅ <code>Сир Arrigoni «Горгонзола Дольче» 45% з коров'ячого молока</code>, 150г <i>(Сири)</i> — <b>184 ₴</b> <s>244 ₴</s> · заявлено −25% · <b>реально −23%</b> · ⭐ 4.6\n🔗 <a href=\"https://silpo.ua/product/syr-arrigoni-gorgonzola-dolche-45-z-korov-iachogo-moloka-812027\">відкрити</a>",
+    "68. ✅ <code>Сир Arrigoni «Горгонзола Дольче» 45% з коров'ячого молока</code>, 150г <i>(Сири)</i> — <b>184 ₴</b> <s>244 ₴</s> · заявлено −25% · <b>реально −23%</b> · ⭐ 4.6\n🔗 <a href=\"https://silpo.ua/product/syr-arrigoni-gorgonzola-dolche-45-z-korov-iachogo-moloka-812027\">відкрити</a>",
+    "69. ✅ <code>Сирок глазурований «Волошкове поле» з наповнювачем «лісова ягода» без лактози 26%</code>, 36г <i>(Молочні продукти т)</i> — <b>19.9 ₴/шт</b> <s>23.49 ₴</s> · 📦 від 3 шт — 19.90 ₴/шт −15% · ⭐ 4.8\n🔗 <a href=\"https://silpo.ua/product/syrok-glazurovanyi-voloshkove-pole-z-napovniuvachem-lisova-iagoda-bez-laktozy-26-906988\">відкрити</a>",
     "70. ✅ <code>Сирок Волошкове поле Ананас в кольоровій глазурі з манго 26%</code>, 36г <i>(Молочні продукти т)</i> — <b>18.9 ₴/шт</b> <s>21.49 ₴</s> · 📦 від 3 шт — 18.90 ₴/шт −12% · ⭐ 4.6\n🔗 <a href=\"https://silpo.ua/product/syrok-voloshkove-pole-ananas-v-kolorovii-glazuri-z-mango-26-951590\">відкрити</a>",
     "71. 🔥 ✅ <code>Десерт сирковий «Марійка» какао 5%</code>, 150г <i>(Молочні продукти т)</i> — <b>29.99 ₴</b> <s>39.99 ₴</s> · заявлено −25% · <b>реально −-0%</b> · ⭐ 4.6\n🔗 <a href=\"https://silpo.ua/product/desert-syrkovyi-mariika-kakao-5-912615\">відкрити</a>",
     "72. ✅ <code>Йогурт «Галичина» «Карпатський» без цукру 3%</code>, 280г <i>(Молочні продукти т)</i> — <b>42.9 ₴/шт</b> <s>50.99 ₴</s> · 📦 від 2 шт — 42.90 ₴/шт −16% · ⭐ 4.5\n🔗 <a href=\"https://silpo.ua/product/yogurt-galychyna-karpatskyi-bez-tsukru-3-758549\">відкрити</a>",
@@ -15715,7 +15735,14 @@
    ]
   ]
  },
- "silpo_by": {},
+ "silpo_by": {
+  "1f0bae3d-2073-62f4-b14c-f9715721ce18": {
+   "week": "2026-11-26",
+   "text": "🛒 <b>АКЦІЇ СІЛЬПО</b> · актуально на 02.12 14:55 (оновлюється двічі на день)\n<i>🚚 Ціни — для доставки (як на сайті Сільпо). 🌐 «лише онлайн-замовлення» — ціна тільки при замовленні на сайті чи в застосунку. Великі знижки (від 50%) показуємо лише після підтвердження 2 дні поспіль.</i>\n<i>Сільпо, вул. Калнишевського, 2 · 🏪 самовивіз · 🔥 — «Ціна тижня»</i>\n<i>Реальна вигода — порівняно з мінімальною ціною за останні тижні</i>\n🔥 <b>Топ-10 найвигідніших тижня</b>\n<blockquote>1. 🛒 <code>Засіб для прання Perwoll Догляд та освіжаючий ефект</code> <a href=\"https://silpo.ua/product/zasib-dlia-prannia-perwoll-dogliad-ta-osvizhaiuchyi-efekt-949301\">🔗</a> — <b>399 ₴</b> <s>1099 ₴</s> · −64%\n2. 🛒 <code>Соус Асканія кисло-солодкий, пляшка</code> <a href=\"https://silpo.ua/product/sous-askaniia-kyslo-solodkyi-pliashka-935792\">🔗</a> — <b>44.99 ₴</b> <s>89.49 ₴</s> · −51%\n3. 🧼 <code>Серветка волога Smile Antibacterial з Д-пантенолом</code> <a href=\"https://silpo.ua/product/servetka-vologa-smile-antibacterial-z-d-pantenolom-639806\">🔗</a> — <b>59.99 ₴</b> <s>139 ₴</s> · −57%\n4. 🍫 🌐 лише онлайн-замовлення <code>Шоколад Milka зі шматочками печива Oreo</code> <a href=\"https://silpo.ua/product/shokolad-milka-zi-shmatochkamy-pechyva-oreo-728272\">🔗</a> — <b>139 ₴</b> <s>284 ₴</s> · −54%\n5. 🍫 <code>Мармелад жувальний Trolli Strawberry Kiss зефірний</code> <a href=\"https://silpo.ua/product/marmelad-zhuvalnyi-trolli-strawberry-kiss-zefirnyi-924078\">🔗</a> — <b>39.99 ₴</b> <s>72.49 ₴</s> · −47%\n6. 🍫 🌐 лише онлайн-замовлення <code>Шоколад Milka з арахісом і карамеллю</code> <a href=\"https://silpo.ua/product/shokolad-milka-z-arakhisom-i-karamelliu-728271\">🔗</a> — <b>139 ₴</b> <s>284 ₴</s> · −54%\n7. 🛒 <code>Соус Асканія Барбекю пляшка</code> <a href=\"https://silpo.ua/product/sous-askaniia-barbekiu-pliashka-935791\">🔗</a> — <b>42.99 ₴</b> <s>79.99 ₴</s> · −48%\n8. 🛒 <code>Папір туалетний NUA 3-шаровий</code> <a href=\"https://silpo.ua/product/papir-tualetnyi-nua-3-sharovyi-979770\">🔗</a> — <b>529 ₴</b> <s>999 ₴</s> · −47%\n9. 🛒 <code>Паста томатна «Королівський смак» «Власівська» 25%</code> <a href=\"https://silpo.ua/product/pasta-tomatna-korolivskyi-smak-vlasivska-25-753988\">🔗</a> — <b>9.99 ₴</b> <s>19.99 ₴</s> · −50%\n10. 🍿 <code>Чипси Lay's Oven Baked зі смаком йогурту з травами</code> <a href=\"https://silpo.ua/product/chypsy-lay-s-oven-baked-zi-smakom-iogurtu-z-travamy-944157\">🔗</a> — <b>64.99 ₴</b> <s>109 ₴</s> · −40%</blockquote>\n👇 <i>Оберіть категорію — покажу топ-5, далі «➕ ще 5»</i>\n§SN:s0_",
+   "built": "2026-12-02-am",
+   "at": "02.12 14:55"
+  }
+ },
  "silpo_sent_by": {
   "1ed43e73-051b-6842-a111-a5ad042eb496@dl": "2026-11-05",
   "1edb6b54-d26b-681e-aa85-b5ff7ea46636": "2026-10-29",
@@ -31380,7 +31407,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "534eb7eb7354",
+  "gs": "7154e2e47577",
   "quiz_pool.json": "15d81e33f51f",
   "fact.png": "0b9508b32c5b",
   "sexed.json": "2fbf07c89003",
@@ -31388,7 +31415,7 @@
   "silpo/1ed43e73-051b-6842-a111-a5ad042eb496@dl.json": "36054c4df575",
   "silpo/1edb6b29-bf5c-6046-b60c-c3cf7b8c82cf.json": "b99a8f257f4c",
   "silpo/1edb6b54-d26b-681e-aa85-b5ff7ea46636.json": "4b4279e7bcec",
-  "silpo/1f0bae3d-2073-62f4-b14c-f9715721ce18.json": "eb0d160e7753",
+  "silpo/1f0bae3d-2073-62f4-b14c-f9715721ce18.json": "2e76b3c7b4cb",
   "silpo/1f0bae3d-2073-62f4-b14c-f9715721ce18@dl.json": "48a8eb895460",
   "silpo/m.json": "b170b200843a",
   "sx/19453874.png": "be608f6e242c",
@@ -48348,7 +48375,7 @@
  "rz_force": true,
  "morning_sent": "2026-12-02T11:00:56.592111+02:00",
  "prom_v": 8,
- "prom_last_n": 1260,
+ "prom_last_n": 1253,
  "para_i": 11,
  "para_titles": [
   "Експеримент із позою «Сяюча троянда»",
@@ -48367,7 +48394,7 @@
  "para_sent": "2026-11-27",
  "fan_wk": "2026-49",
  "weather": "2026-12-01",
- "prom_i": 45,
+ "prom_i": 51,
  "yt_week": "2026-49",
  "smm_week": "2026-48",
  "yt_mute": [],
@@ -48380,7 +48407,7 @@
  "silpo_snap": "2026-11-25",
  "live_day": "2026-12-02",
  "silpo_week": "2026-48",
- "sbm_at": 1796215868.7232094,
+ "sbm_at": 1796216162.4248962,
  "sbm_hist": [
   [
    "12:30",
@@ -49019,7 +49046,24 @@
   "SunNet": "ok"
  },
  "sbm_tshift": 0,
- "yt_fb": {},
+ "yt_fb": {
+  "UCzKMx2J12XtHOCZiEbUpIYw": -1,
+  "UCfCVlxInB4VuaDFLGqEQqaA": -2,
+  "UCcn5oI0NF-kCO1vO0GoPQdg": -1,
+  "UC8e827ZUNj7vDESIUV2u_sg": 0,
+  "UC3NN4_qLpiOJynbeXvYHRIw": -2,
+  "UCBYvr4SqfGQd5fTmOXVQ4Zw": -2,
+  "UCwuzITdbxPSG_9PakpsKNwQ": 1,
+  "UCEGfICV92gmM5w2t3gYfQDw": -1,
+  "UCFPYWGlj1ugfWp_hH0ipx7g": 2,
+  "UCbam_IQ84ZKNN4t59MjOaFA": 1,
+  "UC_-jlf8gEFM4b4-IMcLSHmQ": 2,
+  "UCMiWy2TJ3MckIwuzyyleRcw": -1,
+  "UCzut6TUcB1DCt7_0WKH4TZw": -1,
+  "UC1qV4yg7rJJRk_zUv8JmC7w": -1,
+  "UCSbOqpZWlSqMmuOUbU0CD_g": 1,
+  "UC8AmKDLGaWrkJqflv7ZEsPQ": 0
+ },
  "sbm_tshift_k": 0,
  "kc_week": "202648",
  "kc_force": false,
@@ -51879,7 +51923,7 @@
  "aro_sub_s": 5,
  "aro_sub_k": 4,
  "jobs_last": 1796213453.866303,
- "nmt_last": 1796214355.5970695,
+ "nmt_last": 1796216163.2428823,
  "kino_v": 2,
  "yt_v": 4,
  "toycat_last": 1796214970.7828782,
@@ -52201,10 +52245,10 @@
   },
   "🛒 Сільпо": {
    "never": 1,
-   "t": "02.12 08:47",
-   "ts": 1796194025,
+   "t": "02.12 14:57",
+   "ts": 1796216279,
    "ok": true,
-   "d": 12.7,
+   "d": 15.8,
    "l": [
     "Сільпо топ: Засіб для прання Perwoll Догляд та освіж · 399.0/1099.0 · [{\"id\": \"cinotyzhyky\", \"iconPath\": \"https://content.silpo.ua/hermes/MediaBubbles/MP/1_site.svg\", \"type\": \"promo\", \"classActivity\": 1}]",
     "Сільпо топ: Соус Асканія кисло-солодкий, пляшка · 44.99/89.49 · [{\"id\": \"cinotyzhyky\", \"iconPath\": \"https://content.silpo.ua/hermes/MediaBubbles/MP/1_site.svg\", \"type\": \"promo\", \"classActivity\": 1}]",
@@ -52520,13 +52564,13 @@
   },
   "🛍 Prom.ua": {
    "never": 1,
-   "t": "02.12 13:17",
-   "ts": 1796210260,
+   "t": "02.12 14:57",
+   "ts": 1796216263,
    "ok": true,
-   "d": 101.5,
+   "d": 95.3,
    "l": [
-    "Prom → бот: 288 КБ",
-    "Prom.ua: зібрано категорій 59 з 59 (цей прохід: 6), позицій 1260 · «кавоварка ріжкова»: сторінка 529624 симв., JSON-блоків 3, обʼєктів 509; «кавоварка ріжкова» розбір: {'товарів': 29, 'без ціни/назви/продавця': 0, 'не в "
+    "Prom → бот: 285 КБ",
+    "Prom.ua: зібрано категорій 59 з 59 (цей прохід: 6), позицій 1253 · «ваги кухонні»: сторінка 515712 симв., JSON-блоків 3, обʼєктів 517; «ваги кухонні» розбір: {'товарів': 29, 'без ціни/назви/продавця': 0, 'не в наявності'"
    ]
   },
   "🧑‍💻 Вакансії": {
@@ -52678,7 +52722,5 @@
  "ytpl_units": {
   "d": "2026-12-02",
   "n": 6099
- },
- "cf_down_since": "2026-12-02T14:51:04.498068+02:00",
- "cf_fails": 1
+ }
 }
