@@ -762,7 +762,7 @@
   "m1054867",
   "m290098"
  ],
- "gh_beat": "2026-12-02T06:45:51.641850+02:00",
+ "gh_beat": "2026-12-02T06:50:49.755204+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3064,14 +3064,14 @@
    "note": ""
   },
   "🥗 ПП-страви": {
-   "at": "02.12 06:42",
-   "ts": 1796186547,
+   "at": "02.12 06:53",
+   "ts": 1796187190,
    "ok": true,
    "note": ""
   },
   "пп-страви": {
-   "at": "02.12 06:42",
-   "ts": 1796186547,
+   "at": "02.12 06:53",
+   "ts": 1796187190,
    "ok": true,
    "note": ""
   },
@@ -3094,8 +3094,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "02.12 06:47",
-   "ts": 1796186830,
+   "at": "02.12 06:54",
+   "ts": 1796187241,
    "ok": true,
    "note": ""
   },
@@ -31449,10 +31449,16 @@
    null,
    null,
    "2026-12-02"
+  ],
+  "tt8291284": [
+   7.5,
+   null,
+   null,
+   "2026-12-02"
   ]
  },
  "pushed_h": {
-  "gs": "f5c0f00fb4bc",
+  "gs": "4af6b745f75b",
   "quiz_pool.json": "15d81e33f51f",
   "fact.png": "a2b7f4c1e10c",
   "sexed.json": "2fbf07c89003",
@@ -47895,6 +47901,119 @@
    ],
    "ov": "У центрі сюжету знаходяться сержант морської піхоти ВМФ США Ніколас Броді, який повернувся додому після восьми років полону в Іраку, і Керрі Метісон, офіцер ЦРУ, яка підозрює його в причетності до підготовки терористично",
    "poster": "https://image.tmdb.org/t/p/w500/e10RXNAAUcNlNEuhZpDBUQpuB8a.jpg"
+  },
+  "t91977": {
+   "title": "Motherland: Fort Salem",
+   "year": "2020",
+   "rating": 7.3,
+   "genres": [
+    "Науково фантастичний",
+    "Драма",
+    "Екшн і Пригоди"
+   ],
+   "g": [
+    10765,
+    18,
+    10759
+   ],
+   "ov": "Set in an alternate America where witches ended their persecution over 300 years ago by cutting a deal with the government to fight for their country, the series follows three young women from basic training in combat ma",
+   "poster": "https://image.tmdb.org/t/p/w500/s2dBDw3ns9rss51ikDtcINehMQM.jpg"
+  },
+  "t47450": {
+   "title": "У пустелі смерті",
+   "year": "2015",
+   "rating": 7.9,
+   "genres": [
+    "Екшн і Пригоди",
+    "Драма",
+    "Науково фантастичний"
+   ],
+   "g": [
+    10759,
+    18,
+    10765
+   ],
+   "ov": "Війни були так давно, що їх ніхто не пам'ятає. Темрява і страх панували тут, поки не з'явилися барони. Семеро чоловіків і жінок перетворили хаос на лад, люди стікалися до них у пошуках захисту, але захист обернувся рабст",
+   "poster": "https://image.tmdb.org/t/p/w500/v8ZoQ7BsMXwEQh7Xg8mKfEeBSsv.jpg"
+  },
+  "t103768": {
+   "title": "Ласун",
+   "year": "2021",
+   "rating": 7.7,
+   "genres": [
+    "Драма",
+    "Науково фантастичний"
+   ],
+   "g": [
+    18,
+    10765
+   ],
+   "ov": "У постапокаліптичному світі милий хлопчик — напівлюдина, напіволень — вирушає на пошуки своєї сім’ї та переживає неймовірні пригоди разом зі своїм непривітним захисником.",
+   "poster": "https://image.tmdb.org/t/p/w500/cvrzHJ0HDAKjyYla2WfgDJ3f3IN.jpg"
+  },
+  "t67683": {
+   "title": "Мандрівники",
+   "year": "2016",
+   "rating": 8.0,
+   "genres": [
+    "Драма",
+    "Науково фантастичний"
+   ],
+   "g": [
+    18,
+    10765
+   ],
+   "ov": "Через сотні років, останні люди що вижили, знайшли спосіб відправляти свідомість окремих особистостей в 21-е століття. Ці мандрівники в часі живуть життям звичайних людей і намагаються врятувати людство від жахливого май",
+   "poster": "https://image.tmdb.org/t/p/w500/fRfPSv5xGZmnKGnzQfJ70SKCrUU.jpg"
+  },
+  "t80828": {
+   "title": "Небувалі",
+   "year": "2021",
+   "rating": 7.4,
+   "genres": [
+    "Науково фантастичний",
+    "Драма"
+   ],
+   "g": [
+    10765,
+    18
+   ],
+   "ov": "В останні роки правління королеви Вікторії в Лондоні починають з’являтися жінки, що володіють незвичайними здібностями. Серед них — Амалія Тру, таємнича і вельми кмітлива вдова, і її подруга Пенанс Едейр, блискуча молода",
+   "poster": "https://image.tmdb.org/t/p/w500/t205mm5KcUv7iQtPyFSNJRY6RgQ.jpg"
+  },
+  "t211684": {
+   "title": "Ходячі мерці: Деріл Діксон",
+   "year": "2023",
+   "rating": 7.5,
+   "genres": [
+    "Науково фантастичний",
+    "Екшн і Пригоди",
+    "Драма"
+   ],
+   "g": [
+    10765,
+    10759,
+    18
+   ],
+   "ov": "Деріл Діксон вирушає з Америки до Франції. Там він продовжує боротьбу із зомбі-апокаліпсисом, але світ за Атлантикою привносить абсолютно новий рівень божевілля.",
+   "poster": "https://image.tmdb.org/t/p/w500/lTaF7BhzGSp52Px8a0VyBBIjxIT.jpg"
+  },
+  "t5148": {
+   "title": "Зоряна брама: Всесвіт",
+   "year": "2009",
+   "rating": 7.6,
+   "genres": [
+    "Науково фантастичний",
+    "Екшн і Пригоди",
+    "Драма"
+   ],
+   "g": [
+    10765,
+    10759,
+    18
+   ],
+   "ov": "Сюжет розгортається в недалекому майбутньому навколо пригод сучасної багатонаціональної розвідувальної команди, що подорожує на космічному кораблі Древніх «Доля» за багато мільярдів світлових років від Чумацького Шляху. ",
+   "poster": "https://image.tmdb.org/t/p/w500/dHOaOZGUhnoRXeK9mhYeSRPh59H.jpg"
   }
  },
  "cofid_pushed": "24.11.2026",
@@ -48004,7 +48123,7 @@
  "silpo_snap": "2026-11-25",
  "live_day": "2026-12-02",
  "silpo_week": "2026-48",
- "sbm_at": 1796186754.800977,
+ "sbm_at": 1796187052.5634155,
  "sbm_hist": [
   [
    "12:30",
@@ -51783,7 +51902,7 @@
   "ser_crime": "2026-12-02T06:25:48.867932+02:00",
   "ser_comedy": "2026-12-02T06:41:17.600035+02:00",
   "ser_drama": "2026-12-02T06:45:51.690031+02:00",
-  "ser_scifi": "2026-12-01T18:35:54.821058+02:00",
+  "ser_scifi": "2026-12-02T06:50:49.799532+02:00",
   "ser_mystery": "2026-12-01T18:46:48.527970+02:00"
  },
  "smm_last": "📈 <b>SMM І ТАРГЕТ · ДАЙДЖЕСТ ЗА ТИЖДЕНЬ</b> · 17.11–24.11\n<blockquote>🆕 <b>1. Редагування Stories в Instagram</b>\nInstagram додав можливість редагувати вже опубліковані Stories протягом 15 хвилин після їх створення.\n💡 Використовуйте цей час, щоб швидко виправити випадкові друкарські помилки або додати забутий стікер без видалення історії.\n🔗 <a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxOa21DZEdoeWZSZE1uVVZoY0VPREt5Mkw2S1d0cXZQS0tleGI0cVhWM2x3cG1GSC1scWRyZGFtRVBYaGFFbHFsdWI0ZlFTc0hvV3BWWkdPem96QWpQVUVHTVRSQm1WOFU0R0FxcXZ4UkROMm9mQmRRSVJSU09COXNDRnFFNFd3UFMwd2NRX2JRRHlyamFFM0VselNnMzVUdGdLdUJ3?oc=5\">Прямий</a></blockquote>\n<blockquote>🆕 <b>2. Запуск AI-агента Muse від Meta</b>\nMeta розширює географію запуску свого персонального AI-агента Muse, який інтегрується в екосистему платформи.\n💡 Слідкуйте за розгортанням інструменту для оптимізації рутинних SMM-завдань та роботи з контентом.\n🔗 <a href=\"https://about.fb.com/news/2026/11/muse-is-now-available-in-australia/\">Meta Newsroom</a></blockquote>\n<blockquote>🎯 <b>3. Партнерство Pinterest і Microsoft Ads</b>\nPinterest оголосив про офіційне партнерство з Microsoft Ads для розширення рекламних можливостей.\n💡 Очікуйте нових крос-платформних рекламних інструментів та розширення аудиторії для кампаній у Pinterest.\n🔗 <a href=\"https://www.socialmediatoday.com/news/pinterest-announces-partnership-with-microsoft-ads/875553/\">Social Media Today</a></blockquote>\n<blockquote>🎯 <b>4. Метрики спільного перегляду на YouTube CTV</b>\nYouTube додав підрахунок спільного перегляду (co-view counts) до аналітики Connected TV.\n💡 Враховуйте показники перегляду на великих екранах кількома глядачами при оцінці охоплення відеореклами.\n🔗 <a href=\"https://www.socialmediatoday.com/news/youtube-adds-co-view-counts-to-ctv-metrics/875425/\">Social Media Today</a></blockquote>\n<blockquote>🆕 <b>5. Оновлення для відео в X (Twitter)</b>\nПлатформа X додала нові параметри мініатюр та налаштування підписів для відеоконтенту.\n💡 Використовуйте кастомні мініатюри, щоб підвищити клікабельність (CTR) ваших відео у стрічці.\n🔗 <a href=\"https://www.socialmediatoday.com/news/x-adds-new-video-thumbnail-and-caption-options/875428/\">Social Media Today</a></blockquote>\n<blockquote>🆕 <b>6. Виявлення діпфейків у TikTok</b>\nTikTok впроваджує нові технології для автоматичного виявлення та маркування штучно створеного контенту й діпфейків.\n💡 Зважайте на суворішу модерацію AI-контенту при створенні креативів для платформи.\n🔗 <a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxNbGZ5UndxLVl5VTZLb3JfM1N0c3Vhdk93WjZ2ZGRVY1BzS3l0QkQ1aEpsMUx2TGRoR18wWlEyQ3hkVmo0b19zSFlyNnJVRmFndjFQb1liSGhON1RETVVVM3lMbXVHemtld1hKLUNOSFV1ZG1NS3pyenBBUjNoV0YtanhzSDluSDRmeF9DWVZLbktSRDg?oc=5\">UA.NEWS</a></blockquote>\n<blockquote>👀 <b>7. Анонс додатка Threads для iPad</b>\nКоманда Threads анонсувала швидкий вихід окремого додатку для планшетів iPad.\n💡 Готуйте контент-стратегію з урахуванням майбутнього зростання аудиторії планшетів на цій платформі.\n🔗 <a href=\"https://www.socialmediatoday.com/news/threads-teases-coming-ipad-app/875561/\">Social Media Today</a></blockquote>\n<blockquote>🆕 <b>8. Спрощення батьківського контролю в Pinterest</b>\nPinterest оновив і спростив налаштування батьківського контролю для безпечнішого користування платформою.\n💡 Пам'ятайте про вікові обмеження та безпеку бренду при налаштуванні таргетингу на молодшу аудиторію.\n🔗 <a href=\"https://www.socialmediatoday.com/news/pinterest-simplifies-parental-controls/875554/\">Social Media Today</a></blockquote>\n§§\n<blockquote>🆕 <b>9. Контроль нарізки файлів у Gemini API</b>\nGoogle додав нові функції керування нарізкою файлів (file slicing) до свого API Gemini для розробників.\n💡 Використовуйте оновлення для ефективнішої обробки великих масивів даних та документів через штучний інтелект.\n🔗 <a href=\"https://blog.google/innovation-and-ai/technology/developers-tools/file-slicing-controls/\">The Keyword (Google)</a></blockquote>\n<blockquote>🆕 <b>10. Інтеграція Instagram з Apple Music</b>\nInstagram додав функцію збереження аудіотреків із публікацій безпосередньо в плейлисти Apple Music.\n💡 Використовуйте популярну музику в Reels, щоб користувачі могли не лише взаємодіяти з відео, а й зберігати треки.\n🔗 <a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE1sZFE5cDI5WHJYS2lzTnZXTHVYMTdQWUp6NFkzSzBYRy1hdEFQTm1La3laSk1hYjN1RVJ6bV9uZ01IOUcyNDJTMGIwcW91MmRMV2N1Y1dPaEF1OWxwMkI4OUdTOEhlMmY0Rk4tTw?oc=5\">Ukr.net</a></blockquote>\n\n<i>🆕 нова функція · 🎯 реклама · 📊 алгоритми · 👀 тести й чутки</i>\n§RT:smm:202648",
@@ -51820,10 +51939,10 @@
    ]
   },
   "🥗 ПП-страви": {
-   "t": "02.12 06:42",
-   "ts": 1796186547,
+   "t": "02.12 06:53",
+   "ts": 1796187190,
    "ok": true,
-   "d": 64.7,
+   "d": 135.3,
    "l": [
     "ПП-страви (РФ): посилань 29, нових рецептів 0",
     "ПП-страви (переклад): Expecting value: line 1 column 1 (char 0)",
@@ -51857,14 +51976,14 @@
   },
   "🍿 Кіно: пули": {
    "never": 1,
-   "t": "02.12 06:47",
-   "ts": 1796186830,
+   "t": "02.12 06:54",
+   "ts": 1796187241,
    "ok": true,
-   "d": 46.0,
+   "d": 51.3,
    "l": [
     "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
     "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
-    "Кіно: пул «ser_drama» — 25 кандидатів"
+    "Кіно: пул «ser_scifi» — 25 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
