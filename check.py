@@ -16,6 +16,7 @@
 import base64
 import hashlib
 import html
+import http.client
 import json
 import math
 import os
@@ -395,12 +396,42 @@ MOTIVATION = [
 
 
 # ---------- мережа ----------
+TRANSIENT_RX = re.compile(r"Connection reset|Errno 104|Errno 110|Errno 111|timed out|Remote end closed|RemoteDisconnected|EOF occurred|Temporary failure|Network is unreachable|IncompleteRead", re.I)
+NET_STATS = {"retry": 0, "ok": 0}
+
+
+def _retry_ok(url: str, payload) -> bool:
+    """Повтор безпечний: GET (читання), синхронізація з воркером (перезапис файла) і Telegram-методи без побічних дублів.
+    Не повторюємо: sendMessage/sendPhoto… (є send_safe), Gemini (власна логіка й ліміти), Apify (платно)."""
+    if "generativelanguage" in url or "apify.com" in url:
+        return False
+    if payload is None or "/filepush" in url:
+        return True
+    m = re.search(r"api\.telegram\.org/bot[^/]+/(\w+)", url)
+    return bool(m and re.match(r"(edit|delete|pin|unpin|answer|get|set)", m.group(1)))
+
+
+def _transient(e) -> bool:
+    if isinstance(e, urllib.error.HTTPError):
+        return e.code in (502, 503, 504, 520, 522, 524)
+    return bool(TRANSIENT_RX.search(str(e)))
+
+
 def http_json(url: str, payload: dict | None = None, headers: dict | None = None):
     data = json.dumps(payload).encode() if payload is not None else None
-    req = urllib.request.Request(url, data=data, headers={
-        "User-Agent": "Mozilla/5.0", "Content-Type": "application/json", **(headers or {})})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        body = r.read()
+    for attempt in range(2):                          # 🔁 один повтор через 2 с при обриві мережі / 502–504 (для безпечних запитів)
+        req = urllib.request.Request(url, data=data, headers={
+            "User-Agent": "Mozilla/5.0", "Content-Type": "application/json", **(headers or {})})
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                body = r.read()
+            if attempt:
+                NET_STATS["ok"] += 1
+            break
+        except Exception as e:
+            if attempt == 0 and _transient(e) and _retry_ok(url, payload):
+                NET_STATS["retry"] += 1; _time.sleep(2); continue
+            raise
     try:
         return json.loads(body)
     except ValueError:                               # відповідь не JSON (напр. «ok») — не помилка
@@ -580,12 +611,21 @@ CHAT_GONE = re.compile(r"chat not found|bot was blocked|user is deactivated|bot 
 CONTENT_ERRS: list = []
 
 
+NET_ERR = re.compile(r"Connection reset|Errno 104|Errno 110|Errno 111|timed out|Remote end closed|RemoteDisconnected|EOF occurred|Temporary failure|Network is unreachable|IncompleteRead|urlopen error", re.I)
+
+
 def send_safe(chat_id: str, text, markup: dict | None = None):
-    """Надсилання з повторами: 429 — чекаємо й повторюємо; помилка розмітки/кнопок — шлемо простим текстом без кнопок."""
+    """Надсилання з повторами: 429 — чекаємо й повторюємо; збій мережі (reset/timeout) — ще 2 спроби через 3 і 8 с;
+    помилка розмітки/кнопок — шлемо простим текстом без кнопок."""
     for attempt in range(3):
         try:
             return send(chat_id, text, markup)
-        except urllib.error.HTTPError as e:
+        except (urllib.error.URLError, ConnectionError, TimeoutError, http.client.HTTPException, OSError) as e:
+            if not isinstance(e, urllib.error.HTTPError):
+                if attempt < 2 and NET_ERR.search(err_text(e) or str(e)):
+                    print(f"Мережа Telegram: {err_text(e)[:60]} — повтор через {3 if attempt == 0 else 8} с")
+                    _time.sleep(3 if attempt == 0 else 8); continue
+                raise
             msg = err_text(e)
             if e.code == 429 and attempt < 2:
                 m = re.search(r"retry after (\d+)", msg)
@@ -4069,6 +4109,23 @@ HR_TOPICS = [("тренування вдома й час", "time-efficient resis
              ("магній", "magnesium supplementation meta-analysis"), ("протеїн 35+", "protein supplementation older adults muscle meta-analysis")]
 
 
+def wger_image(term: str, must: list | None = None) -> dict | None:
+    """wger.de (відкрита база вправ, CC-BY-SA): пошук вправи англійською → перше фото. None — немає / помилка."""
+    for lang in ("en", "english"):
+        try:
+            d = http_json(f"https://wger.de/api/v2/exercise/search/?{urllib.parse.urlencode({'term': term, 'language': lang})}")
+        except Exception as e:
+            print(f"wger «{term}»: {err_text(e)[:50]}"); return None
+        for sg in (d.get("suggestions") or []):
+            dt = sg.get("data") or {}; nm = str(dt.get("name") or sg.get("value") or "").lower()
+            if dt.get("image") and (not must or any(m_ in nm for m_ in must)):
+                im = str(dt["image"]); im = im if im.startswith("http") else "https://wger.de" + im
+                return {"url": im, "by": "wger.de", "lic": "CC-BY-SA 4.0"}
+        if d.get("suggestions") is not None:
+            break
+    return None
+
+
 def health_refresh(st: dict, now: datetime) -> None:
     """Раз: зіставити вправи з відкритою базою (кадри руху), фото добавок; раз на квартал — огляд нових досліджень для адміна."""
     if not WORKER_MODE:
@@ -4108,7 +4165,12 @@ def health_refresh(st: dict, now: datetime) -> None:
         except Exception as e:
             print(f"Здоров'я (база вправ): {err_text(e)[:80]}")
     n_pic = 0                                         # немає анімації — хоча б фото вправи (Commons / Openverse), по 3 за запуск
-    NOFR = {"birddog": ["bird dog", "bird-dog"], "march": ["march", "high knee"], "clam": ["clamshell", "clam shell"]}
+    NOFR = {"birddog": ["bird dog", "bird-dog"], "march": ["march", "high knee"], "clam": ["clamshell", "clam shell"],   # 🏋️ вправи без кадрів у free-exercise-db: спершу wger.de, далі Commons / Openverse
+            "cossack": ["cossack squat", "cossack"], "hollow": ["hollow hold", "hollow"], "burpeeno": ["burpee", "burpee"], "latlunge": ["side lunge", "lunge"],
+            "curtsy": ["curtsy lunge", "curtsy"], "ylat": ["prone y raise", "raise"], "ytw": ["ytw", "y"], "sphinx": ["sphinx push up", "push"], "bearhold": ["bear crawl", "bear"],
+            "highknees": ["high knees", "knee"], "snowangel": ["reverse snow angel", "angel"], "copenhagen": ["copenhagen plank", "copenhagen"], "kneerolls": ["knee rolls", "knee"],
+            "wallsit": ["wall sit", "wall"], "shadowbox": ["shadow boxing", "box"], "pigeon": ["pigeon stretch", "pigeon"], "wallslide": ["wall slide", "wall"],
+            "hip9090": ["90 90 hip stretch", "90"], "hydrant": ["fire hydrant", "hydrant"]}
     for code in NOFR:
         db_["ex"].setdefault(code, {"name": code, "img": [], "tips": []})
     for code, x in db_["ex"].items():
@@ -4116,9 +4178,11 @@ def health_refresh(st: dict, now: datetime) -> None:
             continue                                  # решта вправ має точні кадри (прив'язані в Cloudflare)
         q_ = HX_NAMES.get(code, [x.get("name", code)])[0]
         mw = NOFR[code]
-        im = commons_image(f"{mw[0]} exercise", must=mw)
-        if im is None and _time.time() < WIKI_BLOCK["until"]:
-            break
+        im = wger_image(mw[0], must=[mw[1]] if len(mw) > 1 else None)   # wger.de (CC-BY-SA) — у пріоритеті
+        if not im:
+            im = commons_image(f"{mw[0]} exercise", must=mw)
+            if im is None and _time.time() < WIKI_BLOCK["until"]:
+                break
         im = im or openverse_image(f"{mw[0]} exercise", must=mw)
         x["pic"] = (im or {}).get("url", ""); x["pic_by"] = (im or {}).get("by", ""); x["pic_lic"] = (im or {}).get("lic", "")
         n_pic += 1; ch = True
@@ -7081,7 +7145,7 @@ PL_FRESH = {"fit_hiit", "fit_phonk", "fit_rap", "fit_edm", "fit_pop", "uafit", "
 PL_CATS = {   # ключ: (назва, група, пошукові фрази, ретро — не вимагаємо свіжих додавань, сезон)
     "new": ("🆕 Новинки", "top", ["new music friday", "new releases", "new hits", "новинки"], 0, ""),
     # 🏋️ Для тренувань — за типом (fit) і за жанром (fitg); більші плейлисти (100–400 треків) і популярні треки в пріоритеті
-    "sport": ("💪 Силові й зал", "fit", ["workout", "gym", "gym hits", "gym motivation", "тренування"], 0, ""),
+    "sport": ("💪 Силові й зал", "fit", ["gym", "workout", "gym music", "workout music", "gym hits", "gym motivation", "lifting", "bodybuilding", "power workout", "тренування"], 0, ""),
     "run": ("🏃 Біг", "fit", ["running", "running music", "running hits", "running 170 bpm", "jogging"], 0, ""),
     "fit_hiit": ("⚡ HIIT і кардіо", "fit", ["hiit", "cardio workout", "tabata", "fat burning workout", "cardio"], 0, ""),
     "fit_box": ("🥊 Бокс і єдиноборства", "fit", ["boxing workout", "boxing training", "fight music", "mma training"], 0, ""),
@@ -7199,7 +7263,7 @@ def _dz(path: str):
 PL_ED = re.compile(r"deezer|editor|редакц", re.I)
 
 
-def pl_rank(p: dict, retro: bool, prev: dict, cat: str = "") -> dict | None:
+def pl_rank(p: dict, retro: bool, prev: dict, cat: str = "", relax: bool = False) -> dict | None:
     """Оцінка плейлиста «як у найкращих сервісах»: популярність (згладжена, з поправкою на вік) + живість і ротація + розмір + різноманіття виконавців +
     «золота середина» популярності треків (хіти й перлини разом) + тренд тижня. Без бонусу редакції Deezer — пріоритет плейлистам слухачів."""
     if not isinstance(p, dict) or p.get("error") or not p.get("id"):
@@ -7207,7 +7271,7 @@ def pl_rank(p: dict, retro: bool, prev: dict, cat: str = "") -> dict | None:
     fans, n, dur = int(p.get("fans") or 0), int(p.get("nb_tracks") or 0), int(p.get("duration") or 0)
     title, desc = str(p.get("title") or ""), str(p.get("description") or "")
     ua = cat.startswith("ua")
-    if n < (25 if ua else 40) or n > 3000 or dur < (3600 if ua else 7200) or PL_SPAM.search(title) or PL_SPAM.search(desc[:200]) or fans < (10 if ua else 30):
+    if n < (25 if ua else 40) or n > 3000 or dur < (3600 if ua or relax else 7200) or PL_SPAM.search(title) or PL_SPAM.search(desc[:200]) or fans < (10 if ua or relax else 30):
         return None
     tr = [t for t in ((p.get("tracks") or {}).get("data") or []) if isinstance(t, dict)]
     if len(tr) < 15:
@@ -7221,7 +7285,7 @@ def pl_rank(p: dict, retro: bool, prev: dict, cat: str = "") -> dict | None:
         uas = sum(1 for t, a in zip(tr, an) if a.lower() in PL_UA_SET or re.search(r"[іїєґІЇЄҐ]", str(t.get("title") or "") + a))
         if uas / len(tr) < 0.25:
             return None
-    if not retro and days > 180:
+    if not retro and days > (365 if relax else 180):
         return None                                    # «мертвий» плейлист — не для сучасних категорій
     if cat == "new" and rot < 15:
         return None
@@ -7248,7 +7312,7 @@ def pl_rank(p: dict, retro: bool, prev: dict, cat: str = "") -> dict | None:
     pop = 0.55 * math.log10(fans + 50) + 0.45 * math.log10(fpy + 50)   # +50 — згладжування: 3 підписники не «стрибають» над 30
     size = 0.35 if 60 <= n <= 250 else 0.15 if n <= 500 else -0.2 if n <= 1000 else -0.5   # 🎵 найкраще — 60–250 треків (2,5–15 год)
     if cat in PL_FIT:                                  # 🏋️ для тренувань: більше треків (100–400) і популярні треки — у пріоритеті
-        if n < (30 if ua else 50):
+        if n < (30 if ua else 40 if relax else 50):
             return None
         size = 0.6 if 100 <= n <= 400 else 0.25 if n < 100 else 0.2 if n <= 700 else -0.3
         size += 0.35 if med >= 500000 else 0.15 if med >= 250000 else 0
@@ -7265,7 +7329,7 @@ def pl_rank(p: dict, retro: bool, prev: dict, cat: str = "") -> dict | None:
     pv = next((t.get("preview") for t in tr if t.get("preview")), "")
     return {"id": p["id"], "t": title[:70], "u": str((p.get("creator") or {}).get("name") or "")[:30], "ed": ed, "fans": fans, "n": n, "h": round(dur / 3600, 1),
             "cy": created[:4], "age": age, "days": int(days), "rot": rot, "tr": trend, "sc": round(sc, 2), "art": arts[:5], "na": uniq if len(tr) >= n else round(div * n),
-            "pv": pv, "pt": (tr[0].get("title") if tr else "")[:50], "_ids": {t.get("id") for t in tr[:150]}}
+            "pv": pv, "pt": (tr[0].get("title") if tr else "")[:50], "_ids": {t.get("id") for t in tr[:150]}, **({"rx": 1} if relax else {})}
 
 
 def pl_pick(items: list, k: str) -> list:
@@ -7282,9 +7346,7 @@ def pl_pick(items: list, k: str) -> list:
         out.append(x)
         if len(out) >= 25:
             break
-    for x in out:
-        x.pop("_ids", None)
-    return out
+    return [{kk: vv for kk, vv in x.items() if kk != "_ids"} for x in out]
 
 
 def pl_build(st: dict, now: datetime) -> None:
@@ -7295,6 +7357,10 @@ def pl_build(st: dict, now: datetime) -> None:
     done = st.setdefault("pl_done", {})
     if done.get("_wk") != wk or st.get("pl_v") != 5:   # новий тиждень або нова версія рейтингу — збираємо все заново
         done.clear(); done["_wk"] = wk; st["pl_v"] = 5
+    if st.get("pl_fitv") != 2:                         # 🏋️ нова логіка відбору для тренувань — перезбираємо лише ці категорії
+        for k_ in PL_FIT:
+            done.pop(k_, None)
+        st["pl_fitv"] = 2
     todo = sorted([k for k in PL_CATS if k not in done], key=lambda k: (k not in PL_FIT, not k.startswith("ua"), not k.startswith("x_")))[:4]   # 🏋️ тренування — першими   # українські й 18+ — першими
     if not todo:
         return
@@ -7333,13 +7399,23 @@ def pl_build(st: dict, now: datetime) -> None:
                 ids += [x["id"] for x in (_dz("/chart/0/playlists?limit=50").get("data") or []) if x.get("id") not in ids]
             except Exception:
                 pass
-        items = []
+        items, raw = [], []
         with ThreadPoolExecutor(4) as ex_:
-            for p in ex_.map(_get, ids[:(200 if k.startswith("ua") else 150)]):
+            for p in ex_.map(_get, ids[:(200 if k.startswith("ua") or k in PL_FIT else 150)]):
+                if p:
+                    raw.append(p)
                 r = pl_rank(p, bool(retro), hist, k) if p else None
                 if r:
                     items.append(r)
         top = pl_pick(items, k)
+        if k in PL_FIT and len(top) < 15:              # 🏋️ мало якісних — другий прохід з мʼякшими порогами (живий ≤ 1 року, ≥ 10 підписників), з невеликим штрафом
+            got = {x["id"] for x in items}
+            for p in raw:
+                r = pl_rank(p, bool(retro), hist, k, relax=True) if p.get("id") not in got else None
+                if r:
+                    r["sc"] = round(r["sc"] - 0.3, 2); items.append(r)
+            top = pl_pick(items, k)
+            print(f"🎧 «{title}»: мало якісних — мʼякший відбір, тепер {len(top)}")
         db["cats"][k] = {"t": title, "g": grp, "s": season, "at": now.strftime("%d.%m"), "items": top}
         done[k] = 1
         print(f"🎧 Плейлисти «{title}»: кандидатів {len(ids)}, пройшли якість {len(items)}, у топі {len(top)} (від слухачів {sum(1 for x in top if not x['ed'])})")
@@ -7354,6 +7430,116 @@ def pl_build(st: dict, now: datetime) -> None:
     except Exception as e:
         print(f"Плейлисти → бот: {err_text(e)[:60]}")
 
+
+
+# ---------- 🔴 YouTube Music: топ плейлистів для тренувань (YouTube Data API, ключ YT_KEY; ~230 од. квоти на категорію, 3 категорії за запуск, раз на тиждень) ----------
+YT_PL_FILE = "plyt.json"
+YT_UNITS: dict = {}
+
+
+YT_PL_UNITS_DAY = 6000                               # ліміт квоти саме на плейлисти (з 10 000/добу) — решті функцій YouTube лишається запас
+
+
+def _ytapi(path: str, **q) -> dict:
+    q["key"] = YT_KEY
+    u = YT_UNITS.setdefault("n", 0); YT_UNITS["n"] = u + (100 if path == "search" else 1)
+    return http_json(f"https://www.googleapis.com/youtube/v3/{path}?" + urllib.parse.urlencode(q))
+
+
+def yt_fit_build(st: dict, now: datetime) -> None:
+    """Плейлисти YouTube (відкриваються в YouTube Music) для всіх категорій Музики (тренування — першими, 18+ — ні): пошук → розмір, підписники каналу,
+    медіана переглядів і частка лайків перших 10 треків, свіжість останнього доданого → топ-10, ≤ 2 від каналу, без спаму й клонів."""
+    if not (WORKER_MODE and YT_KEY):
+        return
+    wk = f"{now:%G%V}"
+    done = st.setdefault("ytpl_done", {})
+    if done.get("_wk") != wk:
+        done.clear(); done["_wk"] = wk
+    day, qd = now.date().isoformat(), st.setdefault("ytpl_units", {})
+    if qd.get("d") != day:
+        qd.clear(); qd.update({"d": day, "n": 0})
+    if qd["n"] >= YT_PL_UNITS_DAY:
+        return
+    todo = sorted([k for k in PL_CATS if k not in done and not k.startswith("x_")], key=lambda k: (k not in PL_FIT, not k.startswith("ua")))[:3]
+    if not todo:
+        return
+    try:
+        db = http_json(f"{SYNC_URL}/fileget?key={urllib.parse.quote(SYNC_KEY)}&name={YT_PL_FILE}") or {}
+    except Exception:
+        db = {}
+    db.setdefault("cats", {})
+    for k in todo:
+        if qd["n"] + YT_UNITS.get("n", 0) >= YT_PL_UNITS_DAY:
+            break
+        title, _, qs, retro, _ = PL_CATS[k]
+        ua = k.startswith("ua")
+        try:
+            ids = []
+            for q in qs[:2]:
+                r = _ytapi("search", part="snippet", type="playlist", q=q, maxResults=25, regionCode="UA", **({"relevanceLanguage": "uk"} if ua else {}))
+                ids += [x["id"]["playlistId"] for x in r.get("items", []) if x.get("id", {}).get("playlistId") and x["id"]["playlistId"] not in ids]
+            pls = []
+            for i in range(0, len(ids), 50):
+                pls += _ytapi("playlists", part="snippet,contentDetails", id=",".join(ids[i:i + 50]), maxResults=50).get("items", [])
+            pls = [p for p in pls if 20 <= int((p.get("contentDetails") or {}).get("itemCount") or 0) <= 600 and not PL_SPAM.search(p["snippet"].get("title", ""))]
+            chs = list({p["snippet"]["channelId"] for p in pls})
+            subs = {}
+            for i in range(0, len(chs), 50):
+                for c in _ytapi("channels", part="statistics", id=",".join(chs[i:i + 50]), maxResults=50).get("items", []):
+                    subs[c["id"]] = int((c.get("statistics") or {}).get("subscriberCount") or 0)
+            pls.sort(key=lambda p: -(subs.get(p["snippet"]["channelId"], 0) + 1) * min(int(p["contentDetails"]["itemCount"]), 300))
+            cand, vid_of = [], {}
+            for p in pls[:20]:                          # перші 10 треків: дата додавання + перегляди
+                try:
+                    it = _ytapi("playlistItems", part="snippet,contentDetails", playlistId=p["id"], maxResults=10).get("items", [])
+                except Exception:
+                    continue
+                vids = [x["contentDetails"]["videoId"] for x in it if x.get("contentDetails", {}).get("videoId")]
+                added = max((x["snippet"].get("publishedAt", "")[:10] for x in it), default="")
+                if len(vids) < 5:
+                    continue
+                vid_of[p["id"]] = vids; cand.append((p, added))
+            allv = [v for vs in vid_of.values() for v in vs]; views, likes = {}, {}
+            for i in range(0, len(allv), 50):
+                for v in _ytapi("videos", part="statistics", id=",".join(allv[i:i + 50]), maxResults=50).get("items", []):
+                    views[v["id"]] = int((v.get("statistics") or {}).get("viewCount") or 0)
+                    likes[v["id"]] = int((v.get("statistics") or {}).get("likeCount") or 0)
+            items, seen_sets, by_ch = [], [], {}
+            for p, added in cand:
+                vs = sorted(views.get(v, 0) for v in vid_of[p["id"]]); med = vs[len(vs) // 2] if vs else 0
+                lr = sorted(likes.get(v, 0) / views[v] for v in vid_of[p["id"]] if views.get(v, 0) > 1000); lk = lr[len(lr) // 2] if lr else 0   # 👍 медіана лайків / переглядів
+                n = int(p["contentDetails"]["itemCount"]); ch = p["snippet"]["channelId"]
+                try:
+                    days = (now.date() - datetime.fromisoformat(added).date()).days if added else 999
+                except Exception:
+                    days = 999
+                sc = 0.5 * math.log10(subs.get(ch, 0) + 100) + 0.8 * math.log10(med + 100) + (0.4 if 50 <= n <= 300 else 0.15 if n < 50 else 0.1) + \
+                    (0.3 if retro else 0.5 if days <= 180 else 0.2 if days <= 365 else 0) + \
+                    (0.3 if lk >= 0.02 else 0.15 if lk >= 0.01 else -0.3 if lr and lk < 0.003 else 0)   # якість: багато лайків — живі слухачі, мало — накрутка/спам
+                items.append({"id": p["id"], "t": p["snippet"].get("title", "")[:70], "u": p["snippet"].get("channelTitle", "")[:30], "n": n, "subs": subs.get(ch, 0),
+                              "med": med, "lk": round(lk * 100, 1), "upd": added, "sc": round(sc, 2), "_v": set(vid_of[p["id"]]), "_ch": ch})
+            items.sort(key=lambda x: -x["sc"]); top = []
+            for x in items:
+                if by_ch.get(x["_ch"], 0) >= 2 or any(len(x["_v"] & y) >= 6 for y in seen_sets):
+                    continue
+                by_ch[x["_ch"]] = by_ch.get(x["_ch"], 0) + 1; seen_sets.append(x["_v"])
+                top.append({kk: vv for kk, vv in x.items() if not kk.startswith("_")})
+                if len(top) >= 10:
+                    break
+            db["cats"][k] = {"t": title, "at": now.strftime("%d.%m"), "items": top}
+            done[k] = 1
+            print(f"🔴 YouTube-плейлисти «{title}»: кандидатів {len(ids)}, перевірено {len(cand)}, у топі {len(top)}")
+        except Exception as e:
+            print(f"🔴 YouTube-плейлисти «{title}»: {err_text(e)[:80]}")
+            if "quota" in err_text(e).lower():
+                break
+    qd["n"] += YT_UNITS.get("n", 0); YT_UNITS["n"] = 0
+    for k_ in [k_ for k_ in db["cats"] if k_ not in PL_CATS]:
+        del db["cats"][k_]
+    try:
+        http_json(f"{SYNC_URL}/filepush?key={urllib.parse.quote(SYNC_KEY)}&name={YT_PL_FILE}", db)
+    except Exception as e:
+        print(f"YouTube-плейлисти → бот: {err_text(e)[:60]}")
 
 # ---------- 🧑‍💻 Радар вакансій: DOU + Djinni (RSS) → дата-інженери, аналітики, BI, Oracle/PL/SQL, DWH/ETL; оцінка збігу — у боті за стеком кожного ----------
 JOB_DOU = ["https://jobs.dou.ua/vacancies/feeds/?category=Data%20Engineer", "https://jobs.dou.ua/vacancies/feeds/?category=Data%20Science",
@@ -9870,9 +10056,18 @@ def set_commands() -> None:
 
 # ---------- екстрені відключення (публічний Telegram-канал) ----------
 def http_text(url: str) -> str:
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return r.read().decode("utf-8", "replace")
+    for attempt in range(2):                          # 🔁 один повтор при обриві / 502–504
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                out = r.read().decode("utf-8", "replace")
+            if attempt:
+                NET_STATS["ok"] += 1
+            return out
+        except Exception as e:
+            if attempt == 0 and _transient(e):
+                NET_STATS["retry"] += 1; _time.sleep(2); continue
+            raise
 
 
 def channel_posts(channel: str | None = None) -> list[tuple[int, datetime, str]]:
@@ -10827,6 +11022,7 @@ def main() -> None:
         if budget_ok(90):
             try:
                 pl_build(st, now)                     # 🎧 топ плейлистів Deezer (3 категорії за запуск)
+                yt_fit_build(st, now)                 # 🔴 топ плейлистів YouTube Music для всіх категорій (раз на тиждень, ≤ 6000 од. квоти/добу)
             except Exception as e_:
                 print(f"Плейлисти: {err_text(e_)[:80]}")
         if budget_ok(110):
@@ -11320,6 +11516,8 @@ def main() -> None:
             failed += 1
             if CHAT_GONE.search(err_text(e)):
                 failed_ids.add(cid)
+            elif NET_ERR.search(err_text(e)):
+                pass                                      # збій мережі після 3 спроб — це не «відхилено», не шлемо тривогу адміну
             else:
                 CONTENT_ERRS.append(f"«{re.sub('<[^>]+>', '', str(text))[:40]}»: {err_text(e)[:120]}")
     if jobs and ok == 0 and failed:
@@ -11436,6 +11634,7 @@ if __name__ == "__main__":
     import atexit
     bj_install()                                      # 📋 журнал збірок — обгортаємо всі підбірки
     atexit.register(diag_push)                        # 🧪 логи по темах — в бот (і при помилці теж)
+    atexit.register(lambda: NET_STATS["retry"] and print(f"🔁 Мережа: повторних спроб {NET_STATS['retry']}, з них вдалих {NET_STATS['ok']}"))   # виконається до diag_push
     try:
         if not cart_only():                           # ⚡ cart.yml — лише пошук «🧺», без повного запуску
             main()
