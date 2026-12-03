@@ -10525,9 +10525,6 @@ def main() -> None:
     cut_ = (datetime.now(TZ).date() - timedelta(days=30)).isoformat()
     OMDB_CACHE.update({k: v for k, v in (st.get("omdb_cache") or {}).items() if len(v) > 3 and v[3] >= cut_})
     GEMINI_BLOCK.update(st.get("gem_block") or {})
-    if st.get("group") != GROUP or st.get("source", "yasno") != SOURCE:
-        # змінили групу або джерело — графік заново (без хибного «змінено»), підписники лишаються
-        st.update(group=GROUP, fp={}, reminded=[])
     raw_subs = dec(st.get("subs"))               # {chat_id: [теми]}; старий формат — список id
     subs: dict[str, list[str]] = ({str(x): list(DEFAULT_TOPICS) for x in raw_subs} if isinstance(raw_subs, list)
                                   else {str(k): list(v) for k, v in raw_subs.items()})
@@ -10549,6 +10546,7 @@ def main() -> None:
             ex_promq = dict(ex.get("promq") or {})     # 🛍 Prom: списки товарів «усе в одного продавця»
             if re.fullmatch(r"\d{1,2}\.\d", str(ex.get("fam_group") or "")):   # 🔄 черга основних змінилась (за адресою ДТЕК або вручну)
                 globals()["GROUP"] = str(ex["fam_group"])
+                st["fam_group"] = str(ex["fam_group"])   # запамʼятовуємо: якщо Worker не відповість — беремо цю чергу, а не секрет GROUP
             st["yt_mute"], st["yt_fav"] = list(ex.get("yt_mute") or []), list(ex.get("yt_fav") or [])   # 🚫/⭐ канали YouTube
             st["yt_fb"] = dict(ex.get("yt_fb") or {})   # 👍/👎 до відео «Для вас» → вага каналу
             st["mydir_ex"] = dict(ex.get("mydir") or {})   # 🎬 мої режисери (усіх)
@@ -10572,6 +10570,15 @@ def main() -> None:
         except Exception as e:
             print(f"Worker недоступний: {e} — зміни графіка надішле GitHub")
         print(f"Worker: {'працює' if worker_alive else 'НЕ відповідає'} · підписників: {len(subs)}")
+        if re.fullmatch(r"\d{1,2}\.\d", str(st.get("fam_group") or "")) and GROUP != st["fam_group"]:
+            print(f"Черга основних: {st['fam_group']} (збережена; секрет GROUP={GROUP} не використовуємо)")
+            globals()["GROUP"] = str(st["fam_group"])
+    grp_switched = False
+    if st.get("group") != GROUP or st.get("source", "yasno") != SOURCE:
+        # змінили групу або джерело — графік заново (без хибного «змінено» і без повторного «Бот працює»), підписники лишаються
+        grp_switched = bool(st.get("group"))
+        print(f"Черга/джерело змінились: {st.get('group')} → {GROUP} — відбитки графіка скинуто без сповіщень")
+        st.update(group=GROUP, fp={}, reminded=[])
     subs_before = json.dumps(subs, sort_keys=True)
     st["gh_beat"] = datetime.now(TZ).isoformat()       # «пульс» GitHub — Cloudflare стежить, чи ми працюємо
     svc_msgs: list[str] = []                           # службові: збій постачальника (Cloudflare) і відновлення
@@ -10776,8 +10783,8 @@ def main() -> None:
             svitlo_other.setdefault(sub_group(c), []).append(c)
 
     # 1) поточний графік: перший запуск або ручний запуск
-    if SEND_NOW or first_run:
-        head = "✅ <b>Бот працює</b>" if first_run else "📋 <b>Поточний графік</b>"
+    if SEND_NOW or (first_run and not grp_switched):
+        head = "✅ <b>Бот працює</b>" if first_run and not SEND_NOW else "📋 <b>Поточний графік</b>"
         fam_msgs.append(summary(f"{head} · група {GROUP}", today_d, tomorrow_d, all_off, now))
 
     # 2) ранкове зведення — у свій час кожного (за замовчуванням 10:00; змінити — ⚙️ → 🕒)
@@ -11416,7 +11423,7 @@ def main() -> None:
     ok = failed = 0
     failed_ids: set[str] = set()
     # хто вже отримує зведення в цьому запуску — тому не дублюємо відповідь на /grafik чи /start
-    got_summary = set(family) if (SEND_NOW or first_run) else set()
+    got_summary = set(family) if (SEND_NOW or (first_run and not grp_switched)) else set()
     if st.get("morning_sent") == now.isoformat():
         got_summary |= set(svitlo_to)
     jobs: list[tuple[str, str, dict | None]] = [
@@ -11430,6 +11437,15 @@ def main() -> None:
         print(f"Імпульс: {err_text(e)[:100]}")
     jobs += direct_m
     change_to = [] if worker_alive else [c for c in svitlo_main if c in family or sub_group(c) == GROUP]     # працює Worker — зміни вже надіслав він
+    if WORKER_MODE and not worker_alive and st.get("cf_fails", 0) < 2:   # разовий збій звʼязку з Worker: він, найімовірніше, уже надіслав — відкладаємо до наступного запуску
+        if change_msgs:
+            st["chg_pend"] = (st.get("chg_pend") or []) + change_msgs
+            print(f"Зміни графіка ({len(change_msgs)}) відкладено: Worker не відповів один раз — надішлю, лише якщо не відповість і наступного разу")
+        change_msgs, change_to = [], []
+    elif st.get("chg_pend"):
+        if not worker_alive:
+            change_msgs = st["chg_pend"] + change_msgs   # Worker справді лежить — надсилаємо відкладене
+        st.pop("chg_pend", None)
     jobs += [(cid, text, None) for text in change_msgs for cid in change_to]
     pend, got = st.setdefault("pend", {}), st.setdefault("got", {})   # тижневі розсилки — у свій час кожного (⚙️)
     for topic, text, mk, plain in topic_msgs:
