@@ -4165,12 +4165,19 @@ def health_refresh(st: dict, now: datetime) -> None:
         except Exception as e:
             print(f"Здоров'я (база вправ): {err_text(e)[:80]}")
     n_pic = 0                                         # немає анімації — хоча б фото вправи (Commons / Openverse), по 3 за запуск
-    NOFR = {"birddog": ["bird dog", "bird-dog"], "march": ["march", "high knee"], "clam": ["clamshell", "clam shell"],   # 🏋️ вправи без кадрів у free-exercise-db: спершу wger.de, далі Commons / Openverse
-            "cossack": ["cossack squat", "cossack"], "hollow": ["hollow hold", "hollow"], "burpeeno": ["burpee", "burpee"], "latlunge": ["side lunge", "lunge"],
-            "curtsy": ["curtsy lunge", "curtsy"], "ylat": ["prone y raise", "raise"], "ytw": ["ytw", "y"], "sphinx": ["sphinx push up", "push"], "bearhold": ["bear crawl", "bear"],
-            "highknees": ["high knees", "knee"], "snowangel": ["reverse snow angel", "angel"], "copenhagen": ["copenhagen plank", "copenhagen"], "kneerolls": ["knee rolls", "knee"],
-            "wallsit": ["wall sit", "wall"], "shadowbox": ["shadow boxing", "box"], "pigeon": ["pigeon stretch", "pigeon"], "wallslide": ["wall slide", "wall"],
-            "hip9090": ["90 90 hip stretch", "90"], "hydrant": ["fire hydrant", "hydrant"]}
+    # 🏋️ вправи без точних кадрів у free-exercise-db: [пошуковий запит, ОБОВʼЯЗКОВА фраза в назві] — суворо, щоб не підтягувались «ліві» фото
+    NOFR = {"birddog": ["bird dog", "bird dog"], "march": ["high knees", "high knee"], "clam": ["clamshell", "clam"],
+            "cossack": ["cossack squat", "cossack"], "hollow": ["hollow hold", "hollow"], "burpeeno": ["burpee", "burpee"], "latlunge": ["lateral lunge", "lateral lunge"],
+            "curtsy": ["curtsy lunge", "curtsy"], "ylat": ["prone y raise", "y raise"], "ytw": ["ytw", "ytw"], "sphinx": ["sphinx push up", "sphinx"], "bearhold": ["bear plank", "bear"],
+            "highknees": ["high knees", "high knee"], "snowangel": ["snow angel", "snow angel"], "copenhagen": ["copenhagen plank", "copenhagen"],
+            "wallsit": ["wall sit", "wall sit"], "shadowbox": ["shadow boxing", "shadow box"], "pigeon": ["pigeon pose", "pigeon"], "wallslide": ["wall slide", "wall slide"],
+            "hip9090": ["90/90 hip", "90/90"], "hydrant": ["fire hydrant", "hydrant"], "jacks": ["jumping jacks", "jumping jack"], "pike": ["pike push up", "pike"],
+            "rearrow": ["rear delt row", "rear delt row"]}
+    if db_.get("pic_v", 0) < 3:                         # 🔁 одноразово: прибираємо фото, підібрані старим (нестрогим) пошуком — шукаємо заново суворо
+        for code in list(NOFR) + ["kneerolls", "steptouch", "complex"]:
+            for k_ in ("pic", "pic_by", "pic_lic"):
+                (db_["ex"].get(code) or {}).pop(k_, None)
+        db_["pic_v"] = 3; ch = True
     for code in NOFR:
         db_["ex"].setdefault(code, {"name": code, "img": [], "tips": []})
     for code, x in db_["ex"].items():
@@ -4178,12 +4185,12 @@ def health_refresh(st: dict, now: datetime) -> None:
             continue                                  # решта вправ має точні кадри (прив'язані в Cloudflare)
         q_ = HX_NAMES.get(code, [x.get("name", code)])[0]
         mw = NOFR[code]
-        im = wger_image(mw[0], must=[mw[1]] if len(mw) > 1 else None)   # wger.de (CC-BY-SA) — у пріоритеті
+        im = wger_image(mw[0], must=[mw[1]])            # wger.de (CC-BY-SA) — у пріоритеті; назва має містити точну фразу
         if not im:
-            im = commons_image(f"{mw[0]} exercise", must=mw)
+            im = commons_image(f"{mw[0]} exercise", must=[mw[1]])
             if im is None and _time.time() < WIKI_BLOCK["until"]:
                 break
-        im = im or openverse_image(f"{mw[0]} exercise", must=mw)
+        # Openverse для вправ НЕ використовуємо: пошук по тегах Flickr дає випадкові фото (різьблена шухляда для «high knees»)
         x["pic"] = (im or {}).get("url", ""); x["pic_by"] = (im or {}).get("by", ""); x["pic_lic"] = (im or {}).get("lic", "")
         n_pic += 1; ch = True
     for k, q in HS_IMG.items():                       # фото добавок — по 2 за запуск
@@ -10425,24 +10432,38 @@ def now_line(off: list, now: datetime) -> str:
 
 
 ADDR_NOW: dict = {}
+FACT_EV: list = []                                   # 🏠 факт будинку (СвітлоБот) — головне для основних
 EMERG_SRC = ""
 
 
 def addr_line() -> str:
-    """Що зараз за адресою (дані ДТЕК з перевірки адреси)."""
-    a = ADDR_NOW
+    """Лише для основних: спершу фактичний стан будинку (СвітлоБот), далі — довідково що показує ДТЕК за адресою."""
+    a, fact = ADDR_NOW, ""
+    if FACT_EV:
+        t, k = FACT_EV[-1][0], FACT_EV[-1][1]
+        try:
+            hh = datetime.fromisoformat(str(t)).astimezone(ZoneInfo("Europe/Kyiv")).strftime("%H:%M")
+        except Exception:
+            hh = ""
+        fact = (f"{'🔴 <b>Фактично світла немає</b>' if k == 'off' else '🟢 <b>Фактично світло є</b>'}{' з <b>' + hh + '</b>' if hh else ''} <i>· СвітлоБот будинку</i>\n"
+                "<b>📋 Довідково</b>\n")
     if not a:
-        return ""
+        return fact
+    lk = FACT_EV[-1][1] if FACT_EV else ""
     if a.get("active"):
-        return (f"🏠 <b>За адресою зараз немає світла</b> · {esc(a.get('reason'))} <i>(дані ДТЕК)</i>\n"
-                f"   з {esc(a.get('start'))}, орієнтовно до <b>{esc(a.get('end') or '—')}</b>\n")
-    return "🏠 ДТЕК зараз не показує відключень за вашою адресою\n"
+        return fact + (f"🏠 ДТЕК показує відключення за адресою · {esc(a.get('reason'))}, з {esc(a.get('start'))}, орієнтовно до <b>{esc(a.get('end') or '—')}</b>"
+                       f"{' — <i>але фактично світло є</i>' if lk == 'on' else ''} <i>· сайт ДТЕК</i>\n")
+    return fact + f"🏠 ДТЕК не показує відключень за вашою адресою{' — <i>але фактично світла немає</i>' if lk == 'off' else ''} <i>· сайт ДТЕК</i>\n"
 
 
 def summary(head: str, today_d, tomorrow_d, all_off, now) -> str:
     emerg = (f"🚨 <b>Діють екстрені відключення</b> — графік може не діяти · <i>джерела: {esc(EMERG_SRC or 'ДТЕК')}</i>\n"
              if EMERG_ACTIVE else "")
-    return (f"{head}\n{emerg}{addr_line()}{now_line(all_off, now)}\n"
+    al = addr_line()                                  # факт будинку першим (лише основним; підписникам addr_line() вирізається цілим шматком)
+    if al.startswith(("🔴", "🟢")):
+        return (f"{head}\n{al}{emerg}{now_line(all_off, now)} <i>· графік ДТЕК</i>\n"
+                + fmt_day(today_d, "Сьогодні") + "\n" + fmt_day(tomorrow_d, "Завтра"))
+    return (f"{head}\n{emerg}{al}{now_line(all_off, now)} <i>· графік ДТЕК</i>\n"
             + fmt_day(today_d, "Сьогодні") + "\n" + fmt_day(tomorrow_d, "Завтра"))
 
 
@@ -10622,8 +10643,9 @@ def main() -> None:
         st["addr"] = json.loads(Path("addr_state.json").read_text("utf-8"))
     except Exception:
         st.pop("addr", None)
-    global ADDR_NOW
+    global ADDR_NOW, FACT_EV
     ADDR_NOW = st.get("addr") or {}
+    FACT_EV = (st.get("fact") or {}).get("events") or []
     emerg_msgs = emergency_yasno(st, now)            # офіційний статус YASNO + дані ДТЕК за адресою
     if WORKER_MODE and worker_alive:                  # екстрені надсилає Cloudflare; якщо він не відповідає — страхує GitHub
         emerg_msgs = []
