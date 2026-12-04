@@ -1,18 +1,18 @@
 {
- "active": true,
- "reason": "Стабілізаційне відключення (Згідно графіку погодинних відключень)",
- "start": "08:04 04.12.2026",
- "end": "11:00 04.12.2026",
- "type": "2",
+ "active": false,
+ "reason": "",
+ "start": "",
+ "end": "",
+ "type": "",
  "groups": [
   "GPV3.1"
  ],
  "updated": "10:46 04.12.2026",
  "emergency": false,
  "city_emergency": false,
- "city_text": "",
- "checked": "2026-12-04T10:52:56.821277+02:00",
+ "city_text": "Повідомити про аварійні ситуації",
+ "checked": "2026-12-04T11:03:03.849178+02:00",
  "address": "вул. Кульженків Сім’ї, 35",
  "street_ok": "вул. Кульженків Сім’ї",
- "planned": true
+ "planned": false
 }
