@@ -768,7 +768,7 @@
   "m842924",
   "m674324"
  ],
- "gh_beat": "2026-12-04T20:20:54.536578+02:00",
+ "gh_beat": "2026-12-04T20:25:50.696384+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -779,11 +779,11 @@
   "groups": [
    "GPV3.1"
   ],
-  "updated": "20:03 04.12.2026",
+  "updated": "20:17 04.12.2026",
   "emergency": false,
   "city_emergency": false,
   "city_text": "Повідомити про аварійні ситуації",
-  "checked": "2026-12-04T20:13:02.270202+02:00",
+  "checked": "2026-12-04T20:23:08.160092+02:00",
   "address": "вул. Кульженків Сім’ї, 35",
   "street_ok": "вул. Кульженків Сім’ї",
   "planned": false
@@ -3057,8 +3057,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "04.12 20:12",
-   "ts": 1796407979,
+   "at": "04.12 20:26",
+   "ts": 1796408815,
    "ok": true,
    "note": ""
   },
@@ -3159,44 +3159,44 @@
    "note": ""
   },
   "живий english": {
-   "at": "04.12 18:35",
-   "ts": 1796402158,
+   "at": "04.12 20:26",
+   "ts": 1796408760,
    "ok": true,
    "note": ""
   },
   "кіно-категорії": {
-   "at": "04.12 18:46",
-   "ts": 1796402784,
+   "at": "04.12 20:26",
+   "ts": 1796408760,
    "ok": true,
    "note": ""
   },
   "youtube для вас": {
-   "at": "04.12 18:46",
-   "ts": 1796402784,
+   "at": "04.12 20:26",
+   "ts": 1796408760,
    "ok": true,
    "note": ""
   },
   "режисери": {
-   "at": "04.12 18:56",
-   "ts": 1796403397,
+   "at": "04.12 20:26",
+   "ts": 1796408760,
    "ok": true,
    "note": ""
   },
   "smm-інструменти": {
-   "at": "04.12 18:56",
-   "ts": 1796403397,
+   "at": "04.12 20:26",
+   "ts": 1796408760,
    "ok": true,
    "note": ""
   },
   "найкращі аромати й догляд": {
-   "at": "04.12 19:06",
-   "ts": 1796403991,
+   "at": "04.12 20:26",
+   "ts": 1796408761,
    "ok": true,
    "note": ""
   },
   "аромати": {
-   "at": "04.12 19:06",
-   "ts": 1796403990,
+   "at": "04.12 20:26",
+   "ts": 1796408760,
    "ok": true,
    "note": ""
   },
@@ -31694,7 +31694,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "d9a69b377349",
+  "gs": "53d79cd4f805",
   "quiz_pool.json": "15d81e33f51f",
   "fact.png": "167fddd27dac",
   "sexed.json": "2fbf07c89003",
@@ -52338,6 +52338,110 @@
    ],
    "ov": "Студент CODA (дитина глухого дорослого) Ин Ґьоль має батьків з вадами слуху, але у нього є музичний талант. Зразковий учень вдень, вночі він грає на гітарі в гурті. Одного дня хлопець відвідує таємничу крамницю музичних ",
    "poster": "https://image.tmdb.org/t/p/w500/wXMD9xuEnSNrESX9g0AqGyhM74o.jpg"
+  },
+  "t11726": {
+   "title": "Engrenages",
+   "year": "2005",
+   "rating": 8.5,
+   "genres": [
+    "Екшн і Пригоди",
+    "Кримінал",
+    "Драма"
+   ],
+   "g": [
+    10759,
+    80,
+    18,
+    9648
+   ],
+   "ov": "This gritty crime drama set in the dark underbelly of Paris follows police officers and lawyers as they investigate and prosecute crimes. Throw any romantic notion of Paris out the window. Crime is dark. The legal system",
+   "poster": "https://image.tmdb.org/t/p/w500/sQbPLPZaa5gcuPZCJbzT83SPoa3.jpg"
+  },
+  "t120462": {
+   "title": "Вони",
+   "year": "2021",
+   "rating": 7.5,
+   "genres": [
+    "Драма",
+    "Детектив",
+    "Кримінал"
+   ],
+   "g": [
+    18,
+    9648,
+    80
+   ],
+   "ov": "У 1953 році темноношкіра сім'я переїжджає у передмістя Лос-Анджелеса. У цьому ідилічному на перший погляд місці їм доведеться зіткнутися з ненавистю - як реальною, так і надприродною.",
+   "poster": "https://image.tmdb.org/t/p/w500/llz9CD669R1ZHL2tgWB2JKWpl4c.jpg"
+  },
+  "t77947": {
+   "title": "Доктор Герроу",
+   "year": "2018",
+   "rating": 7.5,
+   "genres": [
+    "Кримінал",
+    "Драма",
+    "Детектив"
+   ],
+   "g": [
+    80,
+    18,
+    9648
+   ],
+   "ov": "Він відданий науці, не визнає авторитетів і чудово знає, наскільки він гарний у своїй справі. Доктор Даніель Герроу найкращий патологоанатом у місті, а може, і у всій Австралії. Але це не характеристика його власного его",
+   "poster": "https://image.tmdb.org/t/p/w500/slqvJ15P2vNVDFW72v3g8YQVxIN.jpg"
+  },
+  "t112738": {
+   "title": "Розумниця",
+   "year": "2021",
+   "rating": 7.6,
+   "genres": [
+    "Комедія",
+    "Детектив",
+    "Кримінал"
+   ],
+   "g": [
+    35,
+    9648,
+    80,
+    10751
+   ],
+   "ov": "Морган 38 років, у неї троє дітей, двоє колишніх і IQ 160; її доля прибиральниці перевертається з ніг на голову, коли її надзвичайні здібності помічає поліція і пропонує їй роботу консультанта.",
+   "poster": "https://image.tmdb.org/t/p/w500/iB8KWrsXYESqpYpTQNeIZ3CaSkR.jpg"
+  },
+  "t114161": {
+   "title": "La saga: Negocio de Familia",
+   "year": "2004",
+   "rating": 8.3,
+   "genres": [
+    "Кримінал",
+    "Детектив",
+    "Драма"
+   ],
+   "g": [
+    80,
+    9648,
+    18
+   ],
+   "ov": "",
+   "poster": "https://image.tmdb.org/t/p/w500/z4CvpXAvyiaW3SzeEBKeZmn8hEh.jpg"
+  },
+  "t110316": {
+   "title": "Аліса в Прикордонні",
+   "year": "2020",
+   "rating": 7.8,
+   "genres": [
+    "Детектив",
+    "Драма",
+    "Екшн і Пригоди"
+   ],
+   "g": [
+    9648,
+    18,
+    10759
+   ],
+   "ov": "Недолугий геймер і двоє його друзів потрапляють у паралельний світ. Вони змушені брати участь у жорстоких іграх заради виживання.",
+   "poster": "https://image.tmdb.org/t/p/w500/eg5OwumOdVMhHb5jbVwkaHgcDRz.jpg"
   }
  },
  "cofid_pushed": "24.11.2026",
@@ -52452,7 +52556,7 @@
  "silpo_snap": "2026-12-02",
  "live_day": "2026-12-04",
  "silpo_week": "2026-49",
- "sbm_at": 1796408459.6590579,
+ "sbm_at": 1796408754.9079525,
  "sbm_hist": [
   [
    "12:30",
@@ -55973,7 +56077,7 @@
  "aro_sub_s": 5,
  "aro_sub_k": 4,
  "jobs_last": 1796408168.139318,
- "nmt_last": 1796406952.566449,
+ "nmt_last": 1796408755.9491253,
  "kino_v": 2,
  "yt_v": 4,
  "toycat_last": 1796408550.6066394,
@@ -56242,7 +56346,7 @@
   "ser_comedy": "2026-12-04T19:40:53.839959+02:00",
   "ser_drama": "2026-12-04T20:00:53.614321+02:00",
   "ser_scifi": "2026-12-04T20:10:50.533810+02:00",
-  "ser_mystery": "2026-12-04T08:05:55.542728+02:00"
+  "ser_mystery": "2026-12-04T20:25:50.885502+02:00"
  },
  "smm_last": "📈 <b>SMM І ТАРГЕТ · ДАЙДЖЕСТ ЗА ТИЖДЕНЬ</b> · 17.11–24.11\n<blockquote>🆕 <b>1. Редагування Stories в Instagram</b>\nInstagram додав можливість редагувати вже опубліковані Stories протягом 15 хвилин після їх створення.\n💡 Використовуйте цей час, щоб швидко виправити випадкові друкарські помилки або додати забутий стікер без видалення історії.\n🔗 <a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxOa21DZEdoeWZSZE1uVVZoY0VPREt5Mkw2S1d0cXZQS0tleGI0cVhWM2x3cG1GSC1scWRyZGFtRVBYaGFFbHFsdWI0ZlFTc0hvV3BWWkdPem96QWpQVUVHTVRSQm1WOFU0R0FxcXZ4UkROMm9mQmRRSVJSU09COXNDRnFFNFd3UFMwd2NRX2JRRHlyamFFM0VselNnMzVUdGdLdUJ3?oc=5\">Прямий</a></blockquote>\n<blockquote>🆕 <b>2. Запуск AI-агента Muse від Meta</b>\nMeta розширює географію запуску свого персонального AI-агента Muse, який інтегрується в екосистему платформи.\n💡 Слідкуйте за розгортанням інструменту для оптимізації рутинних SMM-завдань та роботи з контентом.\n🔗 <a href=\"https://about.fb.com/news/2026/11/muse-is-now-available-in-australia/\">Meta Newsroom</a></blockquote>\n<blockquote>🎯 <b>3. Партнерство Pinterest і Microsoft Ads</b>\nPinterest оголосив про офіційне партнерство з Microsoft Ads для розширення рекламних можливостей.\n💡 Очікуйте нових крос-платформних рекламних інструментів та розширення аудиторії для кампаній у Pinterest.\n🔗 <a href=\"https://www.socialmediatoday.com/news/pinterest-announces-partnership-with-microsoft-ads/875553/\">Social Media Today</a></blockquote>\n<blockquote>🎯 <b>4. Метрики спільного перегляду на YouTube CTV</b>\nYouTube додав підрахунок спільного перегляду (co-view counts) до аналітики Connected TV.\n💡 Враховуйте показники перегляду на великих екранах кількома глядачами при оцінці охоплення відеореклами.\n🔗 <a href=\"https://www.socialmediatoday.com/news/youtube-adds-co-view-counts-to-ctv-metrics/875425/\">Social Media Today</a></blockquote>\n<blockquote>🆕 <b>5. Оновлення для відео в X (Twitter)</b>\nПлатформа X додала нові параметри мініатюр та налаштування підписів для відеоконтенту.\n💡 Використовуйте кастомні мініатюри, щоб підвищити клікабельність (CTR) ваших відео у стрічці.\n🔗 <a href=\"https://www.socialmediatoday.com/news/x-adds-new-video-thumbnail-and-caption-options/875428/\">Social Media Today</a></blockquote>\n<blockquote>🆕 <b>6. Виявлення діпфейків у TikTok</b>\nTikTok впроваджує нові технології для автоматичного виявлення та маркування штучно створеного контенту й діпфейків.\n💡 Зважайте на суворішу модерацію AI-контенту при створенні креативів для платформи.\n🔗 <a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxNbGZ5UndxLVl5VTZLb3JfM1N0c3Vhdk93WjZ2ZGRVY1BzS3l0QkQ1aEpsMUx2TGRoR18wWlEyQ3hkVmo0b19zSFlyNnJVRmFndjFQb1liSGhON1RETVVVM3lMbXVHemtld1hKLUNOSFV1ZG1NS3pyenBBUjNoV0YtanhzSDluSDRmeF9DWVZLbktSRDg?oc=5\">UA.NEWS</a></blockquote>\n<blockquote>👀 <b>7. Анонс додатка Threads для iPad</b>\nКоманда Threads анонсувала швидкий вихід окремого додатку для планшетів iPad.\n💡 Готуйте контент-стратегію з урахуванням майбутнього зростання аудиторії планшетів на цій платформі.\n🔗 <a href=\"https://www.socialmediatoday.com/news/threads-teases-coming-ipad-app/875561/\">Social Media Today</a></blockquote>\n<blockquote>🆕 <b>8. Спрощення батьківського контролю в Pinterest</b>\nPinterest оновив і спростив налаштування батьківського контролю для безпечнішого користування платформою.\n💡 Пам'ятайте про вікові обмеження та безпеку бренду при налаштуванні таргетингу на молодшу аудиторію.\n🔗 <a href=\"https://www.socialmediatoday.com/news/pinterest-simplifies-parental-controls/875554/\">Social Media Today</a></blockquote>\n§§\n<blockquote>🆕 <b>9. Контроль нарізки файлів у Gemini API</b>\nGoogle додав нові функції керування нарізкою файлів (file slicing) до свого API Gemini для розробників.\n💡 Використовуйте оновлення для ефективнішої обробки великих масивів даних та документів через штучний інтелект.\n🔗 <a href=\"https://blog.google/innovation-and-ai/technology/developers-tools/file-slicing-controls/\">The Keyword (Google)</a></blockquote>\n<blockquote>🆕 <b>10. Інтеграція Instagram з Apple Music</b>\nInstagram додав функцію збереження аудіотреків із публікацій безпосередньо в плейлисти Apple Music.\n💡 Використовуйте популярну музику в Reels, щоб користувачі могли не лише взаємодіяти з відео, а й зберігати треки.\n🔗 <a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE1sZFE5cDI5WHJYS2lzTnZXTHVYMTdQWUp6NFkzSzBYRy1hdEFQTm1La3laSk1hYjN1RVJ6bV9uZ01IOUcyNDJTMGIwcW91MmRMV2N1Y1dPaEF1OWxwMkI4OUdTOEhlMmY0Rk4tTw?oc=5\">Ukr.net</a></blockquote>\n\n<i>🆕 нова функція · 🎯 реклама · 📊 алгоритми · 👀 тести й чутки</i>\n§RT:smm:202648",
  "kb_probe2": "2026-49",
@@ -56324,14 +56428,14 @@
   },
   "🍿 Кіно: пули": {
    "never": 1,
-   "t": "04.12 20:12",
-   "ts": 1796407979,
+   "t": "04.12 20:26",
+   "ts": 1796408815,
    "ok": true,
-   "d": 60.1,
+   "d": 53.0,
    "l": [
     "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
     "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
-    "Кіно: пул «ser_scifi» — 25 кандидатів"
+    "Кіно: пул «ser_mystery» — 25 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
