@@ -59,8 +59,8 @@ def street_variants(s: str) -> list[str]:
     return list(dict.fromkeys(v))
 
 
-def dtek_live_push(page) -> None:
-    """⚡ Графіки всіх черг напряму зі сторінки ДТЕК (DisconSchedule.fact) → Worker (швидше за дзеркало)."""
+def dtek_live_push(page, city: str = "") -> None:
+    """⚡ Графіки всіх черг напряму зі сторінки ДТЕК (DisconSchedule.fact) → Worker (швидше за дзеркало). city="dn" — Дніпро."""
     if not check.WORKER_MODE:
         return
     try:
@@ -91,8 +91,8 @@ def dtek_live_push(page) -> None:
     upd = str(fact.get("update") or "")
     text = json.dumps({"schedules": schedules, "raw": {"fact": {"data": days, "update": upd}}}, ensure_ascii=False)
     try:
-        check.http_json(f"{check.SYNC_URL}/dtekpush?key={check.urllib.parse.quote(check.SYNC_KEY)}", {"update": upd, "text": text})
-        print(f"ДТЕК напряму: графіки {len(schedules)} черг, днів {len(days)}, оновлено ДТЕК: {upd or '?'}")
+        check.http_json(f"{check.SYNC_URL}/dtekpush?key={check.urllib.parse.quote(check.SYNC_KEY)}" + (f"&city={city}" if city else ""), {"update": upd, "text": text})
+        print(f"ДТЕК{' Дніпро' if city else ''} напряму: графіки {len(schedules)} черг, днів {len(days)}, оновлено ДТЕК: {upd or '?'}")
     except Exception as e:
         print(f"ДТЕК напряму → Worker: {err_text(e)[:60]}")
 
@@ -143,6 +143,10 @@ def fetch_address() -> dict | None:
             subs_address_check(page)                   # 🏠 аварії за адресами підписників (до 8 за запуск)
         except Exception as e:
             print(f"Аварії за адресами підписників: {err_text(e)[:80]}")
+        try:
+            a2_run(browser, page)                      # 📍 другі адреси (Київ / Дніпро): пошук черги, аварії, зміна черги
+        except Exception as e:
+            print(f"📍 Другі адреси: {err_text(e)[:80]}")
         try:
             vp = browser.new_page()                    # 🏙 Вінниця: сайт ВОЕ за адресами підписників
             voe_requests(vp)
@@ -298,7 +302,7 @@ STREETS_JS = """() => {                                       // список в
 }"""
 TYPE_WORDS = (r"(?<![а-яіїєґa-z])(вулиця|вул|улица|ул|проспект|просп|пр-т|пр|бульвар|бульв|б-р|провулок|пров|переулок|пер|площа|площадь|пл|"
               r"шосе|шоссе|набережна|набережная|наб|узвіз|спуск|тупик|алея|аллея|майдан|станція|ст)(?![а-яіїєґa-z])\.?")
-CITY_WORDS = re.compile(r"(?<![а-яіїєґa-z])(в|у|м\.?|г\.?)?\s*(києві|київ|киеве|киев|kyiv|kiev|вінниці|вінниця|виннице|винница)(?![а-яіїєґa-z])", re.I)
+CITY_WORDS = re.compile(r"(?<![а-яіїєґa-z])(в|у|м\.?|г\.?)?\s*(києві|київ|киеве|киев|kyiv|kiev|вінниці|вінниця|виннице|винница|дніпрі|дніпро|днепре|днепр|днипро|dnipro|dnepr)(?![а-яіїєґa-z])", re.I)
 
 
 def skel(s: str) -> str:
@@ -691,9 +695,10 @@ OSM_TYPES = [("вулиця", "вул."), ("проспект", "просп."), (
              ("тупик", "туп."), ("алея", "алея"), ("майдан", "майдан"), ("дорога", "дорога"), ("проїзд", "проїзд"), ("спуск", "спуск"), ("лінія", "лінія")]
 
 
-def osm_streets() -> list:
-    """Запасний список вулиць Києва з OpenStreetMap (Overpass), у вигляді як на сайті ДТЕК: «вул. …», «просп. …»."""
-    q = ('[out:json][timeout:90];area["name"="Київ"]["admin_level"="4"]->.a;'
+def osm_streets(area: str = '["name"="Київ"]["admin_level"="4"]', old: dict | None = None) -> list:
+    """Запасний список вулиць міста з OpenStreetMap (Overpass), у вигляді як на сайті ДТЕК: «вул. …», «просп. …».
+    old — якщо передано словник, туди складаємо старі назви (old_name) → нова назва (Дніпро багато перейменовував)."""
+    q = (f'[out:json][timeout:90];area{area}->.a;'
          'way(area.a)["highway"~"^(trunk|primary|secondary|tertiary|residential|unclassified|living_street|service|pedestrian)$"]["name"];out tags;')
     try:
         req = check.urllib.request.Request("https://overpass-api.de/api/interpreter", data=check.urllib.parse.urlencode({"data": q}).encode(), headers={"User-Agent": "svitlo-bot"})
@@ -713,6 +718,10 @@ def osm_streets() -> list:
                 n = f"{short} {n[: -len(full) - 1]}"; typed = True; break
         if typed and not re.search(r"[«»\"]", n):      # лише справжні вулиці (з типом), без назв обʼєктів у лапках
             out.add(n)
+            if old is not None:
+                for on_ in re.split(r"\s*;\s*", str((el.get("tags") or {}).get("old_name") or "")):
+                    if on_ and not re.search(r"[a-zA-Z]", on_):
+                        old[on_] = n
     return sorted(out)
 
 
@@ -722,7 +731,7 @@ def address_tests(page, streets: list) -> None:
         tests = (check.http_json(f"{check.SYNC_URL}/export?key={check.urllib.parse.quote(check.SYNC_KEY)}") or {}).get("addr_test") or {}
     except Exception:
         return
-    for cid, r in list(tests.items())[:3]:
+    for cid, r in [x for x in tests.items() if (x[1] or {}).get("city") != "dnipro"][:3]:   # Дніпро — у a2_run (сторінка dtek-dnem)
         street, house = str(r.get("street") or ""), str(r.get("house") or "").lower().replace(" ", "")
         cands = match_streets(street, streets) if streets else []
         L, h, st_found = [f"🧪 <b>Перевірка адреси</b>: {esc(street)}, {esc(house)}"], None, None
@@ -859,6 +868,284 @@ def lookup_requests(page) -> None:
                             {"cid": cid, **(found or {"error": "not_found"})})
         except Exception as e:
             print(f"setgroup: {err_text(e)}")
+
+
+# ---------- 📍 Друга адреса підписника (Київ / Дніпро): пошук черги, аварії за адресою, зміна черги ----------
+DNEM_URL = "https://www.dtek-dnem.com.ua/ua/shutdowns"            # ДТЕК Дніпровські електромережі — той самий рушій, що й dtek-kem
+DNEM_OSM_AREA = '["name"="Дніпро"]["boundary"="administrative"]'
+A2_CITY = {"kyiv": "Київ", "dnipro": "Дніпро"}
+A2_SRC = {"kyiv": "Дані ДТЕК / YASNO", "dnipro": "Дані ДТЕК Дніпровські електромережі"}
+
+
+def _sync(path: str, payload=None):
+    return check.http_json(f"{check.SYNC_URL}/{path}{'&' if '?' in path else '?'}key={check.urllib.parse.quote(check.SYNC_KEY)}", payload)
+
+
+def open_dtek_page(browser, url: str):
+    """Ще одна сторінка ДТЕК у тому ж браузері (той самий підхід, що й для Києва). None — якщо сайт не відкрився (захист від ботів)."""
+    pg = browser.new_page(locale="uk-UA", user_agent=(
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140 Safari/537.36"))
+    try:
+        pg.goto(url, wait_until="domcontentloaded", timeout=60000)
+        pg.wait_for_function("() => !!document.querySelector('meta[name=\"csrf-token\"]')", timeout=30000)
+        return pg
+    except Exception as e:
+        try:
+            t_ = (pg.title() or "")[:80]
+        except Exception:
+            t_ = "?"
+        print(f"📍 {url.split('/')[2]}: сторінка не відкрилась ({err_text(e)[:60]}) · заголовок: {t_}")
+        try:
+            pg.close()
+        except Exception:
+            pass
+        return None
+
+
+def a2_streets(city: str, page) -> tuple[list, dict]:
+    """Список вулиць міста (сайт ДТЕК → кеш у Cloudflare → OpenStreetMap) і старі назви → нові (лише Дніпро)."""
+    if city == "kyiv":
+        try:
+            have = _sync("fileget?name=streets_kyiv.json")
+            return (have if isinstance(have, list) else []), {}
+        except Exception:
+            return [], {}
+    try:
+        site = page.evaluate(STREETS_JS) or []
+    except Exception:
+        site = []
+    try:
+        cache = _sync("fileget?name=streets_dnipro.json") or {}
+    except Exception:
+        cache = {}
+    cache = cache if isinstance(cache, dict) else {}
+    osm, old = cache.get("osm") or [], cache.get("old") or {}
+    if (not osm or not old) and not cache.get("tried"):  # OpenStreetMap — раз (кеш у Cloudflare), щоб знати і старі назви вулиць
+        old = {}
+        osm = osm_streets(DNEM_OSM_AREA, old)
+        print(f"📍 Дніпро: OSM — вулиць {len(osm)}, старих назв {len(old)}")
+    streets = sorted(set(site) | set(osm)) if site else osm
+    if streets and (site != cache.get("site") or not cache.get("tried")):
+        try:
+            _sync("filepush?name=streets_dnipro.json", {"site": site, "osm": osm, "old": old, "tried": 1 if osm else 0, "list": streets})
+        except Exception as e:
+            print(f"📍 Дніпро: список вулиць → Cloudflare: {err_text(e)[:60]}")
+    print(f"📍 Дніпро: вулиць на сайті ДТЕК {len(site)}, разом {len(streets)}, старих назв {len(old)}")
+    return streets, old
+
+
+LAT2CYR = [("shch", "щ"), ("sch", "щ"), ("zh", "ж"), ("kh", "х"), ("ts", "ц"), ("ch", "ч"), ("sh", "ш"), ("yu", "ю"), ("ya", "я"), ("yo", "йо"), ("ye", "є"), ("yi", "ї"),
+           ("ia", "я"), ("iu", "ю"), ("a", "а"), ("b", "б"), ("v", "в"), ("g", "г"), ("h", "г"), ("d", "д"), ("e", "е"), ("z", "з"), ("i", "і"), ("y", "и"), ("j", "й"),
+           ("k", "к"), ("l", "л"), ("m", "м"), ("n", "н"), ("o", "о"), ("p", "п"), ("r", "р"), ("s", "с"), ("t", "т"), ("u", "у"), ("f", "ф"), ("c", "к"), ("w", "в"), ("x", "кс"), ("q", "к")]
+
+
+def lat2cyr(s: str) -> str:
+    """Латиниця → кирилиця (javornytskoho → яворнитского): щоб знаходити вулицю, набрану англійською розкладкою/транслітом."""
+    t = str(s or "").lower()
+    for a_, b_ in LAT2CYR:
+        t = t.replace(a_, b_)
+    return t
+
+
+def a2_cands(street: str, streets: list, old: dict) -> list:
+    """Кандидати вулиці: нова назва, стара назва (→ нова), помилки, RU/UK/EN."""
+    if re.search(r"[a-zA-Z]{3}", street or ""):
+        street = lat2cyr(street)
+    direct = match_streets(street, streets) if streets else []
+    via = []
+    if old:
+        for o in match_streets(street, list(old)):
+            if old.get(o) and old[o] not in via:
+                via.append(old[o])
+    if direct and norm_street(direct[0]) == norm_street(street):
+        return direct
+    if via and any(norm_street(o) == norm_street(street) for o in old if old[o] == via[0]):
+        return list(dict.fromkeys(via + direct))
+    return list(dict.fromkeys(direct + via))
+
+
+def a2_find_house(houses: dict, house: str):
+    h = next((v for k, v in houses.items() if hkey(k) == hkey(house) or hkey(k).replace("/", "") == hkey(house).replace("/", "")), None)
+    if h is None and houses:
+        num = re.match(r"\d+", hkey(house))
+        same = [k for k in houses if num and re.match(r"\d+", hkey(k)) and re.match(r"\d+", hkey(k)).group(0) == num.group(0)]
+        if len(same) == 1:                             # «42б» ↔ «42 корп. Б» — єдиний будинок з цим номером
+            h = houses[same[0]]
+    return h
+
+
+def a2_gethome(page, street: str) -> dict:
+    try:
+        return (json.loads((page.evaluate(GETHOME_JS, street) or {}).get("text") or "{}") or {}).get("data") or {}
+    except Exception:
+        return {}
+
+
+def a2_groups(h: dict, city: str, street: str, house: str) -> list:
+    grps = sorted({str(g)[3:] for g in (h.get("sub_type_reason") or []) if str(g).startswith("GPV")})
+    if city == "kyiv":                                  # 🟦 Київ: YASNO — головне джерело черги (як для основної адреси)
+        try:
+            yg = yasno_groups(street, house)
+            if yg:
+                grps = yg
+        except Exception as e:
+            print(f"YASNO (друга адреса): {err_text(e)[:60]}")
+    return grps
+
+
+def a2_resolve(page, city: str, street: str, house: str, exact: bool, streets: list, old: dict) -> dict:
+    """Те саме, що пошук черги для основної адреси, але для будь-якого міста. Повертає payload для /setgroup."""
+    house = house.lower().replace(" ", "")
+    cands = [street] if exact else a2_cands(street, streets, old)
+    if len(cands) > 1 and skel(cands[0]) == skel(street):
+        cands = cands[:1]
+    if not exact and len(cands) > 1 and norm_street(cands[0]) != norm_street(street):
+        return {"choices": cands[:8], "house": house}
+    tried = []
+    for st in list(dict.fromkeys(cands + (addr_variants(street) if not cands or exact else [])))[:30]:
+        houses = a2_gethome(page, st)
+        tried.append(f"{st}→{len(houses)}")
+        h = a2_find_house(houses, house)
+        if h is None and houses and len(cands) == 1:
+            return {"street": st, "houses": sorted(houses, key=lambda k: (re.sub(r"\D.*", "", str(k)).zfill(5), str(k)))[:60], "house": house}
+        if h is not None:
+            grps = a2_groups(h, city, st, house)
+            print(f"📍 {A2_CITY[city]}: знайдено {st}, {re.sub(r'\d', '•', house)} → {grps}")
+            if len(grps) > 1:
+                return {"street": st, "house": house, "groups": grps}
+            return {"street": st, "house": house, "group": grps[0] if grps else None, **({} if grps else {"error": "no_group"})}
+    print(f"📍 {A2_CITY[city]}: не знайдено {street} · кандидати {cands[:3]} · спроби {tried[:8]}")
+    return {"error": "not_found"}
+
+
+def a2_run(browser, kem_page) -> None:
+    """📍 Другі адреси: запити на пошук черги, 🧪 перевірка адреси Дніпра (адмін), аварії й зміна черги (до 8 адрес за запуск)."""
+    if not check.WORKER_MODE:
+        return
+    try:
+        ex = _sync("export") or {}
+    except Exception as e:
+        print(f"📍 export: {err_text(e)[:60]}"); return
+    reqs = ex.get("addr_req2") or {}
+    tests = {c: r for c, r in (ex.get("addr_test") or {}).items() if (r or {}).get("city") == "dnipro"}
+    a2s = {c: p["a2"] for c, p in (ex.get("prof") or {}).items()
+           if isinstance(p, dict) and isinstance(p.get("a2"), dict) and p["a2"].get("street") and p["a2"].get("house")}
+    if not (reqs or tests or a2s):
+        return
+    pages = {"kyiv": kem_page}
+    if any((r or {}).get("city") == "dnipro" for r in reqs.values()) or tests or any(a.get("city") == "dnipro" for a in a2s.values()):
+        dp = open_dtek_page(browser, DNEM_URL)
+        if dp:
+            pages["dnipro"] = dp
+            try:
+                dtek_live_push(dp, "dn")               # ⚡ графіки Дніпра напряму зі сторінки — швидше за дзеркало
+            except Exception as e:
+                print(f"ДТЕК Дніпро напряму: {err_text(e)[:60]}")
+    sts = {}
+    for cid, r in list(reqs.items())[:5]:               # 🔎 пошук черги
+        city = "dnipro" if (r or {}).get("city") == "dnipro" else "kyiv"
+        pg = pages.get(city)
+        if not pg:
+            res = {"error": "site_down"}
+        else:
+            if city not in sts:
+                sts[city] = a2_streets(city, pg)
+            res = a2_resolve(pg, city, str(r.get("street") or ""), str(r.get("house") or ""), bool(r.get("exact")), *sts[city])
+        try:
+            _sync("setgroup", {"cid": cid, "slot": 2, "city": city, **res})
+        except Exception as e:
+            print(f"📍 setgroup: {err_text(e)[:60]}")
+    for cid, r in list(tests.items())[:3]:              # 🧪 адмін: перевірка адреси Дніпра без збереження
+        pg = pages.get("dnipro")
+        street, house = str(r.get("street") or ""), str(r.get("house") or "").lower().replace(" ", "")
+        L = [f"🧪 <b>Перевірка адреси · Дніпро</b>: {esc(street)}, {esc(house)}"]
+        if not pg:
+            L.append("🏢 Сайт dtek-dnem.com.ua не відкрився (захист від ботів?) — див. лог запуску")
+        else:
+            if "dnipro" not in sts:
+                sts["dnipro"] = a2_streets("dnipro", pg)
+            cands = a2_cands(street, *sts["dnipro"])
+            L.append(f"🔤 Кандидати вулиці: {esc(', '.join(cands[:4]) or '—')}")
+            h, st_ = None, None
+            for st in list(dict.fromkeys(cands[:3] + addr_variants(street)))[:30]:
+                h = a2_find_house(a2_gethome(pg, st), house)
+                if h is not None:
+                    st_ = st; break
+            if h is None:
+                L.append("🏢 ДТЕК: адресу не знайдено")
+            else:
+                dg = a2_groups(h, "dnipro", st_, house)
+                L.append(f"🏢 <b>ДТЕК</b> ({esc(st_)}): черга {', '.join(dg) or '—'}")
+                L.append(f"⚡ Зараз: <b>{esc(h.get('sub_type') or 'відключення')}</b> · з {esc(h.get('start_date') or '?')} до {esc(h.get('end_date') or '?')}"
+                         if (h.get("sub_type") or h.get("start_date")) else "💡 Зараз ДТЕК не показує відключення за адресою")
+        L.append("\n<i>Нічого не збережено — ваші налаштування без змін.</i>")
+        try:
+            send(str(cid), "\n".join(L))
+            _sync("atestdone", {"cid": cid})
+        except Exception as e:
+            print(f"🧪 Дніпро → {cid}: {err_text(e)[:60]}")
+    # 🚨 аварії за другими адресами й зміна черги — по колу, до 8 за запуск
+    try:
+        stt = json.loads(SUBS_STATE.read_text("utf-8"))
+    except Exception:
+        stt = {}
+    keys = sorted(a2s)
+    if keys:
+        i0 = int(stt.get("_a2i") or 0) % len(keys)
+        batch = [keys[(i0 + k) % len(keys)] for k in range(min(8, len(keys)))]
+        stt["_a2i"] = (i0 + len(batch)) % len(keys)
+        for cid in batch:
+            a = a2s[cid]
+            city = "dnipro" if a.get("city") == "dnipro" else "kyiv"
+            pg = pages.get(city)
+            if not pg:
+                continue
+            street, house = str(a["street"]), str(a["house"])
+            h = a2_find_house(a2_gethome(pg, street), house)
+            if h is None:
+                continue
+            grps = a2_groups(h, city, street, house)
+            cur_g = str(a.get("group") or "")
+            if len(grps) == 1 and grps[0] != cur_g and not (cur_g and cur_g in (a.get("groups") or []) and len(a.get("groups") or []) > 1):
+                try:
+                    _sync("setgroup", {"cid": cid, "slot": 2, "city": city, "street": street, "house": house, "group": grps[0], "auto": True})
+                except Exception as e:
+                    print(f"📍 черга → бот: {err_text(e)[:50]}")
+            reason, start, end = (h.get("sub_type") or "").strip(), (h.get("start_date") or "").strip(), (h.get("end_date") or "").strip()
+            active, planned = bool(reason or start), bool(re.search(r"стабілізаційн|планов|графік", reason, re.I))
+            k_ = f"a2:{cid}"
+            prev = stt.get(k_) or {}
+            lab = f"📍 <b>{esc(a.get('nm') or 'Адреса 2')}</b> · {A2_CITY[city]}\n🏠 {esc(street)}, {esc(house)}"
+            msg = ""
+            if active and not planned and (not prev.get("active") or prev.get("start") != start):
+                em = bool(re.search(r"екстрен", reason, re.I))
+                msg = (f"{lab}\n{'🚨' if em else '⚡'} <b>ЗА АДРЕСОЮ НЕМАЄ СВІТЛА</b>\n<blockquote>Причина: <b>{esc(reason)}</b>\n🕐 Початок: {esc(start)}\n"
+                       f"💡 Орієнтовне відновлення: <b>{esc(end or 'невідомо')}</b></blockquote>\n<i>{A2_SRC[city]}</i>")
+            elif active and not planned and prev.get("active") and end and prev.get("end") != end:
+                msg = f"{lab}\n🕐 <b>ОНОВЛЕНО ЧАС ВІДНОВЛЕННЯ</b>\n💡 Тепер орієнтовно: <b>{esc(end)}</b> (було {esc(prev.get('end') or '—')})\n<i>{A2_SRC[city]}</i>"
+            elif not active and prev.get("active") and not prev.get("planned"):
+                msg = (f"{lab}\nℹ️ <b>ДТЕК БІЛЬШЕ НЕ ПОКАЗУЄ ВІДКЛЮЧЕННЯ ЗА АДРЕСОЮ</b>\nЯкщо світла досі немає — можлива нова аварія: "
+                       f"перевірте ще раз через 15 хв або оформіть заявку на сайті ДТЕК.\n<i>{A2_SRC[city]}</i>")
+            now_ = {"active": active, "start": start, "end": end, "planned": planned}
+            em_now, em_was = active and not planned, bool(prev.get("active") and not prev.get("planned"))
+            if em_now != em_was or (em_now and (prev.get("end") != end or prev.get("start") != start)):
+                try:                                        # статус — у бот (для екрана «📍 Друга адреса»)
+                    _sync("setgroup", {"cid": cid, "slot": 2, "em": {"active": active and not planned, "reason": reason[:80], "start": start[:30], "end": end[:30]}})
+                except Exception as e:
+                    print(f"📍 статус → бот: {err_text(e)[:50]}")
+            stt[k_] = now_
+            if msg and a.get("on") is not False:
+                try:
+                    send(cid, msg)
+                except Exception as e:
+                    print(f"📍 не вдалося надіслати {cid}: {err_text(e)[:50]}")
+        print(f"📍 Другі адреси: перевірено {len(batch)} з {len(keys)} ({', '.join(sorted(set(A2_CITY['dnipro' if a2s[c].get('city') == 'dnipro' else 'kyiv'] for c in batch)))})")
+    SUBS_STATE.write_text(json.dumps(stt, ensure_ascii=False), "utf-8")
+    if pages.get("dnipro"):
+        try:
+            pages["dnipro"].close()
+        except Exception:
+            pass
 
 
 def voe_probe() -> None:
