@@ -910,10 +910,12 @@ def a2_streets(city: str, page) -> tuple[list, dict]:
             return (have if isinstance(have, list) else []), {}
         except Exception:
             return [], {}
-    try:
-        site = page.evaluate(STREETS_JS) or []
-    except Exception:
-        site = []
+    site = list(DN_CTX.get("streets") or [])          # вулиці саме м. Дніпро з форми сайту
+    if not site:
+        try:
+            site = page.evaluate(STREETS_JS) or []
+        except Exception:
+            site = []
     try:
         cache = _sync("fileget?name=streets_dnipro.json") or {}
     except Exception:
@@ -974,11 +976,63 @@ def a2_find_house(houses: dict, house: str):
     return h
 
 
-def a2_gethome(page, street: str) -> dict:
+DN_CTX: dict = {"city": "", "streets": [], "probe": 0}   # Дніпро: назва нас. пункту, як у формі ДТЕК, і вулиці цього міста
+DN_META_JS = r"""() => {                              // форма dtek-dnem: поле «нас. пункт» + вулиці по населених пунктах
+  const o = window.DisconSchedule || {}, keys = Object.keys(o);
+  let cities = [], city = '', list = null;
+  for (const k of keys) { const v = o[k];
+    if (v && typeof v === 'object' && !Array.isArray(v)) { const ks = Object.keys(v);
+      if (ks.length > 5 && ks.some((c) => /дніпро/i.test(c)) && ks.filter((c) => Array.isArray(v[c]) || (v[c] && typeof v[c] === 'object')).length > ks.length / 2) {
+        cities = ks; city = ks.find((c) => /^(м\.?\s*)?дніпро$/i.test(c.trim())) || ks.find((c) => /(^|\s|\.)дніпро(\s|$)/i.test(c) && !/район|обл|дніпров/i.test(c)) || '';
+        if (city) { const l = v[city]; list = Array.isArray(l) ? l : Object.keys(l || {}); } break; } } }
+  const form = [...document.querySelectorAll('input, select')].map((e) => (e.name || e.id || '') + (e.placeholder ? '~' + e.placeholder : '')).filter(Boolean).slice(0, 15);
+  return { keys, ncities: cities.length, cities: cities.slice(0, 6), city, streets: (list || []).map((x) => typeof x === 'string' ? x : (x && (x.name || x.street || x.title)) || '').filter(Boolean), form };
+}"""
+GETHOME2_JS = """async ([street, city]) => {                // getHomeNum з населеним пунктом (обласні сайти ДТЕК)
+    const token = document.querySelector('meta[name="csrf-token"]').content;
+    const ajax = (document.querySelector('meta[name="ajaxUrl"]') || {}).content || '/ua/ajax';
+    const fact = (window.DisconSchedule && window.DisconSchedule.fact && window.DisconSchedule.fact.update) || '';
+    const body = new URLSearchParams(); let i = 0;
+    body.append('method', 'getHomeNum');
+    if (city) { body.append(`data[${i}][name]`, 'city'); body.append(`data[${i}][value]`, city); i++; }
+    body.append(`data[${i}][name]`, 'street'); body.append(`data[${i}][value]`, street); i++;
+    body.append(`data[${i}][name]`, 'updateFact'); body.append(`data[${i}][value]`, fact);
+    const r = await fetch(ajax, { method: 'POST', body, headers: { 'X-CSRF-Token': token, 'X-Requested-With': 'XMLHttpRequest',
+        'Content-Type': 'application/x-www-form-urlencoded; charset=UTF-8' } });
+    return { status: r.status, text: await r.text() };
+}"""
+
+
+def dn_probe(page) -> dict:
+    """🧪 Що є на сторінці dtek-dnem: ключі DisconSchedule, населені пункти, поля форми — і яке місто підставляти в запит."""
     try:
-        return (json.loads((page.evaluate(GETHOME_JS, street) or {}).get("text") or "{}") or {}).get("data") or {}
-    except Exception:
-        return {}
+        m = page.evaluate(DN_META_JS) or {}
+    except Exception as e:
+        m = {"err": err_text(e)[:80]}
+    DN_CTX["city"] = m.get("city") or ""
+    DN_CTX["streets"] = m.get("streets") or []
+    print(f"📍 dtek-dnem: DisconSchedule {m.get('keys')} · нас. пунктів {m.get('ncities')} (напр. {m.get('cities')}) · місто «{DN_CTX['city'] or '—'}» · вулиць {len(DN_CTX['streets'])} · поля форми {m.get('form')}{' · ' + m['err'] if m.get('err') else ''}")
+    return m
+
+
+def a2_gethome(page, street: str, city: str = "") -> dict:
+    """getHomeNum: Київ — лише вулиця; Дніпро — з населеним пунктом (як у формі сайту), запасні варіанти назви міста."""
+    tries = [None] if city != "dnipro" else ([DN_CTX["city"]] if DN_CTX.get("city") else ["м. Дніпро", "Дніпро", ""])
+    for c in tries:
+        try:
+            res = page.evaluate(GETHOME_JS, street) if c is None else page.evaluate(GETHOME2_JS, [street, c])
+            js = json.loads((res or {}).get("text") or "{}") or {}
+        except Exception as e:
+            js, res = {}, {"status": "err " + err_text(e)[:40]}
+        data = js.get("data") or {} if isinstance(js, dict) else {}
+        if city == "dnipro" and DN_CTX["probe"] < 3:   # 🧪 перші відповіді — у лог (видно, чого хоче сайт)
+            DN_CTX["probe"] += 1
+            print(f"📍 dtek-dnem getHomeNum «{street}» місто «{c}»: HTTP {(res or {}).get('status')} · будинків {len(data)} · {str((res or {}).get('text') or '')[:160]}")
+        if data:
+            if city == "dnipro" and c is not None and c != DN_CTX.get("city"):
+                DN_CTX["city"] = c                     # запамʼятовуємо робочий варіант назви міста
+            return data
+    return {}
 
 
 def a2_groups(h: dict, city: str, street: str, house: str) -> list:
@@ -1003,7 +1057,7 @@ def a2_resolve(page, city: str, street: str, house: str, exact: bool, streets: l
         return {"choices": cands[:8], "house": house}
     tried = []
     for st in list(dict.fromkeys(cands + (addr_variants(street) if not cands or exact else [])))[:30]:
-        houses = a2_gethome(page, st)
+        houses = a2_gethome(page, st, city)
         tried.append(f"{st}→{len(houses)}")
         h = a2_find_house(houses, house)
         if h is None and houses and len(cands) == 1:
@@ -1037,6 +1091,7 @@ def a2_run(browser, kem_page) -> None:
         dp = open_dtek_page(browser, DNEM_URL)
         if dp:
             pages["dnipro"] = dp
+            dn_probe(dp)
             try:
                 dtek_live_push(dp, "dn")               # ⚡ графіки Дніпра напряму зі сторінки — швидше за дзеркало
             except Exception as e:
@@ -1058,7 +1113,8 @@ def a2_run(browser, kem_page) -> None:
     for cid, r in list(tests.items())[:3]:              # 🧪 адмін: перевірка адреси Дніпра без збереження
         pg = pages.get("dnipro")
         street, house = str(r.get("street") or ""), str(r.get("house") or "").lower().replace(" ", "")
-        L = [f"🧪 <b>Перевірка адреси · Дніпро</b>: {esc(street)}, {esc(house)}"]
+        L = [f"🧪 <b>Перевірка адреси · Дніпро</b>: {esc(street)}, {esc(house)}",
+             f"🔧 Сайт: нас. пункт «{esc(DN_CTX.get('city') or '—')}», вулиць міста {len(DN_CTX.get('streets') or [])}"]
         if not pg:
             L.append("🏢 Сайт dtek-dnem.com.ua не відкрився (захист від ботів?) — див. лог запуску")
         else:
@@ -1068,7 +1124,7 @@ def a2_run(browser, kem_page) -> None:
             L.append(f"🔤 Кандидати вулиці: {esc(', '.join(cands[:4]) or '—')}")
             h, st_ = None, None
             for st in list(dict.fromkeys(cands[:3] + addr_variants(street)))[:30]:
-                h = a2_find_house(a2_gethome(pg, st), house)
+                h = a2_find_house(a2_gethome(pg, st, "dnipro"), house)
                 if h is not None:
                     st_ = st; break
             if h is None:
@@ -1101,7 +1157,7 @@ def a2_run(browser, kem_page) -> None:
             if not pg:
                 continue
             street, house = str(a["street"]), str(a["house"])
-            h = a2_find_house(a2_gethome(pg, street), house)
+            h = a2_find_house(a2_gethome(pg, street, city), house)
             if h is None:
                 continue
             grps = a2_groups(h, city, street, house)
