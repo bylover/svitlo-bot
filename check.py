@@ -1848,7 +1848,7 @@ def _gnews_days(q: str, lang: str, days: int) -> list:
     return out
 
 
-SMM_FEEDS = [("Hootsuite", "https://blog.hootsuite.com/feed/"), ("Buffer", "https://buffer.com/resources/rss/"), ("Sprout Social", "https://sproutsocial.com/insights/feed/"),
+SMM_TOOL_FEEDS = [("Hootsuite", "https://blog.hootsuite.com/feed/"), ("Buffer", "https://buffer.com/resources/rss/"), ("Sprout Social", "https://sproutsocial.com/insights/feed/"),
              ("Social Media Today", "https://www.socialmediatoday.com/feeds/news/"), ("HubSpot", "https://blog.hubspot.com/marketing/rss.xml"),
              ("Meta Newsroom", "https://about.fb.com/news/feed/"), ("Social Media Examiner", "https://www.socialmediaexaminer.com/feed/"), ("Later", "https://later.com/blog/rss.xml")]
 SMM_KEYS = {"grid": re.compile(r"grid|feed|aesthetic|profile|carousel|visual|branding|content (ideas|trends)|instagram (design|layout)", re.I),
@@ -1865,7 +1865,7 @@ def smm_tools(st: dict, now: datetime) -> None:
     import xml.etree.ElementTree as ET
     from email.utils import parsedate_to_datetime
     pool = []
-    for src, url in SMM_FEEDS:
+    for src, url in SMM_TOOL_FEEDS:                    # (раніше тут випадково брався список «фішок практиків» з тією ж назвою)
         try:
             root = ET.fromstring(http_text(url))
         except Exception as e:
@@ -1925,13 +1925,22 @@ def smm_chunks(head: str, blocks: list, tail: str) -> str:
     return SPLIT.join(p_ for p_ in parts if p_)
 
 
+def gemini_safe(*a, **k) -> str:
+    """gemini(), але без винятку: ліміт/недоступність → порожньо (далі спрацює запасний варіант)."""
+    try:
+        return gemini(*a, **k) or ""
+    except Exception as e:
+        print(f"Gemini недоступний: {err_text(e)[:80]}")
+        return ""
+
+
 def smm_fill(pool: list, have: list, need: int, kind: str) -> list:
     """Добирає до 10: якщо ШІ обрав менше — просимо ще (по кандидатах, яких ще немає), інакше — прості пункти з оригінальним заголовком."""
     rest = [i for i in range(len(pool)) if i not in have][: max(need * 2, need)]
     if need <= 0 or not rest:
         return []
     fields = "tag (new|ads|algo|rumor), title, what (1–2 речення), tip (1 речення)" if kind == "news" else "title, summary (2–3 речення), tip (1–2 речення)"
-    raw = gemini(f"Обери рівно {need} найкорисніших для SMM-спеціаліста й таргетолога з цього списку й опиши українською. Для кожного: n (номер зі списку), src_title (оригінальний заголовок), {fields}. "
+    raw = gemini_safe(f"Обери рівно {need} найкорисніших для SMM-спеціаліста й таргетолога з цього списку й опиши українською. Для кожного: n (номер зі списку), src_title (оригінальний заголовок), {fields}. "
                  "Відповідь — лише JSON-масив.\n\n" + "\n".join(f"{i}. {pool[i]['title']} — {(pool[i].get('text') or '')[:300]}" for i in rest), json_mode=True, max_tokens=2500)
     out = []
     try:
@@ -2016,13 +2025,14 @@ def build_smm(st: dict, now: datetime) -> str | None:
             return None
         print("SMM: Gemini недоступний понад 20 год — надсилаю заголовки без обробки")
         for n_, it in enumerate(items[:10], 1):
-            blocks.append(f'<blockquote>🆕 <b>{n_}.</b> <a href="{html.escape(it["link"])}">{esc(it["title"])}</a></blockquote>')
+            blocks.append(f'<blockquote>🆕 <b>{n_}.</b> <a href="{html.escape(it["link"])}">{esc(it["title"])}</a> · 🇬🇧</blockquote>')
             st.setdefault("smm_links", []).append(it["link"])
     st.pop("smm_fail_since", None)
     st["smm_links"] = st.get("smm_links", [])[-500:]
     if not blocks:
         return None
-    text = smm_chunks(head, blocks, "\n<i>🆕 нова функція · 🎯 реклама · 📊 алгоритми · 👀 тести й чутки</i>")   # усі 10 — за потреби кількома повідомленнями
+    text = smm_chunks(head, blocks, "\n<i>🆕 нова функція · 🎯 реклама · 📊 алгоритми · 👀 тести й чутки</i>" +
+                      ("\n<i>🇬🇧 ШІ-перекладач був недоступний понад добу — заголовки в оригіналі</i>" if any("· 🇬🇧</blockquote>" in b for b in blocks) else ""))   # усі 10 — за потреби кількома повідомленнями
     practice = build_smm_practice(st, now)            # друге повідомлення — фішки практиків (Reddit, блоги, Medium)
     wk = f"{now:%G%V}"                                # 👍/👎 під дайджестом — для статистики
     return text + f"\n§RT:smm:{wk}" + (SPLIT + practice + f"\n§RT:smm:{wk}p" if practice else "")
@@ -2152,7 +2162,7 @@ def build_smm_practice(st: dict, now: datetime | None = None) -> str | None:
     if not cands:
         return None
     src = [{"n": i, "source": c["src"], "title": c["title"], "text": c["text"][:1200]} for i, c in enumerate(cands)]
-    raw = gemini("Ти — редактор дайджесту для SMM-спеціалістів і таргетологів. Ось свіжі матеріали тижня від практиків "
+    raw = gemini_safe("Ти — редактор дайджесту для SMM-спеціалістів і таргетологів. Ось свіжі матеріали тижня від практиків "
                  "(обговорення Reddit, блоги, Medium). Обери 10 з найкориснішими практичними фішками (налаштування "
                  "реклами, креативи, охоплення, алгоритми, кейси з цифрами); без загальних порад і без повторів. Для "
                  "кожної поверни об'єкт: n, src_title (оригінальний заголовок матеріалу дослівно — для звірки), title (короткий заголовок українською), summary (2–3 речення: про що), "
@@ -2166,14 +2176,15 @@ def build_smm_practice(st: dict, now: datetime | None = None) -> str | None:
             if ix is not None and ix not in [q["n"] for q in items]:
                 x["n"] = ix
                 items.append(x)
-    except Exception:
-        return None
+    except Exception:                                 # ШІ недоступний — не пропускаємо «Фішки практиків», а даємо оригінальні заголовки
+        print("SMM практики: ШІ не відповів — беру оригінальні заголовки (без перекладу)")
+        items = []
     if len(items) < 10:                               # ШІ обрав менше 10 — добираємо до 10
         items += smm_fill(cands, [q["n"] for q in items], 10 - len(items), "practice")
     blocks = []
     for k, x in enumerate(items[:10], 1):
         c = cands[int(x["n"])]
-        blocks.append("<blockquote>" + f"💬 <b>{k}. {esc(x.get('title'))}</b> · {esc(c['src'])}\n"
+        blocks.append("<blockquote>" + f"💬 <b>{k}. {esc(x.get('title'))}</b> · {esc(c['src'])}{'' if x.get('tip') or x.get('summary') else ' · 🇬🇧 без перекладу'}\n"
                       + (f"{esc(x.get('summary'))}\n" if x.get("summary") else "") + (f"💡 {esc(x.get('tip'))}\n" if x.get("tip") else "") +
                       f'{c["meta"]}<a href="{html.escape(c["link"])}">джерело</a></blockquote>')
         if c.get("id"):
