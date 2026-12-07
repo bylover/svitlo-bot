@@ -169,16 +169,6 @@
   "https://medium.com/@daniela_klose/when-love-stays-why-relationships-last-beyond-death-b8a8a53250b4?source=rss------relationships-5"
  ],
  "kino_seen": [
-  "t73586",
-  "t273207",
-  "t31917",
-  "m1272837",
-  "m1198654",
-  "m1281331",
-  "m1780005",
-  "m335984",
-  "m1393326",
-  "m1391",
   "t85077",
   "t126027",
   "t2290",
@@ -768,9 +758,19 @@
   "m1433583",
   "m1101383",
   "m55",
-  "m2440"
+  "m2440",
+  "m1245347",
+  "m542178",
+  "m437033",
+  "m572164",
+  "m788734",
+  "m534780",
+  "m437586",
+  "m532753",
+  "m246741",
+  "m11178"
  ],
- "gh_beat": "2026-12-07T14:28:22.609981+02:00",
+ "gh_beat": "2026-12-07T14:30:50.673461+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -31785,7 +31785,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "2a90e18d74c9",
+  "gs": "61195c78094f",
   "quiz_pool.json": "7deb48cd0889",
   "fact.png": "3d41f00830fd",
   "sexed.json": "4b89c0a2b5dc",
@@ -58491,12 +58491,14 @@
   },
   "🍿 Кіно: підбірка й розсилка": {
    "never": 1,
-   "t": "07.12 14:28",
-   "ts": 1796646529,
+   "t": "07.12 14:33",
+   "ts": 1796646792,
    "ok": true,
-   "d": 22.1,
+   "d": 138.7,
    "l": [
-    "Кіно (thriller): зібрано 10 позицій"
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_995'}",
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_985'}",
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_974'}"
    ]
   },
   "🍿 Кіно: пули": {
@@ -59017,6 +59019,12 @@
    {
     "id": "046f8c9a91",
     "text": "🍿 <b>ПІДБІРКА КІНО · ТРИЛЕР</b>\n<i>👍/👎 — подобається чи ні (бот запам'ятає ваш смак), 👀 — вже бачили, більше не запропоную</i>\n<i>Натисніть на назву — відкриється постер, кадри й опис</i>\n§§\n<blockquote>🎬 <b>1.</b> <code>Автобус у вогні</code> (2025) <a href=\"https://telegra.ph/Avtobus-u-vognі-2025-12-07\">🔗</a>\nдрама, трилер · ⏱ 2 год 10 хв\n⭐ IMDb <b>6.8</b> · Ⓜ <b>64</b>\n<i>🎭 Метью Мак-Конагей, Америка Феррера, Юл Васкес</i>\n📝 Рішучий батько ризикує всім, аби врятувати самовіддану вчительку та її учнів з пекла лісової пожежі.\n▶️ <a href=\"https://youtu.be/kQFiO88d_gk\">Трейлер</a></blockquote>\n§KN:m1236470|25598\n§§\n<blockquote>🎬 <b>2.</b> <code>Чорна скринька</code> (2021) <a href=\"https://telegra.ph/CHorna-skrinka-2021-12-07\">🔗</a>\nдетектив, трилер, драма · ⏱ 2 год 09 хв\n⭐ IMDb <b>7.2</b>\n<i>🎭 П'єр Ніні, Lou de Laâge, Андре Дюссольє</i>\n📝 Сталася масштабна авіакатастрофа — розбився літак із 300 пасажирами на борту. Блискучий експерт з розшифровки бортових самописців має дізнатись справжні причини аварії. Чорна скринька з борту — єдиний ключ до правди……\n▶️ <a href=\"https://youtu.be/Cm6daCQ7Alo\">Трейлер</a></blockquote>\n§KN:m663260|225407\n§§\n<blockquote>🎬 <b>3.</b> <code>Вітряна ріка</code> (2017) <a href=\"https://telegra.ph/Vіtryana-rіka-2017-12-07-2\">🔗</a>\nкримінал, детектив, трилер · ⏱ 1 год 47 хв\n⭐ IMDb <b>7.7</b> · Ⓜ <b>73</b>\n<i>🎭 Джеремі Реннер, Елізабет Олсен, Gil Birmingham</i>\n📝 Гостросюжетна драма про досвідченого мисливця з трагічним минулим, який знаходить вбиту дівчину в пустелі на території індіанців. Новоспечена співробітниця ФБР заручається його допомогою, щоб вести розслідування в…\n▶️ <a href=\"https://youtu.be/E0qRHABxvfc\">Трейлер</a></blockquote>\n§KN:m395834|1215399\n§§\n<blockquote>🎬 <b>4.</b> <code>Костюм</code> (2022) <a href=\"https://telegra.ph/Kostyum-2022-12-07-2\">🔗</a>\nкримінал, драма, трилер · ⏱ 1 год 46 хв\n⭐ IMDb <b>7.2</b> · Ⓜ <b>69</b>\n<i>🎭 Марк Райленс, Зої Дойч, Джонні Флінн</i>\n📝 Історія про Леонарда, англійського кравця, який шив костюми на всесвітньо відомій лондонській вулиці Севіл-Ров. Але після особистої трагедії він опинився в Чикаґо, де працював у невеликому ательє у суворому районі…\n▶️ <a href=\"https://youtu.be/3UgJL23HxyU\">Трейлер</a></blockquote>\n§KN:m799876|221850\n§§\n<blockquote>🎬 <b>5.</b> <code>Точка кипіння</code> (2021) <a href=\"https://telegra.ph/Tochka-kipіnnya-2021-12-07-2\">🔗</a>\nдрама, трилер · ⏱ 1 год 32 хв\n⭐ IMDb <b>7.5</b> · Ⓜ <b>73</b>\n<i>🎭 Стівен Ґрем, Vinette Robinson, Alice May Feetham</i>\n📝 Він прекрасно знав, що робота шеф-кухарем обов'язково буде пов'язана з численними труднощами і втратою нервових клітин. Але головний герой любив свою професію. Він володів успішним рестораном, який нині переживав…\n▶️ <a href=\"https://youtu.be/NX8J7_7_rLw\">Трейлер</a></blockquote>\n§KN:m807196|191750\n§§\n<blockquote>🎬 <b>6.</b> <code>Злодії</code> (2018) <a href=\"https://telegra.ph/Zlodіi-2018-12-07\">🔗</a>\nкримінал, трилер, бойовик · ⏱ 2 год 20 хв\n⭐ IMDb <b>7.0</b> · Ⓜ <b>49</b>\n<i>🎭 Джерард Батлер, Пабло Шрайбер, О'Ші Джексон молодший</i>\n📝 Фільм розкаже про зухвале пограбування банку командою професійних грабіжників, що сталося прямо під самим носом у одного з найкращих підрозділів поліції Лос-Анджелеса.\n▶️ <a href=\"https://youtu.be/KCLGKecvcXM\">Трейлер</a></blockquote>\n§KN:m449443|54868\n§§\n<blockquote>🎬 <b>7.</b> <code>Вантаж</code> (2026) <a href=\"https://telegra.ph/Vantazh-2026-12-07\">🔗</a>\nдрама, трилер · ⏱ 1 год 54 хв\n⭐ TMDB <b>7.0</b>\n<i>🎭 Ітан Гоук, Расселл Кроу, Julia Jones</i>\n📝 У 1933 році в Орегоні Семюеля Мерфі розлучають із донькою та відправляють до жорстокого трудового табору. Начальник табору Кленсі спокушає його достроковим звільненням, якщо він переправить золото через смертельно…\n▶️ <a href=\"https://youtu.be/7YpuMymmiJ8\">Трейлер</a></blockquote>\n§KN:m1433583|36619\n§§\n<blockquote>🎬 <b>8.</b> <code>Кінець Оук-Стріт</code> (2026) <a href=\"https://telegra.ph/Kіnec-Ouk-Strіt-2026-12-07\">🔗</a>\nфантастика, детектив, трилер · ⏱ 1 год 40 хв\n⭐ IMDb <b>6.5</b> · 🍅 <b>86%</b> · Ⓜ <b>69</b>\n<i>🎭 Енн Гетевей, Юен Мак-Ґреґор, Мейсі Стелла</i>\n📝 Після загадкової космічної події вулицю Оук вириває з передмістя та переносить у невідоме місце. Родина Платтів незабаром усвідомлює, що їхнє виживання залежить від того, чи зможуть вони триматися разом. Тепер вони…\n▶️ <a href=\"https://youtu.be/TfFqOzPfGBo\">Трейлер</a></blockquote>\n§KN:m1101383|558929\n§§\n<blockquote>🎬 <b>9.</b> <code>Сука любов</code> (2000) <a href=\"https://telegra.ph/Suka-lyubov-2000-12-07\">🔗</a>\nдрама, трилер · ⏱ 2 год 34 хв\n⭐ IMDb <b>8.0</b> · Ⓜ <b>83</b>\n<i>🎭 Emilio Echevarría, Ґаель Ґарсіа Берналь, Goya Toledo</i>\n📝 У жахливій автомобільній аварії сплітаються долі трьох героїв: молодого хлопця, успішної моделі і старого волоцюги. Кожен з них тікає від своїх демонів, ховає свій біль, несе свій хрест - і все заради любові. Але ким…\n▶️ <a href=\"https://youtu.be/_P29GF_NbDc\">Трейлер</a></blockquote>\n§KN:m55|223\n§§\n<blockquote>🎬 <b>10.</b> <code>Обʼєднана зона безпеки</code> (2000) <a href=\"https://telegra.ph/Obʼyednana-zona-bezpeki-2000-12-07\">🔗</a>\nдрама, трилер, детектив · ⏱ 1 год 48 хв\n⭐ IMDb <b>7.7</b> · Ⓜ <b>58</b>\n<i>🎭 이영애, Лі Бьон Хон, Сон Кан Хо</i>\n📝 В зоні спільної безпеки біля північнокорейського прикордонного пункту при спробі втечі мало не гинуть два солдати з Півночі. І втеча і стрілянина ледь не призводять до ескалації старого конфлікту. Війська Південної…\n▶️ <a href=\"https://youtu.be/9SyVl0SDpjg\">Трейлер</a></blockquote>\n§KN:m2440|10099"
+   }
+  ],
+  "comedy": [
+   {
+    "id": "f4630df49b",
+    "text": "🍿 <b>ПІДБІРКА КІНО · КОМЕДІЯ</b>\n<i>👍/👎 — подобається чи ні (бот запам'ятає ваш смак), 👀 — вже бачили, більше не запропоную</i>\n<i>Натисніть на назву — відкриється постер, кадри й опис</i>\n§§\n<blockquote>🎬 <b>1.</b> <code>Без близнюка</code> (2025) <a href=\"https://www.themoviedb.org/movie/1245347?language=uk\">🔗</a>\nкомедія, драма · ⏱ 1 год 40 хв\n⭐ IMDb <b>7.3</b> · Ⓜ <b>79</b>\n<i>🎭 Ділан О'Браєн, Джеймс Свіні, Ешлінґ Франчозі</i>\n📝 Двоє чоловіків, які пережили втрату, знайомляться в групі підтримки й несподівано стають друзями.\n▶️ <a href=\"https://youtu.be/dTVJeEb69e0\">Трейлер</a></blockquote>\n§KN:m1245347|1483302\n§§\n<blockquote>🎬 <b>2.</b> <code>«Французький вісник» від «Ліберті, Канзас Івнінґ Сан»</code> (2021) <a href=\"https://www.themoviedb.org/movie/542178?language=uk\">🔗</a>\nдрама, комедія · ⏱ 1 год 43 хв\n⭐ IMDb <b>7.1</b> · 🍅 <b>75%</b> · Ⓜ <b>75</b>\n<i>🎭 Бенісіо дель Торо, Едрієн Броді, Тільда Свінтон</i>\n📝 У центрі сюжету — відділення американської газети, розташоване в Парижі.\n▶️ <a href=\"https://youtu.be/mece1hRGcKA\">Трейлер</a></blockquote>\n§KN:m542178|5655\n§§\n<blockquote>🎬 <b>3.</b> <code>Ток Ток</code> (2017) <a href=\"https://www.themoviedb.org/movie/437033?language=uk\">🔗</a>\nкомедія · ⏱ 1 год 36 хв\n⭐ IMDb <b>6.8</b>\n<i>🎭 Александра Хіменес, Paco León, Россі де Пальма</i>\n📝 Стрічка розповідає про пригоди та невдачі шістьох пацієнтів з обсесивно-компульсивним розладом, які прийшли на прийом до психіатра в один і той самий час.\n▶️ <a href=\"https://youtu.be/gnhjPLAkF4Q\">Трейлер</a></blockquote>\n§KN:m437033|1035833\n§§\n<blockquote>🎬 <b>4.</b> <code>엑시트</code> (2019) <a href=\"https://www.themoviedb.org/movie/572164?language=uk\">🔗</a>\nбойовик, комедія · ⏱ 1 год 43 хв\n⭐ IMDb <b>7.0</b>\n<i>🎭 조정석, Ім Ю На, Ко Ду Шім</i>\n📝 At his mother's 70th birthday party, Yong-nam runs into Eui-joo, who rejected him in college. When the city is engulfed in toxic gas from a terrorist attack, the two must find a way to escape using all the techniques…\n▶️ <a href=\"https://youtu.be/Sp_Uex375YM\">Трейлер</a></blockquote>\n§KN:m572164|2206352\n§§\n<blockquote>🎬 <b>5.</b> <code>Мене від себе верне</code> (2022) <a href=\"https://www.themoviedb.org/movie/788734?language=uk\">🔗</a>\nкомедія, жахи · ⏱ 1 год 35 хв\n⭐ IMDb <b>7.1</b> · Ⓜ <b>71</b>\n<i>🎭 Крістін Куят Торп, Eirik Sæther, Fanny Vaager</i>\n📝 Сіґне і Томас перебувають у нездорових, конкурентних стосунках, які набувають порочного характеру, коли Томас раптово стає відомим як сучасний художник. У відповідь Сіґне робить відчайдушну спробу відновити свій…\n▶️ <a href=\"https://youtu.be/CCrSOTX8jKg\">Трейлер</a></blockquote>\n§KN:m788734|1280021\n§§\n<blockquote>🎬 <b>6.</b> <code>अंधाधुन</code> (2018) <a href=\"https://www.themoviedb.org/movie/534780?language=uk\">🔗</a>\nкримінал, детектив, трилер · ⏱ 2 год 19 хв\n⭐ IMDb <b>8.2</b>\n<i>🎭 Ayushmann Khurrana, Табу, Radhika Apte</i>\n📝 A series of mysterious events changes the life of a blind pianist who now must report a crime that was actually never witnessed by him.\n▶️ <a href=\"https://youtu.be/2iVYI99VGaw\">Трейлер</a></blockquote>\n§KN:m534780|85665\n§§\n<blockquote>🎬 <b>7.</b> <code>Середина 90-х</code> (2018) <a href=\"https://www.themoviedb.org/movie/437586?language=uk\">🔗</a>\nдрама, комедія · ⏱ 1 год 26 хв\n⭐ IMDb <b>7.4</b> · 🍅 <b>81%</b> · Ⓜ <b>66</b>\n<i>🎭 Санні Сулджик, Кетрін Вотерстон, Лукас Геджес</i>\n📝 Стіві - тринадцятирічний хлопчик у Лос-Анджелесі 1990-х років, який проводить літо, балансуючи між неспокійним домашнім життям і групою нових друзів, яких він зустрічає у скейт-крамниці на Мотор Авеню.\n▶️ <a href=\"https://youtu.be/DU5gJGSuelM\">Трейлер</a></blockquote>\n§KN:m437586|21007\n§§\n<blockquote>🎬 <b>8.</b> <code>我不是药神</code> (2018) <a href=\"https://www.themoviedb.org/movie/532753?language=uk\">🔗</a>\nдрама, комедія · ⏱ 1 год 57 хв\n⭐ IMDb <b>7.8</b> · Ⓜ <b>63</b>\n<i>🎭 徐峥, 周一围, 王传君</i>\n📝 A Chinese leukaemia patient smuggles cheap but untested pharmaceuticals from India to help hundreds of Chinese people suffering from cancer.</blockquote>\n§KN:m532753|1958907\n§§\n<blockquote>🎬 <b>9.</b> <code>Чим ми займаємося в тінях</code> (2014) <a href=\"https://www.themoviedb.org/movie/246741?language=uk\">🔗</a>\nкомедія, жахи · ⏱ 1 год 26 хв\n⭐ IMDb <b>7.6</b> · Ⓜ <b>76</b>\n<i>🎭 Джемейн Клемент, Тайка Вайтіті, Jonny Brugh</i>\n📝 Віаґо, Дікон і Владислав — вампіри, яким доводиться призвичаюватися до сьогодення, що висуває свої вимоги до сплачування житлово-комунальних послуг, прибирання у будинку, відвідування нічних клубів і спільного життя…\n▶️ <a href=\"https://youtu.be/WBly4AfHc3c\">Трейлер</a></blockquote>\n§KN:m246741|55936\n§§\n<blockquote>🎬 <b>10.</b> <code>엽기적인 그녀</code> (2001) <a href=\"https://www.themoviedb.org/movie/11178?language=uk\">🔗</a>\nдрама, комедія, мелодрама · ⏱ 2 год 17 хв\n⭐ IMDb <b>7.9</b>\n<i>🎭 Чон Джі Хьон, 차태현, 김인문</i>\n📝 A young man’s world is turned upside down when a female force of nature takes his life by storm in this outrageous and uplifting ode to true love.\n▶️ <a href=\"https://youtu.be/q69gtbQMcm8\">Трейлер</a></blockquote>\n§KN:m11178|63429"
    }
   ]
  },
