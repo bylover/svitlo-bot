@@ -42,7 +42,7 @@ SYNC_KEY = (os.environ.get("SYNC_KEY") or "").strip()
 # 🧪 Логи для адміна в боті (👑 Адмін → 🧪 Логи): рядки print() по темах — після запуску надсилаються в бот
 import builtins as _bi_
 DIAG_RX = {"pl": re.compile(r"^\W*(Плейлист|Deezer)"), "yt": re.compile(r"^\W*(YouTube|YT_)"),
-           "jobs": re.compile(r"^\W*(Вакансі|DOU|Djinni)"), "map": re.compile(r"^\W*(Мапа|Статистика світла)"), "ideas": re.compile(r"^\W*(Ідеї|Розміри)"), "p18": re.compile(r"^\W*Поради 18\+"), "gtr": re.compile(r"^\W*(Тренди Google|Threads|Радар)"), "err": re.compile(r"Traceback|Error|❌|Помилка")}
+           "jobs": re.compile(r"^\W*(Вакансі|DOU|Djinni)"), "map": re.compile(r"^\W*(Мапа|Статистика світла)"), "ideas": re.compile(r"^\W*(Ідеї|Розміри)"), "p18": re.compile(r"^\W*(Поради 18\+|🩺|🛏|Галерея|Servier|Секс-освіта)"), "smm": re.compile(r"^\W*(SMM|Gemini|Запасний переклад)"), "gtr": re.compile(r"^\W*(Тренди Google|Threads|Радар)"), "err": re.compile(r"Traceback|Error|❌|Помилка")}
 DIAG: dict = {}
 ALL_LOG: list = []                                    # усі рядки цього запуску — для 📋 Журналу збірок
 _diag_print_ = _bi_.print
