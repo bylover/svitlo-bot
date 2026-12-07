@@ -1925,6 +1925,25 @@ def smm_chunks(head: str, blocks: list, tail: str) -> str:
     return SPLIT.join(p_ for p_ in parts if p_)
 
 
+SMM_KW = re.compile(r"instagram|reels?\b|meta\b|facebook|\bads?\b|advertis|campaign|targeting|audience|pixel|conversion|attribution|"
+                    r"tiktok|threads|whatsapp|linkedin|pinterest|snapchat|youtube shorts|\bshorts\b|creator|influencer|algorithm|reach|engagement|"
+                    r"social media|marketing|marketer|brand|content|post(s|ing)?\b|feed|stories|hashtag|ugc|e-?commerce|shop", re.I)
+SMM_OFF = re.compile(r"gemini api|developer|open model|medgemma|game creation|google photos|pixel phone|android \d|chrome\b|cloud\b|security update", re.I)
+
+
+def smm_rank(items: list) -> list:
+    """Відбір новин без ШІ: бал за SMM-ключові слова, мінус за розробницькі/побічні теми; не більше 3 з одного джерела."""
+    sc = lambda it: len(SMM_KW.findall(it["title"])) * 2 - (5 if SMM_OFF.search(it["title"]) else 0)
+    ranked = sorted(items, key=lambda it: -sc(it))
+    out, per = [], {}
+    for it in ranked:
+        if sc(it) <= 0 or per.get(it["source"], 0) >= 3:
+            continue
+        per[it["source"]] = per.get(it["source"], 0) + 1
+        out.append(it)
+    return out + [it for it in ranked if it not in out and sc(it) > -3][:max(0, 10 - len(out))]
+
+
 def tr_uk(texts: list) -> list:
     """🛟 Запасний переклад заголовків EN→UK без Gemini: MyMemory (безкоштовне API, без ключа й без email) → Google Translate (gtx).
     Повертає список того ж розміру; де не вдалося — None."""
@@ -2050,7 +2069,8 @@ def build_smm(st: dict, now: datetime) -> str | None:
         if _time.time() - first_fail < 20 * 3600:     # ШІ тимчасово недоступний (ліміт) — не шлемо «сирий» дайджест, повторимо в наступних запусках
             print("SMM: Gemini недоступний — дайджест відкладено, повторю пізніше (до 20 год)")
             return None
-        print("SMM: Gemini недоступний понад 20 год — надсилаю заголовки без обробки")
+        print("SMM: Gemini недоступний — заголовки з автоперекладом, відбір за ключовими словами SMM")
+        items = smm_rank(items)                       # без ШІ — лише релевантне SMM/таргету, не більше 3 з одного джерела
         trs = tr_uk([it["title"] for it in items[:10]])  # 🛟 хоча б заголовки українською (без ШІ)
         for n_, it in enumerate(items[:10], 1):
             tr_ = trs[n_ - 1]
@@ -3427,14 +3447,26 @@ SX_FILE = Path("sexed.json")
 SX_FAST = {"on": False}                               # 🖼 прискорене оновлення зображень (адмін-кнопка)
 
 
+def ncbi_get(url: str, text: bool = False):
+    """PubMed E-utilities: без ключа — до 3 запитів/с; пауза між запитами й повтор при 429 (API rate limit exceeded)."""
+    for i in range(3):
+        _time.sleep(0.45)
+        try:
+            return http_text(url) if text else http_json(url)
+        except Exception as e:
+            if "429" not in str(e) or i == 2:
+                raise
+            _time.sleep(2 + 2 * i)
+
+
 def pubmed(term: str, mindate: str, n: int = 8) -> list[dict]:
     q = urllib.parse.urlencode({"db": "pubmed", "term": term + " AND humans[mh] AND english[la]", "retmode": "json", "retmax": n,
                                 "sort": "relevance", "datetype": "pdat", "mindate": mindate, "maxdate": "3000"})
-    ids = http_json("https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?" + q).get("esearchresult", {}).get("idlist", [])
+    ids = ncbi_get("https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?" + q).get("esearchresult", {}).get("idlist", [])
     if not ids:
         return []
-    summ = http_json("https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&retmode=json&id=" + ",".join(ids)).get("result", {})
-    abst = http_text("https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&retmode=xml&id=" + ",".join(ids))
+    summ = ncbi_get("https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&retmode=json&id=" + ",".join(ids)).get("result", {})
+    abst = ncbi_get("https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&retmode=xml&id=" + ",".join(ids), True)
     out = []
     for art in re.split(r"<PubmedArticle>", abst)[1:]:
         pmid = (re.search(r"<PMID[^>]*>(\d+)</PMID>", art) or [None, None])[1]
@@ -3728,8 +3760,11 @@ def sx_pose_images(db_: dict, now: datetime) -> bool:
         if x["file"] not in seen:
             seen.add(x["file"]); uniq.append(x)
     out = {}
-    for en in names:
-        hit = [x for x in uniq if pose_match(en, x.get("cap", ""), x["file"])]
+    arts_ok = [a for a in POSE_ARTS if (pc.get(a) or {}).get("items")]
+    print(f"🛏 Пози: статей з зображеннями {len(arts_ok)}/{len(POSE_ARTS)}, зображень {len(uniq)}, з підписом {sum(1 for x in uniq if x.get('cap'))}"
+          + (" · Вікіпедія обмежила запити — пауза" if _time.time() < WIKI_BLOCK["until"] else ""))
+    for en in names:                                  # підпис у статті + опис файлу на Commons + назва файлу
+        hit = [x for x in uniq if pose_match(en, f"{x.get('cap', '')} {x.get('title', '')}", x["file"])]
         hit.sort(key=lambda x: (x["kind"] == "photo", not x.get("cap")))   # спершу малюнки-схеми з підписом, потім історична графіка
         if hit:
             out[en] = hit[:3]
@@ -3753,6 +3788,9 @@ def sx_pose_images(db_: dict, now: datetime) -> bool:
             out[en] = v
     db_["posimg2"] = out
     miss = [en for en in names if en not in out]
+    if uniq and not out:                              # 🧪 нічого не збіглось — показуємо приклади підписів у лог, щоб підлаштувати правила
+        for x in uniq[:6]:
+            print(f"🛏 приклад: {x['file'][5:60]} | «{(x.get('cap') or x.get('title') or '')[:80]}»")
     print(f"🛏 Пози з малюнком за підписом: {len(out)}/{len(names)}" + (f" · без малюнка: {', '.join(miss[:12])}" if miss else ""))
     return True
 
@@ -3772,6 +3810,66 @@ MED_Q = {   # ключ → (запити пошуку на Commons, обовʼя
     "pregnancy": (["OpenStax pregnancy uterus fetus", "Servier Medical Art pregnancy"], r"pregnan|fetus|foetus"),
 }
 MED_SRC = re.compile(r"openstax|servier", re.I)
+OSX_BASE = "https://openstax.org/books/anatomy-and-physiology-2e/pages/"
+OSX_MAP = {   # 📚 підручник OpenStax «Anatomy & Physiology 2e» (CC BY 4.0): ключ → [(сторінка, назва рисунка)]
+    "vulva": [("27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system", r"vulva")],
+    "clitoris": [("27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system", r"vulva")],
+    "female": [("27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system", r"female reproductive system|ovaries, uterine tubes")],
+    "uterus": [("27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system", r"ovaries, uterine tubes|uterus")],
+    "cycle": [("27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system", r"hormone levels|menstrual|ovulation")],
+    "male": [("27-1-anatomy-and-physiology-of-the-testicular-reproductive-system", r"testicular reproductive system|scrotum")],
+    "penis": [("27-1-anatomy-and-physiology-of-the-testicular-reproductive-system", r"penis")],
+    "testis": [("27-1-anatomy-and-physiology-of-the-testicular-reproductive-system", r"anatomy of the testis|scrotum and testes")],
+    "prostate": [("27-1-anatomy-and-physiology-of-the-testicular-reproductive-system", r"testicular reproductive system")],
+    "pelvic": [("11-4-axial-muscles-of-the-abdominal-wall-and-thorax", r"pelvic floor|perine")],
+    "pregnancy": [("28-4-maternal-changes-during-pregnancy-labor-and-birth", r"uterus.*pregnan|pregnan")]}
+OSX_KNOWN = {   # 🛟 запасні адреси рисунків (перевірено 07.12.2026), якщо сторінку не вдалося розібрати
+    "27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system": ("20260604.144757", [
+        ("Figure 27.9 Female Reproductive System", "1ea115cf35f7999867f3eda8538332a5f2257792"), ("Figure 27.10 The Vulva", "b83a326160c3c061c9a2a7b969ed62009502b5fb"),
+        ("Figure 27.13 Hormonal Regulation of Ovulation", "df62333694b924a3a042b077ca6999ea12d2c1f9"), ("Figure 27.14 Ovaries, Uterine Tubes, and Uterus", "d4aecde72c0a387444c2c076069ca64b3347189c"),
+        ("Figure 27.15 Hormone Levels in Ovarian and Menstrual Cycles", "cdcdf2286ebcf71c2c109cbb44f5965ff258bf5a")]),
+    "27-1-anatomy-and-physiology-of-the-testicular-reproductive-system": ("20260604.144757", [
+        ("Figure 27.2 Testicular Reproductive System", "042d21957f771b1d4f914c8ce874c5ca2fac7d65"), ("Figure 27.3 The Scrotum and Testes", "812d4f0375ca23ad5352e2a16b013f50b5a08d83"),
+        ("Figure 27.4 Anatomy of the Testis", "79fb628b116b4a7c8b7aa8a1a417b8e48aa2ce9a"), ("Figure 27.7 Cross-Sectional Anatomy of the Penis", "473ce6748c463468fd57ff3c64a0ac92cd986530")])}
+OSX_CACHE: dict = {}
+
+
+def openstax_figs(slug: str) -> list:
+    """Рисунки сторінки підручника OpenStax: [(назва, адреса зображення)]. Розбір HTML → запасний список."""
+    if slug in OSX_CACHE:
+        return OSX_CACHE[slug]
+    figs = []
+    try:
+        h = http_text(OSX_BASE + slug)
+        srcs = re.findall(r'(?:https://openstax\.org)?/apps/(?:image-cdn/v1/[^"\s]*?/)?apps/archive/([\d.]+)/resources/([0-9a-f]{40})', h)
+        titles = re.findall(r'os-number">\s*([\d.]+)\s*</span>.*?os-title">([^<]+)<', h, re.S)
+        alts = re.findall(r'resources/([0-9a-f]{40})[^>]*?alt="([^"]*)"', h)
+        alt_by = {a: t for a, t in alts}
+        seen = []
+        for ver, sha in srcs:
+            if sha not in [x[1] for x in seen]:
+                seen.append((ver, sha))
+        for i, (ver, sha) in enumerate(seen):
+            t = f"Figure {titles[i][0]} {titles[i][1]}" if i < len(titles) and len(titles) == len(seen) else alt_by.get(sha, "")
+            figs.append((html.unescape(t).strip(), f"https://openstax.org/apps/archive/{ver}/resources/{sha}"))
+    except Exception as e:
+        print(f"📚 OpenStax ({slug[:30]}): {err_text(e)[:60]}")
+    if not any(t for t, _ in figs) and slug in OSX_KNOWN:
+        ver, lst = OSX_KNOWN[slug]
+        figs = [(t, f"https://openstax.org/apps/archive/{ver}/resources/{sha}") for t, sha in lst]
+        print(f"📚 OpenStax ({slug[:30]}): розбір сторінки не вдався — запасний список ({len(figs)} рис.)")
+    OSX_CACHE[slug] = figs
+    return figs
+
+
+def openstax_items(k: str) -> list:
+    out = []
+    for slug, rx in OSX_MAP.get(k, []):
+        for t, u in openstax_figs(slug):
+            if t and re.search(rx, t, re.I) and u not in [x["url"] for x in out]:
+                out.append({"url": u, "page": OSX_BASE + slug, "lic": "CC BY 4.0", "by": "OpenStax, Anatomy & Physiology 2e", "title": t[:120],
+                            "cap": t[:120], "kind": "draw", "set": "OpenStax"})
+    return out[:3]
 
 
 SERVIER_CATS = ["https://smart.servier.com/category/anatomy-and-the-human-body/reproductive-system/",
@@ -3828,6 +3926,11 @@ def pose_commons(en: str) -> list:
 def sx_med_images(db_: dict, now: datetime) -> bool:
     """🩺 Схеми OpenStax/Servier для анатомії, «Чоловічого здоровʼя» й «Етапів життя» → db_["gal"]["med_<ключ>"] (по 3 ключі за запуск, раз на 180 днів)."""
     gal, ch = db_.setdefault("gal", {}), False
+    if db_.get("med_ver") != 2:                       # 🔁 одноразово: схеми заново — тепер першим джерелом підручник OpenStax напряму
+        for k_ in MED_Q:
+            if gal.get("med_" + k_):
+                gal["med_" + k_]["at"] = ""
+        db_["med_ver"] = 2
     fresh = lambda x: x and x.get("at", "") >= (now.date() - timedelta(days=180)).isoformat()
     for k, (qs, must) in [x for x in MED_Q.items() if not fresh(gal.get("med_" + x[0]))][:6 if SX_FAST["on"] else 3]:
         if _time.time() < WIKI_BLOCK["until"]:
@@ -3846,7 +3949,7 @@ def sx_med_images(db_: dict, now: datetime) -> bool:
                 break
             print(f"🩺 Схеми ({k}): {err_text(e)[:60]}")
             continue
-        items = []
+        items = openstax_items(k)                     # 📚 1) підручник OpenStax напряму (найточніше: рисунок саме цієї теми)
         for f in files:
             x = info.get(f)
             if not x:
@@ -3863,7 +3966,7 @@ def sx_med_images(db_: dict, now: datetime) -> bool:
             items = gal["med_" + k]["items"]          # 🛟 обхід 2: лишаємо попередні
         gal["med_" + k] = {"at": now.date().isoformat() if items else (now.date() - timedelta(days=170)).isoformat(), "items": items[:4]}   # порожньо — повтор через ~10 днів
         ch = True
-        print(f"🩺 Схеми «{k}»: знайдено {len(items)} (OpenStax {sum(1 for x in items if x['set'] == 'OpenStax')}, Servier {sum(1 for x in items if x['set'] != 'OpenStax')})")
+        print(f"🩺 Схеми «{k}»: знайдено {len(items)} (OpenStax {sum(1 for x in items if x.get('set') == 'OpenStax')}, Servier {sum(1 for x in items if x.get('set') == 'Servier Medical Art')})")
     return ch
 
 
