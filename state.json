@@ -770,7 +770,7 @@
   "t95480",
   "t46296"
  ],
- "gh_beat": "2026-12-07T18:05:41.253334+02:00",
+ "gh_beat": "2026-12-07T18:10:21.766812+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3007,14 +3007,14 @@
    "note": ""
   },
   "🥗 ПП-страви": {
-   "at": "07.12 18:07",
-   "ts": 1796659660,
+   "at": "07.12 18:12",
+   "ts": 1796659960,
    "ok": true,
    "note": ""
   },
   "пп-страви": {
-   "at": "07.12 18:07",
-   "ts": 1796659660,
+   "at": "07.12 18:12",
+   "ts": 1796659960,
    "ok": true,
    "note": ""
   },
@@ -3037,8 +3037,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "07.12 17:28",
-   "ts": 1796657338,
+   "at": "07.12 18:13",
+   "ts": 1796660023,
    "ok": true,
    "note": ""
   },
@@ -31935,10 +31935,16 @@
    null,
    null,
    "2026-12-07"
+  ],
+  "tt3322364": [
+   7.1,
+   58,
+   55,
+   "2026-12-07"
   ]
  },
  "pushed_h": {
-  "gs": "28b8647662a9",
+  "gs": "a411eb9119c8",
   "quiz_pool.json": "7deb48cd0889",
   "fact.png": "3d41f00830fd",
   "sexed.json": "48f751e14118",
@@ -41952,7 +41958,7 @@
     878
    ],
    "ov": "Історія розповідає про моторошне падіння чоловіка: від зірки Голлівуду до одержимого помстою монстра. Це оповідь про втрату ідентичності та людяності, руйнівне кохання і темний бік наукових амбіцій.",
-   "poster": "https://image.tmdb.org/t/p/w500/w4o7cPX8H8OSgPQjKHsTA1svO2W.jpg"
+   "poster": "https://image.tmdb.org/t/p/w500/1fgtW0HSA5YuUIYdAImy6PX0Jur.jpg"
   },
   "m1381071": {
    "title": "Ґодзілла: Мінус нуль",
@@ -43368,6 +43374,160 @@
    ],
    "ov": "Легенда на великих екранах. Ексклюзивний концертний фільм із Джорджем Майклом, знятий у 1988 році під час масштабного Faith Tour у Palais Omnisports de Paris-Bercy. Відреставровані 35-міліметрові плівки відкривають раніш",
    "poster": "https://image.tmdb.org/t/p/w500/ljlmEFINSWawI7KpIFbPyZIWVzM.jpg"
+  },
+  "m1263337": {
+   "title": "Серце звіра",
+   "year": "2026",
+   "rating": 7.1,
+   "genres": [
+    "Пригоди",
+    "Трилер"
+   ],
+   "g": [
+    12,
+    53
+   ],
+   "ov": "Після авіакатастрофи боєць спецпідрозділу Джеймс Белмонт та його вірний пес Одін опиняються серед безкрайніх просторів Аляски. Відрізані від цивілізації та будь-якої допомоги, вони змушені покладатися лише один на одного",
+   "poster": "https://image.tmdb.org/t/p/w500/QwTcll5ymgLseoerf7PUo9LDZM.jpg"
+  },
+  "m1317149": {
+   "title": "Я лаюсь",
+   "year": "2025",
+   "rating": 8.3,
+   "genres": [
+    "Драма",
+    "Історичний"
+   ],
+   "g": [
+    18,
+    36
+   ],
+   "ov": "Джон Девідсон: у дитинстві йому діагностували синдром Туретта, через що він відчував відчуження від однолітків і змушений був боротися з розладом, який мало хто бачив на власні очі.",
+   "poster": "https://image.tmdb.org/t/p/w500/ovaHNnDV65VvW3y6ttaBZ2nzkwE.jpg"
+  },
+  "m1248832": {
+   "title": "Діґґер",
+   "year": "2026",
+   "rating": 7.5,
+   "genres": [
+    "Комедія",
+    "Драма",
+    "Фантастика"
+   ],
+   "g": [
+    35,
+    18,
+    878
+   ],
+   "ov": "Наймогутніша людина у світі вирушає у відчайдушну місію, щоб довести, що він — рятівник людства, перш ніж катастрофа, яку він сам спричинив, знищить усе.",
+   "poster": "https://image.tmdb.org/t/p/w500/eK5CJJtw7b89kvu6crZRKbe4Qnc.jpg"
+  },
+  "m1214931": {
+   "title": "Нюрнберг",
+   "year": "2025",
+   "rating": 7.3,
+   "genres": [
+    "Історичний",
+    "Драма"
+   ],
+   "g": [
+    36,
+    18
+   ],
+   "ov": "Дуглас Келлі - психіатр часів Другої світової війни оцінює стан полонених нацистських лідерів та стає дедалі більше одержимим ідеєю розуміння зла, аналізуючи розум найближчого соратника Гітлера - Германа Герінга. Це може",
+   "poster": "https://image.tmdb.org/t/p/w500/i3teHnc86aVgnedP5RmWTmGPrOD.jpg"
+  },
+  "m504": {
+   "title": "Монстр",
+   "year": "2003",
+   "rating": 7.3,
+   "genres": [
+    "Кримінал",
+    "Драма"
+   ],
+   "g": [
+    80,
+    18
+   ],
+   "ov": "Любовна історія, що розгортається на тлі жахливих злочинів двох знедолених — повії-бродяжки Ворнос, що вбиває багатьох зі своїх клієнтів — «джонні», і Селбі Волл, відісланої батьками до тітки у Флориду, щоб «вилікувати в",
+   "poster": "https://image.tmdb.org/t/p/w500/wDa1Y6FsNvdF2BRtvj5uvzlgZHV.jpg"
+  },
+  "m1272837": {
+   "title": "28 років по тому: Храм кісток",
+   "year": "2026",
+   "rating": 7.2,
+   "genres": [
+    "Жахи",
+    "Трилер",
+    "Фантастика"
+   ],
+   "g": [
+    27,
+    53,
+    878
+   ],
+   "ov": "Доктор Келсон вступає в небезпечний союз, який може перекроїти майбутнє людства. Тим часом нова зустріч Спайка перетворює його життя на кошмар, з якого немає виходу. Тепер справжня загроза — не інфіковані. Найжахливіші м",
+   "poster": "https://image.tmdb.org/t/p/w500/lgFNFYdG2v5jnaae6mtXR56GLnj.jpg"
+  },
+  "m1422041": {
+   "title": "Чорна куля",
+   "year": "2026",
+   "rating": 7.0,
+   "genres": [
+    "Драма",
+    "Військовий"
+   ],
+   "g": [
+    18,
+    10752
+   ],
+   "ov": "Федеріко Ґарсія Лорка, один з найвідоміших іспанських письменників, гине на початку Громадянської війни в Іспанії. Перед загибеллю він встигає написати кілька сторінок роману про юнака, відкинутого суспільством за заборо",
+   "poster": "https://image.tmdb.org/t/p/w500/t1azKLExwUxKj6v6m2L535evuRa.jpg"
+  },
+  "m698948": {
+   "title": "Тринадцять життів",
+   "year": "2022",
+   "rating": 7.8,
+   "genres": [
+    "Драма",
+    "Трилер"
+   ],
+   "g": [
+    18,
+    53
+   ],
+   "ov": "Історія справжньої мужності за мотивами реальних подій. Через сильну зливу 12 дітей та їхній тренер опиняються замкнутими в затопленій печері Таїланду. Міжнародні спеціалісти та добровольці кидають усі сили задля їхнього",
+   "poster": "https://image.tmdb.org/t/p/w500/kcOCVAMX1NiiYJ4ZBXA0YinJplc.jpg"
+  },
+  "m1458300": {
+   "title": "Комариний кубок",
+   "year": "2026",
+   "rating": 7.5,
+   "genres": [
+    "Військовий",
+    "Драма"
+   ],
+   "g": [
+    10752,
+    18
+   ],
+   "ov": "Після нападу на Перл-Гарбор чотири зірки студентського футболу йдуть у морську піхоту США, де дізнаються про силу братерства й ціну війни.",
+   "poster": "https://image.tmdb.org/t/p/w500/wzG4EUcXXhycmHLBzdukwZATwDn.jpg"
+  },
+  "m858024": {
+   "title": "Гамнет",
+   "year": "2025",
+   "rating": 7.8,
+   "genres": [
+    "Драма",
+    "Мелодрама"
+   ],
+   "g": [
+    18,
+    10749
+   ],
+   "ov": "Від володарки премії «Оскар», сценаристки та режисерки Хлої Чжао. Зворушлива історія кохання, що надихнула на створення одного з найвеличніших шедеврів Шекспіра — «Гамлет».",
+   "poster": "https://image.tmdb.org/t/p/w500/1SQrvFvuAr6YMpWUWD1aOQSVHsY.jpg"
   }
  },
  "cofid_pushed": "07.12.2026",
@@ -43484,7 +43644,7 @@
  "silpo_snap": "2026-12-02",
  "live_day": "2026-12-07",
  "silpo_week": "2026-49",
- "sbm_at": 1796659546.259801,
+ "sbm_at": 1796659826.8675215,
  "sbm_hist": [
   [
    "12:30",
@@ -44072,7 +44232,7 @@
   }
  },
  "sbm_grp": {},
- "net_at": 1796659546.2598336,
+ "net_at": 1796659826.8675306,
  "net_asn": {
   "triolan": [
    "13188",
@@ -47004,7 +47164,7 @@
  "nmt_last": 1796658731.21207,
  "kino_v": 2,
  "yt_v": 4,
- "toycat_last": 1796659564.6840062,
+ "toycat_last": 1796659848.7467515,
  "toy_la": {
   "dildo": 1796336206.802733,
   "kegel": 1796484376.666917,
@@ -47165,10 +47325,10 @@
    ]
   },
   "🥗 ПП-страви": {
-   "t": "07.12 18:07",
-   "ts": 1796659660,
+   "t": "07.12 18:12",
+   "ts": 1796659960,
    "ok": true,
-   "d": 95.5,
+   "d": 110.0,
    "l": [
     "ПП-страви (РФ): посилань 29, нових рецептів 0",
     "ПП-страви: прибрано з неправдоподібним КБЖВ — 1: ['Турmeric латте']",
@@ -47177,10 +47337,10 @@
   },
   "🌐 Мережі провайдерів": {
    "never": 1,
-   "t": "07.12 18:06",
-   "ts": 1796659563,
+   "t": "07.12 18:10",
+   "ts": 1796659847,
    "ok": true,
-   "d": 17.2,
+   "d": 21.0,
    "l": [
     "Мережі: Triolan warn (AS13188), SunNet ok (AS47889), Київстар ok (AS15895), Воля ok (AS25229), Ланет ok (AS39608), Датагруп ok (AS3326), Укртелеком ok (AS6849), Vodafone ok (AS21497), lifecell ok (AS34058)"
    ]
@@ -47211,14 +47371,14 @@
   },
   "🍿 Кіно: пули": {
    "never": 1,
-   "t": "07.12 17:28",
-   "ts": 1796657338,
+   "t": "07.12 18:13",
+   "ts": 1796660023,
    "ok": true,
-   "d": 175.7,
+   "d": 63.2,
    "l": [
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_2119'}",
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_2108'}",
-    "Кіно: пул «now» — 20 кандидатів"
+    "Запасна модель: The read operation timed out",
+    "Кіно: Gemini не підсумував відгуки",
+    "Кіно: пул «gems» — 25 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
@@ -47635,39 +47795,39 @@
  "net_good": {
   "Triolan": {
    "st": "warn",
-   "at": "07.12 18:05"
+   "at": "07.12 18:10"
   },
   "SunNet": {
    "st": "ok",
-   "at": "07.12 18:05"
+   "at": "07.12 18:10"
   },
   "Київстар": {
    "st": "ok",
-   "at": "07.12 18:05"
+   "at": "07.12 18:10"
   },
   "Воля": {
    "st": "ok",
-   "at": "07.12 18:05"
+   "at": "07.12 18:10"
   },
   "Ланет": {
    "st": "ok",
-   "at": "07.12 18:05"
+   "at": "07.12 18:10"
   },
   "Датагруп": {
    "st": "ok",
-   "at": "07.12 18:05"
+   "at": "07.12 18:10"
   },
   "Укртелеком": {
    "st": "ok",
-   "at": "07.12 18:05"
+   "at": "07.12 18:10"
   },
   "Vodafone": {
    "st": "ok",
-   "at": "07.12 18:05"
+   "at": "07.12 18:10"
   },
   "lifecell": {
    "st": "ok",
-   "at": "07.12 18:05"
+   "at": "07.12 18:10"
   }
  },
  "gq_tr_off": 1796399212.5516129,
@@ -47852,7 +48012,8 @@
   "romance": "2026-12-07T17:05:52.117499+02:00",
   "series": "2026-12-07T17:10:56.522189+02:00",
   "ua": "2026-12-07T17:15:54.517844+02:00",
-  "now": "2026-12-07T17:25:55.356593+02:00"
+  "now": "2026-12-07T17:25:55.356593+02:00",
+  "gems": "2026-12-07T18:10:21.925180+02:00"
  },
  "rad_runs": [
   {
@@ -47862,5 +48023,5 @@
   }
  ],
  "kb_probe2": "2026-50",
- "smm_last": "📈 <b>SMM І ТАРГЕТ · ДАЙДЖЕСТ ЗА ТИЖДЕНЬ</b> · 30.11–07.12\n<blockquote>🆕 <b>1.</b> <a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE9OcmRyT0dSaHF0VXllX1F3QkdqRTA4WTVBVTFfS1JOS1ZxQVA5dWxfdngxaWhBdFRqYXJxUXZHbmVEZmtUWm9qb1JFemU0Vk9lNTcxRGlR?oc=5\">Магазини Facebook: продавайте на Facebook за допомогою Shopify (2026) – Shopify</a>\n<i>Facebook Shops: Sell on Facebook With Shopify (2026) - Shopify</i> · 🔤</blockquote>\n<blockquote>🆕 <b>2.</b> <a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxPVlZQQ0lKT1VoenllcWxDOUo1VF9sSHVONWJULXd4Z1daMEY5dXlnT05fWGItTGk3NVpHV0VfYnVlVnVTVnZfTnNLS2ZKdTNQZDZ6M3dtaUpWemRKS0JvQ1VwZzJfQ2c5ZVRLSnJJNEpFdm81Nmp2a29ZQlA0a1VVVXNNQS1WaDlCd1lfRy1ydGMtc0RDUFMxZmExUF9uMWFjaGZWNXJnOFY2ejc1SS1sSkh6bDVSUFE?oc=5\">Meta тестує, як Muse стимулює дії після перегляду реклами 24.11.2026 – MediaPost</a>\n<i>Meta Tests How Muse Drives Post-Ad Actions 11/24/2026 - MediaPost</i> · 🔤</blockquote>\n<blockquote>🆕 <b>3.</b> <a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxQdXhvclVLUXlieUp4a085TDNwSHdMM3RfZHZwWGFRc1BYeFMxREJJSWh1dkVYTlpzdlJXNWtSMDVqenlFTzZKbTMyWDlwUU1Fdk9JLTNxaS1Da0VYRzFlTmg2SU9aTkxOS3dGX2U3VFg2VnpMcmY1eWpuVWRmbjRteVdOb1JOaUVLbUVkSmhWX042dk5mcGZ0ZDZFRQ?oc=5\">Брюссель заявляє, що Meta не впоралася з шахрайською рекламою, а Google прибирає рекламні оголошення Shopping з Італії – PPC Land</a>\n<i>Brussels says Meta failed on scam ads as Google pulls Shopping ads from Italy - PPC Land</i> · 🔤</blockquote>\n<blockquote>🆕 <b>4.</b> <a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE80eDVTNGI3cGNCYWJWRV9mR21tOXB1ZklLZ2YtZEdpbmJWRnUzX3NuY19XaktVdWdQWHpSX1VyOTVMNUpkaWQ2ai1WOUFHblNGanZBd18yM01lT1FTalE?oc=5\">Пошукова реклама TikTok: як налаштувати кампанії – Shopify</a>\n<i>TikTok Search Ads: How To Set Up Campaigns - Shopify</i> · 🔤</blockquote>\n<blockquote>🆕 <b>5.</b> <a href=\"https://www.marketingdive.com/news/influencers-are-changing-holiday-marketing-what-advertisers-need-to-know/876409/\">Інфлуенсери змінюють святковий маркетинг: що потрібно знати рекламодавцям</a>\n<i>Influencers are changing holiday marketing: What advertisers need to know</i> · 🔤</blockquote>\n<blockquote>🆕 <b>6.</b> <a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNYWFRUnl6OGU5bjNNYmlIX01XZzA5TDRvWkV5S1pwYjQtOFhWZGhuMUxoSVJEbDFnNGczQk1LYVJVbFVGSjRFT2t3aTExVTlmdVhidnRsYUhyMEduazI5cVlYY3IzQzd3V1pmUmZjZlBDZFN1N3lRWUxfUE5ZeHVmbXRrcmtoNGFHYUtnRVJkc3dPNlBMMlFrVUhXaUw?oc=5\">Meta спростить подання скарг на незаконний контент у Facebook та Instagram до двох кліків – Root-Nation.com</a>\n<i>Meta спростить подання скарг на незаконний контент у Facebook та Instagram до двох кліків - Root-Nation.com</i> · 🔤</blockquote>\n<blockquote>🆕 <b>7.</b> <a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdHpoMXl4TnlZc1YwVmNZZ1JLbGsxT2dQdTBmb0VtU3Rtei1PQWNrMWFhQ1dwRjF4SzR1NmRXZWZnS2dNak96aUZSRC1rZ19kWnJtcjBJTTNaRlE1eV9aSWJJQ0NqMHNvSEM4S3lqRlVFdmhqOUVKX2tmYmRBNzc0YjJEY2ZEc3Fk?oc=5\">Facebook та Instagram дозволяють батькам вимикати алгоритми в облікових записах підлітків – Mashable</a>\n<i>Facebook, Instagram let parents shut off algorithms on teen accounts - Mashable</i> · 🔤</blockquote>\n<blockquote>🆕 <b>8.</b> <a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE5qbDNkem9TTkNuWnNweFhidGlfTEJBb2E3X2w1YUluWk5xekc0TkJpM2xtY0ppY0dZSklpQUNELW15RzVMTm5oWTg3cVlKYW9wbklneHNtNXRobFZxLUMyVDU1aw?oc=5\">Facebook Pixel Helper: як встановити (2027) – Shopify</a>\n<i>Facebook Pixel Helper: How To Install (2027) - Shopify</i> · 🔤</blockquote>\n§§\n<blockquote>🆕 <b>9.</b> <a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE5Ka21heFYzd0Z5ekV2NkRpNmZqM1RtTV84c3VJc3hUQmV3LVdWWDFyV0N6SkUtTVA4UGNiRTR2SmFMck1fZTJ5bVFUYUdIeFo5TDNPTlBOYTFzbGZFNk5OZ3E2RUdMM1lmcTIyRG5zcDRXRHhaV3c?oc=5\">19 підроблених застосунків «Meta Ads Manager» проходять перевірку Apple і випереджають офіційний застосунок завдяки рекламним місцям – BigGo Finance</a>\n<i>19 Fake 'Meta Ads Manager' Apps Slip Past Apple Review, Climb Above Official App via Ad Slots - BigGo Finance</i> · 🔤</blockquote>\n<blockquote>🆕 <b>10.</b> <a href=\"https://news.google.com/rss/articles/CBMiREFVX3lxTE5Od1ZZUHZlSjg1dTNiNjNEWFBkR3lGeXB6QllGNDR0cjlKQ1diNm5KRnBhMUY1QlpzbHNKT0ZzOTRBUE56?oc=5\">За повідомленнями, Apple видалила 19 підроблених застосунків Meta Ads Manager, зокрема два з найбільшими рахунками за рекламу – Digg</a>\n<i>Apple reportedly pulls 19 fake Meta Ads Manager apps, including two with top ad billing - Digg</i> · 🔤</blockquote>\n\n<i>🆕 нова функція · 🎯 реклама · 📊 алгоритми · 👀 тести й чутки</i>\n<i>🔤 ШІ недоступний — заголовки перекладено автоматично (MyMemory / Google), без пояснень; 🇬🇧 — не вдалося перекласти</i>\n§RT:smm:202650\n§§\n💬 <b>ФІШКИ ВІД ПРАКТИКІВ</b> · за тиждень\n<blockquote>💬 <b>1. Не робіть висновків про наміри на основі дій у Meta Ads</b> · Jon Loomer · 🔤 автопереклад\n<a href=\"https://www.jonloomer.com/assume-intent-meta-ads/\">джерело</a></blockquote>\n<blockquote>💬 <b>2. Просувайте до 5 дописів в одному оголошенні</b> · Jon Loomer · 🔤 автопереклад\n<a href=\"https://www.jonloomer.com/qvt/promote-up-to-5-posts/\">джерело</a></blockquote>\n<blockquote>💬 <b>3. Оновлення звітності про атрибуцію кліків, що набуває чинності з 5 листопада</b> · Jon Loomer · 🔤 автопереклад\n<a href=\"https://www.jonloomer.com/qvt/click-attribution-reporting-update/\">джерело</a></blockquote>\n<blockquote>💬 <b>4. Як розвивати свій бізнес за допомогою реклами на Facebook та Instagram за 5 $ на день</b> · Social Media Examiner · 🔤 автопереклад\n<a href=\"https://www.socialmediaexaminer.com/how-to-grow-your-business-with-5-a-day-facebook-and-instagram-ads/\">джерело</a></blockquote>\n<blockquote>💬 <b>5. Управління навичками ШІ, агенти Grok Bot Chief of Staff та новини галузі</b> · Social Media Examiner · 🔤 автопереклад\n<a href=\"https://www.socialmediaexaminer.com/ai-skills-management-grok-bot-chief-of-staff-agents-and-industry-news/\">джерело</a></blockquote>\n<blockquote>💬 <b>6. Як створити мозок ШІ: ніколи не пояснюйте, не повторюйте та не завантажуйте повторно</b> · Social Media Examiner · 🔤 автопереклад\n<a href=\"https://www.socialmediaexaminer.com/how-to-build-an-ai-brain-never-re-explain-repeat-or-re-upload-again/\">джерело</a></blockquote>\n<blockquote>💬 <b>7. Редагування рілсів, функції конвертації для TikTok та новини галузі</b> · Social Media Examiner · 🔤 автопереклад\n<a href=\"https://www.socialmediaexaminer.com/reels-edits-tiktok-conversion-features-and-industry-news/\">джерело</a></blockquote>\n<blockquote>💬 <b>8. Як використовувати нові функції коментування в TikTok для прискорення конверсії</b> · Social Media Examiner · 🔤 автопереклад\n<a href=\"https://www.socialmediaexaminer.com/how-to-use-new-tiktok-comment-features-to-speed-up-conversion/\">джерело</a></blockquote>\n<blockquote>💬 <b>9. Виправлення результатів роботи ШІ, централізовані робочі простори ШІ та новини галузі</b> · Social Media Examiner · 🔤 автопереклад\n<a href=\"https://www.socialmediaexaminer.com/fixing-ai-output-centralized-ai-workspaces-and-industry-news/\">джерело</a></blockquote>\n<blockquote>💬 <b>10. Найкращий час для публікації в Instagram [дані за 2027 рік]</b> · Hootsuite · 🔤 автопереклад\n<a href=\"https://blog.hootsuite.com/best-time-to-post-on-instagram/\">джерело</a></blockquote>\n§RT:smm:202650p"
+ "sx_img_runs": 8
 }
