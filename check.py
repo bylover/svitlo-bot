@@ -2265,6 +2265,13 @@ CONTENT_FEEDS = [
     ("Selfish Sexuality", "https://selfishsexuality.substack.com/feed", "experience", 60, False),
     ("disintercourse", "https://disintercourse.substack.com/feed", "article", 45, False),
     ("Harper's Bazaar", "https://www.harpersbazaar.com/rss/all.xml/", "article", 14, True),
+    ("Kinsey Institute", "https://blogs.iu.edu/kinseyinstitute/feed/", "article", 60, False),            # 🎓 науково-освітні джерела
+    ("Scarleteen", "https://www.scarleteen.com/rss.xml", "article", 60, False),
+    ("PsyPost", "https://www.psypost.org/feed/", "article", 14, True),
+    ("ScienceDaily", "https://www.sciencedaily.com/rss/health_medicine/sexual_health.xml", "article", 30, False),
+    ("The Conversation", "https://theconversation.com/global/articles.atom", "article", 14, True),
+    ("Archives of Sexual Behavior", "https://link.springer.com/search.rss?facet-journal-id=10508&channel-name=Archives+of+Sexual+Behavior", "article", 60, False),
+    ("Journal of Sex Research", "https://www.tandfonline.com/feed/rss/hjsr20", "article", 60, False),
     ("Oprah Daily", "https://www.oprahdaily.com/rss/all.xml/", "article", 14, True),
 ]
 KIND_HEAD = {"tip": "💞 <b>ПОРАДА 18+</b>", "technique": "🔥 <b>ТЕХНІКА 18+</b>", "article": "📖 <b>СТАТТЯ 18+</b>",
@@ -3348,7 +3355,18 @@ SX_QUERIES = [   # (тема, запит PubMed) — рецензовані жу
     ("мастурбація", "masturbation[ti]"),
     ("тривалість статевого акту", "intravaginal ejaculation latency[tiab] OR intercourse duration[tiab]"),
     ("точка G і вагінальний оргазм", "G-spot[tiab] OR vaginal orgasm[tiab]"),
-    ("жіноча еякуляція й оргазм — фізіологія", "female orgasm[ti] AND (physiology OR mechanism OR brain)")]
+    ("жіноча еякуляція й оргазм — фізіологія", "female orgasm[ti] AND (physiology OR mechanism OR brain)"),
+    ("стимуляція пальцями й руками", "(manual stimulation[tiab] OR digital stimulation[tiab] OR fingering[tiab] OR manual sex[tiab]) AND (sexual OR clitoral OR orgasm)"),
+    ("іграшки під час сексу", "(vibrator*[tiab] OR sex toy*[tiab]) AND (intercourse[tiab] OR penetrat*[tiab] OR during sex[tiab])"),
+    ("техніки проникнення: angling, rocking, pairing", "(angling[tiab] OR rocking[tiab] OR shallowing[tiab] OR pairing[tiab]) AND (vaginal penetration[tiab] OR intercourse[tiab])"),
+    ("CAT — техніка вирівнювання", "coital alignment technique[tiab]"),
+    ("тазове дно й сексуальна функція", "pelvic floor muscle training[tiab] AND sexual function[tiab]"),
+    ("усвідомленість і бажання", "mindfulness[tiab] AND (sexual desire[tiab] OR sexual arousal[tiab] OR sexual function[tiab])"),
+    ("передчасна еякуляція: поведінкові методи", "premature ejaculation[tiab] AND (behavioral[tiab] OR behavioural[tiab] OR stop-start[tiab] OR squeeze[tiab] OR pelvic floor[tiab])"),
+    ("ерекція: тазове дно й спосіб життя", "erectile dysfunction[tiab] AND (pelvic floor[tiab] OR exercise[tiab] OR lifestyle[tiab])"),
+    ("біль при глибокому проникненні", "deep dyspareunia[tiab]"),
+    ("секс під час вагітності й після пологів", "(sexual function[tiab] OR sexual activity[tiab]) AND (pregnancy[tiab] OR postpartum[tiab])"),
+    ("секс і менопауза", "(sexual function[tiab] OR sexual desire[tiab]) AND (menopause[tiab] OR postmenopausal[tiab])")]
 SX_CORE = re.compile(r"sex|orgasm|penis|penile|vagin|vulv|clitor|labia|erect|ejacul|intercourse|coital|masturbat|vibrator|cunnilingus|fellatio|libido|arousal|g-spot|squirt", re.I)
 SX_POS = [   # пози — ілюстрації з Wikimedia Commons (лише малюнки), опис — за посиланням на джерело
     ("missionary", "Місіонерська", "missionary position sex drawing", "https://uk.wikipedia.org/wiki/Місіонерська_позиція"),
@@ -3466,7 +3484,13 @@ SX_ART_Q = [("kamasutra", "Kama Sutra illustration"), ("shunga", "shunga Japanes
 WIKI_GAL = {   # ключ галереї → стаття англ. Вікіпедії (зображення в статті вже відібрані редакторами під тему)
     "vulva": "Vulva", "clitoris": "Clitoris", "vagina": "Vagina", "penis": "Human penis", "male": "Male reproductive system",
     "female": "Female reproductive system", "cycle": "Menstrual cycle", "fert": "Human fertilization", "size": "Human penis size",
-    "gspot": "G-spot", "orgasm": "Orgasm", "erection": "Erection", "foreplay": "Foreplay", "cunni": "Cunnilingus"}
+    "gspot": "G-spot", "orgasm": "Orgasm", "erection": "Erection", "foreplay": "Foreplay", "cunni": "Cunnilingus",
+    "fellatio": "Fellatio", "anal": "Anal sex", "lube": "Personal lubricant", "toy": "Sex toy", "vibr": "Vibrator (sex toy)", "dildo": "Dildo",
+    "plug": "Butt plug", "finger": "Fingering (sexual act)", "anilingus": "Anilingus", "fisting": "Fisting", "bdsm": "BDSM", "bondage": "Bondage (BDSM)",
+    "squirt": "Female ejaculation", "condom": "Condom", "kiss": "Kiss",
+    "pregnancy": "Sexual activity during pregnancy", "postpartum": "Postpartum period", "menopause": "Menopause", "pelvic": "Pelvic floor",
+    "prostate": "Prostate", "testicle": "Testicle", "ed": "Erectile dysfunction", "pe": "Premature ejaculation", "kegel": "Kegel exercise",
+    "mast": "Masturbation", "mutual": "Mutual masturbation"}
 WIKI_POS = {"Missionary position": "Missionary position", "Coital alignment technique": "Coital alignment technique", "Woman on top": "Woman on top",
             "Doggy style": "Doggy style", "Spooning": "Spooning", "Sixty-nine": "69 (sex position)", "Lotus position": "Yab-yum",
             "Reverse cowgirl": "Woman on top", "Cunnilingus position": "Cunnilingus", "Prone bone": "Doggy style"}
@@ -3496,17 +3520,241 @@ def wiki_gallery(article: str, n: int = 8) -> list[dict]:
         mime = ii.get("mime", "")
         out.append({"url": ii["thumburl"], "page": ii.get("descriptionurl", ""), "lic": lic, "by": strip_html((md.get("Artist") or {}).get("value", ""))[:60],
                     "title": strip_html((md.get("ImageDescription") or {}).get("value", "") or p_.get("title", ""))[:120],
-                    "kind": "photo" if mime == "image/jpeg" else "draw", "anim": mime == "image/gif"})
-    out.sort(key=lambda x: (x["kind"] != "draw", not x["anim"]))
+                    "kind": "photo" if mime == "image/jpeg" else "draw", "anim": mime == "image/gif", "file": p_.get("title", "")})
+    try:                                               # 🏷 підписи редакторів Вікіпедії — що саме на зображенні (показуємо в боті)
+        caps = wiki_captions(article)
+    except Exception:
+        caps = {}
+    for x in out:
+        x["cap"] = caps.get(x.pop("file"), "")
+    out.sort(key=lambda x: (x["kind"] != "draw", not x["cap"], not x["anim"]))   # схеми з підписом — першими
     return out[:n]
+
+
+# ---------- 🛏 Малюнки поз за ПІДПИСАМИ у статтях Вікіпедії (як free-exercise-db для вправ: точна відповідність, а не пошук за словами) ----------
+WIKI_UA = {"User-Agent": "svitlo-bot/1.0 (educational Telegram bot)"}
+POSE_ARTS = ["Sex position", "List of sex positions", "Missionary position", "Woman on top", "Doggy style", "Spooning", "Lateral coital position",
+             "69 (sex position)", "Coital alignment technique", "Yab-yum", "Ekiben (sexual act)", "Cunnilingus", "Kama Sutra", "Tribadism"]
+# поза (англ. назва з каталогу) → [обовʼязковий шаблон у підписі, виключення] — підпис пишуть редактори Вікіпедії, тож він точно описує малюнок
+POSE_RX = {
+    "Missionary position": (r"missionary", r"pillow|leg|shoulder|anal|coital alignment|tribad|wom[ae]n (and|with) (a )?wom|two (men|males)|between two"),
+    "Coital alignment technique": (r"coital alignment|\bCAT\b", None),
+    "Missionary with pillow": (r"pillow", r"rear|behind|prone|doggy|spoon"),
+    "Legs on shoulders": (r"shoulder|legs? (raised|up)|raised legs|anvil|deep stick", r"anal|two (men|males)"),
+    "Woman on top": (r"woman on top|cowgirl|female[- ]on[- ]top|female[- ]superior|woman astride|astride", r"reverse|anal"),
+    "Reverse cowgirl": (r"reverse(d)? cowgirl|reverse(d)? (woman|female)[- ]on[- ]top|reverse(d)? astride", None),
+    "Spooning": (r"spoon", r"anal|two (men|males)"),
+    "Doggy style": (r"doggy|rear[- ]entry|from behind|a tergo|on (all fours|hands and knees)", r"stand|prone|anal|spoon|lying|two (men|males)|reverse"),
+    "Prone bone": (r"prone|face[- ]down|on (her|the) (stomach|belly)|flatiron", r"anal|two (men|males)"),
+    "Lotus position": (r"lotus|yab[- ]?yum|seated face|sitting face|face[- ]to[- ]face.*(sitting|seated|lap)|(sitting|seated|lap).*face[- ]to[- ]face", r"reverse"),
+    "Chair position": (r"chair", None),
+    "Edge of bed": (r"edge of (the |a )?bed", None),
+    "Standing sex position": (r"standing", r"behind|rear|doggy|ekiben|carr(y|ied)|lift|fellatio"),
+    "Standing from behind": (r"standing.*(behind|rear)|(behind|rear).*standing", r"anal"),
+    "Scissors position": (r"scissor", r"tribad|wom[ae]n|lesbian"),
+    "Side by side face to face": (r"side[- ]by[- ]side|lateral|on (their|the) sides?", r"spoon|behind|rear|69|sixty"),
+    "Sixty-nine": (r"\b69\b|sixty[- ]nine", None),
+    "Cunnilingus position": (r"cunnilingus", r"\b69\b|sixty|anilingus"),
+    "Reverse lotus": (r"reverse (lotus|seated|sitting)|(sitting|seated).*facing away|back to (his|the) (chest|front)", None),
+    "Kneeling face to face": (r"kneel.*face[- ]to[- ]face|face[- ]to[- ]face.*kneel", None),
+    "Butterfly position": (r"butterfly", None),
+    "Spoon variation knees bent": (r"spoon.*(knee|bent)|(knee|bent).*spoon", None),
+    "Pillow rear entry": (r"pillow.*(behind|rear|prone)|(behind|rear|prone).*pillow", None),
+    "Standing carry": (r"ekiben|carr(y|ied)|lift(ed)? (her|the)", None),
+}
+POSE_STOP = {"position", "sex", "the", "of", "a", "style", "with", "by", "to", "and", "on", "in", "face", "variation"}
+
+
+def _wl(s: str) -> str:
+    """Вікірозмітка підпису → простий текст: [[a|b]] → b, {{…}} і '' прибрати."""
+    s = re.sub(r"\{\{[^{}]*\}\}", "", s)
+    s = re.sub(r"\[\[(?:[^|\]]*\|)?([^\]]*)\]\]", r"\1", s)
+    s = re.sub(r"\[https?://\S+ ([^\]]+)\]", r"\1", s)
+    return re.sub(r"'{2,}|<[^>]+>", "", s).strip()
+
+
+def wiki_captions(article: str) -> dict:
+    """{файл: підпис} зі статті Вікіпедії: [[File:…|…|підпис]], <gallery> і картка (image= / caption=)."""
+    _time.sleep(1.2)
+    r = http_json("https://en.wikipedia.org/w/api.php?" + urllib.parse.urlencode({"action": "parse", "page": article, "prop": "wikitext",
+                                                                                  "format": "json", "formatversion": 2, "redirects": 1}), headers=WIKI_UA)
+    wt = (r.get("parse") or {}).get("wikitext", "") or ""
+    out = {}
+    for m in re.finditer(r"\[\[(?:File|Image):", wt, re.I):   # [[File:…]] — з урахуванням вкладених [[посилань]]
+        i, d = m.start() + 2, 1
+        j = i
+        while j < len(wt) - 1 and d > 0:
+            if wt.startswith("[[", j):
+                d += 1; j += 2; continue
+            if wt.startswith("]]", j):
+                d -= 1; j += 2; continue
+            j += 1
+        inner, parts, buf, dd = wt[i:j - 2], [], "", 0
+        for k, ch_ in enumerate(inner):
+            if inner.startswith("[[", k) or inner.startswith("{{", k):
+                dd += 1
+            if inner.startswith("]]", k) or inner.startswith("}}", k):
+                dd = max(0, dd - 1)
+            if ch_ == "|" and dd == 0:
+                parts.append(buf); buf = ""
+            else:
+                buf += ch_
+        parts.append(buf)
+        fn = "File:" + parts[0].split(":", 1)[1].strip().replace("_", " ")
+        cap = next((p for p in reversed(parts[1:]) if p.strip() and not re.match(
+            r"^\s*(thumb|thumbnail|frame|frameless|border|left|right|center|centre|none|upright[=\d. ]*|\d+(x\d+)?px|alt=.*|link=.*|class=.*|lang=.*)\s*$", p, re.I)), "")
+        out[fn] = _wl(cap)[:300]
+    for g in re.findall(r"<gallery[^>]*>(.*?)</gallery>", wt, re.S | re.I):
+        for line in g.splitlines():
+            mm = re.match(r"\s*(?:File:|Image:)?([^|]+\.(?:jpe?g|png|svg|gif|tiff?))\s*\|?(.*)$", line.strip(), re.I)
+            if mm:
+                out["File:" + mm.group(1).strip().replace("_", " ")] = _wl(mm.group(2))[:300]
+    for mm in re.finditer(r"\|\s*image(\d?)\s*=\s*([^|\n]+\.(?:jpe?g|png|svg|gif))", wt, re.I):   # картка статті: image= + caption=
+        cm = re.search(r"\|\s*caption" + mm.group(1) + r"\s*=\s*([^\n]+)", wt[mm.end():mm.end() + 600], re.I)
+        out.setdefault("File:" + re.sub(r"^(File|Image):", "", mm.group(2).strip(), flags=re.I).replace("_", " "), _wl(cm.group(1) if cm else "")[:300])
+    return out
+
+
+def commons_info(files: list) -> dict:
+    """Commons: адреса, автор, ліцензія, тип (схема/фото) для списку файлів — лише вільні ліцензії."""
+    res = {}
+    for i in range(0, len(files), 40):
+        _time.sleep(1.2)
+        info = http_json("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode({
+            "action": "query", "format": "json", "titles": "|".join(files[i:i + 40]), "prop": "imageinfo", "iiprop": "url|extmetadata|mime", "iiurlwidth": 900}),
+            headers=WIKI_UA)
+        norm = {n_["to"]: n_["from"] for n_ in (info.get("query") or {}).get("normalized", [])}
+        for p_ in (info.get("query") or {}).get("pages", {}).values():
+            ii = (p_.get("imageinfo") or [{}])[0]
+            md = ii.get("extmetadata") or {}
+            lic = (md.get("LicenseShortName") or {}).get("value", "")
+            if not ii.get("thumburl") or not re.search(r"CC|Public domain|PD", lic, re.I):
+                continue
+            mime = ii.get("mime", "")
+            res[norm.get(p_.get("title"), p_.get("title"))] = {
+                "url": ii["thumburl"], "page": ii.get("descriptionurl", ""), "lic": lic, "by": strip_html((md.get("Artist") or {}).get("value", ""))[:60],
+                "title": strip_html((md.get("ImageDescription") or {}).get("value", "") or p_.get("title", ""))[:160],
+                "kind": "photo" if mime == "image/jpeg" else "draw", "anim": mime == "image/gif"}
+    return res
+
+
+def pose_match(en: str, cap: str, fname: str) -> bool:
+    """Чи підпис (або назва файлу) описує саме цю позу. Для поз без правила — усі значущі слова назви мають бути в підписі."""
+    t = f"{cap} {fname}".lower()
+    rule = POSE_RX.get(en)
+    if rule:
+        inc, exc = rule
+        return bool(re.search(inc, t, re.I)) and not (exc and re.search(exc, t, re.I))
+    words = [w for w in re.findall(r"[a-z0-9]+", en.lower()) if w not in POSE_STOP and len(w) > 2]
+    return bool(words) and all(re.search(r"\b" + re.escape(w), t) for w in words)
+
+
+def sx_pose_images(db_: dict, now: datetime) -> bool:
+    """🛏 Малюнки поз: зображення зі статей Вікіпедії про пози + їхні підписи → поза, яку описує підпис (до 3 варіантів на позу).
+    Статті — по 3 за запуск, оновлення раз на 90 днів; невдалі малюнки адмін/користувачі позначають «🚩» у боті (pos_bad)."""
+    pc = db_.setdefault("poscap", {})                # стаття → {at, items:[{file, cap, …info}]}
+    fresh = lambda x: x and x.get("at", "") >= (now.date() - timedelta(days=90)).isoformat()
+    ch = False
+    for art in [a for a in POSE_ARTS if not fresh(pc.get(a))][:3]:
+        if _time.time() < WIKI_BLOCK["until"]:
+            break
+        try:
+            caps = wiki_captions(art)
+            files = [f for f in caps if not GAL_SKIP.search(f) and re.search(r"\.(jpe?g|png|svg|gif|tiff?)$", f, re.I)][:45]
+            info = commons_info(files) if files else {}
+        except Exception as e:
+            if "429" in str(e):
+                WIKI_BLOCK["until"] = _time.time() + 3600
+                break
+            print(f"🛏 Пози ({art}): {err_text(e)[:60]}")
+            continue
+        pc[art] = {"at": now.date().isoformat(), "items": [{"file": f, "cap": caps.get(f, ""), **info[f]} for f in files if f in info]}
+        ch = True
+        print(f"🛏 Пози: «{art}» — зображень {len(pc[art]['items'])}, з підписом {sum(1 for x in pc[art]['items'] if x['cap'])}")
+    if not ch and db_.get("posimg2"):
+        return False
+    names = list(dict.fromkeys(POS_BASE_EN + [str(x.get("en")) for x in db_.get("poscat") or [] if x.get("en")] + ["Standing carry"]))
+    pool = [x for a in POSE_ARTS for x in (pc.get(a) or {}).get("items", [])]
+    seen, uniq = set(), []
+    for x in pool:
+        if x["file"] not in seen:
+            seen.add(x["file"]); uniq.append(x)
+    out = {}
+    for en in names:
+        hit = [x for x in uniq if pose_match(en, x.get("cap", ""), x["file"])]
+        hit.sort(key=lambda x: (x["kind"] == "photo", not x.get("cap")))   # спершу малюнки-схеми з підписом, потім історична графіка
+        if hit:
+            out[en] = hit[:3]
+    db_["posimg2"] = out
+    miss = [en for en in names if en not in out]
+    print(f"🛏 Пози з малюнком за підписом: {len(out)}/{len(names)}" + (f" · без малюнка: {', '.join(miss[:12])}" if miss else ""))
+    return True
+
+
+# ---------- 🩺 Медичні схеми одним стилем: OpenStax «Anatomy & Physiology» і Servier Medical Art (обидва CC BY 4.0) через Wikimedia Commons ----------
+MED_Q = {   # ключ → (запити пошуку на Commons, обовʼязкове слово в назві/описі файлу)
+    "vulva": (["OpenStax vulva", "Servier Medical Art vulva"], r"vulva|female external genital"),
+    "female": (["OpenStax female reproductive system", "Servier Medical Art female genital"], r"female reproductive|female genital|uterus and|internal female"),
+    "clitoris": (["clitoris anatomy diagram OpenStax", "Servier Medical Art clitoris"], r"clitor"),
+    "uterus": (["OpenStax uterus", "Servier Medical Art uterus"], r"uter"),
+    "cycle": (["OpenStax ovarian uterine cycle", "Servier Medical Art uterine cycle"], r"cycle"),
+    "male": (["OpenStax male reproductive system", "Servier Medical Art male genital"], r"male reproductive|male genital"),
+    "penis": (["OpenStax penis cross section", "Servier Medical Art penis"], r"penis|penile"),
+    "testis": (["OpenStax testis", "Servier Medical Art testicle"], r"testi|testicle"),
+    "prostate": (["OpenStax prostate", "Servier Medical Art prostate"], r"prostat"),
+    "pelvic": (["OpenStax pelvic floor muscles", "Servier Medical Art pelvic floor"], r"pelvic floor|perine|levator"),
+    "pregnancy": (["OpenStax pregnancy uterus fetus", "Servier Medical Art pregnancy"], r"pregnan|fetus|foetus"),
+}
+MED_SRC = re.compile(r"openstax|servier", re.I)
+
+
+def sx_med_images(db_: dict, now: datetime) -> bool:
+    """🩺 Схеми OpenStax/Servier для анатомії, «Чоловічого здоровʼя» й «Етапів життя» → db_["gal"]["med_<ключ>"] (по 3 ключі за запуск, раз на 180 днів)."""
+    gal, ch = db_.setdefault("gal", {}), False
+    fresh = lambda x: x and x.get("at", "") >= (now.date() - timedelta(days=180)).isoformat()
+    for k, (qs, must) in [x for x in MED_Q.items() if not fresh(gal.get("med_" + x[0]))][:3]:
+        if _time.time() < WIKI_BLOCK["until"]:
+            break
+        files = []
+        try:
+            for q in qs:
+                _time.sleep(1.2)
+                r = http_json("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode({
+                    "action": "query", "format": "json", "list": "search", "srnamespace": 6, "srlimit": 15, "srsearch": q}), headers=WIKI_UA)
+                files += [x["title"] for x in (r.get("query") or {}).get("search", []) if x["title"] not in files]
+            info = commons_info(files[:40]) if files else {}
+        except Exception as e:
+            if "429" in str(e):
+                WIKI_BLOCK["until"] = _time.time() + 3600
+                break
+            print(f"🩺 Схеми ({k}): {err_text(e)[:60]}")
+            continue
+        items = []
+        for f in files:
+            x = info.get(f)
+            if not x:
+                continue
+            blob = f"{f} {x.get('title', '')} {x.get('by', '')}"
+            if MED_SRC.search(blob) and re.search(must, blob, re.I):   # лише набори OpenStax / Servier і лише потрібний орган
+                items.append({**x, "kind": "draw", "cap": re.sub(r"^File:|\.\w+$", "", f)[:120],
+                              "set": "OpenStax" if re.search("openstax", blob, re.I) else "Servier Medical Art"})
+        gal["med_" + k] = {"at": now.date().isoformat(), "items": items[:4]}
+        ch = True
+        print(f"🩺 Схеми «{k}»: знайдено {len(items)} (OpenStax {sum(1 for x in items if x['set'] == 'OpenStax')}, Servier {sum(1 for x in items if x['set'] != 'OpenStax')})")
+    return ch
 
 
 def sx_galleries(db_: dict, now: datetime) -> bool:
     """Галереї з Вікіпедії/Commons — по 3 статті за запуск, оновлення раз на 90 днів."""
+    if db_.get("gal_ver") != 2:                       # 🔁 одноразово: галереї заново — тепер із підписами редакторів Вікіпедії
+        for d_ in (db_.get("gal") or {}, db_.get("posgal") or {}):
+            for v_ in d_.values():
+                v_["at"] = ""                         # старі зображення лишаються, доки не прийдуть нові
+        db_["gal_ver"] = 2
     gal, pg, ch = db_.setdefault("gal", {}), db_.setdefault("posgal", {}), False
     fresh = lambda x: x and x.get("at", "") >= (now.date() - timedelta(days=90)).isoformat()
     todo = [("g", k, a) for k, a in WIKI_GAL.items() if not fresh(gal.get(k))] + [("p", k, a) for k, a in WIKI_POS.items() if not fresh(pg.get(k))]
-    for typ, k, art in todo[:3]:
+    for typ, k, art in todo[:4]:
         if _time.time() < WIKI_BLOCK["until"]:
             break
         try:
@@ -3538,6 +3786,11 @@ def sx_positions_catalog(db_: dict) -> bool:
             break                                     # по 4 за запуск
     if db_.get("cat_ver") != 3:                       # перебудова каталогу (до 40 поз, розширені описи)
         db_["poscat"], db_["cat_ver"] = [], 3
+    half_ = f"{datetime.now().year}-H{1 if datetime.now().month <= 6 else 2}"
+    if db_.get("poscat") and db_.get("cat_half") != half_:   # 🔁 раз на пів року — звіряємо зі статтею Вікіпедії, нові пози позначаємо «🆕»
+        db_["cat_old"] = [str(x.get("en", "")).lower() for x in db_["poscat"]]
+        db_["poscat_prev"], db_["poscat"] = db_["poscat"], []
+    db_["cat_half"] = half_
     cat = db_.get("poscat") or []
     if not cat:
         try:
@@ -3562,6 +3815,11 @@ def sx_positions_catalog(db_: dict) -> bool:
             cat = []
         for x in cat:
             x["src"] = "https://en.wikipedia.org/wiki/List_of_sex_positions#" + urllib.parse.quote(str(x.get("anchor") or x["en"]).replace(" ", "_"))
+            if db_.get("cat_old") and str(x["en"]).lower() not in db_["cat_old"]:
+                x["new"] = datetime.now().strftime("%d.%m.%Y")   # 🆕 зʼявилась у статті з минулої перевірки
+        if not cat and db_.get("poscat_prev"):          # ШІ не відповів — лишаємо попередній каталог
+            cat = db_["poscat_prev"]
+        db_.pop("poscat_prev", None)
         db_["poscat"] = cat
         if not cat:
             return False
@@ -6105,6 +6363,8 @@ def sexed_refresh(st: dict, now: datetime) -> None:
     try:
         extra_ch |= sx_galleries(db_, now)            # 🖼 проверені зображення зі статей Вікіпедії (Commons)
         extra_ch |= sx_positions_catalog(db_)
+        extra_ch |= sx_pose_images(db_, now)         # 🛏 малюнки поз — за підписами у статтях Вікіпедії
+        extra_ch |= sx_med_images(db_, now)          # 🩺 медичні схеми OpenStax / Servier (CC BY 4.0)
         extra_ch |= sx_art_images(db_)
         sx_technique_diagrams()
         sx_size_chart()
