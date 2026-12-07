@@ -770,7 +770,7 @@
   "t95480",
   "t46296"
  ],
- "gh_beat": "2026-12-07T16:05:55.479736+02:00",
+ "gh_beat": "2026-12-07T16:10:50.301475+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3007,14 +3007,14 @@
    "note": ""
   },
   "🥗 ПП-страви": {
-   "at": "07.12 16:04",
-   "ts": 1796652271,
+   "at": "07.12 16:13",
+   "ts": 1796652795,
    "ok": true,
    "note": ""
   },
   "пп-страви": {
-   "at": "07.12 16:04",
-   "ts": 1796652271,
+   "at": "07.12 16:13",
+   "ts": 1796652795,
    "ok": true,
    "note": ""
   },
@@ -3037,8 +3037,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "07.12 15:26",
-   "ts": 1796649969,
+   "at": "07.12 16:14",
+   "ts": 1796652861,
    "ok": true,
    "note": ""
   },
@@ -31897,10 +31897,16 @@
    62,
    52,
    "2026-12-07"
+  ],
+  "tt4190530": [
+   7.2,
+   67,
+   59,
+   "2026-12-07"
   ]
  },
  "pushed_h": {
-  "gs": "1c46ac41605b",
+  "gs": "55fe67c59510",
   "quiz_pool.json": "7deb48cd0889",
   "fact.png": "3d41f00830fd",
   "sexed.json": "d929f8ffda76",
@@ -54837,6 +54843,57 @@
    ],
    "ov": "Процвітаюча династія Тан приходить у занепад. Уряд насилу відбиває напади повстанських угруповань. Найнебезпечніше з них – \"Дім літаючих кинджалів\". Відважному воїнові на ім’я Цзінь наказано пробратися в секретний осеред",
    "poster": "https://image.tmdb.org/t/p/w500/6fEFc1tzdU1UimSS5rjeONf5MV4.jpg"
+  },
+  "m351339": {
+   "title": "Антропоїд",
+   "year": "2016",
+   "rating": 7.2,
+   "genres": [
+    "Історичний",
+    "Трилер",
+    "Військовий"
+   ],
+   "g": [
+    36,
+    53,
+    10752
+   ],
+   "ov": "Прага, 1942 рік. Рейнхард Гейдріх – начальник Головного управління імперської безпеки Третього рейху, а також третя людина нацистської Німеччини після Адольфа Гітлера й Генріха Гіммлера. На руках \"Празького м'ясника\", як",
+   "poster": "https://image.tmdb.org/t/p/w500/9tbsinKrfbsHqb9U0TzoWDSZRVH.jpg"
+  },
+  "m1118224": {
+   "title": "Махараджа",
+   "year": "2024",
+   "rating": 8.3,
+   "genres": [
+    "Бойовик",
+    "Трилер",
+    "Детектив"
+   ],
+   "g": [
+    28,
+    53,
+    9648
+   ],
+   "ov": "Барбер прагне помсти після пограбування його дому, ухильно повідомляючи поліції, що його «Лакшмі» викрадено, але не уточнюючи, чи це людина, чи предмет.",
+   "poster": "https://image.tmdb.org/t/p/w500/getWdDoG3ueLlhCB1UPNmbsDbu2.jpg"
+  },
+  "m470": {
+   "title": "21 грам",
+   "year": "2003",
+   "rating": 7.6,
+   "genres": [
+    "Драма",
+    "Кримінал",
+    "Трилер"
+   ],
+   "g": [
+    18,
+    80,
+    53
+   ],
+   "ov": "Кажуть, що кожна людина в момент смерті втрачає 21 грам. Стільки важить жменька монет в п’ять центів, плитка шоколаду, птах колібрі. Це історія про надію і людяність, життєлюбність та виживання. Незалежно від того, боїте",
+   "poster": "https://image.tmdb.org/t/p/w500/dqbxhMfX2DmGT1wIpiLlqBzrVfD.jpg"
   }
  },
  "cofid_pushed": "24.11.2026",
@@ -54953,7 +55010,7 @@
  "silpo_snap": "2026-12-02",
  "live_day": "",
  "silpo_week": "2026-49",
- "sbm_at": 1796652097.8511178,
+ "sbm_at": 1796652653.4399278,
  "sbm_hist": [
   [
    "12:30",
@@ -58463,7 +58520,7 @@
  "warned": "2026-11-13",
  "toyn_week": "202650",
  "toys_v": 3,
- "toys_last": 1796651548.5747042,
+ "toys_last": 1796652654.7813804,
  "toy_ban": [],
  "aro_v": 2,
  "arob_v": 2,
@@ -58506,7 +58563,7 @@
   "bdsm": 1796332877.797904,
   "lubecool": 1796639774.242079,
   "lubeanal": 1796338557.8018248,
-  "prolong": 1796638870.9070363,
+  "prolong": 1796652654.7813814,
   "tap": 1796307411.5368915,
   "wand": 1796502701.7156887,
   "bullet": 1796348467.3363447,
@@ -58634,13 +58691,13 @@
    ]
   },
   "🥗 ПП-страви": {
-   "t": "07.12 16:04",
-   "ts": 1796652271,
+   "t": "07.12 16:13",
+   "ts": 1796652795,
    "ok": true,
-   "d": 171.6,
+   "d": 78.3,
    "l": [
     "ПП-страви (РФ): посилань 29, нових рецептів 0",
-    "ПП-страви (переклад): Expecting value: line 1 column 1 (char 0)",
+    "ПП-страви: прибрано з неправдоподібним КБЖВ — 1: ['Турmeric-латте']",
     "ПП-страви: усього 258 (🌍 108, 🇺🇦 150, 🇷🇺 0), нових за запуск 1"
    ]
   },
@@ -58680,14 +58737,14 @@
   },
   "🍿 Кіно: пули": {
    "never": 1,
-   "t": "07.12 15:26",
-   "ts": 1796649969,
+   "t": "07.12 16:14",
+   "ts": 1796652861,
    "ok": true,
-   "d": 191.0,
+   "d": 66.8,
    "l": [
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_1526'}",
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_1516'}",
-    "Кіно: пул «drama» — 25 кандидатів"
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
+    "Кіно: пул «thriller» — 25 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
@@ -58852,10 +58909,10 @@
   },
   "🧸 Іграшки 18+": {
    "never": 1,
-   "t": "07.12 15:53",
-   "ts": 1796651609,
+   "t": "07.12 16:11",
+   "ts": 1796652715,
    "ok": true,
-   "d": 62.0,
+   "d": 61.5,
    "l": [
     "Запасна модель: The read operation timed out",
     "Запасна модель: The read operation timed out"
@@ -59314,7 +59371,8 @@
  "smm_last": "📈 <b>SMM І ТАРГЕТ · ДАЙДЖЕСТ ЗА ТИЖДЕНЬ</b> · 30.11–07.12\n<blockquote>🆕 <b>1.</b> <a href=\"https://blog.google/products-and-platforms/products/youtube/youtube-recap-2026/\">Згадайте свій рік за допомогою підсумку YouTube</a>\n<i>Look back at your year with YouTube Recap</i> · 🔤</blockquote>\n<blockquote>🆕 <b>2.</b> <a href=\"https://blog.google/products-and-platforms/products/youtube/youtube-top-trends-creators-songs-2026/\">Ось списки YouTube на кінець 2026 року</a>\n<i>YouTube’s 2026 end-of-year lists are here</i> · 🔤</blockquote>\n<blockquote>🆕 <b>3.</b> <a href=\"https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/\">Спробуйте Pillowfort – експериментальний інструмент для створення ігор, розроблений разом із розробниками ігор</a>\n<i>Try Pillowfort, an experimental game creation tool built with game creators</i> · 🔤</blockquote>\n<blockquote>🆕 <b>4.</b> <a href=\"https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/\">Представляємо інструкції під час розмови в API Gemini</a>\n<i>Introducing mid-conversation instructions in the Gemini API</i> · 🔤</blockquote>\n<blockquote>🆕 <b>5.</b> <a href=\"https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/\">Останні новини про ШІ, які ми оголосили в листопаді 2026 року</a>\n<i>The latest AI news we announced in November 2026</i> · 🔤</blockquote>\n<blockquote>🆕 <b>6.</b> <a href=\"https://blog.google/innovation-and-ai/technology/health/medgemma-2/\">Представляємо MedGemma 2: нашу найсучаснішу відкриту модель для сфери охорони здоров’я</a>\n<i>Introducing MedGemma 2: our most advanced open model for healthcare</i> · 🔤</blockquote>\n<blockquote>🆕 <b>7.</b> <a href=\"https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/\">3 святкові тренди для Близнюків – і підказки, які варто спробувати</a>\n<i>3 Gemini holiday trends — and prompts to try</i> · 🔤</blockquote>\n<blockquote>🆕 <b>8.</b> <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/\">Представляємо Gemini 4 Live і Gemini 4 Live Translate</a>\n<i>Introducing Gemini 4 Live and Gemini 4 Live Translate</i> · 🔤</blockquote>\n<blockquote>🆕 <b>9.</b> <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/\">Подивіться, що створюють 14 розробників за допомогою моделей Gemini 4</a>\n<i>See what 14 builders are making with Gemini 4 models</i> · 🔤</blockquote>\n<blockquote>🆕 <b>10.</b> <a href=\"https://blog.google/products-and-platforms/products/photos/google-photos-video-maker/\">Створюйте довершені відео з повсякденних кліпів у Google Фото.</a>\n<i>Create polished videos out of your everyday clips in Google Photos.</i> · 🔤</blockquote>\n\n<i>🆕 нова функція · 🎯 реклама · 📊 алгоритми · 👀 тести й чутки</i>\n<i>🔤 ШІ недоступний — заголовки перекладено автоматично (MyMemory / Google), без пояснень; 🇬🇧 — не вдалося перекласти</i>\n§RT:smm:202650\n§§\n💬 <b>ФІШКИ ВІД ПРАКТИКІВ</b> · за тиждень\n<blockquote>💬 <b>1. Не робіть висновків про наміри на основі дій у Meta Ads</b> · Jon Loomer · 🔤 автопереклад\n<a href=\"https://www.jonloomer.com/assume-intent-meta-ads/\">джерело</a></blockquote>\n<blockquote>💬 <b>2. Просувайте до 5 дописів в одному оголошенні</b> · Jon Loomer · 🔤 автопереклад\n<a href=\"https://www.jonloomer.com/qvt/promote-up-to-5-posts/\">джерело</a></blockquote>\n<blockquote>💬 <b>3. Оновлення звітності про атрибуцію кліків, що набуває чинності 5 листопада</b> · Jon Loomer · 🔤 автопереклад\n<a href=\"https://www.jonloomer.com/qvt/click-attribution-reporting-update/\">джерело</a></blockquote>\n<blockquote>💬 <b>4. Як розвивати свій бізнес за допомогою реклами у Facebook та Instagram за 5 доларів на день</b> · Social Media Examiner · 🔤 автопереклад\n<a href=\"https://www.socialmediaexaminer.com/how-to-grow-your-business-with-5-a-day-facebook-and-instagram-ads/\">джерело</a></blockquote>\n<blockquote>💬 <b>5. Управління навичками ШІ, агенти Grok Bot Chief of Staff та новини галузі</b> · Social Media Examiner · 🔤 автопереклад\n<a href=\"https://www.socialmediaexaminer.com/ai-skills-management-grok-bot-chief-of-staff-agents-and-industry-news/\">джерело</a></blockquote>\n<blockquote>💬 <b>6. Як створити мозок ШІ: ніколи не пояснюйте, не повторюйте та не завантажуйте повторно</b> · Social Media Examiner · 🔤 автопереклад\n<a href=\"https://www.socialmediaexaminer.com/how-to-build-an-ai-brain-never-re-explain-repeat-or-re-upload-again/\">джерело</a></blockquote>\n<blockquote>💬 <b>7. Редагування рілсів, функції конвертації для TikTok та новини галузі</b> · Social Media Examiner · 🔤 автопереклад\n<a href=\"https://www.socialmediaexaminer.com/reels-edits-tiktok-conversion-features-and-industry-news/\">джерело</a></blockquote>\n<blockquote>💬 <b>8. Як використовувати нові функції коментування в TikTok для прискорення конверсії</b> · Social Media Examiner · 🔤 автопереклад\n<a href=\"https://www.socialmediaexaminer.com/how-to-use-new-tiktok-comment-features-to-speed-up-conversion/\">джерело</a></blockquote>\n<blockquote>💬 <b>9. Виправлення результатів роботи ШІ, централізовані робочі простори ШІ та новини галузі</b> · Social Media Examiner · 🔤 автопереклад\n<a href=\"https://www.socialmediaexaminer.com/fixing-ai-output-centralized-ai-workspaces-and-industry-news/\">джерело</a></blockquote>\n<blockquote>💬 <b>10. Найкращий час для публікації в Instagram [дані за 2027 рік]</b> · Hootsuite · 🔤 автопереклад\n<a href=\"https://blog.hootsuite.com/best-time-to-post-on-instagram/\">джерело</a></blockquote>\n§RT:smm:202650p",
  "kp_at": {
   "mix": "2026-12-07T15:15:54.982854+02:00",
-  "drama": "2026-12-07T15:20:49.770230+02:00"
+  "drama": "2026-12-07T15:20:49.770230+02:00",
+  "thriller": "2026-12-07T16:10:50.396366+02:00"
  },
  "rad_runs": [
   {
