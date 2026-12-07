@@ -1925,6 +1925,33 @@ def smm_chunks(head: str, blocks: list, tail: str) -> str:
     return SPLIT.join(p_ for p_ in parts if p_)
 
 
+def tr_uk(texts: list) -> list:
+    """🛟 Запасний переклад заголовків EN→UK без Gemini: MyMemory (безкоштовне API, без ключа й без email) → Google Translate (gtx).
+    Повертає список того ж розміру; де не вдалося — None."""
+    out = []
+    for t in texts:
+        t = str(t or "")[:450]; got = None
+        if t:
+            try:
+                r = http_json("https://api.mymemory.translated.net/get?" + urllib.parse.urlencode({"q": t, "langpair": "en|uk"}))
+                cand = ((r or {}).get("responseData") or {}).get("translatedText") or ""
+                if cand and (r or {}).get("responseStatus") in (200, "200") and not re.search(r"MYMEMORY WARNING|QUERY LENGTH", cand, re.I) and re.search(r"[а-яіїєґ]", cand, re.I):
+                    got = html.unescape(cand)
+            except Exception:
+                pass
+            if not got:
+                try:
+                    r = http_json("https://translate.googleapis.com/translate_a/single?" + urllib.parse.urlencode({"client": "gtx", "sl": "en", "tl": "uk", "dt": "t", "q": t}))
+                    cand = "".join(seg[0] for seg in (r[0] or []) if seg and seg[0])
+                    if re.search(r"[а-яіїєґ]", cand, re.I):
+                        got = cand
+                except Exception:
+                    pass
+        out.append(got)
+    print(f"Запасний переклад: {sum(1 for x in out if x)}/{len(texts)}")
+    return out
+
+
 def gemini_safe(*a, **k) -> str:
     """gemini(), але без винятку: ліміт/недоступність → порожньо (далі спрацює запасний варіант)."""
     try:
@@ -2024,15 +2051,19 @@ def build_smm(st: dict, now: datetime) -> str | None:
             print("SMM: Gemini недоступний — дайджест відкладено, повторю пізніше (до 20 год)")
             return None
         print("SMM: Gemini недоступний понад 20 год — надсилаю заголовки без обробки")
+        trs = tr_uk([it["title"] for it in items[:10]])  # 🛟 хоча б заголовки українською (без ШІ)
         for n_, it in enumerate(items[:10], 1):
-            blocks.append(f'<blockquote>🆕 <b>{n_}.</b> <a href="{html.escape(it["link"])}">{esc(it["title"])}</a> · 🇬🇧</blockquote>')
+            tr_ = trs[n_ - 1]
+            blocks.append(f'<blockquote>🆕 <b>{n_}.</b> <a href="{html.escape(it["link"])}">{esc(tr_ or it["title"])}</a>' +
+                          (f'\n<i>{esc(it["title"])}</i> · 🔤</blockquote>' if tr_ else ' · 🇬🇧</blockquote>'))
             st.setdefault("smm_links", []).append(it["link"])
     st.pop("smm_fail_since", None)
     st["smm_links"] = st.get("smm_links", [])[-500:]
     if not blocks:
         return None
     text = smm_chunks(head, blocks, "\n<i>🆕 нова функція · 🎯 реклама · 📊 алгоритми · 👀 тести й чутки</i>" +
-                      ("\n<i>🇬🇧 ШІ-перекладач був недоступний понад добу — заголовки в оригіналі</i>" if any("· 🇬🇧</blockquote>" in b for b in blocks) else ""))   # усі 10 — за потреби кількома повідомленнями
+                      ("\n<i>🔤 ШІ недоступний — заголовки перекладено автоматично (MyMemory / Google), без пояснень; 🇬🇧 — не вдалося перекласти</i>"
+                       if any("· 🔤</blockquote>" in b or "· 🇬🇧</blockquote>" in b for b in blocks) else ""))   # усі 10 — за потреби кількома повідомленнями
     practice = build_smm_practice(st, now)            # друге повідомлення — фішки практиків (Reddit, блоги, Medium)
     wk = f"{now:%G%V}"                                # 👍/👎 під дайджестом — для статистики
     return text + f"\n§RT:smm:{wk}" + (SPLIT + practice + f"\n§RT:smm:{wk}p" if practice else "")
@@ -2182,9 +2213,14 @@ def build_smm_practice(st: dict, now: datetime | None = None) -> str | None:
     if len(items) < 10:                               # ШІ обрав менше 10 — добираємо до 10
         items += smm_fill(cands, [q["n"] for q in items], 10 - len(items), "practice")
     blocks = []
+    raw_ix = [k for k, x in enumerate(items[:10]) if not (x.get("tip") or x.get("summary"))]
+    if raw_ix:                                        # 🛟 ШІ не дав опису — хоча б заголовок українською
+        for k, tr_ in zip(raw_ix, tr_uk([items[k].get("title") for k in raw_ix])):
+            if tr_:
+                items[k]["title_uk"] = tr_
     for k, x in enumerate(items[:10], 1):
         c = cands[int(x["n"])]
-        blocks.append("<blockquote>" + f"💬 <b>{k}. {esc(x.get('title'))}</b> · {esc(c['src'])}{'' if x.get('tip') or x.get('summary') else ' · 🇬🇧 без перекладу'}\n"
+        blocks.append("<blockquote>" + f"💬 <b>{k}. {esc(x.get('title_uk') or x.get('title'))}</b> · {esc(c['src'])}{'' if x.get('tip') or x.get('summary') else (' · 🔤 автопереклад' if x.get('title_uk') else ' · 🇬🇧 без перекладу')}\n"
                       + (f"{esc(x.get('summary'))}\n" if x.get("summary") else "") + (f"💡 {esc(x.get('tip'))}\n" if x.get("tip") else "") +
                       f'{c["meta"]}<a href="{html.escape(c["link"])}">джерело</a></blockquote>')
         if c.get("id"):
