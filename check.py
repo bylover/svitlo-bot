@@ -3388,6 +3388,7 @@ SX_POS = [   # пози — ілюстрації з Wikimedia Commons (лише 
     ("69", "69", "69 sex position drawing", "https://en.wikipedia.org/wiki/69_(sex_position)")]
 SX_JOURNALS = re.compile(r"sex|sexual|jama|bmj|lancet|plos|urolog|bju|nature|science|gynec|obstet|psycholog|marital|relationship", re.I)
 SX_FILE = Path("sexed.json")
+SX_FAST = {"on": False}                               # 🖼 прискорене оновлення зображень (адмін-кнопка)
 
 
 def pubmed(term: str, mindate: str, n: int = 8) -> list[dict]:
@@ -3666,7 +3667,7 @@ def sx_pose_images(db_: dict, now: datetime) -> bool:
     pc = db_.setdefault("poscap", {})                # стаття → {at, items:[{file, cap, …info}]}
     fresh = lambda x: x and x.get("at", "") >= (now.date() - timedelta(days=90)).isoformat()
     ch = False
-    for art in [a for a in POSE_ARTS if not fresh(pc.get(a))][:3]:
+    for art in [a for a in POSE_ARTS if not fresh(pc.get(a))][:6 if SX_FAST["on"] else 3]:
         if _time.time() < WIKI_BLOCK["until"]:
             break
         try:
@@ -3682,7 +3683,7 @@ def sx_pose_images(db_: dict, now: datetime) -> bool:
         pc[art] = {"at": now.date().isoformat(), "items": [{"file": f, "cap": caps.get(f, ""), **info[f]} for f in files if f in info]}
         ch = True
         print(f"🛏 Пози: «{art}» — зображень {len(pc[art]['items'])}, з підписом {sum(1 for x in pc[art]['items'] if x['cap'])}")
-    if not ch and db_.get("posimg2"):
+    if not ch and db_.get("posimg2") and not [e for e in POS_BASE_EN if e not in db_["posimg2"] and (db_.get("posimg_cs_at") or {}).get(e, "") < (now.date() - timedelta(days=30)).isoformat()]:
         return False
     names = list(dict.fromkeys(POS_BASE_EN + [str(x.get("en")) for x in db_.get("poscat") or [] if x.get("en")] + ["Standing carry"]))
     pool = [x for a in POSE_ARTS for x in (pc.get(a) or {}).get("items", [])]
@@ -3696,6 +3697,24 @@ def sx_pose_images(db_: dict, now: datetime) -> bool:
         hit.sort(key=lambda x: (x["kind"] == "photo", not x.get("cap")))   # спершу малюнки-схеми з підписом, потім історична графіка
         if hit:
             out[en] = hit[:3]
+    cs = db_.setdefault("posimg_cs", {})            # 🛟 обхід: пошук Commons для поз без підписаного малюнка (по 3 за запуск, повтор раз на 30 днів)
+    tried = db_.setdefault("posimg_cs_at", {})
+    for en in [e for e in names if e not in out and tried.get(e, "") < (now.date() - timedelta(days=30)).isoformat()][:6 if SX_FAST["on"] else 3]:
+        if _time.time() < WIKI_BLOCK["until"]:
+            break
+        try:
+            got = pose_commons(en)
+        except Exception as e:
+            if "429" in str(e):
+                WIKI_BLOCK["until"] = _time.time() + 3600
+            break
+        tried[en] = now.date().isoformat()
+        if got:
+            cs[en] = got
+            print(f"🛏 «{en}»: малюнок знайдено пошуком Commons ({got[0].get('by', '')[:30]})")
+    for en, v in cs.items():
+        if en not in out and v:
+            out[en] = v
     db_["posimg2"] = out
     miss = [en for en in names if en not in out]
     print(f"🛏 Пози з малюнком за підписом: {len(out)}/{len(names)}" + (f" · без малюнка: {', '.join(miss[:12])}" if miss else ""))
@@ -3719,11 +3738,62 @@ MED_Q = {   # ключ → (запити пошуку на Commons, обовʼя
 MED_SRC = re.compile(r"openstax|servier", re.I)
 
 
+SERVIER_CATS = ["https://smart.servier.com/category/anatomy-and-the-human-body/reproductive-system/",
+                "https://smart.servier.com/category/anatomy-and-the-human-body/reproductive-system/page/2/",
+                "https://smart.servier.com/category/anatomy-and-the-human-body/reproductive-system/page/3/",
+                "https://smart.servier.com/category/anatomy-and-the-human-body/reproductive-system/female-genitalia/",
+                "https://smart.servier.com/category/anatomy-and-the-human-body/reproductive-system/female-genitalia/page/2/",
+                "https://smart.servier.com/category/anatomy-and-the-human-body/reproductive-system/male-genitalia/"]
+
+
+def servier_catalog(db_: dict, now: datetime) -> list:
+    """Каталог Servier Medical Art (репродуктивна система): назва з адреси сторінки + картинка. Кеш у sexed.json на 60 днів."""
+    c = db_.get("servier") or {}
+    if c.get("at", "") >= (now.date() - timedelta(days=60)).isoformat() and c.get("items"):
+        return c["items"]
+    out, seen = [], set()
+    for url in SERVIER_CATS:
+        try:
+            h = http_text(url)
+        except Exception as e:
+            print(f"Servier {url.split('/')[-2]}: {err_text(e)[:50]}"); continue
+        for part in re.split(r'href="https://smart\.servier\.com/smart_image/', h)[1:]:
+            slug = part.split('"', 1)[0].strip("/")
+            im = re.search(r'(https://smart\.servier\.com/wp-content/uploads/[^"\'\s]+?\.(?:png|jpe?g))', part[:2500], re.I)
+            if not slug or not im or slug in seen:
+                continue
+            seen.add(slug)
+            out.append({"url": im.group(1), "page": f"https://smart.servier.com/smart_image/{slug}/", "lic": "CC BY 4.0", "by": "Servier Medical Art",
+                        "title": slug.replace("-", " "), "cap": re.sub(r"-\d+$", "", slug).replace("-", " "), "kind": "draw", "set": "Servier Medical Art"})
+    print(f"🩺 Servier напряму: {len(out)} ілюстрацій")
+    db_["servier"] = {"at": now.date().isoformat() if out else (now.date() - timedelta(days=55)).isoformat(), "items": out}
+    return out
+
+
+def pose_commons(en: str) -> list:
+    """🛟 Обхід для пози без підписаного малюнка: пошук на Commons за назвою пози; беремо лише малюнки (не фото), де назва/опис описує саме цю позу."""
+    res = []
+    for q in (f"{en} sex position drawing", f"{en} Seedfeeder"):
+        _time.sleep(1.2)
+        r = http_json("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode({
+            "action": "query", "format": "json", "list": "search", "srnamespace": 6, "srlimit": 10, "srsearch": q}), headers=WIKI_UA)
+        res += [x["title"] for x in (r.get("query") or {}).get("search", []) if x["title"] not in res]
+    info = commons_info(res[:20]) if res else {}
+    out = []
+    for f, x in info.items():
+        blob_ = f"{f} {x.get('title', '')} {x.get('by', '')}"
+        if (x["kind"] == "draw" and not GAL_SKIP.search(f) and pose_match(en, x.get("title", ""), f)
+                and re.search(r"\bsex|position|coit|intercourse|erotic|kama ?sutra|seedfeeder|making love", blob_, re.I)):   # лише сексуальний контекст (не «метелик-комаха»)
+            out.append({**x, "file": f, "cap": x.get("title", "")[:140]})
+    out.sort(key=lambda x: "seedfeeder" not in (x.get("by", "") + x["file"]).lower())
+    return out[:2]
+
+
 def sx_med_images(db_: dict, now: datetime) -> bool:
     """🩺 Схеми OpenStax/Servier для анатомії, «Чоловічого здоровʼя» й «Етапів життя» → db_["gal"]["med_<ключ>"] (по 3 ключі за запуск, раз на 180 днів)."""
     gal, ch = db_.setdefault("gal", {}), False
     fresh = lambda x: x and x.get("at", "") >= (now.date() - timedelta(days=180)).isoformat()
-    for k, (qs, must) in [x for x in MED_Q.items() if not fresh(gal.get("med_" + x[0]))][:3]:
+    for k, (qs, must) in [x for x in MED_Q.items() if not fresh(gal.get("med_" + x[0]))][:6 if SX_FAST["on"] else 3]:
         if _time.time() < WIKI_BLOCK["until"]:
             break
         files = []
@@ -3749,7 +3819,13 @@ def sx_med_images(db_: dict, now: datetime) -> bool:
             if MED_SRC.search(blob) and re.search(must, blob, re.I):   # лише набори OpenStax / Servier і лише потрібний орган
                 items.append({**x, "kind": "draw", "cap": re.sub(r"^File:|\.\w+$", "", f)[:120],
                               "set": "OpenStax" if re.search("openstax", blob, re.I) else "Servier Medical Art"})
-        gal["med_" + k] = {"at": now.date().isoformat(), "items": items[:4]}
+        if not items:                                 # 🛟 обхід 1: Commons не знайшов — беремо напряму з каталогу Servier Medical Art (CC BY 4.0)
+            items = [x for x in servier_catalog(db_, now) if re.search(must, x["cap"], re.I)][:3]
+            if items:
+                print(f"🩺 Схеми «{k}»: Commons — 0, Servier напряму — {len(items)}")
+        if not items and (gal.get("med_" + k) or {}).get("items"):
+            items = gal["med_" + k]["items"]          # 🛟 обхід 2: лишаємо попередні
+        gal["med_" + k] = {"at": now.date().isoformat() if items else (now.date() - timedelta(days=170)).isoformat(), "items": items[:4]}   # порожньо — повтор через ~10 днів
         ch = True
         print(f"🩺 Схеми «{k}»: знайдено {len(items)} (OpenStax {sum(1 for x in items if x['set'] == 'OpenStax')}, Servier {sum(1 for x in items if x['set'] != 'OpenStax')})")
     return ch
@@ -3765,7 +3841,8 @@ def sx_galleries(db_: dict, now: datetime) -> bool:
     gal, pg, ch = db_.setdefault("gal", {}), db_.setdefault("posgal", {}), False
     fresh = lambda x: x and x.get("at", "") >= (now.date() - timedelta(days=90)).isoformat()
     todo = [("g", k, a) for k, a in WIKI_GAL.items() if not fresh(gal.get(k))] + [("p", k, a) for k, a in WIKI_POS.items() if not fresh(pg.get(k))]
-    for typ, k, art in todo[:4]:
+    todo.sort(key=lambda t: bool(((gal if t[0] == "g" else pg).get(t[1]) or {}).get("items")))   # спершу ті, де зображень ще немає зовсім
+    for typ, k, art in todo[:8 if SX_FAST["on"] else 4]:
         if _time.time() < WIKI_BLOCK["until"]:
             break
         try:
@@ -3776,6 +3853,10 @@ def sx_galleries(db_: dict, now: datetime) -> bool:
                 break
             print(f"Галерея ({art}): {err_text(e)[:60]}")
             continue
+        old_ = ((gal if typ == "g" else pg).get(k) or {}).get("items") or []
+        if not items and old_:                        # 🛟 обхід: стаття тимчасово без вільних зображень / збій — лишаємо попередні
+            print(f"Галерея «{art}»: нових зображень 0 — лишаю попередні ({len(old_)})")
+            items = old_
         (gal if typ == "g" else pg)[k] = {"at": now.date().isoformat(), "items": items}
         ch = True
         print(f"Галерея «{art}»: схем {sum(1 for x in items if x['kind'] == 'draw')}, фото {sum(1 for x in items if x['kind'] == 'photo')}")
@@ -11489,6 +11570,10 @@ def main() -> None:
     slot = (now.hour * 12 + now.minute // 5) % len(heavy)
     rc_turn = st.get("rc_need", True) and (now.minute // 5) % 2 == 0   # через запуск, щоб інші задачі не чекали
     forced = (st.get("force_heavy") or []) + (["пп-страви"] if rc_turn and "пп-страви" not in (st.get("force_heavy") or []) else [])
+    if st.get("sx_img_runs"):                         # 🖼 адмін «Оновити зображення 18+» — секс-освіта першою кілька запусків поспіль
+        forced = ["секс-освіта"] + [f_ for f_ in forced if f_ != "секс-освіта"]
+        SX_FAST["on"] = True                          # і вдвічі більше статей/схем за запуск
+        st["sx_img_runs"] = int(st["sx_img_runs"]) - 1
     if forced:                                        # позапланово (кнопка «🔄 Оновити підбірки») — спершу кіно й музика
         heavy = [h for h in heavy if h[0] in forced] + [h for h in heavy if h[0] not in forced]
         slot = 0
@@ -11538,7 +11623,7 @@ def main() -> None:
         st.pop("yt_last", None)
         st["yt_ver"] = 2
     if st.get("smm_ver") != 4:                        # суворі дати (без старих статей) — перебудовуємо SMM
-        st.pop("smm_last", None)
+        (st.get("smm_last") and st.__setitem__("smm_prev", st["smm_last"])); st.pop("smm_last", None)
         st.pop("smm_pool", None)
         st["smm_ver"] = 4
     if worker_req.get("rad"):                         # 👑 «🎯 Зібрати Радар зараз»
@@ -11551,6 +11636,11 @@ def main() -> None:
             st["thr_at"] = 0
         for c in worker_req["thr"]:
             direct_m.append((str(c), "🧵 Збір Threads: запускаю в цьому проході" + ("" if APIFY_TOKEN else " — ⚠️ немає секрету APIFY_TOKEN у GitHub"), None))
+    if worker_req.get("sximg"):                       # 👑 🧪 «🖼 Оновити зображення 18+»
+        st["sx_img_runs"] = 8
+        for c in worker_req["sximg"]:
+            direct_m.append((str(c), "🖼 Оновлення зображень 18+ запущено: 8 запусків поспіль (~40–80 хв) — медичні схеми OpenStax/Servier, малюнки поз, галереї статей. "
+                                     "Прогрес — 👑 🧪 Логи → «💞 18+» → «🧪 Тест розділів 18+».", None))
     if worker_req.get("rebuild"):                     # 👑 «🔄 Оновити підбірки»: кіно, музика, Сільпо, ТЦ — позапланово (18+, SMM, здоровʼя — за розкладом)
         st["silpo_day"] = ""
         for v_ in (st.get("silpo_by") or {}).values():
@@ -11561,7 +11651,8 @@ def main() -> None:
             MUSIC_FILE.write_text(json.dumps(mdb_, ensure_ascii=False, separators=(",", ":")), "utf-8")
         except Exception:
             pass
-        st.pop("smm_last", None); st["smm_rebuild"], st["smm_try"] = True, ""   # 📈 SMM-дайджест — перезібрати (без розсилки, лише в розділі)
+        (st.get("smm_last") and st.__setitem__("smm_prev", st["smm_last"])); st.pop("smm_last", None); st["smm_rebuild"], st["smm_try"] = True, ""   # 📈 SMM-дайджест — перезібрати (без розсилки, лише в розділі)
+        st["smm_fail_since"] = 1                      # ручне оновлення: якщо ШІ недоступний — одразу запасний варіант (оригінальні заголовки), а не порожньо
         st["force_heavy"] = ["smm-інструменти", "аромати", "найкращі аромати й догляд", "youtube для вас", "кіно-категорії", "режисери",
                              "prom.ua", "youtube канали", "кіно, пули", "музика", "здоров'я", "ігри PS5", "аудіокниги", "пп-страви", "кіномэтч"]   # нові розділи — першими
         st["ytch_week"] = ""                          # 📺 цікаві канали YouTube — теж заново
@@ -11579,6 +11670,9 @@ def main() -> None:
         for c in worker_req["rebuild"]:
             direct_m.append((str(c), "🔄 Позапланове оновлення запущено: 🛒 Сільпо (основна й підписників) — ~10–20 хв; 🍿 кіно й 🎵 музика — "
                                      "~30–60 хв; 🛍 ТЦ — окремим процесом ~10–15 хв; 🎮 ігри, 🎧 аудіокниги, 🥗 ПП-страви — протягом кількох годин по черзі. 18+ і SMM оновлюються за своїм розкладом.", None))
+    if worker_req.get("smmre"):                       # 👑 «🔄 Перезібрати SMM зараз»: новий дайджест + фішки — лише адміну, без розсилки
+        (st.get("smm_last") and st.__setitem__("smm_prev", st["smm_last"])); st.pop("smm_last", None); st["smm_fail_since"] = 1; st["smmt_force"] = True
+        smm_req = list(dict.fromkeys(smm_req + [str(c) for c in worker_req["smmre"]]))
     # 9) SMM і таргет — пн о 13:00 (вам, дружині та підписникам, які це ввімкнули); меню — той самий дайджест тижня
     smm_due = (now.weekday() == SMM_WEEKDAY and SMM_HOUR <= now.hour < SMM_HOUR + 4
                and st.get("smm_week") != week_key and f"smm:{week_key}" in claim([f"smm:{week_key}"], 6 * 3600))
@@ -11591,15 +11685,18 @@ def main() -> None:
             smm_req = [c for c in smm_req if c not in audience("smm")]
     if not st.get("smm_last") and not st.get("smm_try") == now.strftime("%Y-%m-%d %H"):
         st["smm_try"] = now.strftime("%Y-%m-%d %H")   # дайджесту ще немає — збираємо заздалегідь, без розсилки
+        st["smm_fail_since"] = 1                      # показати нема чого — не чекаємо ШІ 20 год, одразу запасний варіант (оригінальні заголовки)
         sm = build_smm(st, now)
         if sm:
             st["smm_last"] = sm
     if smm_req and not st.get("smm_last"):
+        st["smm_fail_since"] = 1                      # запит людини — відповідаємо зараз, навіть без ШІ
         sm = build_smm(st, now)
         if sm:
             st["smm_last"] = sm
     for c in smm_req:
-        direct_m.append((c, st.get("smm_last") or "📈 Не вдалося зібрати дайджест, спробуйте пізніше.", None))
+        direct_m.append((c, st.get("smm_last") or (("📈 <i>Новий дайджест зібрати не вдалося (джерела чи ШІ недоступні) — показую попередній.</i>\n\n" + st["smm_prev"]) if st.get("smm_prev")
+                                                  else "📈 Не вдалося зібрати дайджест: джерела новин не відповіли. Спробуйте за годину."), None))
 
     # 10) Сільпо: ср — знімок цін; чт о 13:00 — топ акцій (вам, дружині, підписникам із темою); меню — топ тижня
     if (not SILPO_BRANCH and not (st.get("silpo_branch") or {}).get("store")
