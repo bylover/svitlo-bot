@@ -770,7 +770,7 @@
   "m842924",
   "m674324"
  ],
- "gh_beat": "2026-12-07T07:55:53.201654+02:00",
+ "gh_beat": "2026-12-07T08:01:07.389733+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -956,7 +956,27 @@
   "JLcOg46bm1M",
   "1qP64-ol-Qw",
   "SunDVNZndw4",
-  "j6TRYd5dEUg"
+  "j6TRYd5dEUg",
+  "WmPaym1uqpU",
+  "7jAUdWnxbKM",
+  "KeOxja7saNU",
+  "6qLGNzaxqDY",
+  "Txr8DeX4QQI",
+  "EaEMR5n7MXw",
+  "OzB99-G8sw8",
+  "Yd440oO0K80",
+  "um6WTSn-zgU",
+  "rCbX1dqbYpw",
+  "cJDN_gfktt0",
+  "nbVkPXAdGYA",
+  "WEm4hH8v2WQ",
+  "V6mlkLFCEB8",
+  "SIT7o_gr6Fg",
+  "t2eDO7IbvAE",
+  "hLgLlv304ME",
+  "C3eRzEQswxs",
+  "jcTS8gHWPLA",
+  "1rwueZ7wLUs"
  ],
  "content_day": "2026-11-26",
  "content_pool": [
@@ -2981,14 +3001,14 @@
    "note": ""
   },
   "🥗 ПП-страви": {
-   "at": "07.12 07:52",
-   "ts": 1796622724,
+   "at": "07.12 08:04",
+   "ts": 1796623441,
    "ok": true,
    "note": ""
   },
   "пп-страви": {
-   "at": "07.12 07:52",
-   "ts": 1796622724,
+   "at": "07.12 08:04",
+   "ts": 1796623441,
    "ok": true,
    "note": ""
   },
@@ -3095,14 +3115,14 @@
    "note": ""
   },
   "▶️ YouTube": {
-   "at": "30.11 08:01",
-   "ts": 1796018470,
+   "at": "07.12 08:01",
+   "ts": 1796623289,
    "ok": true,
-   "note": "поріг 50 тис., у топі 20 з 28"
+   "note": "поріг 30 тис., у топі 20 з 33"
   },
   "📈 SMM і таргет": {
-   "at": "23.11 08:04",
-   "ts": 1795413853,
+   "at": "07.12 08:05",
+   "ts": 1796623514,
    "ok": true,
    "note": ""
   },
@@ -3424,149 +3444,159 @@
   "https://www.socialmediatoday.com/news/threads-teases-coming-ipad-app/875561/",
   "https://www.socialmediatoday.com/news/pinterest-simplifies-parental-controls/875554/",
   "https://blog.google/innovation-and-ai/technology/developers-tools/file-slicing-controls/",
-  "https://news.google.com/rss/articles/CBMibEFVX3lxTE1sZFE5cDI5WHJYS2lzTnZXTHVYMTdQWUp6NFkzSzBYRy1hdEFQTm1La3laSk1hYjN1RVJ6bV9uZ01IOUcyNDJTMGIwcW91MmRMV2N1Y1dPaEF1OWxwMkI4OUdTOEhlMmY0Rk4tTw?oc=5"
+  "https://news.google.com/rss/articles/CBMibEFVX3lxTE1sZFE5cDI5WHJYS2lzTnZXTHVYMTdQWUp6NFkzSzBYRy1hdEFQTm1La3laSk1hYjN1RVJ6bV9uZ01IOUcyNDJTMGIwcW91MmRMV2N1Y1dPaEF1OWxwMkI4OUdTOEhlMmY0Rk4tTw?oc=5",
+  "https://about.fb.com/news/2026/12/one-year-update-on-metas-compliance-with-australias-social-media-ban/",
+  "https://about.fb.com/news/2026/12/meta-continues-sextortion-crackdown-with-enhanced-detection-and-law-enforcement-collaboration/",
+  "https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/",
+  "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/",
+  "https://about.fb.com/news/2026/12/build-your-facebook-dating-profile-with-instagram/",
+  "https://about.fb.com/news/2026/12/new-ways-to-find-start-and-join-communities-on-threads/",
+  "https://about.fb.com/news/2026/11/king-shah-rukh-khan-at-house-of-instagram-storytelling-lessons-creative-risk-taking-and-a-new-song-release/",
+  "https://www.socialmediatoday.com/news/youtube-tests-watch-with-expansion/876517/",
+  "https://www.socialmediatoday.com/news/linkedin-teases-new-posting-features/876516/",
+  "https://www.socialmediatoday.com/news/tiktok-shares-top-trends-for-2026/876514/"
  ],
- "smm_pool_day": "2026-11-24",
+ "smm_pool_day": "2026-12-07",
  "smm_pool": [
   {
    "src": "Jon Loomer",
-   "title": "Custom Attribution Setup in Events Manager",
-   "link": "https://www.jonloomer.com/qvt/custom-attribution-setup/",
-   "text": "You can now set up custom attribution… Meta announced custom attribution recently as a way to provide different options for how conversions are reported. If you use a third-party analytics partner, in particular, this could prove useful. How to Set It Up Within the Settings tab of Events Manager, you may see a new section for “Custom attribution source.” Click “Add New” and you’ll have two options: Connect your own analytics tool Connect a partner platform If you’re already using Adobe Analytics, Northbeam, DV Rockerbox, or Triple Whale, the integration is easy. Otherwise, you’ll need to set up a custom attribution source . When you select an attribution model in the ad set, Custom Attribution is an option. Once you’ve completed the custom attribution source integration or setup, this option will be selectable. Should You Set Up Custom Attribution? Most advertisers screaming for custom attribution come from a place where the assumption is that Meta steals credit for conversions. This is usually based in a misunderstanding of how attribution works , as well as an unwillingness to understand their conversion results . It’s a shiny object, but I’d reserve this for very limited situations. You need to actually get the volume of results that have helped you determine that custom attribution is useful for you. And I doubt it’s worth the effort to set this up if you don’t have the partner integration option. It’s not something I’m using, but just know the option is there. The post Custom Attribution Setup in Events Manager appeared first on Jon Loomer Digital .",
-   "date": "23.11"
+   "title": "Don’t Assume Intent From a Meta Ads Action",
+   "link": "https://www.jonloomer.com/assume-intent-meta-ads/",
+   "text": "One of the most common mistakes Meta advertisers make is they assume intent from an action. They think that a click means effective ad copy, a ThruPlay means interest in a video, or even a form completion means desire for a quote. It can mean these things. But it often doesn’t. If you’ve followed me long enough, you know my common refrain: “The Meta ads algorithm is literal.” When you understand this, you’re less likely to make these mistakes. You’ll also be able to prevent problems before they happen and more easily detect them when they do. The reason that assuming intent can be such a problem is that it ultimately clouds advertiser judgment and decision making. You can act on data that doesn’t necessarily mean what you think it means. My lessons on this very real problem began in 2012, but they remain relevant today. Allow me to take you through the journey of how these mistakes have shown themselves in my own advertising, and what we can learn from them. A “Like” May Not Mean a Like Those of us who have been doing this long enough remember Facebook advertising before website conversions. The most powerful thing you could do was build your audience using ads. And it was so, so cheap. In 2012, Facebook introduced campaigns optimized for specific actions, including Page likes and link clicks. Here’s how Meta explained it: Your ad or sponsored story will automatically show to the people who are most likely to take the action you have selected as your objective. Once my ads started generating results that seemed too good to be true , this language became more important. I dug deeper, and it all made sense. I was getting page likes for pennies. Once I started researching the people liking my page from these ads, I spotted a commonality: These were serial likers who would like dozens or hundreds of pages at a time. So when I started getting results, I felt really good about myself. “These people must really think I’m great.” I thought I was building an audience of people who cared about what I had to say, but I wasn’t. The language used to explain optimized delivery shared the reason why: “…automatically show to the people who are most likely to take the action you selected as your objective.” It didn’t matter whether these people cared about my page or focus. It didn’t matter whether these people would engage with anything I published. The only thing that mattered when my ads were shown to them was that there was a high probability that they would like my pa",
+   "date": "01.12"
   },
   {
    "src": "Jon Loomer",
-   "title": "First Impression Ads",
-   "link": "https://www.jonloomer.com/qvt/first-impression-ads/",
-   "text": "This could end badly… A few weeks ago, Meta announced the test of a feature in the US called First Impression Ads . This allows advertisers to book the first ad people see in their feeds. Understand that this isn’t some new ad unit that will look any different or a new placement. It’s not new inventory at all. And that could be a problem. Why I’m Concerned This is simply giving advertisers the option to reserve the first ad spot in the feed that was otherwise available to everyone. I worry about the impact this may have. Presumably, this first impression is effective, and it would surely cost more. If it’s not any more effective, then there wouldn’t be a reason to reserve it. If it truly is more effective, it will be in high demand. So let’s assume that the biggest brands then eat up that first impression slot. That removes it from distribution for the rest of advertisers with small and medium-sized budgets. And if that first impression is then rarely available for these other brands, what will it do to results? They’d get worse, right? It all depends on how much results depend on that first impression slot now, and how available that slot becomes when this feature rolls out (assuming it moves beyond a test). Will It Move Beyond a Test? First Impression Ads could be an example of Meta profiting from demand for a select few, while hurting the product for the rest. Or maybe I’m missing something, but it seems like a terrible idea. Stay tuned while we wait to see what happens with this initial test. The post First Impression Ads appeared first on Jon Loomer Digital .",
-   "date": "23.11"
+   "title": "Promote Up to 5 Posts in a Single Ad",
+   "link": "https://www.jonloomer.com/qvt/promote-up-to-5-posts/",
+   "text": "You can promote five posts in a single ad now. First, choose the option to promote an existing post. Some advertisers are seeing this… Now you can select up to 5 posts, and we’ll show each person the one they’re most likely to engage with. What’s this all about? How it Works So when you create your ad, you’ll be able to select up to five posts, including organic posts, stories, and ad posts. You’ll then be able to edit the primary text and CTA button used for each post in your ad. So this is kind of a crazy option, but it continues a trend. It’s similar to using the multimedia experience ( new creative workflow ) to upload up to 10 images or videos for an ad. This new option is kind of a Boost button on steroids. In both cases, it’s basically redefining the purpose of an ad, which is essentially taking on the role of an ad set. Should You Use It? Will you get better results by combining five posts in a single ad? My assumption is that this isn’t much different than separating these posts into 5 different ads in an ad set. But feel free to test it out. Ultimately, it’s all about consolidation, and I’m generally on board with that approach . The post Promote Up to 5 Posts in a Single Ad appeared first on Jon Loomer Digital .",
+   "date": "30.11"
+  },
+  {
+   "src": "Jon Loomer",
+   "title": "Click Attribution Reporting Update Effective November 5th",
+   "link": "https://www.jonloomer.com/qvt/click-attribution-reporting-update/",
+   "text": "You may have noticed an alert in Ads Manager about a change to conversion reporting. It’s confusing, not because of what is changing, but because it would be easy to assume this already changed months ago. Let me explain… The Alert You may have seen this message in Ads Manager… We’re evolving how we measure results. Starting November 5, 2026, click results will report website and in-store conversions, like purchases, only after link clicks. Engagement results will report these conversions after all other ad actions. When I first saw this, I was so confused. Yes, it’s worded poorly. But it seemed to be referencing the change to click attribution that happened months ago. But that couldn’t be it, right? Well, yeah, it could. If you click the button for “About this update,” it takes you to a March 3rd announcement . I remember this announcement because I wrote about it that day . The Change If you don’t recall that original announcement, here’s a refresher. Meta changed click attribution to only include clicks on a link. If you’re confused by that, you’d be forgiven. But previously, any click before a conversion was counted within click attribution. That means that “other” clicks (especially social clicks like comments, likes, and shares) prior to a conversion were moving out of click-through attribution. These 1-day social clicks before a conversion moved to a new Engage-Through attribution. But what’s weird is that we saw this change almost immediately in our ad sets. Engage-Through replaced Engaged-View. But based on this latest alert, the change didn’t impact reporting until November 5th. How is that possible? Who This Impacts Most This is potentially a big deal because you may see a drop in your reporting, which is bad timing during the holidays. But not everyone will notice a difference. If you are using the default 7-day click, 1-day view, and 1-day engage-through attribution settings for the Standard attribution model, the conversions resulting within a day of a social click will simply move to engage-through. You won’t see a change in results overall. But there is a group that could see a bigger impact. All conversions that happened 2-7 days after the social click will no longer be reported. And this situation is most likely to happen while isolating remarketing. So if your conversion numbers drop during these days, it’s something to monitor around the November 5th date. The post Click Attribution Reporting Update Effective November 5th appeared firs",
+   "date": "30.11"
   },
   {
    "src": "Social Media Examiner",
-   "title": "How to Build an AI Chief of Staff With Grok Bot",
-   "link": "https://www.socialmediaexaminer.com/how-to-build-an-ai-chief-of-staff-with-grok-bot/",
-   "text": "Wondering how to use AI agents to handle your email, follow-ups, and other tasks that eat up your workday? Want to know how to set up Grok Bot as an AI chief of staff that runs a team of AI bots for you? ​In this article, you’ll discover how to set up Grok Bot, build […] The post How to Build an AI Chief of Staff With Grok Bot appeared first on Social Media Examiner .",
-   "date": "24.11"
+   "title": "How to Grow Your Business With $5-a-Day Facebook and Instagram Ads",
+   "link": "https://www.socialmediaexaminer.com/how-to-grow-your-business-with-5-a-day-facebook-and-instagram-ads/",
+   "text": "Wondering how to run Facebook and Instagram ads on a small budget without hiring an expensive agency? Want a simple $5-a-day video ad strategy that turns viewers into customers? In this article, you’ll discover how to use $5-a-day Facebook and Instagram video ads to build an audience of future buyers, script videos that lower your […] The post How to Grow Your Business With $5-a-Day Facebook and Instagram Ads appeared first on Social Media Examiner .",
+   "date": "03.12"
   },
   {
    "src": "Social Media Examiner",
-   "title": "Meta Ads Cost Optimization, Short-Form Video Production, and Industry News",
-   "link": "https://www.socialmediaexaminer.com/meta-ads-cost-optimization-short-form-video-production-and-industry-news/",
-   "text": "New Social Media Marketing World speaker: Elizabeth Marberry joins Shannon McKinstrie, Brock Johnson, and Michelle Gifford to help marketers and creators grow on Instagram. See the Instagram speakers. Here’s a recap of the most important insights, trends, and updates you need to know about today! Catch up in minutes and go into the rest of […] The post Meta Ads Cost Optimization, Short-Form Video Production, and Industry News appeared first on Social Media Examiner .",
-   "date": "24.11"
+   "title": "AI Skills Management, Grok Bot Chief of Staff Agents, and Industry News",
+   "link": "https://www.socialmediaexaminer.com/ai-skills-management-grok-bot-chief-of-staff-agents-and-industry-news/",
+   "text": "Ends tomorrow: AI Business World tickets come with 90 days of AI Business Society free, plus $300 off. Claim my bonus. Friday is almost here! Before you unplug, here’s one last round of insights and updates. Whether you read them now or save them for later, you won’t want to miss these. In today’s edition: […] The post AI Skills Management, Grok Bot Chief of Staff Agents, and Industry News appeared first on Social Media Examiner .",
+   "date": "03.12"
   },
   {
    "src": "Social Media Examiner",
-   "title": "How to Create Authentic Short-Form Videos People Actually Watch",
-   "link": "https://www.socialmediaexaminer.com/how-to-create-authentic-short-form-videos-people-actually-watch/",
-   "text": "Struggling to create short-form videos that people actually watch instead of scrolling past? Wondering how to script, film, and edit Instagram Reels and TikTok videos on your phone that feel authentic and grow your audience? ​In this article, you’ll discover a simple framework for scripting, filming, and editing authentic short-form videos using nothing more than […] The post How to Create Authentic Short-Form Videos People Actually Watch appeared first on Social Media Examiner .",
-   "date": "19.11"
+   "title": "How to Build an AI Brain: Never Re-Explain, Repeat, or Re-Upload Again",
+   "link": "https://www.socialmediaexaminer.com/how-to-build-an-ai-brain-never-re-explain-repeat-or-re-upload-again/",
+   "text": "Tired of re-explaining your business to Claude or ChatGPT every time you start a new chat? Wondering how to build a central AI knowledge base that your team, your skills, and any AI tool can use? In this article, you’ll discover how to build an AI business brain with Claude in Notion so your AI […] The post How to Build an AI Brain: Never Re-Explain, Repeat, or Re-Upload Again appeared first on Social Media Examiner .",
+   "date": "01.12"
   },
   {
    "src": "Social Media Examiner",
-   "title": "Make GIFs in ChatGPT, Edit Videos With AI, and Industry News",
-   "link": "https://www.socialmediaexaminer.com/make-gifs-in-chatgpt-edit-videos-with-ai-and-industry-news/",
-   "text": "New at AI Business World: Callan Faulkner, Kinsey Soderberg, and Dr. Nici Sweaney join the AI lineup. Meet the AI speakers → Friday is almost here! Before you unplug, here’s one last round of insights and updates. Whether you read them now or save them for later, you won’t want to miss these. In today’s […] The post Make GIFs in ChatGPT, Edit Videos With AI, and Industry News appeared first on Social Media Examiner .",
-   "date": "19.11"
+   "title": "Reels Edits, TikTok Conversion Features, and Industry News",
+   "link": "https://www.socialmediaexaminer.com/reels-edits-tiktok-conversion-features-and-industry-news/",
+   "text": "Cyber Week: save $800 on All-Access tickets to Social Media Marketing World, and get 90 days of AI training free. Ends Friday. Save $800 on tickets Here’s a recap of the most important insights, trends, and updates you need to know about today! Catch up in minutes and go into the rest of the week […] The post Reels Edits, TikTok Conversion Features, and Industry News appeared first on Social Media Examiner .",
+   "date": "01.12"
   },
   {
    "src": "Social Media Examiner",
-   "title": "How to Build an AI Workspace That Lets You Delegate Real Work",
-   "link": "https://www.socialmediaexaminer.com/how-to-build-an-ai-workspace-that-lets-you-delegate-real-work/",
-   "text": "Tired of re-explaining your processes, templates, and preferences every time you open ChatGPT or Claude? Wondering how to set up an AI workspace that lets you delegate real work to AI and get the same reliable result every time? ​In this article, you’ll discover how to build an AI workspace, or AI office, of process […] The post How to Build an AI Workspace That Lets You Delegate Real Work appeared first on Social Media Examiner .",
-   "date": "17.11"
+   "title": "How To Use New TikTok Comment Features To Speed Up Conversion",
+   "link": "https://www.socialmediaexaminer.com/how-to-use-new-tiktok-comment-features-to-speed-up-conversion/",
+   "text": "Wondering how to turn TikTok comments into leads and sales when you can’t post links in comments or use a chatbot? Want to know how to use TikTok voice comments, comment polls, carousel comments, and Keyword Amplifier to move viewers closer to buying? ​In this article, you’ll discover how to use TikTok’s new comment features […] The post How To Use New TikTok Comment Features To Speed Up Conversion appeared first on Social Media Examiner .",
+   "date": "26.11"
   },
   {
    "src": "Social Media Examiner",
-   "title": "YouTube Customer Acquisition, Facebook Marketing Tactics, and Industry News",
-   "link": "https://www.socialmediaexaminer.com/youtube-customer-acquisition-facebook-marketing-tactics-and-industry-news/",
-   "text": "Creator Track news: Tim Schmoyer and Justin Moore join Derral Eves, Maria Wendt, and Sean Cannell at Social Media Marketing World. See the full lineup → Here’s a recap of the most important insights, trends, and updates you need to know about today! Catch up in minutes and go into the rest of the week […] The post YouTube Customer Acquisition, Facebook Marketing Tactics, and Industry News appeared first on Social Media Examiner .",
-   "date": "17.11"
+   "title": "Fixing AI Output, Centralized AI Workspaces, and Industry News",
+   "link": "https://www.socialmediaexaminer.com/fixing-ai-output-centralized-ai-workspaces-and-industry-news/",
+   "text": "Friday is almost here! Before you unplug, here’s one last round of insights and updates. Whether you read them now or save them for later, you won’t want to miss these. In today’s edition: Quick fix for generic AI output The AI office workspace that manages your work 🗞️ Industry news from Gemini, Muse, and […] The post Fixing AI Output, Centralized AI Workspaces, and Industry News appeared first on Social Media Examiner .",
+   "date": "26.11"
   },
   {
    "src": "Hootsuite",
-   "title": "48 LinkedIn statistics for 2026 to shape your strategy",
-   "link": "https://blog.hootsuite.com/linkedin-statistics/",
-   "text": "Key takeaways LinkedIn is still the world’s professional network. It has more than 1.4 billion members across 200 countries and regions, and Gen Z is its fastest-growing demographic . Decision-makers are on LinkedIn. The platform is home to 10 million C-level executives and 63 million decision makers. LinkedIn ads outperformed Google Search and Meta on return. B2B benchmarks show 121% ROAS for LinkedIn ads. Video is LinkedIn’s fastest-growing format. Video views rose 36% , and paid video ads grew 25% year-over-year . LinkedIn company and revenue statistics Before getting into audience data, it helps to know how big LinkedIn is as a business. Here’s where LinkedIn marketing sits inside Microsoft’s portfolio, and where the revenue comes from. 1. LinkedIn made $17.8 billion in 2025 LinkedIn generated $17.8 billion in 2025 (specifically $17.812 billion), up from $16.372 billion in 2024. That means LinkedIn revenue grew by about $1.4 billion year-over-year, before reaching $19.8 billion in fiscal 2026 . That revenue comes from three main business lines: Membership subscriptions: Premium and Sales Navigator plans Advertising sales: LinkedIn Marketing Solutions Recruitment solutions: LinkedIn Talent Solutions 2. LinkedIn’s revenue grew 12% year-over-year in Q3 2026 Microsoft’s latest quarterly earnings report says LinkedIn revenue increased 12% year-over-year in Q3 2026. 3. LinkedIn Premium surpassed $2 billion in annual revenue Subscriptions are becoming a bigger part of the story. LinkedIn Premium passed $2 billion in annual revenue for the first time in Q2 2025, a sign that members are paying for better visibility and reach. 4. Daniel Shapero became LinkedIn CEO in April 2026 LinkedIn named Dan Shapero as its new CEO in April 2026 . Shapero previously served as LinkedIn’s Chief Operating Officer and has been with the company since 2008. 5. LinkedIn turned 23 years old in 2026 LinkedIn officially launched on May 5, 2003, just nine months before Facebook launched at Harvard. It was founded by Reid Hoffman . Microsoft acquired LinkedIn in 2016. Ryan Roslansky led the company through its most recent growth period before Shapero stepped into the CEO role. 6. LinkedIn users are more satisfied than the average social media user LinkedIn earned a customer satisfaction score of 77 out of 100 in the American Customer Satisfaction Index for 2025, beating the overall social media average of 74. It also scored higher than Instagram, Reddit, Snapchat, Facebook, and X. Sourc",
-   "date": "24.11"
+   "title": "The best time to post on Instagram [2027 data]",
+   "link": "https://blog.hootsuite.com/best-time-to-post-on-instagram/",
+   "text": "Key takeaways Across over 1 million posts, Instagram engagement peaks in the late afternoon and early evening, with 3 PM to 7 PM the most reliable window on most weekdays. Mondays, Tuesdays, and Thursdays drive the strongest engagement. Sundays are the weakest day overall. Your best time to post depends on your industry, audience habits, content format, and time zone. Morning posts work best for consumer goods, retail, marketing, and media. Afternoon posts perform better for construction, finance, hospitality, and government. What is the overall best time to post on Instagram in 2027? The overall best time to post on Instagram is 3 PM to 7 PM on most weekdays, with Monday’s window extending to 9 PM and Wednesday peaking in a single hour around 5 PM. That late-afternoon stretch shows up again and again across our data as the point where people have stepped away from work and started scrolling. Here’s the quick reference for every day of the week, based on Hootsuite’s social media analysis . Day Best time window Monday 3 PM to 9 PM Tuesday 5 AM to 8 AM and 3 PM to 7 PM Wednesday 5 PM Thursday 4 PM to 5 PM Friday 4 PM Saturday 11 AM and 5 PM Sunday 12 PM to 3 PM { \"@context\": \"https://schema.org\", \"@type\": \"Dataset\", \"name\": \"Day Comparison\", \"description\": \"A comparison table covering Day, Best time window.\", \"creator\": { \"@type\": \"Organization\", \"name\": \"Hootsuite\" }, \"distribution\": [ { \"@type\": \"DataDownload\", \"encodingFormat\": \"text/html\", \"contentUrl\": \"https://blog.hootsuite.com/best-time-to-post-on-instagram/\" } ], \"table\": { \"@type\": \"Table\", \"name\": \"Day & Best time window Table\", \"about\": \"Comparison of Day, Best time window\", \"tableSchema\": { \"@type\": \"TableSchema\", \"columns\": [ { \"@type\": \"Column\", \"name\": \"Day\", \"description\": \"\" }, { \"@type\": \"Column\", \"name\": \"Best time window\", \"description\": \"\" } ] }, \"data\": [ { \"Day\": \"Monday\", \"Best time window\": \"3 PM to 9 PM\" }, { \"Day\": \"Tuesday\", \"Best time window\": \"5 AM to 8 AM and 3 PM to 7 PM\" }, { \"Day\": \"Wednesday\", \"Best time window\": \"5 PM\" }, { \"Day\": \"Thursday\", \"Best time window\": \"4 PM to 5 PM\" }, { \"Day\": \"Friday\", \"Best time window\": \"4 PM\" }, { \"Day\": \"Saturday\", \"Best time window\": \"11 AM and 5 PM\" }, { \"Day\": \"Sunday\", \"Best time window\": \"12 PM to 3 PM\" } ] } } How we got this data: Hootsuite partnered with Critical Truth to analyze over 1 million social posts from accounts across 118 countries, measuring engagement by posting hour. Times were localized to each account’s region, so t",
+   "date": "04.12"
   },
   {
    "src": "Hootsuite",
-   "title": "Organic vs paid social media: Everything you need to know",
-   "link": "https://blog.hootsuite.com/organic-vs-paid-social-media/",
-   "text": "Key takeaways Organic social media builds trust and community without ad spend. The tradeoff is that reach is limited by platform algorithms. Paid social media scales reach fast and drives measurable results. It also requires ongoing budget and constant optimization. The strongest strategies combine both. Use organic to find what resonates, then use paid to scale it. Measuring organic and paid side by side gives you the full picture. When the two are reported separately, it’s almost impossible to tell what’s actually driving results. What is organic social media? Organic social media is the free content a person or brand posts on social platforms to connect with an audience. It includes content like Reels, Stories, TikToks, community replies, LinkedIn updates, and YouTube videos — any content you share without paying to promote it. Organic social media activities include: Sharing non-boosted content to your social media feeds Encouraging your team to share company content on their own feeds ( employee advocacy ) Engaging with your audience by responding to comments and DMs Sharing user-generated content (UGC) that your community has organically shared with their own followers Bonus !!! Download a free guide to social advertising and learn the 5 steps to building effective campaigns. No tricks or boring tips—just simple, easy-to-follow instructions that really work. Download now Who sees organic social media content? When you post organic content, it’s typically shown to: A percentage of your followers (your “organic reach”) People who visit your social media profile Your followers’ followers (if they share your content) People following relevant hashtags People who see your content by platform algorithms (i.e., “suggested content”) What is organic social media used for? Organic social media is used to grow and engage an audience without paying to promote content, and it’s the foundation of any social media strategy . In practice, organic content can: Generate awareness and conversation around your products or services Show off your brand personality and voice Build relationships with informative, entertaining, or inspiring content Engage leads at every stage of the buying journey Support customers with customer service The common thread: organic isn’t about the hard sell, it’s about showing up in ways people actually want to engage with. Examples of organic content First, we have an Instagram post where Asian Fusion restaurant CO shares a photo of a dinner",
-   "date": "23.11"
+   "title": "11 best social media management tools for teams in 2027",
+   "link": "https://blog.hootsuite.com/social-media-management-tools/",
+   "text": "Key takeaways The best social media management tools bring scheduling, analytics, social listening, and engagement into one connected workflow, so teams stop switching between apps. Choose a tool based on your team size, the platforms you prioritize, and whether you need social listening, AI, or governance features. The longest feature list isn’t always the right fit. Pricing ranges widely, from free plans for solo creators to enterprise tiers above $1,000 per month, so map your budget to the features you’ll actually use. The strongest platforms keep evolving. AI is reshaping the category. Look for regular updates, AI capabilities, and integrations with the systems your team already relies on. What are social media management tools? Social media management tools are software that helps you run all your social accounts from one place. You can schedule posts, track performance, respond to comments and DMs, and pull custom reports from a single dashboard. For teams managing multiple social media channels, social media management software keeps content consistent, makes reporting faster, and frees up time for strategy and creative work. It’s a step beyond a basic scheduler, which only handles publishing. Bonus !!! Get a free step-by-step social media strategy guide with pro tips on how to grow your social media presence. Download now Key features of social media management tools The key features of good social media management tools include: Scheduling and publishing : Write posts ahead of time and schedule them to go out when your audience is online. Collaboration and approvals : Make sure everyone on your team can see the content calendar, suggest edits, and approve posts before they go live. Analytics and reporting : Get clear data on what’s working, without spending hours in spreadsheets. Social listening : Keep an ear out for brand mentions, trending hashtags, or competitor updates. AI help : Use AI to draft and repurpose content, surface insights from listening data, and coordinate work across your team, not just write captions. Unified inbox : Reply to DMs, comments, and mentions from one dashboard instead of jumping between apps. Integrations : Plug into tools you already use, like Canva for visuals or Google Business Profile for updates. Media library : Store your best-performing content, templates, and brand assets so they’re easy to reuse. How is a social media management tool different from a scheduler? A scheduler publishes posts at set times. A s",
+   "date": "04.12"
   },
   {
    "src": "Hootsuite",
-   "title": "How to build a content approval workflow in 2026",
-   "link": "https://blog.hootsuite.com/social-media-approval-workflow/",
-   "text": "Key takeaways What is a content approval workflow? It’s the step-by-step system for reviewing, editing, and approving content before it goes live, covering stages from drafting through final sign-off. Why do approval workflows fail? The most common reasons are scattered feedback, unclear ownership, and post-approval changes that bypass the process. Enterprise teams should match their workflow type (linear, tiered, parallel, conditional, or hybrid) to their team size, compliance requirements, and publishing volume. Building an effective workflow requires defined roles, centralized tools, compliance checkpoints, and a way to measure whether the process is actually working. What is content approval? Content approval is the process of reviewing and signing off on a piece of content before it gets published or distributed. It brings structure to the creative process so that posts, pages, and campaigns don’t slip through with typos, broken links, or off-brand messaging . The content approval workflow usually starts with a draft (written by a content creator or strategist), moves through internal reviews, and ends with final sign-off. In some cases, there may also be feedback loops, legal review, or design tweaks along the way. Most approval workflows follow these core stages: Ideate: Brainstorm content topics , campaigns, and messaging angles. Draft: Write copy, select visuals, and add links or hashtags. Review: An editor, peer, or manager checks for quality, accuracy, and brand alignment. Revise: The creator incorporates feedback and updates the draft. Approve: A final approver (or approval chain) signs off on the content. Publish/schedule: The approved post goes live or is queued for publishing. In short, a content approval process gives every piece of content a clear path from idea to publish, with the right people reviewing at the right time. Bonus: Download our bundle of free customizable social media workflow templates and set up a clear approval process for your team in minutes. How does content approval work for social media? Social media approval follows the same six stages, but the pace is different. You’re often reviewing dozens of short pieces a week rather than a handful of long ones, which means the process has to be fast enough to keep up with your publishing schedule without becoming a rubber stamp. Social also adds a few wrinkles that other content types don’t have. Reviewers need to see platform-specific formatting (character limits, image crop",
-   "date": "23.11"
+   "title": "Social media crisis management in 9 steps [2027 guide]",
+   "link": "https://blog.hootsuite.com/social-media-crisis-management/",
+   "text": "Key takeaways A social media crisis is a sudden shift in online conversation that threatens trust and reputation, not just a single negative comment. Effective social media crisis management starts before anything goes wrong, with clear roles, escalation tiers, and pre-approved response templates. The 15-20-60-90 response timeline helps teams acknowledge, respond, and update without losing credibility. Social listening tools like Lumen in Hootsuite Social OS help detect early warning signs before they escalate. What is social media crisis management? Social media crisis management is the way brands prepare for and manage negative moments that spread on social media. Think about a public explanation or apology posted by a CEO when someone surfaces a problem. That response is part of a social media crisis strategy. Source: Kris Rasmussen The role of social media in crisis management goes far beyond publishing a heartfelt “we’re sorry” Reel. It includes: Creating a response plan Watching for early warning signs through social listening Managing what happens during and after the crisis to curb online hostility that threatens a brand’s safety . It helps to draw a clear line between crisis management and crisis communication. Crisis management is the broader discipline: preparation, monitoring, response, and recovery. Crisis communication is narrower. It’s specifically what you say, and how you say it, during a crisis. A strong plan covers both. What qualifies as a social media crisis? A social media crisis is a sudden negative shift in online conversation that puts trust or reputation at risk . It’s more than just the odd rude comment or a complaint from a customer. It’s a flurry of negative responses or, worse, calls for a boycott. Here are some online and offline events that qualify as social media crises: A widespread product failure, recall, or safety issue An insensitive or out-of-touch social media post Poor employee behavior off the clock False or misleading claims about a product or competitor For example, in one of the most viral moments of 2025 , tech company Astronomer found itself in the middle of an online scandal. It happened during a Coldplay concert, when the jumbotron caught the company’s CEO and Chief People Officer in an intimate moment. The clip spread fast. So did the memes, speculation, and criticism. Astronomer responded publicly a few days later, restating its company values and announcing an internal investigation. It’s a clear example ",
+   "date": "03.12"
   },
   {
    "src": "Hootsuite",
-   "title": "Social media style guide: Template, examples, and tips for 2026",
-   "link": "https://blog.hootsuite.com/social-media-style-guide/",
-   "text": "Key takeaways A social media style guide removes day-to-day decisions so your team stays consistent across every platform, whether content comes from a person or an AI tool. The 10 core elements to include: Accounts and audience, voice and tone, visual style, language rules, hashtags, content policies, CTAs, AI guardrails, brand terminology, and dos and don’t’s. Your guide should flex by platform, with specific rules for how voice, format, and visuals adapt across Instagram, LinkedIn, TikTok, X, and others. Treat it as a living document. Start with a first version, then review quarterly and update when platforms, tools, or team structure change. What is a social media style guide? A social media style guide is a document that defines how your brand looks, sounds, and behaves across every social platform. It covers everything from your visual identity (e.g., your logo and color palette) to your tone of voice , and even how you use emojis and hashtags. Some teams call it social media brand guidelines, but the purpose is the same. These days, a style guide covers more than what your core social team publishes. It also governs AI-generated drafts, content shared by employees, and work coming from agencies or regional teams. The point of a style guide isn’t to add rules, it’s to remove decisions. It means your team isn’t second-guessing the tone or punctuation of every post. It gives them one source of truth for staying consistent across channels. A strong style guide works alongside your social media strategy , translating high-level goals into the day-to-day rules your team actually follows. Bonus: Get a free, customizable social media style guide template to easily ensure a consistent look, feel, voice, and tone across all your social channels. Why does my brand need a social media style guide? Your brand needs a social media style guide to stay consistent across every platform, onboard new team members faster, and build long-term trust with your audience. Here’s a closer look at each benefit: Keeps your image and voice consistent A social media style guide locks in the decisions that keep your brand recognizable online. Without clear guidelines, every team member ends up making their own micro-decisions, and your feed can start to feel inconsistent. Style guides aren’t just for humans, either. They’re also what makes AI-generated content usable. AI tools are great for writing first drafts, but the outputs tend to sound generic. With a style guide, your edit",
-   "date": "19.11"
+   "title": "Government social media in 2027: Compliance and policy",
+   "link": "https://blog.hootsuite.com/social-media-government/",
+   "text": "Key takeaways Government agencies use social media to share public updates, respond during crises, and build trust with constituents across platforms like Facebook, Instagram, TikTok, Threads, and Bluesky. Compliance, security, and accessibility are non-negotiable for government social media, covering frameworks like FedRAMP, FOIA, Section 508, and First Amendment considerations. AI is reshaping how government teams create content, monitor conversations, and respond to constituents, but it requires strong governance guardrails and human oversight. The most effective government social media strategies combine authentic, human content with centralized tools for publishing, listening, compliance, and performance measurement. What are the benefits of social media in government? Social media gives governments a direct way to communicate with the public, build trust, and respond in real time. Below are the biggest benefits of using social media in government. Engage with the public Social media is always a solid place to keep the general public informed and updated about important issues. With over half of U.S. adults getting news from social media, platforms like TikTok, X, and Facebook let you meet the public where they already are. For example, the Toronto Police Traffic Unit hosts regular AMA (ask me anything) sessions on TikTok. A representative fields questions from the audience — everything from “Can I drink coffee at a red light?” to “Are after-market steering wheels legal?” Source: Toronto Police Traffic Unit When done right, communicating with constituents online helps build trust and credibility. The key is actually engaging (not just broadcasting) and responding to people who follow you. More on this later! If you’re serious about using social media to mobilize voters, check out Nextdoor , an app that local governments use to organize town halls, educate residents on safety issues, and engage community groups. Show people who you really are When used strategically, social media allows government officials to build a personal brand rooted in authenticity and transparency. That matters, because public trust in government is low. Only 17% of Americans say they trust the government to do what is right. Take Alexandria Ocasio-Cortez, U.S. Representative for New York’s 14th Congressional District (commonly known as AOC), for example. She uses X (Twitter) to speak directly to constituents by showing up as herself. No overly polished press releases or politi",
+   "date": "03.12"
   },
   {
    "src": "Hootsuite",
-   "title": "Social media hiring in 2026: Roles, salaries, and team tips",
-   "link": "https://blog.hootsuite.com/social-media-hiring/",
-   "text": "Key takeaways Your first social media hire is almost always a generalist social media manager. From there, layer in specialists (paid, content, community, analytics) based on your most pressing goals, not trendy titles. Know when it’s time to hire. If your DMs are overflowing, engagement is flat, or your one-person team is burning out, that’s your sign to bring in backup. Growth on social means growth on your team, too. Pay transparency speeds up hiring. Social media manager salaries in the US average roughly $91,000 per year in total pay, according to Glassdoor’s data, with wide variation by experience, location, and company size. Write job descriptions that are specific. Separate must-have skills from nice-to-haves, name the platforms the role requires, and be real about day-to-day tasks. AI is reshaping every social role, not just creating new ones. Look for people who use AI tools to move faster while bringing the creative judgment and strategic thinking AI can’t replace. What does a social media team look like in 2026? In 2026, a social media team blends human creativity and strategic thinking with AI-powered efficiency . That might look like one full-time social media manager leaning on AI to grow a startup, or a dozen people across an enterprise team, each with complementary specialty skills . So who’s actually on a social media team ? It depends on three things: Organization size: A complex, multinational, multi-brand organization will need a larger, more diverse team than a local business that operates one shop from one location. Goals: Ambitious, wide-ranging growth needs more hands and a broader range of skills. Channels: The more platforms you’re on, the more people and skills you’ll need. For example, to build brand awareness on LinkedIn , you might need just one person with the right skillset. To reach a multi-generational audience with organic and paid strategies on Facebook, TikTok, and X, you’ll need more people with a wider skillset. As a rough benchmark, here’s how social media team size tends to scale with company stage. Treat it as a starting point, not a rule. Company stage Typical team size What the team usually looks like Startup / early stage 1 to 2 people One generalist social media manager, sometimes supported by a freelance designer or video editor Mid-market / scale-up 3 to 5 people A team lead plus specialists in content, paid, and community or engagement Enterprise 6 to 12 or more A senior leader owning global strategy, with ",
-   "date": "18.11"
+   "title": "How to set a social media marketing budget in 2027",
+   "link": "https://blog.hootsuite.com/social-media-budget/",
+   "text": "Key takeaways Social media accounts for 14.3% of marketing budgets on average, according to the CMO Survey, ranging from 6.0% in energy to 26.7% in consumer services. That works out to roughly $500 to $25,000+ per month depending on company size. A complete social media marketing budget covers seven categories: content creation, paid advertising, tools and software, team and agency costs, influencer partnerships, contests, and training. Allocation frameworks like the 70/20/10 rule help teams split spending across proven strategies, emerging formats, and experiments. Tying social KPIs to business outcomes like revenue, retention, and acquisition cost is the fastest way to get your budget approved. What is a social media budget? A social media marketing budget is a plan that outlines how much a business will spend on social media over a set period of time, typically a year, quarter, month, or campaign. It usually covers a few main categories: content creation, paid advertising, software and tools, and team or agency costs. Most social media budgets live in a simple spreadsheet, though some teams manage them inside project management tools. Whatever format you use, the goal is the same: track your spending clearly enough to analyze where your money is going and measure your return on investment . Bonus: Use our free Facebook Ads budget calculato r to figure out exactly how much you need to spend to get the results you want. Let us do the math for you! What should your social media marketing budget include? A social media budget should include content creation, paid ads, software and tools, agencies and contractors, influencer marketing, contests and giveaways, and training and development. Here are all the factors to consider when planning your social media marketing budget. Content creation Content creation covers everything your audience actually sees — the photos, videos, graphics, and copy that make up your social presence. Here’s the good news: Content creation can be as expensive or as inexpensive as you want it to be. On the low end, you can fill your feed with free stock photos and phone-shot Reels. On the high end, you can hire professional photographers and videographers to produce custom content. Here’s what to budget for: Photography and images Video production Talent (i.e., actors and models) Production costs (i.e., props and location rentals) Equipment, such as microphones and lighting Graphic design Copywriting, editing, and translation This is",
+   "date": "02.12"
   },
   {
    "src": "Hootsuite",
-   "title": "7 best Buffer alternatives in 2026 (compared by size and price)",
-   "link": "https://blog.hootsuite.com/buffer-alternatives/",
-   "text": "Outgrowing Buffer isn’t a bad problem to have. It means your social strategy is getting bigger than what your current setup can handle. If that’s you, we’ve rounded up 7 Buffer alternatives that can keep up. Key takeaways Buffer is a simple, budget-friendly scheduler built for solo creators and small teams. Buffer’s biggest gaps show up as you grow. Its limited reporting, basic inbox, and lack of social listening can become sticking points as teams grow. The right alternative depends on your team size. Budget tools work for solo creators, while growing teams get more from an all-in-one platform like Hootsuite. What are the best Buffer alternatives? The best Buffer alternatives in 2026 include Hootsuite, Publer, Metricool, Later, Agorapulse, Sprout Social, and Sprinklr. Each offers a different mix of features and pricing. Here’s how they stack up, at a glance: Tool Best for Starting price Key strength Key limitation Hootsuite Growing teams that need an all-in-one platform $99/user/month Scheduling, social listening, and AI in every plan Deep listening sits on the Enterprise plan Publer Solo creators on a budget Free plan; paid plans from $5/month Lower per-account cost Analytics are only available on higher-tier plans Metricool Creators and small agencies who live in analytics Free plan; paid plans from $20/month Organic and paid social analytics Collaboration features require higher-tier plans Later Instagram- and TikTok-first brands Free plan; paid plans from $25/month Visual planner Starter plan is limited to 30 posts per profile per month Agorapulse Growing teams managing customer engagement $79/user/month Strong inbox and moderation Extra users and social profiles cost more Sprout Social Mid-sized teams that need advanced reporting $79/seat/month Detailed analytics and competitive insights Advanced reporting requires higher-tier plans Sprinklr Global enterprises Custom pricing Unified customer experience across 30+ channels Complex setup and no public pricing Meet the Suite Understand what matters, decide what to do next, and take action across every social workflow — all from one connected suite. Start your free trial Request a demo { \"@context\": \"https://schema.org\", \"@type\": \"Table\", \"name\": \"Best Buffer Alternatives in 2026\", \"description\": \"A comparison of seven Buffer alternatives for social media management in 2026, including Hootsuite, Publer, Metricool, Later, Agorapulse, Sprout Social, and Sprinklr. Compares starting prices, ideal users, key ",
-   "date": "16.11"
+   "title": "31 social media AI prompts (+ how to write your own)",
+   "link": "https://blog.hootsuite.com/social-media-ai-prompts/",
+   "text": "Want to know what’s standing between you and AI that actually gets it right? A really good prompt. Below, we put together 31 AI prompts to make your social media marketing a whole lot easier. Key takeaways Social media AI prompts are instructions you give an AI tool to help with social tasks. A good prompt is clear, specific, and context-rich. Giving direction upfront can save you a lot of back-and-forth later. Always fact-check. AI can make up stats, get details wrong, or embellish the truth, so review everything before it goes live. What are social media AI prompts? Social media AI prompts are instructions you give an AI tool, like ChatGPT or Gemini, to help with social media tasks . You can use them to brainstorm post ideas, write captions, respond to comments, or make sense of your analytics. AI prompts thrive on context. AI only knows what you tell it, so the more you share, the better it does. Meet the Suite Understand what matters, decide what to do next, and take action across every social workflow — all from one connected suite. Start your free trial Request a demo What makes a good prompt? A good AI prompt is clear, specific, and gives the AI tool enough context to do the job well. Most prompts fail because they leave the model guessing, not because they’re worded wrong. You can improve almost any prompt by adding these building blocks: Role: Ask AI to step into a specific role. For example, “You’re a seasoned social media manager for a skincare brand.” Context: Share any background AI needs to complete the task (and do it well). Task: Be specific about what you need, whether it’s a content idea for TikTok or a breakdown of last month’s social performance . Format: Explain what you want the final result to look like. Maybe that’s a bullet list, a table, or a caption under 150 words. Constraints: Set some ground rules, like character limits or words and phrases to avoid. You won’t need all five every time. But when a result misses the mark, a missing building block is usually why. Weak vs. strong AI prompts Most weak prompts are easy to fix. Here are a few examples, and how to make them better: Weak prompt The problem Strong prompt “Reply to this angry comment.” No context: AI doesn’t know what happened or what your policies are, so it might over-apologize or promise something you can’t give. “A customer says their order arrived damaged. Write a reply under 40 words that apologizes and asks them to DM us their order number.” “Make it better.” Too ",
+   "date": "02.12"
+  },
+  {
+   "src": "Hootsuite",
+   "title": "How to use Facebook audience insights in 2027",
+   "link": "https://blog.hootsuite.com/facebook-audience-insights/",
+   "text": "Key takeaways Meta retired the standalone Facebook audience insights tool, but the same data now lives in Meta Business Suite Insights and Meta Ads Manager. Use the potential audience view in Meta Business Suite to research new audiences by location, age, gender, and interests before you build a campaign. First-party data from your CRM, email lists, and the Meta Pixel can power Custom Audiences and Lookalike Audiences for far more precise targeting. Pairing Meta’s native tools with social listening gives you a fuller picture of what your audience cares about, how they feel, and where the gaps are. What are Facebook audience insights in 2027? Facebook audience insights today means the collection of audience data Meta makes available across Business Suite and Ads Manager, plus whatever you bring to the table from your own customer data and listening tools. It is no longer one tool with one tab. Did Facebook remove Audience Insights? Technically, yes. Meta removed the specific Facebook Audience Insights tool. But it didn’t remove the data that was available through it. Instead, Meta folded that information into Meta Business Suite Insights and Meta Ads Manager, tools that provide data for both Facebook and Instagram. So you can still use the same strategies to build ROI-maximizing audiences. You just have to adapt a little to the new tools. Today, most marketers pull from three sources: Meta’s native tools: Demographics, location, activity patterns, interests, and the pages your audience already follows. Your own first-party data: CRM records, email lists, website visitors tracked by the Meta Pixel, and past purchasers. Third-party intelligence: Social listening and competitive benchmarking that show you conversations and competitors Meta won’t surface. Meet the Suite Understand what matters, decide what to do next, and take action across every social workflow — all from one connected suite. Start your free trial Request a demo Where to find audience data in Meta’s tools There are two paths, and they serve different jobs. Meta Business Suite Insights is where you go for a high-level read on who follows you and who you could reach. Meta Ads Manager is where you turn that read into a saved, targetable audience. Feature Meta Business Suite Insights Meta Ads Manager Best for High-level audience overview Detailed ad targeting Audience data Demographics, location, activity times, Top Pages Demographics, interests, behaviors, life events, job titles Audience types C",
+   "date": "02.12"
+  },
+  {
+   "src": "Hootsuite",
+   "title": "Social mentions in 2027: How to track and respond",
+   "link": "https://blog.hootsuite.com/social-mentions/",
+   "text": "Key takeaways What are social media mentions? Any tagged or untagged reference to your brand. Tracking both types is essential for protecting brand reputation and catching candid feedback. AI-powered social listening tools can analyze millions of mentions to surface trends, competitive insights, and product feedback that manual monitoring misses. Responding strategically to mentions, not just monitoring them, turns social conversations into business outcomes like crisis prevention, UGC, and customer loyalty. Proactive strategies like creating shareable content and encouraging UGC can increase your social media mentions and expand brand reach. What are social mentions? Social media mentions are posts on social media that reference your organization. They can be posts your brand name is tagged in (i.e. @hootsuite) or instances where your organization’s name is written in a text caption without a direct tag. Here’s an example of Hootsuite being mentioned, or tagged, with the ‘@’ symbol: This Instagram comment shows a user tagging @hootsuite directly in their response. And here’s an untagged social mention of Hootsuite: This comment mentions Hootsuite by name without using the @ tag. Most social media platforms notify you when you’re tagged (@hootsuite). It usually means someone is trying to flag something, or wants a response from you. Both tagged and untagged social mentions are an indication of brand awareness and can have positive, negative, or neutral effects on your brand. Tracking social mentions is one part of using social listening to improve your social media performance and fine-tune your online presence. Bonus !!! Take action on customer insights and drive impact for your organization with our complete guide to social listening using Hootsuite x Talkwalker. Download now Tagged vs. untagged mentions Understanding the difference between tagged and untagged mentions matters because each requires a different approach to discover and respond to. Tagged mentions Untagged mentions How it works Uses the @ symbol (e.g., @hootsuite) to directly reference your account Writes your brand name in text without tagging Notification You receive a platform notification No notification is sent Discovery method Check your notifications or inbox Requires social listening or monitoring tools Intent Usually wants a response or is flagging something for you May be sharing an opinion, recommendation, or complaint with their own audience Example “Love the new scheduling fea",
+   "date": "02.12"
+  },
+  {
+   "src": "Hootsuite",
+   "title": "What are the latest Hootsuite product features? [October 2026]",
+   "link": "https://blog.hootsuite.com/new-features-october-2026/",
+   "text": "Quick summary of October updates Open Wisdom from the header of every product area without losing your conversation Get more social listening in Wisdom with the new Lumen Agent Work through your whole inbox from one Wisdom chat with the new Nest Agent Decide what your team can add and automate in Wisdom with new permissions and access controls Catch trends before they take off with Lumen’s Trends Research Turn an analytics question into a saved report just by asking Wisdom Tell Wisdom your preferences once, and share any chat with a single link Mix and match tags, campaigns, and more with AND/OR filters in Analytics Find any social account or admin setting faster in the Settings menu Manage Hootbio alongside other org-wide settings in Global Org Settings Reconnect Google My Business and Yext as Hootsuite completes its Embedded App migration Bring your own webchat into Nest with Custom Social Profiles Search more than 170,000 public Facebook pages in Lumen’s bigger Facebook catalog What are the Hootsuite product updates for October 2026? Hootsuite’s October 2026 product updates all center on one idea: Bringing Wisdom to wherever your team is already working. Hootsuite is an all-in-one social media management platform , which means teams can plan, publish, engage, listen , and measure from one dashboard. This month, Wisdom’s AI joins that dashboard’s header. We also redesigned Settings and rolled out a few admin and integration updates. Here’s a closer look at everything we rolled out this month. (Missed last month? Catch up on September’s product updates .) Wisdom: One AI conversation that follows you everywhere Until now, switching tools meant leaving your conversation with Wisdom behind, and then explaining everything all over again when you came back. Now Wisdom lives in the header of every product area across Hootsuite Social OS, including Perch, Nest, Lumen, Parliament, and Analytics. Just click the icon to open it. Your conversation stays open as you move from page to page, so you can pick up right where you left off. This update helps teams: Open Wisdom from the header icon in any product area, without leaving the page Keep one conversation going as you move between Perch, Nest, Lumen, Parliament, and Analytics Get instant caption prompts directly from Planner event chips Takeaway: With Wisdom Everywhere, AI follows you from tool to tool, and so does your conversation. (Hootsuite, All Plans.) Lumen: A Lumen agent, right inside Wisdom Social listening",
+   "date": "01.12"
   },
   {
    "src": "Buffer",
-   "title": "Social Listening: What It Is and How to Do It in 5 Steps",
-   "link": "https://buffer.com/resources/social-listening/",
-   "text": "Have you ever had that eerie feeling of entering a room and just knowing people have been talking about you? That happens to your brand every day. People share product recommendations in Instagram Stories, leave feedback in TikTok comments, and (sadly) most of those posts never tag you. So your notifications only show a small part of what people are saying about your brand. That’s where social listening comes in — it shows you what people say about you, your competitors, and your industry when you’re not looking. In this guide, I'll break down what social listening is, how it differs from social monitoring, and how to build your own social listening strategy. Key takeaways Social listening is tracking and analyzing online conversations about your brand, competitors, and industry, including posts that don't tag you, and using what you find to shape your strategy. Social media monitoring tracks what people say to you (tags, mentions, DMs). Social listening looks at what they say about you and why. The main benefits of social listening are deeper audience insight, faster reputation management, earlier trend spotting, better product decisions, and sharper competitive positioning. A workable social listening strategy has five steps: set goals, mine your own comments, pick your keywords, choose tools, and turn the data into decisions. Start with monitoring your own comments and DMs. Add listening once you're keeping up with those. Jump to a section: What is social listening? Social listening vs. social media monitoring The top 5 benefits of social listening How to build a social listening strategy in 5 steps 3 social listening examples Social listening FAQ What is social listening? Social listening (or social media listening) is tracking and analyzing the unfiltered opinions people share about your brand, products, competitors, and industry on social media, including the posts that don’t tag you. Think of it as being a fly on the wall. What you learn shapes: The content you create The product changes you make How you market and position your brand The key word is analyzing . Replying to a post that tags you is monitoring. Listening goes a step further — it’s noticing the pattern across hundreds of posts and doing something about it. Say you sell running shoes. Over a few weeks, you notice dozens of TikTok posts and comments from runners saying your shoes fit half a size small. None of them tag you or comment on your posts. Replying to one of them because you saw",
-   "date": "23.11"
+   "title": "How AI Central Media Earned More Than 8 Million Impressions With Buffer",
+   "link": "https://buffer.com/resources/ai-central-case-study/",
+   "text": "AI Central Media covers AI for senior professionals, with more than 300,000 readers in 151 countries, mostly across the US and Europe. From its London base, it publishes content, helps businesses buy and adopt AI, and reports from major AI events such as The AI Summit, Cannes Lions and HumanX. The brand has grown strong enough to support a bi-monthly magazine, and a printed edition, AI Central Business Review, is on the way. Since 2023, it has worked with more than 100 AI companies, SaaS platforms and education brands, including ElevenLabs, Gamma, Replit, Beehiiv and Luma AI. At a glance: Buffer customer since 2023 6 channels 45 to 50 posts a week 4,000+ posts published More than 8M impressions and views generated through Buffer Behind that reach is a lean team led by Alex Fiore, AI Central's founder, and Morgane Marlow, its Managing Editor. Together they publish 45 to 50 pieces of content a week across Instagram, X, Threads, LinkedIn, Bluesky, and Substack Notes, and they schedule all of it in Buffer. Social is the top of the funnel AI Central started like most newsletters, with email and a website. Buffer helped the team grow beyond those two touchpoints. Today, they repurpose every piece of content across six different platforms, each with different audiences and goals. But the central (pun intended!) goal is the same everywhere: turn people who find AI Central in a feed into newsletter readers. Social is one of the main engines of the company's organic growth. But social is never a standalone job: it is one gear in a much bigger go-to-market and distribution machine. \"Each channel has its own job, but the shared goal is simple: social is our top of the funnel. It is one of the main ways we turn people who discover us in a feed into newsletter readers, and that is the engine of our organic acquisition.\" - Alex Fiore, Founder & Chief Editor, AI Central Media A scheduler in the budget from day one When Alex founded AI Central in 2023, a social media scheduler was one of the first lines in the budget. Alex saw it as core infrastructure rather than a nice-to-have. The choice of Buffer came down to one release. In 2023, Alex read in Buffer's newsletter that it now supported LinkedIn PDF carousels . That format was AI Central's core content type, and most schedulers couldn't publish it at the time. For a small team, it meant big time savings and a return on investment from the start. AI Central has been a Buffer customer since 2023, and has sent more than 4,0",
+   "date": "07.12"
   },
   {
-   "src": "Medium · facebook-ads",
-   "title": "Your Ads Bring Clicks, But Why Aren’t They Generating Sales?",
-   "link": "https://jahirulislamdm.medium.com/your-ads-bring-clicks-but-why-arent-they-generating-sales-0f63dbd0962f?source=rss------facebook_ads-5",
-   "text": "Getting traffic is only the beginning. Here’s how the five link sales chain helps eCommerce businesses turn advertising clicks into… Continue reading on Medium »",
-   "date": "24.11"
-  },
-  {
-   "src": "Medium · facebook-ads",
-   "title": "Before You Double the Budget, Ask Your Customer Service Team",
-   "link": "https://medium.com/@iqbalmaulanacom/before-you-double-the-budget-ask-your-customer-service-team-7b046788b2b3?source=rss------facebook_ads-5",
-   "text": "More Click-to-WhatsApp chats only turn into more sales if someone answers them quickly and well. Here is how to check your team before you… Continue reading on Medium »",
-   "date": "24.11"
-  },
-  {
-   "src": "Medium · facebook-ads",
-   "title": "I Let AI Watch $12,000 of My Ad Spend for 7 Days. Here’s What It Caught.",
-   "link": "https://medium.com/@kajay85977/i-let-ai-watch-12-000-of-my-ad-spend-for-7-days-heres-what-it-caught-eccedea1221d?source=rss------facebook_ads-5",
-   "text": "After 11+ years of running Meta and Google ads, I wanted to know one thing: is AI actually better than me at spotting wasted money? Continue reading on Medium »",
-   "date": "24.11"
-  },
-  {
-   "src": "Medium · facebook-ads",
-   "title": "Miami HTML5 Banner Design: Creating Advertising Visuals That Communicate Clearly",
-   "link": "https://medium.com/@habibaehsan/miami-html5-banner-design-creating-advertising-visuals-that-communicate-clearly-ea6081649cec?source=rss------facebook_ads-5",
-   "text": "Digital marketing is constantly evolving, but creative advertising remains an important part of presenting a brand, product, or service… Continue reading on Medium »",
-   "date": "24.11"
-  },
-  {
-   "src": "Medium · facebook-ads",
-   "title": "Andromeda Meta Ads 2027: o que mudou e como fazer criativos que o sistema entende (com checklist)",
-   "link": "https://medium.com/@carlosawitte/andromeda-meta-ads-2027-o-que-mudou-e-como-fazer-criativos-que-o-sistema-entende-com-checklist-782badb29681?source=rss------facebook_ads-5",
-   "text": "Andromeda Meta Ads: o que é e como funciona Continue reading on Medium »",
-   "date": "24.11"
+   "src": "Buffer",
+   "title": "The 7 Best Social Media Management Tools in 2027 — Tried + Tested",
+   "link": "https://buffer.com/resources/best-social-media-management-tools/",
+   "text": "Ask five people to recommend a social media management platform, and you could get five different suggestions. Confusing? Potentially. 😅 But this is a good problem to have: it means you have options, and you can find a tool that suits how you work. And there's a lot that goes into that work. Creating posts, repurposing content, staying on top of trends, reviewing detailed analytics... That's a lot to juggle! Fortunately, these options can take some of that work off your plate, whether you're looking for help with one specific task or a platform to manage it all. The social media management tools on this list are ones I recommend to creators, marketers, agency owners, and my friends. Each one covers the basics well: publishing, engagement, reporting, and working with a team. If analytics, engagement, or scheduling is your main concern, I've linked to a dedicated roundup for it along the way. But why should you care what I have to say? Well, I've used these tools as a creator, small business owner, and former social media consultant, so I know how they hold up in each of those roles. I've also put most of the tools on this list through their paces to learn their strengths and weaknesses. Plus, it's rare for me to come across a new one and not test it, even if I don't end up using it (the number of newsletters from these companies in my inbox says it all!). So if you're on the hunt for a social media management tool to make your work online just a little smoother (and more fun!), you're in the right place! If you're just here for a quick recommendation, here's a summary: Key takeaways Best overall value for creators, growing agencies, and businesses: Buffer, with per-channel pricing and a free plan for up to 3 channels. Best for enterprise teams: Sprout Social adds a full social suite, with add-ons for influencer marketing, social listening, and others. It's on the pricier end, so it makes sense for teams with a serious budget. Best for agencies that want white-label: SocialPilot lets agencies provide a full white-label experience and makes getting approvals easy. Best for detailed reporting and competitor tracking: Metricool pairs a custom report builder with competitor tracking and offers a free plan. Best for visual-first creators: Later lets users plan content on a visual drag-and-drop calendar and offers a free plan. Best for text-first creators and brands: Typefully has a distraction-free composer to write and schedule posts on text-heavy platforms like",
+   "date": "04.12"
   }
  ],
  "smm_pool_seen": [
@@ -15476,6 +15506,32 @@
     "936688574",
     "8283670046"
    ]
+  },
+  "yt": {
+   "id": "2026-12-07 08",
+   "t": "▶️ <b>ТОП-10 УКРАЇНСЬКОГО YOUTUBE · 30.11–07.12</b>\n<blockquote>▶️ <b>1. ЩО ДРАТУЄ ПСИХОТЕРАПЕВТКУ? Несерйозна розмова №165</b>\n📺 Дмитро Тютюн · ⏱ 52 хв\n👁 <b>330 тис</b> переглядів · 💬 <b>380</b> коментарів\n🔗 <a href=\"https://youtu.be/WmPaym1uqpU\">Дивитися</a></blockquote>\n<blockquote>▶️ <b>2. СКІЛЬКИ КОШТУЄ ВБИВСТВО В УКРАЇНІ? 3 РЕАЛЬНІ ІСТОРІЇ \"ЗАМОВЛЕНЬ\"</b>\n📺 BLOGMAYSTER · ⏱ 40 хв\n👁 <b>181 тис</b> переглядів · 💬 <b>74</b> коментарів\n🔗 <a href=\"https://youtu.be/7jAUdWnxbKM\">Дивитися</a></blockquote>\n<blockquote>▶️ <b>3. Дівчата не визнають провину? | СІМЕЙНА ТЕРАПІЯ | Та Сама Маріна, Баєва, Пінчук, Боярин</b>\n📺 Бродячий Стендап · ⏱ 1 год 15 хв\n👁 <b>185 тис</b> переглядів · 💬 <b>319</b> коментарів\n🔗 <a href=\"https://youtu.be/KeOxja7saNU\">Дивитися</a></blockquote>\n<blockquote>▶️ <b>4. РОЗГОНИ ПРО СІЛЬСЬКІ ДЕЛІКАТЕСИ | Баєва, Бережко, Пінчук, Письменко, Голікова</b>\n📺 Бродячий Стендап · ⏱ 1 год 05 хв\n👁 <b>197 тис</b> переглядів · 💬 <b>338</b> коментарів\n🔗 <a href=\"https://youtu.be/6qLGNzaxqDY\">Дивитися</a></blockquote>\n<blockquote>▶️ <b>5. Vlog: ВСТИГАТИ ВСЕ! готовлюсь до дня народження з 3ма дітьми/ ідеї на свята </b>\n📺 КАТРЯ · ⏱ 36 хв\n👁 <b>105 тис</b> переглядів · 💬 <b>277</b> коментарів\n🔗 <a href=\"https://youtu.be/Txr8DeX4QQI\">Дивитися</a></blockquote>\n<blockquote>▶️ <b>6. ШОУ «РОФЛИ» #50 | Бережко, Пінчук, Письменко</b>\n📺 Андрій Бережко · ⏱ 1 год 17 хв\n👁 <b>150 тис</b> переглядів · 💬 <b>183</b> коментарів\n🔗 <a href=\"https://youtu.be/EaEMR5n7MXw\">Дивитися</a></blockquote>\n<blockquote>▶️ <b>7. ІНТИМНІ ІСТОРІЇ І ВОЛКОВА, ЯРЕМІЙ, БОЯРИН, ЛУЗАНОВ</b>\n📺 Тарас Яремій · ⏱ 1 год 05 хв\n👁 <b>154 тис</b> переглядів · 💬 <b>57</b> коментарів\n🔗 <a href=\"https://youtu.be/OzB99-G8sw8\">Дивитися</a></blockquote>\n<blockquote>▶️ <b>8. Я місяць дивилась американського ХОЛОСТЯКА, щоб зрозуміти, що не так із нашим</b>\n📺 Приємний Вечір · ⏱ 36 хв\n👁 <b>214 тис</b> переглядів · 💬 <b>128</b> коментарів\n🔗 <a href=\"https://youtu.be/Yd440oO0K80\">Дивитися</a></blockquote>\n<blockquote>▶️ <b>9. Найбільша афера в історії, в яку вірить увесь світ</b>\n📺 Орест Мурій · ⏱ 48 хв\n👁 <b>126 тис</b> переглядів · 💬 <b>132</b> коментарів\n🔗 <a href=\"https://youtu.be/um6WTSn-zgU\">Дивитися</a></blockquote>\n<blockquote>▶️ <b>10. Поліцейські-вбивці Лос-Анджелеса: справа Хіллсайдських душителів</b>\n📺 КОВАЛЬСЬКИЙ · ⏱ 44 хв\n👁 <b>245 тис</b> переглядів · 💬 <b>125</b> коментарів\n🔗 <a href=\"https://youtu.be/rCbX1dqbYpw\">Дивитися</a></blockquote>\n<i>Ще 10, улюблені й приховані канали, 📺 цікаві канали за темами — кнопкою «▶️ YouTube» у меню.</i>\n§RT:yt:202650",
+   "mk": null,
+   "p": "▶️ <b>ТОП-10 УКРАЇНСЬКОГО YOUTUBE · 30.11–07.12</b>\n<blockquote>▶️ <b>1. ЩО ДРАТУЄ ПСИХОТЕРАПЕВТКУ? Несерйозна розмова №165</b>\n📺 Дмитро Тютюн · ⏱ 52 хв\n👁 <b>330 тис</b> переглядів · 💬 <b>380</b> коментарів\n🔗 <a href=\"https://youtu.be/WmPaym1uqpU\">Дивитися</a></blockquote>\n<blockquote>▶️ <b>2. СКІЛЬКИ КОШТУЄ ВБИВСТВО В УКРАЇНІ? 3 РЕАЛЬНІ ІСТОРІЇ \"ЗАМОВЛЕНЬ\"</b>\n📺 BLOGMAYSTER · ⏱ 40 хв\n👁 <b>181 тис</b> переглядів · 💬 <b>74</b> коментарів\n🔗 <a href=\"https://youtu.be/7jAUdWnxbKM\">Дивитися</a></blockquote>\n<blockquote>▶️ <b>3. Дівчата не визнають провину? | СІМЕЙНА ТЕРАПІЯ | Та Сама Маріна, Баєва, Пінчук, Боярин</b>\n📺 Бродячий Стендап · ⏱ 1 год 15 хв\n👁 <b>185 тис</b> переглядів · 💬 <b>319</b> коментарів\n🔗 <a href=\"https://youtu.be/KeOxja7saNU\">Дивитися</a></blockquote>\n<blockquote>▶️ <b>4. РОЗГОНИ ПРО СІЛЬСЬКІ ДЕЛІКАТЕСИ | Баєва, Бережко, Пінчук, Письменко, Голікова</b>\n📺 Бродячий Стендап · ⏱ 1 год 05 хв\n👁 <b>197 тис</b> переглядів · 💬 <b>338</b> коментарів\n🔗 <a href=\"https://youtu.be/6qLGNzaxqDY\">Дивитися</a></blockquote>\n<blockquote>▶️ <b>5. Vlog: ВСТИГАТИ ВСЕ! готовлюсь до дня народження з 3ма дітьми/ ідеї на свята </b>\n📺 КАТРЯ · ⏱ 36 хв\n👁 <b>105 тис</b> переглядів · 💬 <b>277</b> коментарів\n🔗 <a href=\"https://youtu.be/Txr8DeX4QQI\">Дивитися</a></blockquote>\n<blockquote>▶️ <b>6. ШОУ «РОФЛИ» #50 | Бережко, Пінчук, Письменко</b>\n📺 Андрій Бережко · ⏱ 1 год 17 хв\n👁 <b>150 тис</b> переглядів · 💬 <b>183</b> коментарів\n🔗 <a href=\"https://youtu.be/EaEMR5n7MXw\">Дивитися</a></blockquote>\n<blockquote>▶️ <b>7. ІНТИМНІ ІСТОРІЇ І ВОЛКОВА, ЯРЕМІЙ, БОЯРИН, ЛУЗАНОВ</b>\n📺 Тарас Яремій · ⏱ 1 год 05 хв\n👁 <b>154 тис</b> переглядів · 💬 <b>57</b> коментарів\n🔗 <a href=\"https://youtu.be/OzB99-G8sw8\">Дивитися</a></blockquote>\n<blockquote>▶️ <b>8. Я місяць дивилась американського ХОЛОСТЯКА, щоб зрозуміти, що не так із нашим</b>\n📺 Приємний Вечір · ⏱ 36 хв\n👁 <b>214 тис</b> переглядів · 💬 <b>128</b> коментарів\n🔗 <a href=\"https://youtu.be/Yd440oO0K80\">Дивитися</a></blockquote>\n<blockquote>▶️ <b>9. Найбільша афера в історії, в яку вірить увесь світ</b>\n📺 Орест Мурій · ⏱ 48 хв\n👁 <b>126 тис</b> переглядів · 💬 <b>132</b> коментарів\n🔗 <a href=\"https://youtu.be/um6WTSn-zgU\">Дивитися</a></blockquote>\n<blockquote>▶️ <b>10. Поліцейські-вбивці Лос-Анджелеса: справа Хіллсайдських душителів</b>\n📺 КОВАЛЬСЬКИЙ · ⏱ 44 хв\n👁 <b>245 тис</b> переглядів · 💬 <b>125</b> коментарів\n🔗 <a href=\"https://youtu.be/rCbX1dqbYpw\">Дивитися</a></blockquote>\n<i>Ще 10, улюблені й приховані канали, 📺 цікаві канали за темами — кнопкою «▶️ YouTube» у меню.</i>\n§RT:yt:202650",
+   "exp": "2026-12-14T07:01:07.495837+02:00",
+   "aud": [
+    "160603556",
+    "368433217",
+    "590261825",
+    "936688574",
+    "8283670046"
+   ]
+  },
+  "smm": {
+   "id": "2026-12-07 08",
+   "t": "📈 <b>SMM І ТАРГЕТ · ДАЙДЖЕСТ ЗА ТИЖДЕНЬ</b> · 30.11–07.12\n<blockquote>🆕 <b>1.</b> <a href=\"https://about.fb.com/news/2026/12/one-year-update-on-metas-compliance-with-australias-social-media-ban/\">One-year update on Meta’s compliance with Australia’s social media ban</a></blockquote>\n<blockquote>🆕 <b>2.</b> <a href=\"https://about.fb.com/news/2026/12/meta-continues-sextortion-crackdown-with-enhanced-detection-and-law-enforcement-collaboration/\">Meta Continues Sextortion Crackdown With Enhanced Detection and Law Enforcement Collaboration</a></blockquote>\n<blockquote>🆕 <b>3.</b> <a href=\"https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/\">Messaging Interoperability: WhatsApp brings group messaging to third-party chats in Europe</a></blockquote>\n<blockquote>🆕 <b>4.</b> <a href=\"https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/\">Meet Muse Charm, the First Device Made Just for Your Muse</a></blockquote>\n<blockquote>🆕 <b>5.</b> <a href=\"https://about.fb.com/news/2026/12/build-your-facebook-dating-profile-with-instagram/\">Build Your Facebook Dating Profile With Instagram</a></blockquote>\n<blockquote>🆕 <b>6.</b> <a href=\"https://about.fb.com/news/2026/12/new-ways-to-find-start-and-join-communities-on-threads/\">New Ways to Find, Start, and Join Communities on Threads</a></blockquote>\n<blockquote>🆕 <b>7.</b> <a href=\"https://about.fb.com/news/2026/11/king-shah-rukh-khan-at-house-of-instagram-storytelling-lessons-creative-risk-taking-and-a-new-song-release/\">‘KING’ Shah Rukh Khan at House of Instagram: Storytelling Lessons, Creative Risk-taking, and a New Song Release</a></blockquote>\n<blockquote>🆕 <b>8.</b> <a href=\"https://www.socialmediatoday.com/news/youtube-tests-watch-with-expansion/876517/\">YouTube tests Watch With expansion</a></blockquote>\n<blockquote>🆕 <b>9.</b> <a href=\"https://www.socialmediatoday.com/news/linkedin-teases-new-posting-features/876516/\">LinkedIn teases new posting features</a></blockquote>\n<blockquote>🆕 <b>10.</b> <a href=\"https://www.socialmediatoday.com/news/tiktok-shares-top-trends-for-2026/876514/\">TikTok shares top trends for 2026</a></blockquote>\n\n<i>🆕 нова функція · 🎯 реклама · 📊 алгоритми · 👀 тести й чутки</i>\n§RT:smm:202650",
+   "mk": null,
+   "p": "📈 <b>SMM І ТАРГЕТ · ДАЙДЖЕСТ ЗА ТИЖДЕНЬ</b> · 30.11–07.12\n<blockquote>🆕 <b>1.</b> <a href=\"https://about.fb.com/news/2026/12/one-year-update-on-metas-compliance-with-australias-social-media-ban/\">One-year update on Meta’s compliance with Australia’s social media ban</a></blockquote>\n<blockquote>🆕 <b>2.</b> <a href=\"https://about.fb.com/news/2026/12/meta-continues-sextortion-crackdown-with-enhanced-detection-and-law-enforcement-collaboration/\">Meta Continues Sextortion Crackdown With Enhanced Detection and Law Enforcement Collaboration</a></blockquote>\n<blockquote>🆕 <b>3.</b> <a href=\"https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/\">Messaging Interoperability: WhatsApp brings group messaging to third-party chats in Europe</a></blockquote>\n<blockquote>🆕 <b>4.</b> <a href=\"https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/\">Meet Muse Charm, the First Device Made Just for Your Muse</a></blockquote>\n<blockquote>🆕 <b>5.</b> <a href=\"https://about.fb.com/news/2026/12/build-your-facebook-dating-profile-with-instagram/\">Build Your Facebook Dating Profile With Instagram</a></blockquote>\n<blockquote>🆕 <b>6.</b> <a href=\"https://about.fb.com/news/2026/12/new-ways-to-find-start-and-join-communities-on-threads/\">New Ways to Find, Start, and Join Communities on Threads</a></blockquote>\n<blockquote>🆕 <b>7.</b> <a href=\"https://about.fb.com/news/2026/11/king-shah-rukh-khan-at-house-of-instagram-storytelling-lessons-creative-risk-taking-and-a-new-song-release/\">‘KING’ Shah Rukh Khan at House of Instagram: Storytelling Lessons, Creative Risk-taking, and a New Song Release</a></blockquote>\n<blockquote>🆕 <b>8.</b> <a href=\"https://www.socialmediatoday.com/news/youtube-tests-watch-with-expansion/876517/\">YouTube tests Watch With expansion</a></blockquote>\n<blockquote>🆕 <b>9.</b> <a href=\"https://www.socialmediatoday.com/news/linkedin-teases-new-posting-features/876516/\">LinkedIn teases new posting features</a></blockquote>\n<blockquote>🆕 <b>10.</b> <a href=\"https://www.socialmediatoday.com/news/tiktok-shares-top-trends-for-2026/876514/\">TikTok shares top trends for 2026</a></blockquote>\n\n<i>🆕 нова функція · 🎯 реклама · 📊 алгоритми · 👀 тести й чутки</i>\n§RT:smm:202650",
+   "exp": "2026-12-14T07:01:07.495837+02:00",
+   "aud": [
+    "160603556",
+    "368433217",
+    "936688574"
+   ]
   }
  },
  "got": {
@@ -15490,7 +15546,9 @@
    "590261825": "2026-12-04 08",
    "936688574": "2026-12-04 08",
    "8283670046": "2026-12-04 08"
-  }
+  },
+  "yt": {},
+  "smm": {}
  },
  "subs": "iIja4nHufWu7m7s8iWBH5/nde81WrjQxl3xI+4YkXgowwmdQTz4ecF5Asb6X+ZmTwjjnsktRoz/OP53BRxHgFuAyp9aJs9ZVpHlVPZ4v3sdfCeOLPcUY6Ff6R4wwAWY7Em+ILVlvIP9aBLnWQZRuUhJPk7ngU7huCRT2FvztPo4a5MWkOzK8xe+P6oEwrxIu601ChyFX84K7O8hRcnKgpYE1GxSo3JUYpwQl1tU=",
  "gem_block": {
@@ -31374,7 +31432,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "884a6915fed9",
+  "gs": "5922aebf0536",
   "quiz_pool.json": "d6c4d7f31292",
   "fact.png": "3d41f00830fd",
   "sexed.json": "2fbf07c89003",
@@ -54223,7 +54281,7 @@
  },
  "cofid_pushed": "24.11.2026",
  "ab_month": "2026-12",
- "yt_last": "▶️ <b>ТОП-10 УКРАЇНСЬКОГО YOUTUBE · 23.11–30.11</b>\n<blockquote>▶️ <b>1. ХОЛОСТЯК В'ЯЧЕСЛАВ КРАВЦОВ В КЛУБІ ДИЛЕТАНТІВ #77</b>\n📺 ЛЕВИ НА ДЖИПІ · ⏱ 1 год 19 хв\n👁 <b>961 тис</b> переглядів · 💬 <b>1 778</b> коментарів\n🔗 <a href=\"https://youtu.be/jRb8LUcQ_MY\">Дивитися</a></blockquote>\n<blockquote>▶️ <b>2. ПАСИВНО-АГРЕСИВНЕ ШОУ #11: МАНДЗЮК VS OTOY, ГАРІПОВА, ШАТАЙЛО, ЯРЕМІЙ, КОРОТКОВ, ГОНТАР</b>\n📺 Підпільний Стендап · ⏱ 1 год 08 хв\n👁 <b>130 тис</b> переглядів · 💬 <b>1 174</b> коментарів\n🔗 <a href=\"https://youtu.be/8flMoHegMr8\">Дивитися</a></blockquote>\n<blockquote>▶️ <b>3. Колишня нафтова держава готується до найгіршого | Упс, а що трапилось? #163</b>\n📺 Aleksey Durnev · ⏱ 45 хв\n👁 <b>536 тис</b> переглядів · 💬 <b>533</b> коментарів\n🔗 <a href=\"https://youtu.be/2MKrlwjZdkA\">Дивитися</a></blockquote>\n<blockquote>▶️ <b>4. НОВИЙ ВИПУСК | ЗАБУТІ ІСТОРІЇ  | Владзьо | Клим | Дзюнько | Свищ | Жогло | Педан  | Шоу Історій</b>\n📺 STAND UP Battle Club · ⏱ 1 год 03 хв\n👁 <b>380 тис</b> переглядів · 💬 <b>751</b> коментарів\n🔗 <a href=\"https://youtu.be/CSaVhEa6-_U\">Дивитися</a></blockquote>\n<blockquote>▶️ <b>5. Талант - ВИГАДКА СЛАБАКІВ. Гроші не змінюють людину. Як живе український мільярдер Володимир НОСОВ?</b>\n📺 Okay Eva · ⏱ 3 год 13 хв\n👁 <b>582 тис</b> переглядів · 💬 <b>609</b> коментарів\n🔗 <a href=\"https://youtu.be/hZlVx4LYR9g\">Дивитися</a></blockquote>\n<blockquote>▶️ <b>6. \"Хочу збільшити їй груди\" | СІМЕЙНА ТЕРАПІЯ | Боярин, Та сама Маріна, Скорик, Маслов</b>\n📺 Бродячий Стендап · ⏱ 1 год 20 хв\n👁 <b>140 тис</b> переглядів · 💬 <b>481</b> коментарів\n🔗 <a href=\"https://youtu.be/DecTr4dK38k\">Дивитися</a></blockquote>\n<blockquote>▶️ <b>7. Реальна історія Вінницької трагедії!</b>\n📺 РЕАЛЬНА ІСТОРІЯ · ⏱ 48 хв\n👁 <b>243 тис</b> переглядів · 💬 <b>233</b> коментарів\n🔗 <a href=\"https://youtu.be/K3Hg5a6pbwg\">Дивитися</a></blockquote>\n<blockquote>▶️ <b>8. РОЗКРИТО ЧЕРЕЗ 19 РОКІВ: ЖИЛА З ТІЛОМ МЕРТВОЇ СЕСТРИ</b>\n📺 BLOGMAYSTER · ⏱ 26 хв\n👁 <b>157 тис</b> переглядів · 💬 <b>189</b> коментарів\n🔗 <a href=\"https://youtu.be/cDJPdYUKuLE\">Дивитися</a></blockquote>\n<blockquote>▶️ <b>9. Шрек, Фіона та небезпечний напій Повара | ШОУ БУЛІНГ #6 | Та сама Маріна, Повар, Бережко</b>\n📺 Андрій Бережко · ⏱ 1 год 00 хв\n👁 <b>131 тис</b> переглядів · 💬 <b>319</b> коментарів\n🔗 <a href=\"https://youtu.be/whQL13W7Dew\">Дивитися</a></blockquote>\n<blockquote>▶️ <b>10. НЕ ПРОБЛЕМА | \"Мій хлопець погано жартує\" | Пінчук, Письменко, Колесник</b>\n📺 Бродячий Стендап · ⏱ 1 год 17 хв\n👁 <b>148 тис</b> переглядів · 💬 <b>201</b> коментарів\n🔗 <a href=\"https://youtu.be/jdh8Hsw1lmk\">Дивитися</a></blockquote>\n<i>Ще 10, улюблені й приховані канали, 📺 цікаві канали за темами — кнопкою «▶️ YouTube» у меню.</i>\n§RT:yt:202649",
+ "yt_last": "▶️ <b>ТОП-10 УКРАЇНСЬКОГО YOUTUBE · 30.11–07.12</b>\n<blockquote>▶️ <b>1. ЩО ДРАТУЄ ПСИХОТЕРАПЕВТКУ? Несерйозна розмова №165</b>\n📺 Дмитро Тютюн · ⏱ 52 хв\n👁 <b>330 тис</b> переглядів · 💬 <b>380</b> коментарів\n🔗 <a href=\"https://youtu.be/WmPaym1uqpU\">Дивитися</a></blockquote>\n<blockquote>▶️ <b>2. СКІЛЬКИ КОШТУЄ ВБИВСТВО В УКРАЇНІ? 3 РЕАЛЬНІ ІСТОРІЇ \"ЗАМОВЛЕНЬ\"</b>\n📺 BLOGMAYSTER · ⏱ 40 хв\n👁 <b>181 тис</b> переглядів · 💬 <b>74</b> коментарів\n🔗 <a href=\"https://youtu.be/7jAUdWnxbKM\">Дивитися</a></blockquote>\n<blockquote>▶️ <b>3. Дівчата не визнають провину? | СІМЕЙНА ТЕРАПІЯ | Та Сама Маріна, Баєва, Пінчук, Боярин</b>\n📺 Бродячий Стендап · ⏱ 1 год 15 хв\n👁 <b>185 тис</b> переглядів · 💬 <b>319</b> коментарів\n🔗 <a href=\"https://youtu.be/KeOxja7saNU\">Дивитися</a></blockquote>\n<blockquote>▶️ <b>4. РОЗГОНИ ПРО СІЛЬСЬКІ ДЕЛІКАТЕСИ | Баєва, Бережко, Пінчук, Письменко, Голікова</b>\n📺 Бродячий Стендап · ⏱ 1 год 05 хв\n👁 <b>197 тис</b> переглядів · 💬 <b>338</b> коментарів\n🔗 <a href=\"https://youtu.be/6qLGNzaxqDY\">Дивитися</a></blockquote>\n<blockquote>▶️ <b>5. Vlog: ВСТИГАТИ ВСЕ! готовлюсь до дня народження з 3ма дітьми/ ідеї на свята </b>\n📺 КАТРЯ · ⏱ 36 хв\n👁 <b>105 тис</b> переглядів · 💬 <b>277</b> коментарів\n🔗 <a href=\"https://youtu.be/Txr8DeX4QQI\">Дивитися</a></blockquote>\n<blockquote>▶️ <b>6. ШОУ «РОФЛИ» #50 | Бережко, Пінчук, Письменко</b>\n📺 Андрій Бережко · ⏱ 1 год 17 хв\n👁 <b>150 тис</b> переглядів · 💬 <b>183</b> коментарів\n🔗 <a href=\"https://youtu.be/EaEMR5n7MXw\">Дивитися</a></blockquote>\n<blockquote>▶️ <b>7. ІНТИМНІ ІСТОРІЇ І ВОЛКОВА, ЯРЕМІЙ, БОЯРИН, ЛУЗАНОВ</b>\n📺 Тарас Яремій · ⏱ 1 год 05 хв\n👁 <b>154 тис</b> переглядів · 💬 <b>57</b> коментарів\n🔗 <a href=\"https://youtu.be/OzB99-G8sw8\">Дивитися</a></blockquote>\n<blockquote>▶️ <b>8. Я місяць дивилась американського ХОЛОСТЯКА, щоб зрозуміти, що не так із нашим</b>\n📺 Приємний Вечір · ⏱ 36 хв\n👁 <b>214 тис</b> переглядів · 💬 <b>128</b> коментарів\n🔗 <a href=\"https://youtu.be/Yd440oO0K80\">Дивитися</a></blockquote>\n<blockquote>▶️ <b>9. Найбільша афера в історії, в яку вірить увесь світ</b>\n📺 Орест Мурій · ⏱ 48 хв\n👁 <b>126 тис</b> переглядів · 💬 <b>132</b> коментарів\n🔗 <a href=\"https://youtu.be/um6WTSn-zgU\">Дивитися</a></blockquote>\n<blockquote>▶️ <b>10. Поліцейські-вбивці Лос-Анджелеса: справа Хіллсайдських душителів</b>\n📺 КОВАЛЬСЬКИЙ · ⏱ 44 хв\n👁 <b>245 тис</b> переглядів · 💬 <b>125</b> коментарів\n🔗 <a href=\"https://youtu.be/rCbX1dqbYpw\">Дивитися</a></blockquote>\n<i>Ще 10, улюблені й приховані канали, 📺 цікаві канали за темами — кнопкою «▶️ YouTube» у меню.</i>\n§RT:yt:202650",
  "match_month": "2026-12",
  "x18_at": {
   "mix": "2026-12-07T06:21:01.250563+02:00",
@@ -54323,8 +54381,8 @@
  "fan_wk": "2026-50",
  "weather": "2026-12-06",
  "prom_i": 8,
- "yt_week": "2026-49",
- "smm_week": "2026-48",
+ "yt_week": "2026-50",
+ "smm_week": "2026-50",
  "yt_mute": [],
  "yt_fav": [],
  "ytch_week": "202650",
@@ -54335,7 +54393,7 @@
  "silpo_snap": "2026-12-02",
  "live_day": "2026-12-07",
  "silpo_week": "2026-49",
- "sbm_at": 1796622957.7399378,
+ "sbm_at": 1796623272.049796,
  "sbm_hist": [
   [
    "12:30",
@@ -57898,7 +57956,7 @@
   "bullet": 1796348467.3363447,
   "lubetaste": 1796615462.6971834
  },
- "yt_diag": "поріг 50 тис., у топі 20 з 28",
+ "yt_diag": "поріг 30 тис., у топі 20 з 33",
  "toys_idle": 1796300760.3307188,
  "toy_seed2": 1,
  "toy_bmsg": "2026-11-28 23",
@@ -58041,17 +58099,17 @@
   "UCthfjHehYgSyhf8ONjzJMUw": "2026-11-30",
   "UCfCVlxInB4VuaDFLGqEQqaA": "2026-11-24",
   "UCp1WLdyf-HyM5umAkVyWtIw": "2026-11-30",
-  "UCgrOAUym4_SO5KMPLFvExuA": "2026-11-30",
-  "UCJlA35j4HHhTLeR6NNxKBCQ": "2026-11-30",
-  "UCrp2It0yWUC7XcrWyBIQeKw": "2026-11-30",
-  "UCEC4D0dTTJr_EEnEJz15hnQ": "2026-11-30",
-  "UC5HBd4l_kpba5b0O1pK-Bfg": "2026-11-30",
-  "UCgdCCWYjIIuJWT1M-jGgtpw": "2026-11-24",
-  "UCBzDAjLfvBUBVMMP6-K-y0w": "2026-11-30",
+  "UCgrOAUym4_SO5KMPLFvExuA": "2026-12-07",
+  "UCJlA35j4HHhTLeR6NNxKBCQ": "2026-12-07",
+  "UCrp2It0yWUC7XcrWyBIQeKw": "2026-12-07",
+  "UCEC4D0dTTJr_EEnEJz15hnQ": "2026-12-07",
+  "UC5HBd4l_kpba5b0O1pK-Bfg": "2026-12-07",
+  "UCgdCCWYjIIuJWT1M-jGgtpw": "2026-12-07",
+  "UCBzDAjLfvBUBVMMP6-K-y0w": "2026-12-07",
   "UC7Rwwb_LNJMhixpuVmjCEeA": "2026-11-24",
   "UCV0ZrOPCKzqx36rRiPHkwFg": "2026-11-24",
   "UCx_CH273RoECryl3tc9xb9g": "2026-11-24",
-  "UC9SqppNMkijU0fCJRDDg9YA": "2026-11-24",
+  "UC9SqppNMkijU0fCJRDDg9YA": "2026-12-07",
   "UCQANb2YPwAtK-IQJrLaaUFw": "2026-11-24",
   "UCaUnebze77SAETmXLh-Wdbg": "2026-11-24",
   "UCygnHvXjsEa_gLMH-WmzeXQ": "2026-11-24",
@@ -58060,16 +58118,16 @@
   "UCgpSieplNxXxLXYAzJLLpng": "2026-11-30",
   "UCb2oej0JtxlnywlqoSiHHVQ": "2026-11-24",
   "UCjAg2-3PgoksLAkYE88S_6g": "2026-11-24",
-  "UC-HNFt8XqtMXgkBlZB83v3A": "2026-11-24",
+  "UC-HNFt8XqtMXgkBlZB83v3A": "2026-12-07",
   "UCsttvimgfPjwP_EjiXYQN-g": "2026-11-24",
   "UCEduOt4TK8TtOaznB45TrhA": "2026-11-30",
-  "UCFQGp-VUHtKr6mw57u7gIpA": "2026-11-30",
+  "UCFQGp-VUHtKr6mw57u7gIpA": "2026-12-07",
   "UCkfQBhc5jJbEyDLUAtXrhkw": "2026-11-30",
   "UCXoJ8kY9zpLBEz-8saaT3ew": "2026-11-30",
   "UC-leYQ5E8UZtCgZsQ9zuqtg": "2026-11-30",
   "UCiGeP7xybihI6m-_JKSxCeg": "2026-11-24",
   "UCDQG3mntTFCYvcTtbcF2t_A": "2026-11-30",
-  "UCiQnUMjUJ57disHBLF0YwWw": "2026-11-24",
+  "UCiQnUMjUJ57disHBLF0YwWw": "2026-12-07",
   "UCSqv36uKBMgaLj-bI78k-2w": "2026-11-30",
   "UCwB1JTvouZAALCVZ8BEkwBw": "2026-11-24",
   "UCTbbSSe925u39p9KnNiF9gw": "2026-11-24",
@@ -58086,7 +58144,7 @@
   "UCHGZaJWGZxYbjElqCfBOhpA": "2026-11-24",
   "UCHBUy0kOn-YYisdWw8-ac5Q": "2026-11-24",
   "UC2s-Imn7AJsZt2LaHyAStlg": "2026-11-24",
-  "UC5rp_PbkPAM6T-31xLXkrUg": "2026-11-30",
+  "UC5rp_PbkPAM6T-31xLXkrUg": "2026-12-07",
   "UCm7bZTusOTn4-FJ8LJOyCGA": "2026-11-30",
   "UC5lkadGpxOV02FEuln0-UiA": "2026-11-30",
   "UCDVYQ4Zhbm3S2dlz7P1GBDg": "2026-11-30",
@@ -58101,7 +58159,22 @@
   "UCBCPzW3C8Oqhlgdyaejnk1w": "2026-11-30",
   "UCewl92lzIMDO8QiAYOQ2d8w": "2026-11-30",
   "UCeoBEAyBuFJM4JTxHBv7QPQ": "2026-11-30",
-  "UCIM3d4ZGAiKtsOB2seEYHdg": "2026-11-30"
+  "UCIM3d4ZGAiKtsOB2seEYHdg": "2026-11-30",
+  "UC8HFSUS-XfCyT-D3OhaKCOQ": "2026-12-07",
+  "UCJ8HKsP4LhCiDRCJxhVNH_Q": "2026-12-07",
+  "UCqFzWxSCi39LnW1JKFR3efg": "2026-12-07",
+  "UCUGfDbfRIx51kJGGHIFo8Rw": "2026-12-07",
+  "UCrpoAjT9Ih8mdDzmPVo6Prg": "2026-12-07",
+  "UC7Crx183KhYxhwkLoOSFAOg": "2026-12-07",
+  "UCZctsW8Tpx8Tz9Ln4KUmR3g": "2026-12-07",
+  "UCMp5Buw-6LpbbV9r9Sl_5yg": "2026-12-07",
+  "UCfkJJphWT7n5OAsUWW4TT4g": "2026-12-07",
+  "UCgP44eXKxc7y0cnJTt7jX5g": "2026-12-07",
+  "UCvSqrJ5yy8OqBjsDzgTpyEQ": "2026-12-07",
+  "UCR912pfv8uTtWr9h4YzJA6Q": "2026-12-07",
+  "UCq5xWMLbvMU9OUis8Cp37Tw": "2026-12-07",
+  "UCM4zMfbMKniFiBe9q0GlYJQ": "2026-12-07",
+  "UCp2UZT63LZQ1g0yEqQ2gqGQ": "2026-12-07"
  },
  "kp_at": {
   "mix": "2026-12-07T04:10:58.427914+02:00",
@@ -58125,7 +58198,7 @@
   "ser_scifi": "2026-12-06T20:35:50.521971+02:00",
   "ser_mystery": "2026-12-06T20:40:56.155690+02:00"
  },
- "smm_last": "📈 <b>SMM І ТАРГЕТ · ДАЙДЖЕСТ ЗА ТИЖДЕНЬ</b> · 17.11–24.11\n<blockquote>🆕 <b>1. Редагування Stories в Instagram</b>\nInstagram додав можливість редагувати вже опубліковані Stories протягом 15 хвилин після їх створення.\n💡 Використовуйте цей час, щоб швидко виправити випадкові друкарські помилки або додати забутий стікер без видалення історії.\n🔗 <a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxOa21DZEdoeWZSZE1uVVZoY0VPREt5Mkw2S1d0cXZQS0tleGI0cVhWM2x3cG1GSC1scWRyZGFtRVBYaGFFbHFsdWI0ZlFTc0hvV3BWWkdPem96QWpQVUVHTVRSQm1WOFU0R0FxcXZ4UkROMm9mQmRRSVJSU09COXNDRnFFNFd3UFMwd2NRX2JRRHlyamFFM0VselNnMzVUdGdLdUJ3?oc=5\">Прямий</a></blockquote>\n<blockquote>🆕 <b>2. Запуск AI-агента Muse від Meta</b>\nMeta розширює географію запуску свого персонального AI-агента Muse, який інтегрується в екосистему платформи.\n💡 Слідкуйте за розгортанням інструменту для оптимізації рутинних SMM-завдань та роботи з контентом.\n🔗 <a href=\"https://about.fb.com/news/2026/11/muse-is-now-available-in-australia/\">Meta Newsroom</a></blockquote>\n<blockquote>🎯 <b>3. Партнерство Pinterest і Microsoft Ads</b>\nPinterest оголосив про офіційне партнерство з Microsoft Ads для розширення рекламних можливостей.\n💡 Очікуйте нових крос-платформних рекламних інструментів та розширення аудиторії для кампаній у Pinterest.\n🔗 <a href=\"https://www.socialmediatoday.com/news/pinterest-announces-partnership-with-microsoft-ads/875553/\">Social Media Today</a></blockquote>\n<blockquote>🎯 <b>4. Метрики спільного перегляду на YouTube CTV</b>\nYouTube додав підрахунок спільного перегляду (co-view counts) до аналітики Connected TV.\n💡 Враховуйте показники перегляду на великих екранах кількома глядачами при оцінці охоплення відеореклами.\n🔗 <a href=\"https://www.socialmediatoday.com/news/youtube-adds-co-view-counts-to-ctv-metrics/875425/\">Social Media Today</a></blockquote>\n<blockquote>🆕 <b>5. Оновлення для відео в X (Twitter)</b>\nПлатформа X додала нові параметри мініатюр та налаштування підписів для відеоконтенту.\n💡 Використовуйте кастомні мініатюри, щоб підвищити клікабельність (CTR) ваших відео у стрічці.\n🔗 <a href=\"https://www.socialmediatoday.com/news/x-adds-new-video-thumbnail-and-caption-options/875428/\">Social Media Today</a></blockquote>\n<blockquote>🆕 <b>6. Виявлення діпфейків у TikTok</b>\nTikTok впроваджує нові технології для автоматичного виявлення та маркування штучно створеного контенту й діпфейків.\n💡 Зважайте на суворішу модерацію AI-контенту при створенні креативів для платформи.\n🔗 <a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxNbGZ5UndxLVl5VTZLb3JfM1N0c3Vhdk93WjZ2ZGRVY1BzS3l0QkQ1aEpsMUx2TGRoR18wWlEyQ3hkVmo0b19zSFlyNnJVRmFndjFQb1liSGhON1RETVVVM3lMbXVHemtld1hKLUNOSFV1ZG1NS3pyenBBUjNoV0YtanhzSDluSDRmeF9DWVZLbktSRDg?oc=5\">UA.NEWS</a></blockquote>\n<blockquote>👀 <b>7. Анонс додатка Threads для iPad</b>\nКоманда Threads анонсувала швидкий вихід окремого додатку для планшетів iPad.\n💡 Готуйте контент-стратегію з урахуванням майбутнього зростання аудиторії планшетів на цій платформі.\n🔗 <a href=\"https://www.socialmediatoday.com/news/threads-teases-coming-ipad-app/875561/\">Social Media Today</a></blockquote>\n<blockquote>🆕 <b>8. Спрощення батьківського контролю в Pinterest</b>\nPinterest оновив і спростив налаштування батьківського контролю для безпечнішого користування платформою.\n💡 Пам'ятайте про вікові обмеження та безпеку бренду при налаштуванні таргетингу на молодшу аудиторію.\n🔗 <a href=\"https://www.socialmediatoday.com/news/pinterest-simplifies-parental-controls/875554/\">Social Media Today</a></blockquote>\n§§\n<blockquote>🆕 <b>9. Контроль нарізки файлів у Gemini API</b>\nGoogle додав нові функції керування нарізкою файлів (file slicing) до свого API Gemini для розробників.\n💡 Використовуйте оновлення для ефективнішої обробки великих масивів даних та документів через штучний інтелект.\n🔗 <a href=\"https://blog.google/innovation-and-ai/technology/developers-tools/file-slicing-controls/\">The Keyword (Google)</a></blockquote>\n<blockquote>🆕 <b>10. Інтеграція Instagram з Apple Music</b>\nInstagram додав функцію збереження аудіотреків із публікацій безпосередньо в плейлисти Apple Music.\n💡 Використовуйте популярну музику в Reels, щоб користувачі могли не лише взаємодіяти з відео, а й зберігати треки.\n🔗 <a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE1sZFE5cDI5WHJYS2lzTnZXTHVYMTdQWUp6NFkzSzBYRy1hdEFQTm1La3laSk1hYjN1RVJ6bV9uZ01IOUcyNDJTMGIwcW91MmRMV2N1Y1dPaEF1OWxwMkI4OUdTOEhlMmY0Rk4tTw?oc=5\">Ukr.net</a></blockquote>\n\n<i>🆕 нова функція · 🎯 реклама · 📊 алгоритми · 👀 тести й чутки</i>\n§RT:smm:202648",
+ "smm_last": "📈 <b>SMM І ТАРГЕТ · ДАЙДЖЕСТ ЗА ТИЖДЕНЬ</b> · 30.11–07.12\n<blockquote>🆕 <b>1.</b> <a href=\"https://about.fb.com/news/2026/12/one-year-update-on-metas-compliance-with-australias-social-media-ban/\">One-year update on Meta’s compliance with Australia’s social media ban</a></blockquote>\n<blockquote>🆕 <b>2.</b> <a href=\"https://about.fb.com/news/2026/12/meta-continues-sextortion-crackdown-with-enhanced-detection-and-law-enforcement-collaboration/\">Meta Continues Sextortion Crackdown With Enhanced Detection and Law Enforcement Collaboration</a></blockquote>\n<blockquote>🆕 <b>3.</b> <a href=\"https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/\">Messaging Interoperability: WhatsApp brings group messaging to third-party chats in Europe</a></blockquote>\n<blockquote>🆕 <b>4.</b> <a href=\"https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/\">Meet Muse Charm, the First Device Made Just for Your Muse</a></blockquote>\n<blockquote>🆕 <b>5.</b> <a href=\"https://about.fb.com/news/2026/12/build-your-facebook-dating-profile-with-instagram/\">Build Your Facebook Dating Profile With Instagram</a></blockquote>\n<blockquote>🆕 <b>6.</b> <a href=\"https://about.fb.com/news/2026/12/new-ways-to-find-start-and-join-communities-on-threads/\">New Ways to Find, Start, and Join Communities on Threads</a></blockquote>\n<blockquote>🆕 <b>7.</b> <a href=\"https://about.fb.com/news/2026/11/king-shah-rukh-khan-at-house-of-instagram-storytelling-lessons-creative-risk-taking-and-a-new-song-release/\">‘KING’ Shah Rukh Khan at House of Instagram: Storytelling Lessons, Creative Risk-taking, and a New Song Release</a></blockquote>\n<blockquote>🆕 <b>8.</b> <a href=\"https://www.socialmediatoday.com/news/youtube-tests-watch-with-expansion/876517/\">YouTube tests Watch With expansion</a></blockquote>\n<blockquote>🆕 <b>9.</b> <a href=\"https://www.socialmediatoday.com/news/linkedin-teases-new-posting-features/876516/\">LinkedIn teases new posting features</a></blockquote>\n<blockquote>🆕 <b>10.</b> <a href=\"https://www.socialmediatoday.com/news/tiktok-shares-top-trends-for-2026/876514/\">TikTok shares top trends for 2026</a></blockquote>\n\n<i>🆕 нова функція · 🎯 реклама · 📊 алгоритми · 👀 тести й чутки</i>\n§RT:smm:202650",
  "kb_probe2": "2026-50",
  "fest_fail": 1796609641.1622279,
  "gtr_at": 1796622355.3881197,
@@ -58159,13 +58232,13 @@
    ]
   },
   "🥗 ПП-страви": {
-   "t": "07.12 07:52",
-   "ts": 1796622724,
+   "t": "07.12 08:04",
+   "ts": 1796623441,
    "ok": true,
-   "d": 65.2,
+   "d": 151.9,
    "l": [
     "ПП-страви (РФ): посилань 29, нових рецептів 0",
-    "ПП-страви: прибрано з неправдоподібним КБЖВ — 1: ['Турmeric латте']",
+    "ПП-страви: прибрано з неправдоподібним КБЖВ — 1: ['Куркума латте']",
     "ПП-страви: усього 258 (🌍 108, 🇺🇦 150, 🇷🇺 0), нових за запуск 1"
    ]
   },
@@ -58259,12 +58332,14 @@
   },
   "▶️ YouTube тижня": {
    "never": 1,
-   "t": "30.11 08:01",
-   "ts": 1796018470,
+   "t": "07.12 08:01",
+   "ts": 1796623289,
    "ok": true,
-   "d": 13.5,
+   "d": 14.9,
    "l": [
-    "YouTube: тренди 559 · пошук 342 · ваших каналів 107 → українських без зайвого 115 (+46 за 8–14 дн.) · поріг 50 тис. → 28 · відсіяно: дитяче/Shorts 688, не українською 321, політика/новини 84, телешоу 15, музика «- Topic»"
+    "YouTube search: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number",
+    "YouTube search: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number",
+    "YouTube: тренди 558 · пошук 194 · ваших каналів 111 → українських без зайвого 98 (+67 за 8–14 дн.) · поріг 30 тис. → 33 · відсіяно: дитяче/Shorts 618, не українською 259, політика/новини 72, музика «- Topic» 16, телешоу "
    ]
   },
   "▶️ YouTube для вас": {
@@ -58419,14 +58494,14 @@
   },
   "📈 SMM: підбірка тижня": {
    "never": 1,
-   "t": "30.11 08:03",
-   "ts": 1796018611,
+   "t": "07.12 08:05",
+   "ts": 1796623514,
    "ok": true,
-   "d": 35.7,
+   "d": 71.8,
    "l": [
-    "SMM: працюють ['Marketing Dive', 'Meta Newsroom', 'Social Media Today', 'The Keyword (Google)'], новин 30",
-    "Запасна модель: The read operation timed out",
-    "SMM: Gemini недоступний — дайджест відкладено, повторю пізніше (до 20 год)"
+    "SMM: Gemini недоступний понад 20 год — надсилаю заголовки без обробки",
+    "smm_pool: працюють ['AdEspresso', 'Buffer', 'Hootsuite', 'Jon Loomer', 'Medium · facebook-ads', 'Medium · instagram-marketing', 'Medium · ppc', 'Medium · tiktok-ads', 'Social Media Examiner'], у пулі 20",
+    "Запасна модель: The read operation timed out"
    ]
   },
   "📈 SMM-інструменти": {
@@ -58577,7 +58652,15 @@
    "never": 1
   },
   "📈 SMM: фішки практиків": {
-   "never": 1
+   "never": 1,
+   "t": "07.12 08:05",
+   "ts": 1796623514,
+   "ok": true,
+   "d": 34.1,
+   "l": [
+    "smm_pool: працюють ['AdEspresso', 'Buffer', 'Hootsuite', 'Jon Loomer', 'Medium · facebook-ads', 'Medium · instagram-marketing', 'Medium · ppc', 'Medium · tiktok-ads', 'Social Media Examiner'], у пулі 20",
+    "Запасна модель: The read operation timed out"
+   ]
   },
   "🧩 yt_fit_build": {
    "t": "07.12 00:43",
@@ -58644,7 +58727,6 @@
    "at": "07.12 07:55"
   }
  },
- "smm_fail_since": 1796018611.1660376,
  "gq_tr_off": 1796399212.5516129,
  "pl_fitv": 2,
  "ytpl_done": {
