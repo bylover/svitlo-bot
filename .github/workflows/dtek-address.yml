@@ -6,7 +6,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: dtek-address-${{ github.event_name == 'schedule' && 'cron' || 'bot' }}   # розклад і запуски бота — окремі черги: не скасовують одне одного
+  group: dtek-address2-${{ github.event_name == 'schedule' && 'cron' || 'bot' }}   # розклад і запуски бота — окремі черги: не скасовують одне одного
   cancel-in-progress: false
 jobs:
   guard:                                    # запуск за розкладом — лише запасний: якщо бот запускав перевірку за останні 15 хв, тихо пропускаємо
