@@ -12280,6 +12280,10 @@ def bj_save(st: dict) -> None:
     j = st.setdefault("bj", {})
     for k, v in BJ.items():
         j[k] = {**j.get(k, {}), **v}
+        j[k].pop("never", None)                         # уже працювала — прибираємо позначку «ще не працювала» (раніше лишалась назавжди)
+    for k, v in j.items():                              # ремонт старих записів: є час запуску — значить працювала
+        if v.get("ts"):
+            v.pop("never", None)
     for k in list(j):                                   # прибираємо назви, яких більше немає
         if k not in (BJ_ALL or BJ_NAMES).values():
             j.pop(k, None)
