@@ -132,7 +132,7 @@ PARA_DAYS, PARA_HOUR = (2, 4), 18                          # «Для пари»
 COMMANDS = [("grafik", "💡 Графік світла"), ("pogoda", "🌤 Погода"), ("porady", "💞 Поради 18+"),
             ("kino", "🍿 Кіно: підбірка"), ("youtube", "▶️ YouTube: топ за тиждень"),
             ("smm", "📈 SMM і таргет за тиждень"), ("silpo", "🛒 Акції Сільпо"), ("quiz", "🎯 Вікторина"), ("tests", "🧠 Тести"),
-            ("settings", "⚙️ Налаштування сповіщень"), ("vidguk", "💬 Відгук і побажання"), ("help", "📖 Як це працює"), ("menu", "🔘 Кнопки меню"),
+            ("settings", "🔔 Сповіщення й налаштування"), ("vidguk", "💬 Відгук і побажання"), ("help", "📖 Як це працює"), ("menu", "🔘 Кнопки меню"),
             ("stop", "🔕 Відписатися")]
 # теми сповіщень, які підписник може вмикати/вимикати
 TOPICS = [("svitlo", f"💡 Світло · група {GROUP}"), ("pogoda", "🌤 Погода"),
@@ -173,7 +173,7 @@ HELP_TEXT = ("ℹ️ <b>ЯК КОРИСТУВАТИСЯ БОТОМ</b>\n\n"
              "15 питань-опитувань, одразу видно правильну відповідь; у кінці — «📋 Розбір відповідей» і «🏆 Рейтинг»; тема з ⏳ ще готується\n"
              "• 🧠 Тести — «Велика п'ятірка» (характер, 60 питань): відповідайте кнопками, результат з поясненнями бачите лише ви\n"
              "• 👍/👎 під кіно, YouTube, SMM і матеріалами 18+ — ваша оцінка: у кіно вона впливає на підбірки (у основних отримувачів), решту бачить лише адміністратор у статистиці\n"
-             "• Змінити — ⚙️ Налаштування → «🏙 Змінити місто, чергу чи район»\n"
+             "• Змінити — 🔔 Сповіщення й налаштування → «🏙 Змінити місто, чергу чи район»\n"
              "• Пункти меню з позначкою «тест» — нові: графік вашої черги, погода вашого району й акції вашого Сільпо\n"
              "• Вінниця: розділу «💡 Світло» немає (графіки — лише по Києву)\n"
              "<b>Важливо</b>\n<blockquote>"
@@ -1985,6 +1985,19 @@ def tr_uk(texts: list) -> list:
     return out
 
 
+def first_sent(t: str, n: int = 230) -> str:
+    """Перші 1–2 речення опису (без HTML, службових хвостів RSS і коментарів) — для короткого перекладу без ШІ."""
+    t = re.sub(r"\s+", " ", strip_html(str(t or "")).split("\nКоментарі:")[0].split("Коментарі:")[0]).strip()
+    t = re.sub(r"(The post .*? appeared first on .*|Continue reading.*|Read more.*|\[…\]|\[\.\.\.\])$", "", t, flags=re.I).strip()
+    if len(t) < 40:
+        return ""
+    parts = re.split(r"(?<=[.!?])\s+", t)
+    out = parts[0]
+    if len(out) < 110 and len(parts) > 1:
+        out += " " + parts[1]
+    return out if len(out) <= n else out[:n].rsplit(" ", 1)[0] + "…"
+
+
 def gemini_safe(*a, **k) -> str:
     """gemini(), але без винятку: ліміт/недоступність → порожньо (далі спрацює запасний варіант)."""
     try:
@@ -2035,7 +2048,7 @@ def build_smm(st: dict, now: datetime) -> str | None:
             if (it["link"] not in seen and key not in titles
                     and (src in ("Social Media Today", "Marketing Dive") or SMM_WORDS.search(it["title"] + " " + it["text"][:300]))):
                 titles.add(key)
-                items.append({"title": it["title"], "link": it["link"], "source": src, "date": it.get("date", "")})
+                items.append({"title": it["title"], "link": it["link"], "source": src, "date": it.get("date", ""), "text": strip_html(it.get("text") or "")[:600]})
     print(f"SMM: працюють {sorted(set(ok))}, новин {len(items)}")
     for q, lang in SMM_QUERIES:                       # далі — Google News як доповнення
         for it in gnews(q, lang)[:12]:
@@ -2085,18 +2098,20 @@ def build_smm(st: dict, now: datetime) -> str | None:
             return None
         print("SMM: Gemini недоступний — заголовки з автоперекладом, відбір за ключовими словами SMM")
         items = smm_rank(items)                       # без ШІ — лише релевантне SMM/таргету, не більше 3 з одного джерела
-        trs = tr_uk([it["title"] for it in items[:10]])  # 🛟 хоча б заголовки українською (без ШІ)
+        trs = tr_uk([it["title"] for it in items[:10]])  # 🛟 заголовки українською (без ШІ)
+        sums = [first_sent(it.get("text", "")) for it in items[:10]]
+        sum_tr = tr_uk(sums)                          # 🛟 і коротко суть — перші 1–2 речення опису, теж автоперекладом
         for n_, it in enumerate(items[:10], 1):
-            tr_ = trs[n_ - 1]
+            tr_, sm_ = trs[n_ - 1], sum_tr[n_ - 1]
             blocks.append(f'<blockquote>🆕 <b>{n_}.</b> <a href="{html.escape(it["link"])}">{esc(tr_ or it["title"])}</a>' +
-                          (f'\n<i>{esc(it["title"])}</i> · 🔤</blockquote>' if tr_ else ' · 🇬🇧</blockquote>'))
+                          (f'\n{esc(sm_)}' if sm_ else "") + (f'\n<i>{esc(it["title"])}</i> · 🔤</blockquote>' if tr_ else ' · 🇬🇧</blockquote>'))
             st.setdefault("smm_links", []).append(it["link"])
     st.pop("smm_fail_since", None)
     st["smm_links"] = st.get("smm_links", [])[-500:]
     if not blocks:
         return None
     text = smm_chunks(head, blocks, "\n<i>🆕 нова функція · 🎯 реклама · 📊 алгоритми · 👀 тести й чутки</i>" +
-                      ("\n<i>🔤 ШІ недоступний — заголовки перекладено автоматично (MyMemory / Google), без пояснень; 🇬🇧 — не вдалося перекласти</i>"
+                      ("\n<i>🔤 ШІ недоступний — заголовки й коротка суть перекладені автоматично (MyMemory / Google), без порад; 🇬🇧 — не вдалося перекласти</i>"
                        if any("· 🔤</blockquote>" in b or "· 🇬🇧</blockquote>" in b for b in blocks) else ""))   # усі 10 — за потреби кількома повідомленнями
     practice = build_smm_practice(st, now)            # друге повідомлення — фішки практиків (Reddit, блоги, Medium)
     wk = f"{now:%G%V}"                                # 👍/👎 під дайджестом — для статистики
@@ -2248,14 +2263,18 @@ def build_smm_practice(st: dict, now: datetime | None = None) -> str | None:
         items += smm_fill(cands, [q["n"] for q in items], 10 - len(items), "practice")
     blocks = []
     raw_ix = [k for k, x in enumerate(items[:10]) if not (x.get("tip") or x.get("summary"))]
-    if raw_ix:                                        # 🛟 ШІ не дав опису — хоча б заголовок українською
+    if raw_ix:                                        # 🛟 ШІ не дав опису — заголовок і коротко суть українською (автопереклад)
         for k, tr_ in zip(raw_ix, tr_uk([items[k].get("title") for k in raw_ix])):
             if tr_:
                 items[k]["title_uk"] = tr_
+        src_ = [first_sent(cands[int(items[k]["n"])].get("text", "")) for k in raw_ix]
+        for k, sm_ in zip(raw_ix, tr_uk(src_)):
+            if sm_:
+                items[k]["sum_uk"] = sm_
     for k, x in enumerate(items[:10], 1):
         c = cands[int(x["n"])]
         blocks.append("<blockquote>" + f"💬 <b>{k}. {esc(x.get('title_uk') or x.get('title'))}</b> · {esc(c['src'])}{'' if x.get('tip') or x.get('summary') else (' · 🔤 автопереклад' if x.get('title_uk') else ' · 🇬🇧 без перекладу')}\n"
-                      + (f"{esc(x.get('summary'))}\n" if x.get("summary") else "") + (f"💡 {esc(x.get('tip'))}\n" if x.get("tip") else "") +
+                      + (f"{esc(x.get('summary'))}\n" if x.get("summary") else (f"{esc(x.get('sum_uk'))}\n" if x.get("sum_uk") else "")) + (f"💡 {esc(x.get('tip'))}\n" if x.get("tip") else "") +
                       f'{c["meta"]}<a href="{html.escape(c["link"])}">джерело</a></blockquote>')
         if c.get("id"):
             st.setdefault("smm_reddit_seen", []).append(c["id"])
