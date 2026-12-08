@@ -42,7 +42,7 @@ SYNC_KEY = (os.environ.get("SYNC_KEY") or "").strip()
 # 🧪 Логи для адміна в боті (👑 Адмін → 🧪 Логи): рядки print() по темах — після запуску надсилаються в бот
 import builtins as _bi_
 DIAG_RX = {"pl": re.compile(r"^\W*(Плейлист|Deezer)"), "yt": re.compile(r"^\W*(YouTube|YT_)"),
-           "jobs": re.compile(r"^\W*(Вакансі|DOU|Djinni)"), "map": re.compile(r"^\W*(Мапа|Статистика світла)"), "ideas": re.compile(r"^\W*(Ідеї|Розміри)"), "p18": re.compile(r"^\W*(Поради 18\+|🩺|🛏|Галерея|Servier|Секс-освіта)"), "smm": re.compile(r"^\W*(SMM|Gemini|Запасний переклад)"), "gtr": re.compile(r"^\W*(Тренди Google|Threads|Радар)"), "err": re.compile(r"Traceback|Error|❌|Помилка")}
+           "jobs": re.compile(r"^\W*(Вакансі|DOU|Djinni)"), "map": re.compile(r"^\W*(Мапа|Статистика світла)"), "ideas": re.compile(r"^\W*(Ідеї|Розміри)"), "p18": re.compile(r"^\W*(Поради 18\+|🩺|🛏|Галерея|Servier|OpenStax|Секс-освіта)"), "smm": re.compile(r"^\W*(SMM|Gemini|Запасний переклад)"), "gtr": re.compile(r"^\W*(Тренди Google|Threads|Радар)"), "err": re.compile(r"Traceback|Error|❌|Помилка")}
 DIAG: dict = {}
 ALL_LOG: list = []                                    # усі рядки цього запуску — для 📋 Журналу збірок
 _diag_print_ = _bi_.print
@@ -591,6 +591,18 @@ def send_media(chat_id: str, text: str, media: dict, markup: dict | None) -> Non
         send(chat_id, text.split("\n", 1)[1] if "\n" in text else text, markup)
 
 
+QH_LOUD = re.compile(r"світл|ДТЕК|YASNO|Укренерго|відключ|графік|черг|тривог|⚡|🔴|🟢|буревій|🌪", re.I)
+
+
+def quiet_now(chat_id) -> bool:
+    """🌙 Тихі години з ⚙️ (профіль qh = [від, до], години Києва)."""
+    q = (PROF.get(str(chat_id)) or {}).get("qh")
+    if not (isinstance(q, list) and len(q) == 2):
+        return False
+    h = datetime.now(TZ).hour
+    return (h >= q[0] or h < q[1]) if q[0] > q[1] else (q[0] <= h < q[1])
+
+
 def send(chat_id: str, text: str, markup: dict | None = None) -> None:
     media = getattr(text, "media", None)
     if media:
@@ -601,6 +613,8 @@ def send(chat_id: str, text: str, markup: dict | None = None) -> None:
             print(f"Медіа ({media.get('type')}): {err_text(e)}")
             text = str(text)
     payload = {"chat_id": chat_id, "text": str(text), "parse_mode": "HTML", "disable_web_page_preview": True}
+    if quiet_now(chat_id) and not QH_LOUD.search(str(text)[:200]):
+        payload["disable_notification"] = True        # 🌙 тихі години підписника — без звуку (світло й тривоги — як завжди)
     if markup:
         payload["reply_markup"] = markup
     r = http_json(f"https://api.telegram.org/bot{BOT_TOKEN}/sendMessage", payload)
@@ -886,7 +900,7 @@ def providers(d: dict) -> tuple[list[tuple[str, str]], str]:
     ua = ((d.get("watch/providers") or {}).get("results") or {}).get("UA") or {}
     title = d.get("title") or d.get("name") or ""
     names = []
-    allow = re.compile(r"netflix|megogo|sweet\.?tv|kyivstar", re.I)     # лише обрані сервіси: Netflix, MEGOGO, Sweet.tv, Kyivstar TV
+    allow = re.compile(r"netflix|megogo|sweet\.?tv|kyivstar|takflix|apple tv|prime video|google play|youtube|volia|1\+1|oll\.?tv|rakuten|mubi", re.I)   # легальні онлайн-сервіси, доступні в Україні (дані JustWatch через TMDB)
     for kind_ in ("flatrate", "free", "ads", "rent", "buy"):
         for p in ua.get(kind_, []):
             n = p.get("provider_name")
@@ -2362,13 +2376,22 @@ def collect_content(st: dict, now: datetime) -> None:
         ["Sex Unwrapped", "sex relationships", "couples intimacy"])]
     pool, titles, ok, bad_ = [], set(), [], []
     for src, url, kind, days, filt in feeds:
+        if "substack.com" in url:                     # Substack відповідає 429 на часті запити — пауза між їхніми стрічками
+            _time.sleep(3)
         try:
             try:
                 raw_x = http_text(url)
             except urllib.error.HTTPError as he:      # 403/429 — сайт блокує GitHub (Substack тощо): пробуємо через Cloudflare-бот
                 if he.code not in (403, 429) or not (SYNC_URL and SYNC_KEY):
                     raise
-                raw_x = http_text(f"{SYNC_URL}/rssget?key={urllib.parse.quote(SYNC_KEY)}&u={urllib.parse.quote(url, safe='')}")
+                px = f"{SYNC_URL}/rssget?key={urllib.parse.quote(SYNC_KEY)}&u={urllib.parse.quote(url, safe='')}"
+                try:
+                    raw_x = http_text(px)
+                except urllib.error.HTTPError as he2:  # через Cloudflare теж 429 — ще одна спроба після паузи
+                    if he2.code != 429:
+                        raise
+                    _time.sleep(8)
+                    raw_x = http_text(px)
             try:
                 root = ET.fromstring(raw_x)
             except ET.ParseError:                     # «кривий» XML (керівні символи, голі &) — чистимо й пробуємо ще раз
@@ -2451,7 +2474,7 @@ def collect_content(st: dict, now: datetime) -> None:
     pool.sort(key=lambda a: a["age"])
     st["content_pool"] = pool[:200]
     mark_upd(st, "💞 Матеріали 18+ (журнали)", bool(pool), f"{len(pool)} шт.")
-    print(f"Поради 18+: джерел працює {len(set(ok))} з {len({f[0] for f in feeds})}, щойно знайдено {n_new}, у пулі {len(st['content_pool'])} "
+    print(f"Поради 18+: джерел працює {len(set(ok))} з {len({f[0] for f in feeds}) + 1}, щойно знайдено {n_new}, у пулі {len(st['content_pool'])} "
           f"(за 3 дні {sum(a['age'] <= 3 for a in pool)}, за тиждень {sum(a['age'] <= 7 for a in pool)})")
     if bad_:
         print(f"Поради 18+: не відповіли {len(bad_)}: {'; '.join(bad_)[:600]}")
@@ -3574,7 +3597,50 @@ WIKI_GAL = {   # ключ галереї → стаття англ. Вікіпе
 WIKI_POS = {"Missionary position": "Missionary position", "Coital alignment technique": "Coital alignment technique", "Woman on top": "Woman on top",
             "Doggy style": "Doggy style", "Spooning": "Spooning", "Sixty-nine": "69 (sex position)", "Lotus position": "Yab-yum",
             "Reverse cowgirl": "Woman on top", "Cunnilingus position": "Cunnilingus", "Prone bone": "Doggy style"}
-GAL_SKIP = re.compile(r"logo|icon|commons|wiki|question|edit|symbol|flag|map|portal|ambox|padlock|stub|disambig|nuvola|crystal|audio|speaker|sound", re.I)
+GAL_SKIP = re.compile(r"logo|icon|commons|wiki|question|edit|symbol|flag|map|portal|ambox|padlock|protect|shackle|stub|disambig|nuvola|crystal|audio|speaker|sound", re.I)
+
+# 🕰 Старі зображення й мистецтво (вази, гравюри, реклама 1900-х, храмові рельєфи) — не в статті; для них є окремий розділ «🎨 Мистецтво»
+OLD_RX = re.compile(r"vase|fresco|painting|engraving|etching|lithograph|woodcut|woodblock|advert|museum|schiele|klimt|khajuraho|temple|sculpt|relief|statue|"
+                    r"shunga|ukiyo|centur|antique|ancient|\bBCE?\b|pompeii|manuscript|miniature|kylix|amphora|pottery|ceramic|mural|poster|magazine|catalog|"
+                    r"sears|kama ?sutra|\b1[0-8]\d\d\b|\b19[0-7]\d\b", re.I)
+
+
+def img_year(md: dict) -> int:
+    m = re.search(r"\b(1[5-9]\d\d|20\d\d)\b", strip_html((md.get("DateTimeOriginal") or {}).get("value", "")))
+    return int(m.group(1)) if m else 0
+
+
+def is_old(md: dict, fname: str) -> bool:
+    """Старе фото / твір мистецтва: дата зйомки до 1990 або ознаки в назві, описі, категоріях, авторі."""
+    y = img_year(md)
+    blob = " ".join([fname, strip_html((md.get("ImageDescription") or {}).get("value", ""))[:300], (md.get("Categories") or {}).get("value", ""),
+                     strip_html((md.get("Artist") or {}).get("value", ""))[:80], strip_html((md.get("ObjectName") or {}).get("value", ""))])
+    return (0 < y < 1990) or bool(OLD_RX.search(blob))
+
+
+# 📷 Сучасні реальні фото з Commons для тем, де стаття Вікіпедії дає мало фото (ключ галереї → запит, обовʼязкове слово в назві/описі)
+PHOTO_Q = {"vulva": ("human vulva", r"vulva|labia"), "clitoris": ("clitoris", r"clitor"), "vagina": ("human vagina", r"vagin"),
+           "penis": ("human penis", r"penis"), "erection": ("erect penis", r"erect"), "size": ("human penis", r"penis"), "testicle": ("human scrotum testicles", r"scrot|testic"),
+           "toy": ("sex toy", r"sex toy|vibrat|dildo"), "vibr": ("vibrator sex toy", r"vibrat"), "dildo": ("dildo", r"dildo"), "plug": ("butt plug", r"butt ?plug|anal plug"),
+           "condom": ("condom", r"condom"), "lube": ("personal lubricant", r"lubric|lube"), "kiss": ("couple kissing", r"kiss"),
+           "mast": ("masturbation", r"masturbat"), "mutual": ("mutual masturbation", r"masturbat"), "finger": ("fingering vulva", r"finger"),
+           "cunni": ("cunnilingus", r"cunnil"), "fellatio": ("fellatio", r"fellat"), "anal": ("anal sex", r"anal"), "squirt": ("female ejaculation", r"ejacul|squirt"),
+           "pregnancy": ("pregnant woman belly", r"pregnan"), "bondage": ("rope bondage", r"bondage|shibari|rope"), "bdsm": ("BDSM", r"bdsm|bondage|fetish")}
+
+
+def commons_photos(k: str, have: list) -> list:
+    """📷 Обхід: сучасні фото з Commons за темою (лише JPEG, вільна ліцензія, після 1990, не мистецтво, тема в назві/описі)."""
+    q, must = PHOTO_Q[k]
+    _time.sleep(1.2)
+    r = http_json("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode({
+        "action": "query", "format": "json", "list": "search", "srnamespace": 6, "srlimit": 25, "srsearch": f"{q} filetype:bitmap"}), headers=WIKI_UA)
+    files = [x["title"] for x in (r.get("query") or {}).get("search", []) if not GAL_SKIP.search(x["title"])]
+    info = commons_info(files[:25]) if files else {}
+    out = []
+    for f, x in info.items():
+        if x["kind"] == "photo" and not x.get("old") and x["url"] not in have and re.search(must, f"{f} {x.get('title', '')}", re.I):
+            out.append({**x, "cap": x.get("title", "")[:140]})
+    return out[:4]
 
 
 def wiki_gallery(article: str, n: int = 8) -> list[dict]:
@@ -3598,6 +3664,8 @@ def wiki_gallery(article: str, n: int = 8) -> list[dict]:
         if not ii.get("thumburl") or not re.search(r"CC|Public domain|PD", lic, re.I):
             continue
         mime = ii.get("mime", "")
+        if is_old(md, p_.get("title", "")):           # 🕰 старі фото й мистецтво — пропускаємо
+            continue
         out.append({"url": ii["thumburl"], "page": ii.get("descriptionurl", ""), "lic": lic, "by": strip_html((md.get("Artist") or {}).get("value", ""))[:60],
                     "title": strip_html((md.get("ImageDescription") or {}).get("value", "") or p_.get("title", ""))[:120],
                     "kind": "photo" if mime == "image/jpeg" else "draw", "anim": mime == "image/gif", "file": p_.get("title", "")})
@@ -3607,7 +3675,7 @@ def wiki_gallery(article: str, n: int = 8) -> list[dict]:
         caps = {}
     for x in out:
         x["cap"] = caps.get(x.pop("file"), "")
-    out.sort(key=lambda x: (x["kind"] != "draw", not x["cap"], not x["anim"]))   # схеми з підписом — першими
+    out.sort(key=lambda x: (x["kind"] != "photo", not x["cap"], not x["anim"]))   # 📷 сучасні фото з підписом — першими
     return out[:n]
 
 
@@ -3714,7 +3782,7 @@ def commons_info(files: list) -> dict:
             res[norm.get(p_.get("title"), p_.get("title"))] = {
                 "url": ii["thumburl"], "page": ii.get("descriptionurl", ""), "lic": lic, "by": strip_html((md.get("Artist") or {}).get("value", ""))[:60],
                 "title": strip_html((md.get("ImageDescription") or {}).get("value", "") or p_.get("title", ""))[:160],
-                "kind": "photo" if mime == "image/jpeg" else "draw", "anim": mime == "image/gif"}
+                "kind": "photo" if mime == "image/jpeg" else "draw", "anim": mime == "image/gif", "old": is_old(md, p_.get("title", ""))}
     return res
 
 
@@ -3736,6 +3804,8 @@ def sx_pose_images(db_: dict, now: datetime) -> bool:
     fresh = lambda x: x and x.get("at", "") >= (now.date() - timedelta(days=90)).isoformat()
     ch = False
     for art in [a for a in POSE_ARTS if not fresh(pc.get(a))][:6 if SX_FAST["on"] else 3]:
+        if not sx_img_ok():                # ⏱ запуск і так довгий — решту наступного разу (інакше GitHub не встигає зберегти стан)
+            break
         if _time.time() < WIKI_BLOCK["until"]:
             break
         try:
@@ -3771,6 +3841,8 @@ def sx_pose_images(db_: dict, now: datetime) -> bool:
     cs = db_.setdefault("posimg_cs", {})            # 🛟 обхід: пошук Commons для поз без підписаного малюнка (по 3 за запуск, повтор раз на 30 днів)
     tried = db_.setdefault("posimg_cs_at", {})
     for en in [e for e in names if e not in out and tried.get(e, "") < (now.date() - timedelta(days=30)).isoformat()][:6 if SX_FAST["on"] else 3]:
+        if not sx_img_ok():
+            break
         if _time.time() < WIKI_BLOCK["until"]:
             break
         try:
@@ -3926,18 +3998,18 @@ def pose_commons(en: str) -> list:
 def sx_med_images(db_: dict, now: datetime) -> bool:
     """🩺 Схеми OpenStax/Servier для анатомії, «Чоловічого здоровʼя» й «Етапів життя» → db_["gal"]["med_<ключ>"] (по 3 ключі за запуск, раз на 180 днів)."""
     gal, ch = db_.setdefault("gal", {}), False
-    if db_.get("med_ver") != 2:                       # 🔁 одноразово: схеми заново — тепер першим джерелом підручник OpenStax напряму
+    if db_.get("med_ver") != 3:                       # 🔁 одноразово: схеми заново — тепер першим джерелом підручник OpenStax напряму
         for k_ in MED_Q:
             if gal.get("med_" + k_):
                 gal["med_" + k_]["at"] = ""
-        db_["med_ver"] = 2
+        db_["med_ver"] = 3
     fresh = lambda x: x and x.get("at", "") >= (now.date() - timedelta(days=180)).isoformat()
     for k, (qs, must) in [x for x in MED_Q.items() if not fresh(gal.get("med_" + x[0]))][:6 if SX_FAST["on"] else 3]:
-        if _time.time() < WIKI_BLOCK["until"]:
+        if not sx_img_ok():
             break
-        files = []
+        files, info = [], {}
         try:
-            for q in qs:
+            for q in (qs if _time.time() >= WIKI_BLOCK["until"] else []):   # Commons — лише поки Вікіпедія не обмежила; OpenStax нижче — завжди
                 _time.sleep(1.2)
                 r = http_json("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode({
                     "action": "query", "format": "json", "list": "search", "srnamespace": 6, "srlimit": 15, "srsearch": q}), headers=WIKI_UA)
@@ -3946,15 +4018,16 @@ def sx_med_images(db_: dict, now: datetime) -> bool:
         except Exception as e:
             if "429" in str(e):
                 WIKI_BLOCK["until"] = _time.time() + 3600
-                break
-            print(f"🩺 Схеми ({k}): {err_text(e)[:60]}")
-            continue
+            print(f"🩺 Схеми ({k}): Commons — {err_text(e)[:60]}; беру OpenStax/Servier напряму")
+            files, info = [], {}
         items = openstax_items(k)                     # 📚 1) підручник OpenStax напряму (найточніше: рисунок саме цієї теми)
         for f in files:
             x = info.get(f)
             if not x:
                 continue
             blob = f"{f} {x.get('title', '')} {x.get('by', '')}"
+            if k != "pelvic" and re.search(r"muscle|perine|levator", blob, re.I):   # м'язи промежини — лише в «тазове дно», не як схема вульви
+                continue
             if MED_SRC.search(blob) and re.search(must, blob, re.I):   # лише набори OpenStax / Servier і лише потрібний орган
                 items.append({**x, "kind": "draw", "cap": re.sub(r"^File:|\.\w+$", "", f)[:120],
                               "set": "OpenStax" if re.search("openstax", blob, re.I) else "Servier Medical Art"})
@@ -3972,17 +4045,17 @@ def sx_med_images(db_: dict, now: datetime) -> bool:
 
 def sx_galleries(db_: dict, now: datetime) -> bool:
     """Галереї з Вікіпедії/Commons — по 3 статті за запуск, оновлення раз на 90 днів."""
-    if db_.get("gal_ver") != 2:                       # 🔁 одноразово: галереї заново — тепер із підписами редакторів Вікіпедії
+    if db_.get("gal_ver") != 3:                       # 🔁 одноразово: галереї заново — без старих зображень і мистецтва, першими сучасні фото
         for d_ in (db_.get("gal") or {}, db_.get("posgal") or {}):
             for v_ in d_.values():
                 v_["at"] = ""                         # старі зображення лишаються, доки не прийдуть нові
-        db_["gal_ver"] = 2
+        db_["gal_ver"] = 3
     gal, pg, ch = db_.setdefault("gal", {}), db_.setdefault("posgal", {}), False
     fresh = lambda x: x and x.get("at", "") >= (now.date() - timedelta(days=90)).isoformat()
     todo = [("g", k, a) for k, a in WIKI_GAL.items() if not fresh(gal.get(k))] + [("p", k, a) for k, a in WIKI_POS.items() if not fresh(pg.get(k))]
     todo.sort(key=lambda t: bool(((gal if t[0] == "g" else pg).get(t[1]) or {}).get("items")))   # спершу ті, де зображень ще немає зовсім
     for typ, k, art in todo[:8 if SX_FAST["on"] else 4]:
-        if _time.time() < WIKI_BLOCK["until"]:
+        if _time.time() < WIKI_BLOCK["until"] or not sx_img_ok():
             break
         try:
             items = wiki_gallery(art)
@@ -3992,11 +4065,18 @@ def sx_galleries(db_: dict, now: datetime) -> bool:
                 break
             print(f"Галерея ({art}): {err_text(e)[:60]}")
             continue
-        old_ = ((gal if typ == "g" else pg).get(k) or {}).get("items") or []
+        if typ == "g" and k in PHOTO_Q and sum(1 for x in items if x["kind"] == "photo") < 3 and sx_img_ok():   # 📷 мало сучасних фото — доповнюємо з Commons
+            try:
+                items = [x for x in items if x["kind"] == "photo"] + commons_photos(k, [x["url"] for x in items]) + [x for x in items if x["kind"] != "photo"]
+            except Exception as e:
+                if "429" in str(e):
+                    WIKI_BLOCK["until"] = _time.time() + 3600
+                print(f"Галерея «{art}»: фото з Commons — {err_text(e)[:50]}")
+        old_ = [x for x in ((gal if typ == "g" else pg).get(k) or {}).get("items") or [] if not OLD_RX.search(f"{x.get('title', '')} {x.get('page', '')} {x.get('by', '')}")]
         if not items and old_:                        # 🛟 обхід: стаття тимчасово без вільних зображень / збій — лишаємо попередні
             print(f"Галерея «{art}»: нових зображень 0 — лишаю попередні ({len(old_)})")
             items = old_
-        (gal if typ == "g" else pg)[k] = {"at": now.date().isoformat(), "items": items}
+        (gal if typ == "g" else pg)[k] = {"at": now.date().isoformat(), "items": items[:10]}
         ch = True
         print(f"Галерея «{art}»: схем {sum(1 for x in items if x['kind'] == 'draw')}, фото {sum(1 for x in items if x['kind'] == 'photo')}")
     return ch
@@ -6591,11 +6671,15 @@ def sexed_refresh(st: dict, now: datetime) -> None:
         for x in db_.get("poscat") or []:
             x.pop("img", None)
         db_["img_ver"] = 3; extra_ch = True
+    SX_IMG_T0["t"] = _time.time()
+    try:                                              # 🩺 медичні схеми — першими й окремо: помилка/ліміт Вікіпедії в галереях їх більше не блокує
+        extra_ch |= sx_med_images(db_, now)
+    except Exception as e:
+        print(f"🩺 Схеми: {err_text(e)[:100]}")
     try:
         extra_ch |= sx_galleries(db_, now)            # 🖼 проверені зображення зі статей Вікіпедії (Commons)
         extra_ch |= sx_positions_catalog(db_)
         extra_ch |= sx_pose_images(db_, now)         # 🛏 малюнки поз — за підписами у статтях Вікіпедії
-        extra_ch |= sx_med_images(db_, now)          # 🩺 медичні схеми OpenStax / Servier (CC BY 4.0)
         extra_ch |= sx_art_images(db_)
         sx_technique_diagrams()
         sx_size_chart()
@@ -7705,6 +7789,7 @@ PL_CATS = {   # ключ: (назва, група, пошукові фрази, 
     "x_massage": ("🛁 Масаж і ванна", "x18", ["sensual massage", "massage music", "bath time", "spa sensual", "tantra"], 1, ""),
     "x_rnb": ("🖤 Чуттєвий R&B", "x18", ["dark rnb", "sensual r&b", "trap soul", "sexy rnb", "late night rnb", "slow rnb"], 1, ""),
     "x_strip": ("💃 Стриптиз і танець", "x18", ["striptease", "pole dance", "lap dance", "burlesque", "sexy dance"], 1, ""),
+    "x_tantra": ("🧘 Тантра й медитація", "x18", ["tantra", "tantric music", "tantra meditation", "sacred sexuality", "sensual meditation", "kundalini"], 1, ""),
     "x_sexy": ("🔥 Сексуальність", "x18", ["sexuality", "sexual", "erotic", "eroticism", "sensuality", "sexy vibes", "suxuality"], 1, ""),
     "us": ("🇺🇸 Хіти США", "country", ["usa top", "us hits", "billboard"], 0, ""), "gb": ("🇬🇧 Британія", "country", ["uk hits", "british hits"], 0, ""),
     # ➕ нові: настрої й заняття
@@ -7958,7 +8043,8 @@ def yt_fit_build(st: dict, now: datetime) -> None:
         qd.clear(); qd.update({"d": day, "n": 0})
     if qd["n"] >= YT_PL_UNITS_DAY:
         return
-    todo = sorted([k for k in PL_CATS if k not in done and not k.startswith("x_")], key=lambda k: (k not in PL_FIT, not k.startswith("ua")))[:3]
+    yt_x = {"x_mood", "x_fore", "x_sex", "x_tantra", "x_massage", "x_after", "x_bdsm"}   # 🎶 18+: топ YouTube Music лише для «Музики для близькості»
+    todo = sorted([k for k in PL_CATS if k not in done and (not k.startswith("x_") or k in yt_x)], key=lambda k: (k not in PL_FIT, not k.startswith("x_"), not k.startswith("ua")))[:3]
     if not todo:
         return
     try:
@@ -10532,7 +10618,7 @@ def weather_text(w: dict, day, title: str) -> str:
     return "\n".join(lines)
 
 
-WX3_KB = {"inline_keyboard": [[{"text": "📅 Прогноз на 3 дні", "callback_data": "wx:3"}]]}
+WX3_KB = {"inline_keyboard": [[{"text": "⏱ 3 год", "callback_data": "wx:n"}], [{"text": "📅 3 дні", "callback_data": "wx:3"}, {"text": "📅 7 днів", "callback_data": "wx:7"}, {"text": "📅 10 днів", "callback_data": "wx:10"}]]}
 
 
 def weather_for(now: datetime, lat: float = LAT, lon: float = LON, place: str | None = None) -> str | None:
@@ -11009,6 +11095,12 @@ def cleanup_expired(st: dict) -> None:
 
 
 RUN_T0 = _time.time()
+SX_IMG_T0 = {"t": 0.0}
+
+
+def sx_img_ok() -> bool:
+    """⏱ Картинки 18+: не довше 2 хв за запуск і не пізніше 7 хв від старту — решту доберуть наступні запуски (інакше GitHub не встигає зберегти стан)."""
+    return _time.time() - (SX_IMG_T0["t"] or _time.time()) < 120 and budget_ok(420)
 
 
 def budget_ok(sec: int) -> bool:
