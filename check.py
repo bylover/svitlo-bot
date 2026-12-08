@@ -112,7 +112,7 @@ GEMINI_KEY = (os.environ.get("GEMINI_KEY") or "").strip()  # безкоштов�
 APIFY_TOKEN = (os.environ.get("APIFY_TOKEN") or "").strip()     # 🧵 Threads (Apify, безкоштовні $5/міс): про що говорять в UA
 GEMINI_KEY_BG = (os.environ.get("GEMINI_KEY_BG") or "").strip()   # окремий проєкт для фонових збірок (свій денний ліміт); спершу він, потім основний
 GEMINI_MODELS = [m.strip() for m in (os.environ.get("GEMINI_MODEL") or "").split(",") if m.strip()] or \
-    ["gemini-3.8-flash", "gemini-flash-latest", "gemini-flash-lite-latest"]
+    ["gemini-3.8-flash", "gemini-flash-latest", "gemini-flash-lite-latest", "gemma-4-31b-it", "gemma-4-26b-a4b-it"]   # Gemma — запас: окремі денні ліміти на тому ж ключі (~1,5 тис./добу кожна)
 GIPHY_KEY = (os.environ.get("GIPHY_KEY") or "").strip()    # безкоштовний ключ developers.giphy.com
 SMM_WEEKDAY, SMM_HOUR = 0, 8                                # SMM і таргет: пн, збираємо з 8:00 (за замовч. надсилаємо о 13:00)
 SMM_SUBS = ["FacebookAds", "PPC", "socialmedia", "TikTokAds", "InstagramMarketing"]   # «Фішки від практиків»
@@ -1485,7 +1485,9 @@ def gemini(prompt: str, json_mode: bool = False, relaxed: bool = False, max_toke
                         text = "\n".join(lines[:-1])
                 if text:
                     GEM_STATE["gr"] = len(((cand.get("groundingMetadata") or {}).get("groundingChunks")) or [])   # скільки джерел знайшов пошук
-                    GEM_STATE["src"] = "Gemini" + (" (фоновий ключ)" if gkey == GEMINI_KEY_BG and GEMINI_KEY_BG != GEMINI_KEY else "")
+                    if json_mode and not cfg.get("responseMimeType"):
+                        text = re.sub(r"^```(?:json)?\s*|\s*```$", "", text.strip())
+                    GEM_STATE["src"] = ("Gemma" if model.startswith("gemma") else "Gemini") + (" (фоновий ключ)" if gkey == GEMINI_KEY_BG and GEMINI_KEY_BG != GEMINI_KEY else "")
                     return text
                 print(f"Gemini {model}: порожня відповідь ({(r.get('candidates') or [{}])[0].get('finishReason')})")
                 break
@@ -1494,6 +1496,10 @@ def gemini(prompt: str, json_mode: bool = False, relaxed: bool = False, max_toke
                 print(f"Gemini {model}: {msg[:200]}")
                 if e.code == 400 and "tools" in body and re.search(r"tool|search|ground", msg, re.I):
                     body.pop("tools")                 # модель/ключ без пошуку Google — повторюємо без нього
+                    continue
+                if e.code == 400 and cfg.get("responseMimeType") and re.search(r"json|mime", msg, re.I):
+                    cfg.pop("responseMimeType")       # модель без JSON-режиму (Gemma) — просимо JSON у тексті
+                    body["contents"][0]["parts"][0]["text"] = prompt + "\n\nВідповідь — ЛИШЕ валідний JSON без пояснень і без ```."
                     continue
                 if e.code == 400 and "think" in msg.lower() and "thinkingConfig" in cfg:
                     cfg.pop("thinkingConfig")         # модель без «думання» — повторюємо без параметра
