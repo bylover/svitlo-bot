@@ -132,7 +132,7 @@ PARA_DAYS, PARA_HOUR = (2, 4), 18                          # «Для пари»
 COMMANDS = [("grafik", "💡 Графік світла"), ("pogoda", "🌤 Погода"), ("porady", "💞 Поради 18+"),
             ("kino", "🍿 Кіно: підбірка"), ("youtube", "▶️ YouTube: топ за тиждень"),
             ("smm", "📈 SMM і таргет за тиждень"), ("silpo", "🛒 Акції Сільпо"), ("quiz", "🎯 Вікторина"), ("tests", "🧠 Тести"),
-            ("settings", "🔔 Сповіщення й налаштування"), ("vidguk", "💬 Відгук і побажання"), ("help", "📖 Як це працює"), ("menu", "🔘 Кнопки меню"),
+            ("lendo", "🚀 Свій сайт за хвилину"), ("settings", "🔔 Сповіщення й налаштування"), ("vidguk", "💬 Відгук і побажання"), ("help", "📖 Як це працює"), ("menu", "🔘 Кнопки меню"),
             ("stop", "🔕 Відписатися")]
 # теми сповіщень, які підписник може вмикати/вимикати
 TOPICS = [("svitlo", f"💡 Світло · група {GROUP}"), ("pogoda", "🌤 Погода"),
@@ -2493,7 +2493,9 @@ def collect_content(st: dict, now: datetime) -> None:
     pool.sort(key=lambda a: a["age"])
     st["content_pool"] = pool[:200]
     mark_upd(st, "💞 Матеріали 18+ (журнали)", bool(pool), f"{len(pool)} шт.")
-    print(f"Поради 18+: джерел працює {len(set(ok))} з {len({f[0] for f in feeds}) + 1}, щойно знайдено {n_new}, у пулі {len(st['content_pool'])} "
+    all_src_ = {f[0] for f in feeds} | {"Europe PMC"}                      # «N з M»: рахуємо унікальні джерела за назвою (без «(53)» тощо)
+    ok_src_ = {re.sub(r"\s*\(.*\)$", "", x) for x in ok} & all_src_
+    print(f"Поради 18+: джерел працює {len(ok_src_)} з {len(all_src_)}, щойно знайдено {n_new}, у пулі {len(st['content_pool'])} "
           f"(за 3 дні {sum(a['age'] <= 3 for a in pool)}, за тиждень {sum(a['age'] <= 7 for a in pool)})")
     if bad_:
         print(f"Поради 18+: не відповіли {len(bad_)}: {'; '.join(bad_)[:600]}")
