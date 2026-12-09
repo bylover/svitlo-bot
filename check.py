@@ -42,7 +42,7 @@ SYNC_KEY = (os.environ.get("SYNC_KEY") or "").strip()
 # 🧪 Логи для адміна в боті (👑 Адмін → 🧪 Логи): рядки print() по темах — після запуску надсилаються в бот
 import builtins as _bi_
 DIAG_RX = {"pl": re.compile(r"^\W*(Плейлист|Deezer)"), "yt": re.compile(r"^\W*(YouTube|YT_)"),
-           "jobs": re.compile(r"^\W*(Вакансі|DOU|Djinni)"), "map": re.compile(r"^\W*(Мапа|Статистика світла)"), "ideas": re.compile(r"^\W*(Ідеї|Розміри)"), "p18": re.compile(r"^\W*(Поради 18\+|🩺|🛏|Галерея|Servier|OpenStax|Секс-освіта|badgirlsbible|bestsexpositions)"), "smm": re.compile(r"^\W*(SMM|Gemini|Запасний переклад)"), "gtr": re.compile(r"^\W*(Тренди Google|Threads|Радар)"), "err": re.compile(r"Traceback|Error|❌|Помилка")}
+           "jobs": re.compile(r"^\W*(Вакансі|DOU|Djinni)"), "map": re.compile(r"^\W*(Мапа|Статистика світла)"), "ideas": re.compile(r"^\W*(Ідеї|Розміри)"), "p18": re.compile(r"^\W*(Поради 18\+|🩺|🛏|Галерея|Servier|OpenStax|Секс-освіта|badgirlsbible|bestsexpositions|SexInfo)"), "smm": re.compile(r"^\W*(SMM|Gemini|Запасний переклад)"), "gtr": re.compile(r"^\W*(Тренди Google|Threads|Радар)"), "err": re.compile(r"Traceback|Error|❌|Помилка")}
 DIAG: dict = {}
 ALL_LOG: list = []                                    # усі рядки цього запуску — для 📋 Журналу збірок
 _diag_print_ = _bi_.print
@@ -3651,7 +3651,7 @@ WIKI_GAL = {   # ключ галереї → стаття англ. Вікіпе
 WIKI_POS = {"Missionary position": "Missionary position", "Coital alignment technique": "Coital alignment technique", "Woman on top": "Woman on top",
             "Doggy style": "Doggy style", "Spooning": "Spooning", "Sixty-nine": "69 (sex position)", "Lotus position": "Yab-yum",
             "Reverse cowgirl": "Woman on top", "Cunnilingus position": "Cunnilingus", "Prone bone": "Doggy style"}
-GAL_SKIP = re.compile(r"logo|icon|commons|wiki|question|edit|symbol|flag|map|portal|ambox|padlock|protect|shackle|stub|disambig|nuvola|crystal|audio|speaker|sound", re.I)
+GAL_SKIP = re.compile(r"fileicon|\.ogg|\.oga|\.pdf|pronunciation|posture_and_body_mechanics|posture and body mechanics|logo|icon|commons|wiki|question|edit|symbol|flag|map|portal|ambox|padlock|protect|shackle|stub|disambig|nuvola|crystal|audio|speaker|sound", re.I)
 
 # 🕰 Старі зображення й мистецтво (вази, гравюри, реклама 1900-х, храмові рельєфи) — не в статті; для них є окремий розділ «🎨 Мистецтво»
 OLD_RX = re.compile(r"vase|fresco|painting|engraving|etching|lithograph|woodcut|woodblock|advert|museum|schiele|klimt|khajuraho|temple|sculpt|relief|statue|"
@@ -3673,6 +3673,13 @@ def is_old(md: dict, fname: str) -> bool:
 
 
 # 📷 Сучасні реальні фото з Commons для тем, де стаття Вікіпедії дає мало фото (ключ галереї → запит, обовʼязкове слово в назві/описі)
+# 🐾 тварини в статтях Вікіпедії (вульва собаки, жеребець, мавпа…) — у галереях анатомії людини не показуємо (09.12.2026)
+ANIMAL_RX = re.compile(r"\b(dogs?|cats?|kittens?|horses?|stallions?|mares?|cows?|bulls?|pigs?|boars?|sheep|goats?|monkeys?|apes?|chimp\w*|bonobos?|gorillas?|primates?|vervet|macaques?|rats?|mice|mouse|rabbits?|"
+                       r"birds?|chickens?|roosters?|ducks? ?bill|fish|snakes?|lizards?|turtles?|insects?|spiders?|whales?|dolphins?|bats?|echidnas?|kangaroos?|tigers?|lions?|elephants?|"
+                       r"animals?|mammals?|feline|canine|equine|bovine|veterinar\w*|felis|katzen?|hunde?|pferde?|konj\w*)\b|german[_ ]shepherd|chlorocebus", re.I)
+is_animal = lambda x: bool(ANIMAL_RX.search(re.sub(r"[_%()]+", " ", urllib.parse.unquote(f"{x.get('file', '')} {x.get('url', '')} {x.get('title', '')} {x.get('cap', '')}"))))
+PHOTO_ALWAYS = ("vulva", "clitoris", "penis")             # 📷 тут фото з Commons додаються завжди (не лише коли їх < 3)
+
 PHOTO_Q = {"vulva": ("human vulva", r"vulva|labia"), "clitoris": ("clitoris", r"clitor"), "vagina": ("human vagina", r"vagin"),
            "penis": ("human penis", r"penis"), "erection": ("erect penis", r"erect"), "size": ("human penis", r"penis"), "testicle": ("human scrotum testicles", r"scrot|testic"),
            "toy": ("sex toy", r"sex toy|vibrat|dildo"), "vibr": ("vibrator sex toy", r"vibrat"), "dildo": ("dildo", r"dildo"), "plug": ("butt plug", r"butt ?plug|anal plug"),
@@ -3692,13 +3699,14 @@ def commons_photos(k: str, have: list) -> list:
     info = commons_info(files[:25]) if files else {}
     out = []
     for f, x in info.items():
-        if x["kind"] == "photo" and not x.get("old") and x["url"] not in have and re.search(must, f"{f} {x.get('title', '')}", re.I):
+        if x["kind"] == "photo" and not x.get("old") and not is_animal({**x, "file": f}) and x["url"] not in have and re.search(must, f"{f} {x.get('title', '')}", re.I):
             out.append({**x, "cap": x.get("title", "")[:140]})
     return out[:4]
 
 
 # 🗂 категорії Commons — доповнення галерей анатомії (вільні ліцензії; 09.12.2026: «Human male reproductive system» — 44 файли)
-WIKI_CAT = {"male": "Human male reproductive system", "female": "Human female reproductive system", "clitoris": "Clitoris", "mast": "Masturbation"}
+WIKI_CAT = {"male": "Human male reproductive system", "female": "Human female reproductive system", "clitoris": "Clitoris", "mast": "Masturbation",
+            "vulva": "Vulva", "penis": "Penis"}                # ➕ 09.12.2026: фото вульви й пеніса (тварин відсіює ANIMAL_RX)
 
 
 def commons_cat(cat: str, have: list, n: int = 8) -> list:
@@ -3710,7 +3718,7 @@ def commons_cat(cat: str, have: list, n: int = 8) -> list:
     out = []
     for i in range(0, min(len(files), 50), 25):           # commons_info — до 25 файлів за запит
         info = commons_info(files[i:i + 25])
-        out += [{**x, "cap": x.get("title", "")[:140]} for f, x in info.items() if x["url"] not in have and not x.get("old") and not x.get("anim")]
+        out += [{**x, "cap": x.get("title", "")[:140]} for f, x in info.items() if x["url"] not in have and not x.get("old") and not x.get("anim") and not is_animal({**x, "file": f})]
     out.sort(key=lambda x: x["kind"] != "draw")
     return out[:n]
 
@@ -3951,33 +3959,119 @@ BGB_CATS = [("girl on top", 0), ("lap", 3), ("sitting", 1), ("standing", 2), ("e
 
 def sx_bgb_watch(db_: dict, now: datetime) -> bool:
     st = db_.setdefault("bgbw", {})
-    if st.get("at", "") >= (now.date() - timedelta(days=7)).isoformat():
+    if st.get("v") == 2 and st.get("at", "") >= (now.date() - timedelta(days=7)).isoformat():   # v2 — ширший пошук посилань (09.12: знайшлось лише 54)
         return False
-    first = not st.get("at")                         # 1-й прохід: те, чого просто не було в боті, — без позначки 🆕
+    first = not st.get("at") or st.get("v") != 2                         # 1-й прохід: те, чого просто не було в боті, — без позначки 🆕
     try:
         page = http_text("https://badgirlsbible.com/best-sex-positions")
     except Exception as e:
         print(f"🖼 badgirlsbible: {err_text(e)[:80]}")
         return False
-    new, found, cat = db_.setdefault("bgbnew", {}), 0, -1
+    new, found, cat, seen_k = db_.setdefault("bgbnew", {}), 0, -1, set()
     for part in re.split(r"(?=<h2[\s>])", page, flags=re.I):            # секції між заголовками H2
         h = re.match(r"<h2[^>]*>(.*?)</h2>", part, re.I | re.S)
         if h:
             ht = re.sub(r"<[^>]+>", "", h.group(1)).lower()
             cat = next((k for w, k in BGB_CATS if w in ht and "more" not in ht and "quiz" not in ht), -1)
-        for sl, txt in re.findall(r'<a[^>]+href="https?://(?:www\.)?badgirlsbible\.com/([a-z0-9-]+?)-sex-position/?"[^>]*>(.*?)</a>', part, re.I | re.S):
+        for sl, txt in re.findall(r'<a[^>]+href=["\'](?:https?://(?:www\.)?badgirlsbible\.com)?/([a-z0-9-]+?)-sex-position/?(?:[?#][^"\']*)?["\'][^>]*>(.*?)</a>', part, re.I | re.S):
             found += 1
+            seen_k.add(sl)
             if sl in BGB_KNOWN or sl in new:
                 continue
             t = html.unescape(re.sub(r"<[^>]+>", "", txt)).strip() or sl.replace("-", " ").title()
             t = re.sub(r"\s*sex position\s*$", "", t, flags=re.I)[:60]
             new[sl] = {"t": t, "c": cat, "at": now.date().isoformat(), **({"old": 1} if first else {})}
             print(f"🖼 badgirlsbible: нова поза «{t}» (категорія {cat})")
-    st["at"], st["seen"] = now.date().isoformat(), found
+    st["at"], st["seen"], st["v"] = now.date().isoformat(), found, 2
+    st["known"] = len(seen_k & BGB_KNOWN)
     if not found:
         print("🖼 badgirlsbible: на сторінці не знайдено жодної пози — можливо, змінилась верстка або сайт блокує GitHub")
     else:
-        print(f"🖼 badgirlsbible: поз на сторінці {found}, нових у боті {len(new)}")
+        print(f"🖼 badgirlsbible: посилань на пози {found}, різних {len(seen_k)} (з них уже в боті {len(seen_k & BGB_KNOWN)} з {len(BGB_KNOWN)}), додано з сайту всього {len(new)}")
+    return True
+
+
+
+# ---------- 🧬 SexInfo Online (UCSB, sexinfoonline.com): раз на тиждень — схеми будови з усіх статей (бот показує посилання + превʼю, не копіює) ----------
+SIO_HOME = "https://sexinfoonline.com/"
+SIO_DIAG_RX = re.compile(r"diagram|anatom|label|cross[- ]?section|reproductive|vulva|clitor|labia|hymen|vagin|uter|ovar|cervix|fallopian|breast|g-spot|"
+                         r"penis|penile|testi|scrot|prostat|semen|sperm|epididym|vas deferens|cowper|foreskin|circumcis|menstrua|cycle|response|ejaculat|puberty|repro", re.I)
+SIO_SKIP_RX = re.compile(r"logo|icon|avatar|gravatar|emoji|banner|button|sexperts|facebook|instagram|twitter|wikimedia\.org|placeholder|spinner|\.gif", re.I)
+
+
+def _sio_imgs(html_: str, link: str, title: str, now: datetime) -> list:
+    out = []
+    for tag in re.findall(r"<img\b[^>]*>", html_ or "", re.I):
+        src = (re.search(r'\b(?:data-src|data-lazy-src|src)=["\']([^"\']+)["\']', tag, re.I) or [None, ""])[1]
+        alt = html.unescape((re.search(r'\balt=["\']([^"\']*)["\']', tag, re.I) or [None, ""])[1]).strip()
+        if not src or SIO_SKIP_RX.search(src):
+            continue
+        src = urllib.parse.urljoin(link, src).split("?")[0]
+        src = re.sub(r"-\d{2,4}x\d{2,4}(\.\w+)$", r"\1", src)   # повний розмір замість мініатюри WordPress
+        if "sexinfoonline.com/wp-content/uploads/" not in src or not SIO_DIAG_RX.search(f"{alt} {src.rsplit('/', 1)[-1]}"):
+            continue
+        out.append({"img": src, "alt": re.sub(r"\s+", " ", alt)[:220], "url": link, "t": title[:90], "at": now.date().isoformat()})
+    return out
+
+
+def sx_sio_watch(db_: dict, now: datetime) -> bool:
+    st = db_.setdefault("siow", {})
+    if st.get("at", "") >= (now.date() - timedelta(days=7)).isoformat():
+        return False
+    first, found, pages_ok, mode = not st.get("at"), [], 0, "api"
+    try:                                               # 1) WordPress REST API — усі статті сайту за 3–6 запитів
+        for pg_ in range(1, 15):
+            try:
+                posts = http_json(SIO_HOME + "wp-json/wp/v2/posts?" + urllib.parse.urlencode({"per_page": 100, "page": pg_, "_fields": "link,title,content"}))
+            except Exception as e:
+                if pg_ > 1 and re.search(r"400|rest_post_invalid_page_number", str(e)):
+                    break
+                raise
+            if not isinstance(posts, list) or not posts:
+                break
+            pages_ok += 1
+            for p_ in posts:
+                found += _sio_imgs(((p_.get("content") or {}).get("rendered")) or "", p_.get("link", ""), html.unescape(re.sub(r"<[^>]+>", "", (p_.get("title") or {}).get("rendered", ""))), now)
+            _time.sleep(1.5)
+            if len(posts) < 100:
+                break
+    except Exception as e:                             # 2) обхід: категорія «The Body» сторінками + сторінка схем
+        mode = f"html ({err_text(e)[:40]})"
+        links = [SIO_HOME + "anatomy-diagrams/"]
+        for pg_ in range(1, 8):
+            try:
+                h_ = http_text(SIO_HOME + "category/the-body/" + (f"page/{pg_}/" if pg_ > 1 else ""))
+            except Exception:
+                break
+            pages_ok += 1
+            links += [u for u in re.findall(r'<h\d[^>]*>\s*<a[^>]+href="(https://sexinfoonline\.com/[a-z0-9-]+/)"', h_) if u not in links]
+            _time.sleep(1.5)
+            if f"/page/{pg_ + 1}/" not in h_:
+                break
+        for u in links[:45]:
+            try:
+                h_ = http_text(u)
+            except Exception:
+                continue
+            t_ = re.search(r"<title>([^<]+)</title>", h_)
+            found += _sio_imgs(h_, u, html.unescape(t_.group(1)).split(" – ")[0].split(" | ")[0] if t_ else u, now)
+            _time.sleep(1.2)
+    if not pages_ok:
+        print(f"🧬 SexInfo: сайт недоступний ({mode}) — спробую наступного запуску")
+        return False
+    have = {x["img"]: x for x in (db_.get("sio") or {}).get("items", [])}
+    new_n = 0
+    for x in found:
+        if x["img"] in have:
+            continue
+        if first:
+            x["old"] = 1
+        have[x["img"]] = x
+        new_n += 1
+    items = sorted(have.values(), key=lambda x: x.get("at", ""), reverse=True)[:200]
+    db_["sio"] = {"items": items}
+    st["at"], st["n"] = now.date().isoformat(), len(items)
+    print(f"🧬 SexInfo: режим {mode}, сторінок {pages_ok}, схем знайдено {len(found)}, нових {new_n}, усього в боті {len(items)}")
     return True
 
 
@@ -4253,11 +4347,11 @@ def sx_galleries(db_: dict, now: datetime) -> bool:
             for v_ in d_.values():
                 v_["at"] = ""                         # старі зображення лишаються, доки не прийдуть нові
         db_["gal_ver"] = 3
-    if db_.get("gal_cat_ver") != 2:                   # 🔁 одноразово: галереї з категоріями Commons — оновити зараз, а не через 90 днів
-        for k_ in WIKI_CAT:
+    if db_.get("gal_cat_ver") != 3:                   # 🔁 одноразово: галереї з категоріями Commons — оновити зараз, а не через 90 днів (v3: + вульва, пеніс, без тварин)
+        for k_ in [*WIKI_CAT, "vagina", "erection", "size", "orgasm"]:
             if (db_.get("gal") or {}).get(k_):
                 db_["gal"][k_]["at"] = ""
-        db_["gal_cat_ver"] = 2
+        db_["gal_cat_ver"] = 3
     gal, pg, ch = db_.setdefault("gal", {}), db_.setdefault("posgal", {}), False
     fresh = lambda x: x and x.get("at", "") >= (now.date() - timedelta(days=90)).isoformat()
     todo = [("g", k, a) for k, a in WIKI_GAL.items() if not fresh(gal.get(k))] + [("p", k, a) for k, a in WIKI_POS.items() if not fresh(pg.get(k))]
@@ -4273,7 +4367,8 @@ def sx_galleries(db_: dict, now: datetime) -> bool:
                 break
             print(f"Галерея ({art}): {err_text(e)[:60]}")
             continue
-        if typ == "g" and k in PHOTO_Q and sum(1 for x in items if x["kind"] == "photo") < 3 and sx_img_ok():   # 📷 мало сучасних фото — доповнюємо з Commons
+        items = [x for x in items if not is_animal(x)]   # 🐾 без тварин
+        if typ == "g" and k in PHOTO_Q and (k in PHOTO_ALWAYS or sum(1 for x in items if x["kind"] == "photo") < 3) and sx_img_ok():   # 📷 мало сучасних фото — доповнюємо з Commons
             try:
                 items = [x for x in items if x["kind"] == "photo"] + commons_photos(k, [x["url"] for x in items]) + [x for x in items if x["kind"] != "photo"]
             except Exception as e:
@@ -4289,11 +4384,11 @@ def sx_galleries(db_: dict, now: datetime) -> bool:
                 if "429" in str(e):
                     WIKI_BLOCK["until"] = _time.time() + 3600
                 print(f"Галерея «{art}»: категорія Commons — {err_text(e)[:50]}")
-        old_ = [x for x in ((gal if typ == "g" else pg).get(k) or {}).get("items") or [] if not OLD_RX.search(f"{x.get('title', '')} {x.get('page', '')} {x.get('by', '')}")]
+        old_ = [x for x in ((gal if typ == "g" else pg).get(k) or {}).get("items") or [] if not is_animal(x) and not OLD_RX.search(f"{x.get('title', '')} {x.get('page', '')} {x.get('by', '')}")]
         if not items and old_:                        # 🛟 обхід: стаття тимчасово без вільних зображень / збій — лишаємо попередні
             print(f"Галерея «{art}»: нових зображень 0 — лишаю попередні ({len(old_)})")
             items = old_
-        (gal if typ == "g" else pg)[k] = {"at": now.date().isoformat(), "items": items[:16 if k in WIKI_CAT else 10]}
+        (gal if typ == "g" else pg)[k] = {"at": now.date().isoformat(), "items": items[:20 if k in PHOTO_ALWAYS else 16 if k in WIKI_CAT else 10]}
         ch = True
         print(f"Галерея «{art}»: схем {sum(1 for x in items if x['kind'] == 'draw')}, фото {sum(1 for x in items if x['kind'] == 'photo')}")
     return ch
@@ -6910,6 +7005,10 @@ def sexed_refresh(st: dict, now: datetime) -> None:
         extra_ch |= sx_bgb_watch(db_, now)            # 🖼 нові пози атласу badgirlsbible.com — раз на тиждень
     except Exception as e:
         print(f"🖼 badgirlsbible: {err_text(e)[:100]}")
+    try:
+        extra_ch |= sx_sio_watch(db_, now)            # 🧬 схеми будови з SexInfo Online (UCSB) — раз на тиждень
+    except Exception as e:
+        print(f"🧬 SexInfo: {err_text(e)[:100]}")
     covered = {x["topic"] for x in db_["items"]}
     seeding = n_study < 40 or n_survey < 40 or any(q[0] not in covered and db_["done_q"].get(q[0]) != "seed" for q in SX_QUERIES)
     if n_survey < 40 and all(db_["done_q"].get(q[0] + " · опитування") == "seed" for q in SX_QUERIES):
