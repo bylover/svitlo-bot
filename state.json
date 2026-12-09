@@ -770,7 +770,7 @@
   "t95480",
   "t46296"
  ],
- "gh_beat": "2026-12-09T16:26:58.022365+02:00",
+ "gh_beat": "2026-12-09T16:31:24.559904+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3008,14 +3008,14 @@
    "note": ""
   },
   "🥗 ПП-страви": {
-   "at": "09.12 15:55",
-   "ts": 1796824505,
+   "at": "09.12 16:35",
+   "ts": 1796826900,
    "ok": true,
    "note": ""
   },
   "пп-страви": {
-   "at": "09.12 15:55",
-   "ts": 1796824505,
+   "at": "09.12 16:35",
+   "ts": 1796826900,
    "ok": true,
    "note": ""
   },
@@ -30798,7 +30798,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "cd2a06d0c9e0",
+  "gs": "013b9eb3bac8",
   "quiz_pool.json": "7deb48cd0889",
   "fact.png": "3d41f00830fd",
   "sexed.json": "72a0716d548b",
@@ -48578,7 +48578,7 @@
  "silpo_snap": "2026-12-02",
  "live_day": "2026-12-09",
  "silpo_week": "2026-49",
- "sbm_at": 1796826421.1267827,
+ "sbm_at": 1796826690.0859199,
  "sbm_hist": [
   [
    "12:30",
@@ -52096,10 +52096,10 @@
  "aro_sub_s": 5,
  "aro_sub_k": 4,
  "jobs_last": 1796821294.4303071,
- "nmt_last": 1796824869.4993436,
+ "nmt_last": 1796826690.9306662,
  "kino_v": 2,
  "yt_v": 4,
- "toycat_last": 1796826654.192244,
+ "toycat_last": 1796826693.0885572,
  "toy_la": {
   "dildo": 1796336206.802733,
   "kegel": 1796484376.666917,
@@ -52278,12 +52278,12 @@
    ]
   },
   "🥗 ПП-страви": {
-   "t": "09.12 15:55",
-   "ts": 1796824505,
+   "t": "09.12 16:35",
+   "ts": 1796826900,
    "ok": true,
-   "d": 232.1,
+   "d": 206.0,
    "l": [
-    "Gemini gemma-4-26b-a4b-it: The read operation timed out",
+    "Gemini gemma-4-26b-a4b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL",
     "ПП-страви: прибрано з неправдоподібним КБЖВ — 1: ['Турmeric латте']",
     "ПП-страви: усього 258 (🌍 108, 🇺🇦 150, 🇷🇺 0), нових за запуск 1"
    ]
