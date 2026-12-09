@@ -632,7 +632,10 @@ def _yget(url: str):
     return json.loads(check.urllib.request.urlopen(req, timeout=20).read().decode("utf-8"))
 
 
-def yasno_groups(street: str, house: str) -> list:
+YASNO_IDS = {"kyiv": (25, 902), "dnipro": (3, 301)}       # regionId, dsoId: Київ — ДТЕК КЕМ, Дніпро — ДТЕК ДнЕМ (YASNO обслуговує обидва)
+
+
+def yasno_groups(street: str, house: str, city: str = "kyiv") -> list:
     """Черга(и) будинку за YASNO (як у «Київ Цифровий»): вулиця → будинок → черга. Нова нумерація Києва (1.1…60.1)."""
     def items(js):
         if isinstance(js, dict):
@@ -645,9 +648,10 @@ def yasno_groups(street: str, house: str) -> list:
         return str(x.get("name") or x.get("value") or x.get("title") or x.get("street") or x.get("house") or "") if isinstance(x, dict) else str(x)
     tried = []
     YASNO_MAP.clear()
+    rid, did = YASNO_IDS.get(city, YASNO_IDS["kyiv"])
     for q in dict.fromkeys([re.sub(r"^(вул\.?|вулиця|просп\.?|проспект|бульв\.?|пров\.?|пл\.?)\s+", "", street, flags=re.I)] + addr_variants(street)[:4]):
         try:
-            sts = items(_yget(f"{YASNO}/streets?regionId=25&dsoId=902&query={check.urllib.parse.quote(q)}"))
+            sts = items(_yget(f"{YASNO}/streets?regionId={rid}&dsoId={did}&query={check.urllib.parse.quote(q)}"))
         except Exception as e:
             tried.append(f"{q}: {err_text(e)[:30]}"); continue
         best = match_streets(street, [nm(s) for s in sts]) if sts else []
@@ -659,7 +663,7 @@ def yasno_groups(street: str, house: str) -> list:
         num_ = (re.match(r"\d+", house) or [""])[0]
         for hq in dict.fromkeys([num_, house, ""]):   # YASNO шукає будинки за номером: «42» знайде «42/Б ввод 1», а «42б» — ні
             try:
-                hs = items(_yget(f"{YASNO}/houses?regionId=25&streetId={sid}&dsoId=902&query={check.urllib.parse.quote(hq)}"))
+                hs = items(_yget(f"{YASNO}/houses?regionId={rid}&streetId={sid}&dsoId={did}&query={check.urllib.parse.quote(hq)}"))
             except Exception as e:
                 tried.append(f"будинки «{hq}»: {err_text(e)[:30]}"); continue
             if hs:
@@ -672,7 +676,7 @@ def yasno_groups(street: str, house: str) -> list:
         grps, labels = [], []
         for h_ in hh[:6]:
             try:
-                g = _yget(f"{YASNO}/group?regionId=25&streetId={sid}&houseId={h_.get('id')}&dsoId=902")
+                g = _yget(f"{YASNO}/group?regionId={rid}&streetId={sid}&houseId={h_.get('id')}&dsoId={did}")
             except Exception as e:
                 tried.append(f"черга {nm(h_)}: {err_text(e)[:30]}"); continue
             raw = json.dumps(g, ensure_ascii=False)
@@ -1035,15 +1039,33 @@ def a2_gethome(page, street: str, city: str = "") -> dict:
     return {}
 
 
+def a2_site_group(h: dict) -> str:
+    """🌐 Яку чергу сайт ДТЕК показує для будинку зараз (перша в його списку sub_type_reason, без сортування)."""
+    for g in (h.get("sub_type_reason") or []):
+        if str(g).startswith("GPV"):
+            return str(g)[3:]
+    return ""
+
+
+A2_VF: dict = {}                                     # 🔎 звірка черги з кількох джерел — з останнього a2_groups
+
+
 def a2_groups(h: dict, city: str, street: str, house: str) -> list:
-    grps = sorted({str(g)[3:] for g in (h.get("sub_type_reason") or []) if str(g).startswith("GPV")})
-    if city == "kyiv":                                  # 🟦 Київ: YASNO — головне джерело черги (як для основної адреси)
-        try:
-            yg = yasno_groups(street, house)
-            if yg:
-                grps = yg
-        except Exception as e:
-            print(f"YASNO (друга адреса): {err_text(e)[:60]}")
+    """Черга(и) будинку: сайт ДТЕК (усі лінії + «Лінія 1») і YASNO (по вводах). Київ — YASNO головне; Дніпро — лінії ДТЕК, YASNO — для звірки."""
+    dg = sorted({str(g)[3:] for g in (h.get("sub_type_reason") or []) if str(g).startswith("GPV")})
+    yg, vv = [], {}
+    try:
+        yg = yasno_groups(street, house, city)
+        vv = {k: v for k, v in YASNO_MAP.items()}
+    except Exception as e:
+        print(f"YASNO (друга адреса, {city}): {err_text(e)[:60]}")
+    A2_VF.clear()
+    A2_VF.update({"dtek": dg, "site": a2_site_group(h), "yasno": yg, "vvod": vv, "at": datetime.now(TZ).strftime("%d.%m %H:%M")})
+    grps = yg if (city == "kyiv" and yg) else dg
+    if city == "dnipro" and not dg and yg:
+        grps = yg
+    if yg and dg and not set(yg) & set(dg):
+        print(f"📍 {city}: ДТЕК {dg} і YASNO {yg} не збігаються — «{street}, {house}»")
     return grps
 
 
@@ -1065,9 +1087,11 @@ def a2_resolve(page, city: str, street: str, house: str, exact: bool, streets: l
         if h is not None:
             grps = a2_groups(h, city, st, house)
             print(f"📍 {A2_CITY[city]}: знайдено {st}, {re.sub(r'\d', '•', house)} → {grps}")
+            vf = dict(A2_VF)
             if len(grps) > 1:
-                return {"street": st, "house": house, "groups": grps}
-            return {"street": st, "house": house, "group": grps[0] if grps else None, **({} if grps else {"error": "no_group"})}
+                site = a2_site_group(h)
+                return {"street": st, "house": house, "groups": grps, "vf": vf, **({"site": site} if site in grps else {})}
+            return {"street": st, "house": house, "group": grps[0] if grps else None, "vf": vf, **({} if grps else {"error": "no_group"})}
     print(f"📍 {A2_CITY[city]}: не знайдено {street} · кандидати {cands[:3]} · спроби {tried[:8]}")
     return {"error": "not_found"}
 
@@ -1131,7 +1155,10 @@ def a2_run(browser, kem_page) -> None:
                 L.append("🏢 ДТЕК: адресу не знайдено")
             else:
                 dg = a2_groups(h, "dnipro", st_, house)
-                L.append(f"🏢 <b>ДТЕК</b> ({esc(st_)}): черга {', '.join(dg) or '—'}")
+                vf_ = dict(A2_VF)
+                sg_ = a2_site_group(h)
+                L.append(f"🏢 <b>ДТЕК</b> ({esc(st_)}): черга {', '.join(vf_.get('dtek') or dg) or '—'}" + (f" · «Лінія 1» на сайті — <b>{esc(sg_)}</b>" if len(vf_.get('dtek') or dg) > 1 and sg_ else ""))
+                L.append(f"🟦 <b>YASNO</b>: " + ("; ".join(f"{esc(k)} → {', '.join(v) or '?'}" for k, v in (vf_.get('vvod') or {}).items()) or (", ".join(vf_.get('yasno') or []) or "не знайдено")))
                 L.append(f"⚡ Зараз: <b>{esc(h.get('sub_type') or 'відключення')}</b> · з {esc(h.get('start_date') or '?')} до {esc(h.get('end_date') or '?')}"
                          if (h.get("sub_type") or h.get("start_date")) else "💡 Зараз ДТЕК не показує відключення за адресою")
         L.append("\n<i>Нічого не збережено — ваші налаштування без змін.</i>")
@@ -1162,7 +1189,16 @@ def a2_run(browser, kem_page) -> None:
                 continue
             grps = a2_groups(h, city, street, house)
             cur_g = str(a.get("group") or "")
-            if len(grps) == 1 and grps[0] != cur_g and not (cur_g and cur_g in (a.get("groups") or []) and len(a.get("groups") or []) > 1):
+            vf = dict(A2_VF)
+            sig = json.dumps({k: vf.get(k) for k in ("dtek", "site", "yasno", "vvod")}, ensure_ascii=False, sort_keys=True)
+            if stt.get(f"a2v:{cid}") != sig or not a.get("vf"):                 # 🔎 звірка змінилась — оновити в боті
+                try:
+                    _sync("setgroup", {"cid": cid, "slot": 2, "city": city, "street": street, "house": house, "groups": grps,
+                                       "site": vf.get("site") or "", "vf": vf, "siteinfo": True})
+                    stt[f"a2v:{cid}"] = sig
+                except Exception as e:
+                    print(f"📍 звірка черги → бот: {err_text(e)[:50]}")
+            if len(grps) == 1 and grps[0] != cur_g and not a.get("ok") and not (cur_g and cur_g in (a.get("groups") or []) and len(a.get("groups") or []) > 1):
                 try:
                     _sync("setgroup", {"cid": cid, "slot": 2, "city": city, "street": street, "house": house, "group": grps[0], "auto": True})
                 except Exception as e:
