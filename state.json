@@ -770,7 +770,7 @@
   "t95480",
   "t46296"
  ],
- "gh_beat": "2026-12-09T16:35:59.738308+02:00",
+ "gh_beat": "2026-12-09T16:40:52.732926+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -30798,7 +30798,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "b2d4a4205a54",
+  "gs": "d979313a8826",
   "quiz_pool.json": "7deb48cd0889",
   "fact.png": "3d41f00830fd",
   "sexed.json": "72a0716d548b",
@@ -48578,7 +48578,7 @@
  "silpo_snap": "2026-12-02",
  "live_day": "2026-12-09",
  "silpo_week": "2026-49",
- "sbm_at": 1796826964.7004838,
+ "sbm_at": 1796827256.8261337,
  "sbm_hist": [
   [
    "12:30",
@@ -52089,7 +52089,7 @@
  "warned": "2026-11-13",
  "toyn_week": "202650",
  "toys_v": 3,
- "toys_last": 1796826438.2631834,
+ "toys_last": 1796827357.2871165,
  "toy_ban": [],
  "aro_v": 2,
  "arob_v": 2,
@@ -52111,7 +52111,7 @@
   "lubewarm": 1796450172.9295232,
   "liquid": 1796314262.0807953,
   "massage": 1796538953.9013186,
-  "vac": 1796816502.6138062,
+  "vac": 1796827357.2871182,
   "gspot": 1796425863.3592074,
   "wear": 1796438165.2029772,
   "mast": 1796374263.6406827,
@@ -52233,7 +52233,7 @@
  "gq_at": 1796745076.2105436,
  "ideas_at": {
   "wife": 1796231918.3105567,
-  "husb": 1795190487.2543223,
+  "husb": 1796233356.4754303,
   "mom": 1795191691.8890772,
   "dad": 1795193195.2475395,
   "k03": 1796148154.7480345,
@@ -52255,7 +52255,7 @@
   "souv": 1796229481.863579,
   "blk": 1796230683.7415998
  },
- "ideas_t": 1796825766.4280946,
+ "ideas_t": 1796827256.8262439,
  "rz_off": 1796742086.7442734,
  "content_at": 1796807112.7643259,
  "ideas_lim_note": "2026-12-09",
@@ -52474,14 +52474,14 @@
    ]
   },
   "🧸 Іграшки 18+": {
-   "t": "09.12 16:30",
-   "ts": 1796826654,
+   "t": "09.12 16:46",
+   "ts": 1796827595,
    "ok": true,
-   "d": 216.7,
+   "d": 238.5,
    "l": [
-    "Gemini gemma-4-31b-it: The read operation timed out",
     "Gemini gemma-4-26b-a4b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL",
-    "🧸 «couple» 👫 Вібратори для пар: ШІ (Gemma (фоновий ключ)) 15 → у топі 10 · ✗ 5 (вид 5) · готово розділів 29/36"
+    "Gemini gemma-4-26b-a4b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL",
+    "Запасна модель: The read operation timed out"
    ]
   },
   "🎯 Вікторини": {
@@ -52579,14 +52579,14 @@
    ]
   },
   "✨ Подарунки й покупки": {
-   "t": "09.12 16:18",
-   "ts": 1796825918,
+   "t": "09.12 16:42",
+   "ts": 1796827356,
    "ok": true,
-   "d": 151.9,
+   "d": 99.6,
    "l": [
     "Gemini gemma-4-26b-a4b-it: The read operation timed out",
     "Запасна модель: The read operation timed out",
-    "✨ Ідеї «👩 Дружині / коханій»: ШІ дав 0 ідей (денний ліміт Gemini) — лишаю минулий список"
+    "✨ Ідеї «👨 Чоловікові / коханому»: ШІ дав 0 ідей (денний ліміт Gemini) — лишаю минулий список"
    ]
   },
   "📏 Розміри брендів": {
