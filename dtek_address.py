@@ -635,6 +635,41 @@ def _yget(url: str):
 YASNO_IDS = {"kyiv": (25, 902), "dnipro": (3, 301)}       # regionId, dsoId: Київ — ДТЕК КЕМ, Дніпро — ДТЕК ДнЕМ (YASNO обслуговує обидва)
 
 
+YASNO_REG = "https://app.yasno.ua/api/blackout-service/public/shutdowns/regions"
+YASNO_DBG: list = []                                  # 🧪 лог YASNO останнього пошуку — показуємо в адмінській перевірці адреси
+
+
+def ylog(msg: str) -> None:
+    print(msg)
+    YASNO_DBG.append(str(msg)[:300])
+
+
+_YIDS: dict = {}
+
+
+def yasno_ids(city: str) -> tuple:
+    """regionId і dsoId YASNO для міста: з публічного списку регіонів (кеш на запуск); не вийшло — відомі значення."""
+    if city in _YIDS:
+        return _YIDS[city]
+    ids = YASNO_IDS.get(city, YASNO_IDS["kyiv"])
+    if city != "kyiv":
+        try:
+            js = _yget(YASNO_REG)
+            regs = js if isinstance(js, list) else (js.get("data") or js.get("regions") or js.get("items") or [])
+            for r in regs:
+                rn = json.dumps(r, ensure_ascii=False)
+                if re.search(r"дніпр|днепр|dnipro|dnepr", rn, re.I):
+                    dsos = r.get("dsos") or r.get("dso") or []
+                    d_ = next((d for d in dsos if re.search(r"дніпр|днепр|dnipro|dnem|днем", json.dumps(d, ensure_ascii=False), re.I)), dsos[0] if dsos else None)
+                    if r.get("id") and d_ and d_.get("id"):
+                        ids = (int(r["id"]), int(d_["id"])); break
+            ylog(f"YASNO: регіони {len(regs)} · {city} → regionId={ids[0]}, dsoId={ids[1]}")
+        except Exception as e:
+            ylog(f"YASNO: список регіонів — {err_text(e)[:60]}; беру {ids}")
+    _YIDS[city] = ids
+    return ids
+
+
 def yasno_groups(street: str, house: str, city: str = "kyiv") -> list:
     """Черга(и) будинку за YASNO (як у «Київ Цифровий»): вулиця → будинок → черга. Нова нумерація Києва (1.1…60.1)."""
     def items(js):
@@ -648,12 +683,15 @@ def yasno_groups(street: str, house: str, city: str = "kyiv") -> list:
         return str(x.get("name") or x.get("value") or x.get("title") or x.get("street") or x.get("house") or "") if isinstance(x, dict) else str(x)
     tried = []
     YASNO_MAP.clear()
-    rid, did = YASNO_IDS.get(city, YASNO_IDS["kyiv"])
+    YASNO_DBG.clear()
+    rid, did = yasno_ids(city)
+    ylog(f"YASNO: {city} → regionId={rid}, dsoId={did}")
     for q in dict.fromkeys([re.sub(r"^(вул\.?|вулиця|просп\.?|проспект|бульв\.?|пров\.?|пл\.?)\s+", "", street, flags=re.I)] + addr_variants(street)[:4]):
         try:
             sts = items(_yget(f"{YASNO}/streets?regionId={rid}&dsoId={did}&query={check.urllib.parse.quote(q)}"))
         except Exception as e:
             tried.append(f"{q}: {err_text(e)[:30]}"); continue
+        ylog(f"YASNO: вулиця «{q}» (regionId={rid}, dsoId={did}) → {len(sts)}: {[nm(x) for x in sts[:5]]}")
         best = match_streets(street, [nm(s) for s in sts]) if sts else []
         st_ = next((s for s in sts if best and nm(s) == best[0]), sts[0] if len(sts) == 1 else None)
         if not st_:
@@ -666,6 +704,7 @@ def yasno_groups(street: str, house: str, city: str = "kyiv") -> list:
                 hs = items(_yget(f"{YASNO}/houses?regionId={rid}&streetId={sid}&dsoId={did}&query={check.urllib.parse.quote(hq)}"))
             except Exception as e:
                 tried.append(f"будинки «{hq}»: {err_text(e)[:30]}"); continue
+            ylog(f"YASNO: будинки «{hq}» → {len(hs)}: {[nm(x) for x in hs[:6]]}")
             if hs:
                 break
         base_ = lambda x: re.sub(r"[()\[\],;:/\s\-]", "", re.sub(r"(ввод|ввід|вв\.?|лінія|линия|лін\.?|л\.)\s*№?\s*\d+", "", hkey(x), flags=re.I))   # «42/Б ввод 1», «42Б (ввід 2)», «42-Б л.1» → «42б»
@@ -687,11 +726,11 @@ def yasno_groups(street: str, house: str, city: str = "kyiv") -> list:
                         gg.append(f"{x.get('group')}.{x.get('subgroup') or 1}")
             grps += gg; labels.append(f"{nm(h_)} → {gg or '?'}"); YASNO_LAST.append(f"{nm(st_)}, {nm(h_)} → черга {', '.join(gg) or '?'}")
             YASNO_MAP[nm(h_)] = gg
-            print(f"YASNO: {nm(st_)}, {nm(h_)} → черга {gg or '?'} · відповідь {raw[:140]}")
+            ylog(f"YASNO: {nm(st_)}, {nm(h_)} → черга {gg or '?'} · відповідь {raw[:140]}")
         if len(labels) > 1:
-            print(f"YASNO: у будинку кілька вводів — {labels}")
+            ylog(f"YASNO: у будинку кілька вводів — {labels}")
         return sorted(set(grps))
-    print(f"YASNO: не знайдено «{street}, {house}» · {tried[:4]}")
+    ylog(f"YASNO: не знайдено «{street}, {house}» · {tried[:4]}")
     return []
 
 
@@ -1157,8 +1196,10 @@ def a2_run(browser, kem_page) -> None:
                 dg = a2_groups(h, "dnipro", st_, house)
                 vf_ = dict(A2_VF)
                 sg_ = a2_site_group(h)
-                L.append(f"🏢 <b>ДТЕК</b> ({esc(st_)}): черга {', '.join(vf_.get('dtek') or dg) or '—'}" + (f" · «Лінія 1» на сайті — <b>{esc(sg_)}</b>" if len(vf_.get('dtek') or dg) > 1 and sg_ else ""))
+                L.append(f"🏢 <b>ДТЕК</b> ({esc(st_)}): черга {', '.join(vf_.get('dtek') or dg) or '—'}" + (f" · перша у списку — {esc(sg_)} <i>(порядок вкладок «Лінія» на сайті може бути інший)</i>" if len(vf_.get('dtek') or dg) > 1 and sg_ else ""))
                 L.append(f"🟦 <b>YASNO</b>: " + ("; ".join(f"{esc(k)} → {', '.join(v) or '?'}" for k, v in (vf_.get('vvod') or {}).items()) or (", ".join(vf_.get('yasno') or []) or "не знайдено")))
+                if YASNO_DBG:
+                    L.append("🧾 <b>Лог YASNO</b>:\n<code>" + esc("\n".join(YASNO_DBG[-10:]))[:1800] + "</code>")
                 L.append(f"⚡ Зараз: <b>{esc(h.get('sub_type') or 'відключення')}</b> · з {esc(h.get('start_date') or '?')} до {esc(h.get('end_date') or '?')}"
                          if (h.get("sub_type") or h.get("start_date")) else "💡 Зараз ДТЕК не показує відключення за адресою")
         L.append("\n<i>Нічого не збережено — ваші налаштування без змін.</i>")
