@@ -693,25 +693,30 @@ def yasno_groups(street: str, house: str, city: str = "kyiv") -> list:
             tried.append(f"{q}: {err_text(e)[:30]}"); continue
         ylog(f"YASNO: вулиця «{q}» (regionId={rid}, dsoId={did}) → {len(sts)}: {[nm(x) for x in sts[:5]]}")
         best = match_streets(street, [nm(s) for s in sts]) if sts else []
-        st_ = next((s for s in sts if best and nm(s) == best[0]), sts[0] if len(sts) == 1 else None)
-        if not st_:
+        cand = [x for x in sts if best and nm(x) == best[0]] or ([sts[0]] if len(sts) == 1 else [])
+        if not cand:
             tried.append(f"{q}: {len(sts)} вулиць"); continue
-        sid = st_.get("id") if isinstance(st_, dict) else None
-        hs = []
-        num_ = (re.match(r"\d+", house) or [""])[0]
-        for hq in dict.fromkeys([num_, house, ""]):   # YASNO шукає будинки за номером: «42» знайде «42/Б ввод 1», а «42б» — ні
-            try:
-                hs = items(_yget(f"{YASNO}/houses?regionId={rid}&streetId={sid}&dsoId={did}&query={check.urllib.parse.quote(hq)}"))
-            except Exception as e:
-                tried.append(f"будинки «{hq}»: {err_text(e)[:30]}"); continue
-            ylog(f"YASNO: будинки «{hq}» → {len(hs)}: {[nm(x) for x in hs[:6]]}")
-            if hs:
-                break
-        base_ = lambda x: re.sub(r"[()\[\],;:/\s\-]", "", re.sub(r"(ввод|ввід|вв\.?|лінія|линия|лін\.?|л\.)\s*№?\s*\d+", "", hkey(x), flags=re.I))   # «42/Б ввод 1», «42Б (ввід 2)», «42-Б л.1» → «42б»
+        if len(cand) > 1:                              # однакові назви — різні вулиці (райони, сусідні населені пункти): перебираємо всі
+            ylog(f"YASNO: вулиць «{best[0]}» — {len(cand)}; приклад: {json.dumps(cand[0], ensure_ascii=False)[:160]}")
+        base_ = lambda x: re.sub(r"[()\[\],;:/\s\-]", "", re.sub(r"(ввод|ввід|вв\.?|лінія|линия|лін\.?|л\.)\s*№?\s*\d+", "", hkey(x), flags=re.I))   # «42/Б ввод 1», «42Б (ввід 2)» → «42б»
         hk = base_(house)
-        hh = [h for h in hs if base_(nm(h)) == hk]     # усі «вводи» будинку: «42/Б ввод 1», «42/Б ввод 2» — окремі записи в YASNO
+        num_ = (re.match(r"\d+", house) or [""])[0]
+        st_, sid, hh = None, None, []
+        for c_ in cand[:8]:
+            sid_ = c_.get("id") if isinstance(c_, dict) else None
+            for hq in dict.fromkeys([num_, house]):   # YASNO шукає будинки за номером: «42» знайде «42/Б ввод 1», а «42б» — ні
+                try:
+                    hs = items(_yget(f"{YASNO}/houses?regionId={rid}&streetId={sid_}&dsoId={did}&query={check.urllib.parse.quote(hq)}"))
+                except Exception as e:
+                    tried.append(f"будинки «{hq}»: {err_text(e)[:30]}"); continue
+                ylog(f"YASNO: вулиця id={sid_}, будинки «{hq}» → {len(hs)}: {[nm(x) for x in hs[:6]]}")
+                hh = [h for h in hs if base_(nm(h)) == hk]     # усі «вводи» будинку: «42/Б ввод 1», «42/Б ввод 2» — окремі записи в YASNO
+                if hh:
+                    break
+            if hh:
+                st_, sid = c_, sid_; break
         if not hh:
-            tried.append(f"будинок {house}: {[nm(h) for h in hs[:6]]}"); break
+            tried.append(f"будинок {house}: не знайдено в {len(cand)} вулицях «{best[0] if best else q}»"); break
         grps, labels = [], []
         for h_ in hh[:6]:
             try:
