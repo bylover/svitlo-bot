@@ -1492,7 +1492,7 @@ def gemini(prompt: str, json_mode: bool = False, relaxed: bool = False, max_toke
                 print(f"Gemini {model}: порожня відповідь ({(r.get('candidates') or [{}])[0].get('finishReason')})")
                 break
             except urllib.error.HTTPError as e:
-                msg = err_text(e)
+                msg = err_text(e, 3000)                   # повністю: тип ліміту (PerMinute / PerDay) — у кінці відповіді Google
                 print(f"Gemini {model}: {msg[:200]}")
                 if e.code == 400 and "tools" in body and re.search(r"tool|search|ground", msg, re.I):
                     body.pop("tools")                 # модель/ключ без пошуку Google — повторюємо без нього
@@ -1504,6 +1504,12 @@ def gemini(prompt: str, json_mode: bool = False, relaxed: bool = False, max_toke
                 if e.code == 400 and "think" in msg.lower() and "thinkingConfig" in cfg:
                     cfg.pop("thinkingConfig")         # модель без «думання» — повторюємо без параметра
                     continue
+                if e.code == 429 and "quota" in msg.lower() and re.search(r"per_?minute|perminute", msg, re.I) and not re.search(r"per_?day|perday", msg, re.I):
+                    if attempt == 0:                  # ліміт за ХВИЛИНУ (у Gemma ~15/хв) — це не денний: чекаємо й пробуємо ще раз
+                        _time.sleep(20)
+                        continue
+                    blocked[bk] = (datetime.now(TZ) + timedelta(minutes=2)).isoformat()   # пауза 2 хв, а не до ранку
+                    break
                 if e.code == 429 and "quota" in msg.lower():  # ліміт на добу — не чіпаємо до ~10:00 (Київ)
                     nxt = datetime.now(TZ).replace(hour=10, minute=5, second=0, microsecond=0)
                     if nxt <= datetime.now(TZ):
@@ -2373,6 +2379,10 @@ CONTENT_FEEDS = [
     ("Harper's Bazaar", "https://www.harpersbazaar.com/rss/all.xml/", "article", 14, True),
     ("Kinsey Institute", "https://blogs.iu.edu/kinseyinstitute/feed/", "article", 60, False),            # 🎓 науково-освітні джерела
     ("Scarleteen", "https://www.scarleteen.com/rss.xml", "article", 60, False),
+    ("Kinkly", "https://www.kinkly.com/feed", "article", 45, False),                                     # ➕ 09.12.2026 (рекомендовані освітні; якщо стрічка не відповідає — журнал покаже)
+    ("Our Bodies Ourselves", "https://ourbodiesourselves.org/feed/", "article", 60, True),
+    ("ASHA Sexual Health", "https://www.ashasexualhealth.org/feed/", "article", 60, True),
+    ("Sex & U (SOGC)", "https://www.sexandu.ca/feed/", "article", 90, True),
     ("PsyPost", "https://www.psypost.org/feed/", "article", 14, True),
     ("ScienceDaily", "https://www.sciencedaily.com/rss/health_medicine/sexual_health.xml", "article", 30, False),
     ("The Conversation", "https://theconversation.com/global/articles.atom", "article", 14, True),
@@ -2898,6 +2908,7 @@ MULTI_ZA = re.compile(r"(\d+)\s*(?:шт\.?\s*)?за\s*ціну\s*(\d+)|(\d+)\s*�
 GURT = re.compile(r"гурт|від\s*\d+\s*шт|при\s+купівлі\s+від|опт", re.I)
 ONLINE = re.compile(r"онлайн|online|лише\s+в\s+застосунку|в\s+додатку", re.I)
 PROMO_SAMPLES: list = []
+KUPUY_SAMPLES: list = []
 ALL_PROMOS: list = []                                       # усі акції магазину — для «⭐ Обране»
 SEND_ERRS: list = []                                       # помилки надсилання (щоб відрізнити збій мережі від неправильного токена)
 VERIFY_DROP = [0]                                           # скільки «знижок» відкинуто перевіркою
@@ -2967,6 +2978,22 @@ def promo_kind(p_: dict) -> tuple | None:
         if sig not in PROMO_SAMPLES:
             PROMO_SAMPLES.append(sig)
     if not price or PERSONAL.search(text):
+        return None
+    m_nth = re.search(r"кожн\w*\s*(\d+)\s*-?\s*[ауої]?\b|(\d+)\s*-?\s*[ауої]?\s*(?:од|шт|товар)\w*\s*(?:за|зі\s+знижк)", text, re.I)
+    kupuy = "kupuy_ta_zaoshadjuy" in ids
+    if kupuy and len(KUPUY_SAMPLES) < 3:              # 🔎 сирі дані «Купуй та заощаджуй» — у лог, щоб бачити всі варіанти (2-а, 3-я, −50% на другу…)
+        KUPUY_SAMPLES.append(1); print(f"Сільпо «Купуй та заощаджуй» (приклад): {json.dumps({k_: p_.get(k_) for k_ in p_ if k_ not in ('icon', 'image', 'images', 'description')}, ensure_ascii=False)[:900]}")
+    if old and price < old * 0.6 and (m_nth or (kupuy and price < old * 0.15)):
+        if m_nth and m_nth.group(2):
+            m_nth = type("M", (), {"group": lambda self, i, v=m_nth.group(2): v})()
+        # 🎁 «0.19 грн за кожну 2-у од» (Сільпо «Купуй та заощаджуй»): ціна — лише за N-ту одиницю, решта — за звичайною
+        n = int(m_nth.group(1)) if m_nth else 2
+        if 2 <= n <= 10:
+            unit = (old * (n - 1) + price) / n
+            if unit < old * 0.97:
+                return ("multi", round(unit, 2), old, (old - unit) / old * 100, f"🎁 {n}-а за {price:g} ₴")
+    if old and price < old * 0.15:                    # «−85% і більше» без розпізнаної акції — найчастіше різні одиниці (за 1 г / за кг) або збій даних
+        SILPO_WHY[str(p_.get("title") or "")[:90]] = f"неправдоподібна знижка ({price:g} проти {old:g} ₴) — схоже на різні одиниці ціни"
         return None
     if p_.get("isAvailable") is False or p_.get("available") is False or p_.get("inStock") is False or \
             str(p_.get("stock", "x")) in ("0", "0.0") or p_.get("quantity") == 0:
@@ -3670,11 +3697,29 @@ def commons_photos(k: str, have: list) -> list:
     return out[:4]
 
 
+# 🗂 категорії Commons — доповнення галерей анатомії (вільні ліцензії; 09.12.2026: «Human male reproductive system» — 44 файли)
+WIKI_CAT = {"male": "Human male reproductive system", "female": "Human female reproductive system", "clitoris": "Clitoris", "mast": "Masturbation"}
+
+
+def commons_cat(cat: str, have: list, n: int = 8) -> list:
+    """🗂 Файли категорії Commons → схеми спершу, потім фото (без мистецтва/старих, лише вільні ліцензії)."""
+    _time.sleep(1.2)
+    r = http_json("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode({
+        "action": "query", "format": "json", "list": "categorymembers", "cmtitle": "Category:" + cat, "cmtype": "file", "cmlimit": 50}), headers=WIKI_UA)
+    files = [x["title"] for x in (r.get("query") or {}).get("categorymembers", []) if not GAL_SKIP.search(x["title"])]
+    out = []
+    for i in range(0, min(len(files), 50), 25):           # commons_info — до 25 файлів за запит
+        info = commons_info(files[i:i + 25])
+        out += [{**x, "cap": x.get("title", "")[:140]} for f, x in info.items() if x["url"] not in have and not x.get("old") and not x.get("anim")]
+    out.sort(key=lambda x: x["kind"] != "draw")
+    return out[:n]
+
+
 def wiki_gallery(article: str, n: int = 8) -> list[dict]:
     """Зображення статті Вікіпедії → Commons (адреса, автор, ліцензія, тип: схема чи фото)."""
     _time.sleep(1.2)
     r = http_json("https://en.wikipedia.org/w/api.php?" + urllib.parse.urlencode({"action": "query", "format": "json", "titles": article, "prop": "images", "imlimit": 50}),
-                  headers={"User-Agent": "svitlo-bot/1.0 (educational Telegram bot)"})
+                  headers=WIKI_UA)
     files = [im["title"] for p_ in (r.get("query") or {}).get("pages", {}).values() for im in (p_.get("images") or [])]
     files = [f for f in files if not GAL_SKIP.search(f) and re.search(r"\.(jpe?g|png|svg|gif|tiff?)$", f, re.I)][:20]
     if not files:
@@ -3682,7 +3727,7 @@ def wiki_gallery(article: str, n: int = 8) -> list[dict]:
     _time.sleep(1.2)
     info = http_json("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode({
         "action": "query", "format": "json", "titles": "|".join(files), "prop": "imageinfo", "iiprop": "url|extmetadata|mime", "iiurlwidth": 900}),
-        headers={"User-Agent": "svitlo-bot/1.0 (educational Telegram bot)"})
+        headers=WIKI_UA)
     out = []
     for p_ in (info.get("query") or {}).get("pages", {}).values():
         ii = (p_.get("imageinfo") or [{}])[0]
@@ -3707,7 +3752,17 @@ def wiki_gallery(article: str, n: int = 8) -> list[dict]:
 
 
 # ---------- 🛏 Малюнки поз за ПІДПИСАМИ у статтях Вікіпедії (як free-exercise-db для вправ: точна відповідність, а не пошук за словами) ----------
-WIKI_UA = {"User-Agent": "svitlo-bot/1.0 (educational Telegram bot)"}
+WIKI_UA = {"User-Agent": "svitlo-bot/1.1 (https://github.com/bylover/svitlo-bot; educational Telegram bot) python-urllib"}   # політика Wikimedia: назва/версія + контакт, інакше частіші 429
+# 🛏 перевірені вручну малюнки Commons (09.12.2026; вільні ліцензії, не фото) — для поз, які автоматичний пошук не знаходить
+POSE_MANUAL = {
+    "Lotus position": ["File:Wiki-sitting-sp.png"],                              # опис: «seated position called Lotus position»
+    "Legs on shoulders": ["File:Wiki-Wiener-auster.png"],                        # Wiener Auster — варіант місіонерської з ногами на плечах
+    "Prone bone": ["File:A tergo - doggy style - lying sex position.png"],      # Wikidata «prone bone» (Q116280298) → це зображення
+    "Standing from behind": ["File:Standing sex from behind.PNG"],              # «couple having sex from behind on the side of a sofa»
+    "Side by side face to face": ["File:Wiki-lcp.png"],                          # бічна позиція (Masters & Johnson)
+    "Spoon variation knees bent": ["File:Spoon position on bed.PNG"],            # «ложечки» на ліжку, коліна зігнуті
+    "Standing carry": ["File:Wiki-standing.png"],                                # «one person stands and the other sits in his arms»
+}
 POSE_ARTS = ["Sex position", "List of sex positions", "Missionary position", "Woman on top", "Doggy style", "Spooning", "Lateral coital position",
              "69 (sex position)", "Coital alignment technique", "Yab-yum", "Ekiben (sexual act)", "Cunnilingus", "Kama Sutra", "Tribadism"]
 # поза (англ. назва з каталогу) → [обовʼязковий шаблон у підписі, виключення] — підпис пишуть редактори Вікіпедії, тож він точно описує малюнок
@@ -3848,8 +3903,9 @@ def sx_pose_images(db_: dict, now: datetime) -> bool:
         pc[art] = {"at": now.date().isoformat(), "items": [{"file": f, "cap": caps.get(f, ""), **info[f]} for f in files if f in info]}
         ch = True
         print(f"🛏 Пози: «{art}» — зображень {len(pc[art]['items'])}, з підписом {sum(1 for x in pc[art]['items'] if x['cap'])}")
-    if not ch and db_.get("posimg2") and not [e for e in POS_BASE_EN if e not in db_["posimg2"] and (db_.get("posimg_cs_at") or {}).get(e, "") < (now.date() - timedelta(days=30)).isoformat()]:
-        return False
+    if not ch and db_.get("posimg2") and not [e for e in POS_BASE_EN if e not in db_["posimg2"] and (db_.get("posimg_cs_at") or {}).get(e, "") < (now.date() - timedelta(days=30)).isoformat()] \
+            and not [e for e in POSE_MANUAL if e not in db_["posimg2"] and not ((db_.get("posimg_man") or {}).get(e) or {}).get("at")]:
+        return False                                  # усе вже перевірено (і ручний список теж) — нічого робити
     names = list(dict.fromkeys(POS_BASE_EN + [str(x.get("en")) for x in db_.get("poscat") or [] if x.get("en")] + ["Standing carry"]))
     pool = [x for a in POSE_ARTS for x in (pc.get(a) or {}).get("items", [])]
     seen, uniq = set(), []
@@ -3885,6 +3941,23 @@ def sx_pose_images(db_: dict, now: datetime) -> bool:
     for en, v in cs.items():
         if en not in out and v:
             out[en] = v
+    man_need = {en: fs for en, fs in POSE_MANUAL.items() if en in names and en not in out}
+    if man_need:                                      # 🛏 ручний список — один запит до Commons на всі, кеш 30 днів
+        mc = db_.setdefault("posimg_man", {})
+        stale = [en for en in man_need if not mc.get(en) or mc[en].get("at", "") < (now.date() - timedelta(days=30)).isoformat()]
+        if stale and _time.time() >= WIKI_BLOCK["until"]:
+            try:
+                info_m = commons_info([f for en in stale for f in man_need[en]])
+                for en in stale:
+                    mc[en] = {"at": now.date().isoformat(), "items": [{**info_m[f], "file": f, "cap": info_m[f].get("title", "")[:140]} for f in man_need[en] if f in info_m]}
+                print(f"🛏 Пози: ручний список Commons — {sum(1 for en in stale if mc[en]['items'])}/{len(stale)} з малюнком")
+            except Exception as e:
+                if "429" in str(e):
+                    WIKI_BLOCK["until"] = _time.time() + 3600
+                print(f"🛏 Пози (ручний список): {err_text(e)[:60]}")
+        for en in man_need:
+            if (mc.get(en) or {}).get("items"):
+                out[en] = mc[en]["items"]
     db_["posimg2"] = out
     miss = [en for en in names if en not in out]
     if uniq and not out:                              # 🧪 нічого не збіглось — показуємо приклади підписів у лог, щоб підлаштувати правила
@@ -4077,6 +4150,11 @@ def sx_galleries(db_: dict, now: datetime) -> bool:
             for v_ in d_.values():
                 v_["at"] = ""                         # старі зображення лишаються, доки не прийдуть нові
         db_["gal_ver"] = 3
+    if db_.get("gal_cat_ver") != 2:                   # 🔁 одноразово: галереї з категоріями Commons — оновити зараз, а не через 90 днів
+        for k_ in WIKI_CAT:
+            if (db_.get("gal") or {}).get(k_):
+                db_["gal"][k_]["at"] = ""
+        db_["gal_cat_ver"] = 2
     gal, pg, ch = db_.setdefault("gal", {}), db_.setdefault("posgal", {}), False
     fresh = lambda x: x and x.get("at", "") >= (now.date() - timedelta(days=90)).isoformat()
     todo = [("g", k, a) for k, a in WIKI_GAL.items() if not fresh(gal.get(k))] + [("p", k, a) for k, a in WIKI_POS.items() if not fresh(pg.get(k))]
@@ -4099,11 +4177,20 @@ def sx_galleries(db_: dict, now: datetime) -> bool:
                 if "429" in str(e):
                     WIKI_BLOCK["until"] = _time.time() + 3600
                 print(f"Галерея «{art}»: фото з Commons — {err_text(e)[:50]}")
+        if typ == "g" and k in WIKI_CAT and sx_img_ok():   # 🗂 + схеми й фото з категорії Commons
+            try:
+                extra = commons_cat(WIKI_CAT[k], [x["url"] for x in items])
+                items = items + extra
+                print(f"Галерея «{art}»: + категорія Commons «{WIKI_CAT[k]}» — {len(extra)}")
+            except Exception as e:
+                if "429" in str(e):
+                    WIKI_BLOCK["until"] = _time.time() + 3600
+                print(f"Галерея «{art}»: категорія Commons — {err_text(e)[:50]}")
         old_ = [x for x in ((gal if typ == "g" else pg).get(k) or {}).get("items") or [] if not OLD_RX.search(f"{x.get('title', '')} {x.get('page', '')} {x.get('by', '')}")]
         if not items and old_:                        # 🛟 обхід: стаття тимчасово без вільних зображень / збій — лишаємо попередні
             print(f"Галерея «{art}»: нових зображень 0 — лишаю попередні ({len(old_)})")
             items = old_
-        (gal if typ == "g" else pg)[k] = {"at": now.date().isoformat(), "items": items[:10]}
+        (gal if typ == "g" else pg)[k] = {"at": now.date().isoformat(), "items": items[:16 if k in WIKI_CAT else 10]}
         ch = True
         print(f"Галерея «{art}»: схем {sum(1 for x in items if x['kind'] == 'draw')}, фото {sum(1 for x in items if x['kind'] == 'photo')}")
     return ch
@@ -11077,11 +11164,11 @@ def settings_markup(on: list[str]) -> dict:
 
 
 # ---------- головна логіка ----------
-def err_text(e: Exception) -> str:
+def err_text(e: Exception, n: int = 300) -> str:
     """Текст помилки разом із поясненням від Telegram/API (якщо є)."""
     if isinstance(e, urllib.error.HTTPError):
         try:
-            return f"{e.code} {e.read().decode('utf-8', 'replace')[:300]}"
+            return f"{e.code} {e.read().decode('utf-8', 'replace')[:n]}"
         except Exception:
             return str(e)
     return str(e)
