@@ -770,7 +770,7 @@
   "t95480",
   "t46296"
  ],
- "gh_beat": "2026-12-09T16:05:55.308067+02:00",
+ "gh_beat": "2026-12-09T16:10:57.559316+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -30798,7 +30798,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "3b945a396a8e",
+  "gs": "76ab7a53f397",
   "quiz_pool.json": "7deb48cd0889",
   "fact.png": "3d41f00830fd",
   "sexed.json": "72a0716d548b",
@@ -48578,7 +48578,7 @@
  "silpo_snap": "2026-12-02",
  "live_day": "2026-12-09",
  "silpo_week": "2026-49",
- "sbm_at": 1796825160.3563485,
+ "sbm_at": 1796825462.5165722,
  "sbm_hist": [
   [
    "12:30",
@@ -52590,14 +52590,14 @@
    ]
   },
   "📏 Розміри брендів": {
-   "t": "09.12 13:12",
-   "ts": 1796814774,
+   "t": "09.12 16:13",
+   "ts": 1796825586,
    "ok": true,
-   "d": 118.0,
+   "d": 124.1,
    "l": [
-    "Gemini gemma-4-26b-a4b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL",
+    "Gemini gemma-4-26b-a4b-it: The read operation timed out",
     "Запасна модель: The read operation timed out",
-    "📏 Розміри «Reebok»: офіційну таблицю не зчитано (денний ліміт Gemini) — повтор за 3 дні"
+    "📏 Розміри «Asics»: офіційну таблицю не зчитано (денний ліміт Gemini) — повтор за 3 дні"
    ]
   },
   "🧴 Аромати: розділи": {
@@ -52712,9 +52712,10 @@
   "Puma": 1794297998.0054111,
   "New Balance": 1794408394.7126453,
   "Under Armour": 1794470892.5010521,
-  "Reebok": 1794481974.017854
+  "Reebok": 1794481974.017854,
+  "Asics": 1794492786.5902803
  },
- "szb_t": 1796814656.0283694,
+ "szb_t": 1796825462.5166962,
  "sbm_off": 1796511359.8922932,
  "net_good": {
   "Triolan": {
