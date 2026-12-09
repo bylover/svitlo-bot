@@ -770,7 +770,7 @@
   "t95480",
   "t46296"
  ],
- "gh_beat": "2026-12-09T11:46:20.154451+02:00",
+ "gh_beat": "2026-12-09T11:50:50.219455+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -30701,7 +30701,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "a5737b213980",
+  "gs": "423dfb1e857d",
   "quiz_pool.json": "7deb48cd0889",
   "fact.png": "3d41f00830fd",
   "sexed.json": "eefe6f717de2",
@@ -52144,9 +52144,10 @@
   "k812": 1796210006.9056666,
   "teen": 1796211215.2776606,
   "gf": 1796213400.1564384,
-  "fr": 1796214621.8859699
+  "fr": 1796214621.8859699,
+  "col": 1796215978.498433
  },
- "ideas_t": 1796808469.741023,
+ "ideas_t": 1796809853.3862734,
  "rz_off": 1796742086.7442734,
  "content_at": 1796807112.7643259,
  "ideas_lim_note": "2026-12-09",
@@ -52468,14 +52469,14 @@
    ]
   },
   "✨ Подарунки й покупки": {
-   "t": "09.12 11:30",
-   "ts": 1796808621,
+   "t": "09.12 11:52",
+   "ts": 1796809978,
    "ok": true,
-   "d": 152.1,
+   "d": 125.1,
    "l": [
-    "Gemini gemma-4-26b-a4b-it: The read operation timed out",
+    "Gemini gemma-4-26b-a4b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL",
     "Запасна модель: The read operation timed out",
-    "✨ Ідеї «🤝 Другу»: ШІ дав 0 ідей (денний ліміт Gemini) — лишаю минулий список"
+    "✨ Ідеї «💼 Колезі / керівнику»: ШІ дав 0 ідей (денний ліміт Gemini) — лишаю минулий список"
    ]
   },
   "📏 Розміри брендів": {
