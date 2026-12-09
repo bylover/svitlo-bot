@@ -770,7 +770,7 @@
   "t95480",
   "t46296"
  ],
- "gh_beat": "2026-12-09T09:35:50.643970+02:00",
+ "gh_beat": "2026-12-09T09:41:00.445445+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3001,14 +3001,14 @@
    "note": ""
   },
   "🥗 ПП-страви": {
-   "at": "09.12 09:39",
-   "ts": 1796801951,
+   "at": "09.12 09:42",
+   "ts": 1796802166,
    "ok": true,
    "note": ""
   },
   "пп-страви": {
-   "at": "09.12 09:39",
-   "ts": 1796801951,
+   "at": "09.12 09:42",
+   "ts": 1796802166,
    "ok": true,
    "note": ""
   },
@@ -3031,8 +3031,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "09.12 09:32",
-   "ts": 1796801574,
+   "at": "09.12 09:43",
+   "ts": 1796802217,
    "ok": true,
    "note": ""
   },
@@ -30698,7 +30698,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "dfc744c8435d",
+  "gs": "8205b3cf02c0",
   "quiz_pool.json": "7deb48cd0889",
   "fact.png": "3d41f00830fd",
   "sexed.json": "c853a679d4c3",
@@ -48292,6 +48292,74 @@
    ],
    "ov": "Серіал розгортається через чотири роки після подій фільму «Термінатор 2: Судний день». Джон і Сара Коннори намагаються залишитися поза увагою уряду, плануючи знищити комп’ютерну мережу Скайнет у надії запобігти Армагеддо",
    "poster": "https://image.tmdb.org/t/p/w500/pzDeg5mDgCkhfxTuPGiWIhS8SVL.jpg"
+  },
+  "t43078": {
+   "title": "Miss Fisher's Murder Mysteries",
+   "year": "2012",
+   "rating": 8.2,
+   "genres": [
+    "Кримінал",
+    "Драма",
+    "Детектив"
+   ],
+   "g": [
+    80,
+    18,
+    9648
+   ],
+   "ov": "Our lady sleuth sashays through the back lanes and jazz clubs of late 1920’s Melbourne, fighting injustice with her pearl handled pistol and her dagger sharp wit. Leaving a trail of admirers in her wake, our thoroughly m",
+   "poster": "https://image.tmdb.org/t/p/w500/AeHJVpoWWKtCyFIZ6LbLkAR52vz.jpg"
+  },
+  "t39525": {
+   "title": "Вілфред",
+   "year": "2011",
+   "rating": 7.8,
+   "genres": [
+    "Комедія",
+    "Драма",
+    "Детектив"
+   ],
+   "g": [
+    35,
+    18,
+    9648
+   ],
+   "ov": "Райан, дуже розчарований своїм життям. Він наважується на чергову спробу вкоротити собі віку, але дзвінок у двері змінює ці плани. Його сусідка Джена просить посидіти з її собакою, якого Райан чомусь бачить у вигляді люд",
+   "poster": "https://image.tmdb.org/t/p/w500/dmcEoXHWyZABmbqkB1CQ4HZmnsN.jpg"
+  },
+  "t123192": {
+   "title": "Переповнена кімната",
+   "year": "2023",
+   "rating": 7.7,
+   "genres": [
+    "Драма",
+    "Кримінал",
+    "Детектив"
+   ],
+   "g": [
+    18,
+    80,
+    9648
+   ],
+   "ov": "Психологічний трилер, дія якого відбувається влітку 1979 року на Мангеттені. Молодого чоловіка арештовують за страшний злочин, таємницю якого доводиться розгадувати декому несподіваному.",
+   "poster": "https://image.tmdb.org/t/p/w500/wYl83NHxUNUAT5jwMCXZDOc8160.jpg"
+  },
+  "t32368": {
+   "title": "Forbrydelsen",
+   "year": "2007",
+   "rating": 8.4,
+   "genres": [
+    "Кримінал",
+    "Детектив",
+    "Драма"
+   ],
+   "g": [
+    80,
+    9648,
+    18
+   ],
+   "ov": "The Killing is a Danish police procedural set in the Copenhagen main police department and revolves around Detective Inspector Sarah Lund and her team, with each season series following a different murder case day-by-day",
+   "poster": "https://image.tmdb.org/t/p/w500/vv1yUNoFqww3LoHuZmK4pwjuksY.jpg"
   }
  },
  "cofid_pushed": "07.12.2026",
@@ -48410,7 +48478,7 @@
  "silpo_snap": "2026-12-02",
  "live_day": "2026-12-09",
  "silpo_week": "2026-49",
- "sbm_at": 1796801754.4749558,
+ "sbm_at": 1796802066.097879,
  "sbm_hist": [
   [
    "12:30",
@@ -52094,13 +52162,13 @@
    ]
   },
   "🥗 ПП-страви": {
-   "t": "09.12 09:39",
-   "ts": 1796801951,
+   "t": "09.12 09:42",
+   "ts": 1796802166,
    "ok": true,
-   "d": 121.1,
+   "d": 98.4,
    "l": [
     "ПП-страви (РФ): посилань 29, нових рецептів 0",
-    "ПП-страви: прибрано з неправдоподібним КБЖВ — 1: ['Куркума латте']",
+    "ПП-страви: прибрано з неправдоподібним КБЖВ — 1: ['Турmeric-латте']",
     "ПП-страви: усього 258 (🌍 108, 🇺🇦 150, 🇷🇺 0), нових за запуск 1"
    ]
   },
@@ -52136,14 +52204,12 @@
    ]
   },
   "🍿 Кіно: пули": {
-   "t": "09.12 09:32",
-   "ts": 1796801574,
+   "t": "09.12 09:43",
+   "ts": 1796802217,
    "ok": true,
-   "d": 61.7,
+   "d": 50.4,
    "l": [
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
-    "Кіно: пул «ser_scifi» — 25 кандидатів"
+    "Кіно: пул «ser_mystery» — 25 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
@@ -52785,7 +52851,7 @@
   "ser_comedy": "2026-12-09T08:45:49.050532+02:00",
   "ser_drama": "2026-12-09T09:10:57.448805+02:00",
   "ser_scifi": "2026-12-09T09:30:49.584687+02:00",
-  "ser_mystery": "2026-12-08T21:21:02.321189+02:00"
+  "ser_mystery": "2026-12-09T09:41:00.553507+02:00"
  },
  "kb_probe2": "2026-50",
  "sx_img_runs": 0,
