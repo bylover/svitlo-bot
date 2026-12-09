@@ -3879,6 +3879,108 @@ def pose_match(en: str, cap: str, fname: str) -> bool:
     return bool(words) and all(re.search(r"\b" + re.escape(w), t) for w in words)
 
 
+
+# ---------- 📘 bestsexpositions.com: раз на тиждень — нові пози й статті, яких ще немає в боті (бот показує посилання + превʼю, нічого не копіює) ----------
+BSP_HOME = "https://bestsexpositions.com/"
+BSP_KNOWN = set("""10-anal-positions 10-cowgirl-position-variations 10-missionary-position-variations 10-naughty-fingering-tricks 101-sexual-positions-for-lovers 11-blowjob-positions 12-doggystyle-positions 12-kamasutra-positions 12-naughty-foreplay-moves 5-minute-power-blowjob 6-intimate-lovemaking-styles 6-make-your-penis-feel-bigger 69-position 7-tiktok-sex-hacks-that-actually-work 8-tricks-to-drive-your-man-crazy all-fours-position amazon-position angles-moves anvil-position arch-position back-seat-driver-position backdoor-anal-position backdoor-missionary backshots-position banana-split-position big-dick box-lunch bridge-position bulldog-anal-position butterfly-position camel-style chairman-position clapper-position coital-alignment-technique corkscrew-position couch-surfer-position cowboy-position cowgirl-position crouching-tiger-position deckchair-position deep-impact deep-penetration dirty-talk-phrases doggy-style-position double-decker-position dragon-position eagle-position eating-pussy erotic-sex-positions face-down-ass-up-position face-off-position facesitting-position female-orgasm flatiron-position from-the-back g-whiz-position great-shower-sex hook-position hot-seat-position how-to-eat-pussy how-to-finger-a-girl how-to-give-a-world-class-blowjob how-to-give-g-spot-orgasm how-to-ride-a-guy inverted-missionary-position is-she-faking-it italian-chandelier jackknife-position jockey-anal-position joystick-position kamasutra-bull kamasutra-elephant-position kamasutra-indrani-position kamasutra-lotus-position kamasutra-rider-position kneeling-missionary-position lap-dance last-longer-in-doggy-style lazy-dog-position lazy-sunday-position leapfrog-position leg-lock-position legs-up-missionary-position make-sex-last-longer mating-press-position missionary-position missionary-with-a-pillow mutual-pleasure on-your-knees-blowjob-position over-the-edge-position piledriver-position pinball-wizard-position pretzel-position prone-bone-position rear-admiral-position reverse-cowgirl-anal-position reverse-cowgirl-position rocking-horse-position rodeo-anal-position scissors-position screw-position sidekick-position sideways-69-position sideways-anal-position sideways-missionary-position sideways-straddle-position slotted-spoons-position speed-bump sphinx-anal-position spider-position splitter-position spoon-anal-position spooning-position stand-and-carry standing-doggystyle-position table-top tailpipe-anal-position tight-fit under-the-hood upright-doggystyle viennese-oyster-position wall-banger-position wheelbarrow-position where-is-the-g-spot x-marks-the-spot""".split())          # те, що вже вбудовано у worker.js (атлас ілюстрацій, гайди, каталог) — 09.12.2026
+BSP_POS_PAGES = {"man-on-top/": "🧑 Він зверху", "man-on-top/page/2/": "🧑 Він зверху", "woman-on-top/": "👩 Вона зверху", "woman-on-top/page/2/": "👩 Вона зверху",
+                 "from-behind/": "🐕 Ззаду", "from-behind/page/2/": "🐕 Ззаду", "sitting-kneeling/": "🪑 Сидячи й на колінах", "sideways/": "↔️ На боці",
+                 "standing/": "🧍 Стоячи", "oral/": "👅 Оральні", "anal/": "🍑 Анальні", "anal/page/2/": "🍑 Анальні"}
+BSP_GUIDE_PAGES = ["", "tips-advice/", "tips-advice/page/2/", "hot/", "top-10/", "styles/", "moves/"]
+BSP_SKIP = re.compile(r"^(go|page|feed|tag|author|category|wp-.*|about|contact|privacy.*|terms.*|resources|videos|pictures|hot|top-10|styles|moves|man-on-top|woman-on-top|"
+                      r"from-behind|sitting-kneeling|sideways|standing|oral|anal|tips-advice|10-missionary-variations|10-mind-blowing-oral|15-anal-positions|sitemap.*)$|"
+                      r"dating|hook-?up|fwb|porn|escort|cam-|webcam|semenax|pill|enlarg|bigger-dick|shoot-cum|black-bee|casino|onlyfans", re.I)
+
+
+def sx_bsp_watch(db_: dict, now: datetime) -> bool:
+    st = db_.setdefault("bspw", {})
+    if st.get("at", "") >= (now.date() - timedelta(days=7)).isoformat():
+        return False
+    first = not st.get("done1")                      # 1-й прохід (поки не розібрано все, чого не було в боті) — без позначки 🆕
+    found = {}                                       # slug → (вид, категорія)
+    ok_pages = 0
+    for path, cat in [*BSP_POS_PAGES.items(), *[(g, "") for g in BSP_GUIDE_PAGES]]:
+        try:
+            html_ = http_text(BSP_HOME + path)
+            ok_pages += 1
+        except Exception as e:
+            print(f"📘 bestsexpositions ({path or 'головна'}): {err_text(e)[:60]}")
+            continue
+        _time.sleep(1.5)
+        for sl in re.findall(r'href="https?://(?:www\.)?bestsexpositions\.com/([a-z0-9-]+)/"', html_):
+            if sl in BSP_KNOWN or BSP_SKIP.search(sl):
+                continue
+            if cat and (sl not in found or not found[sl][1]):
+                found[sl] = ("pos", cat)
+            else:
+                found.setdefault(sl, ("guide", ""))
+    if not ok_pages:                                  # сайт недоступний — спробуємо наступного запуску
+        return False
+    new = db_.setdefault("bspnew", {})
+    todo = [sl for sl in found if sl not in new][:12]
+    for sl in todo:
+        try:
+            page = http_text(BSP_HOME + sl + "/")
+        except Exception as e:
+            print(f"📘 bestsexpositions ({sl}): {err_text(e)[:60]}")
+            continue
+        _time.sleep(1.5)
+        m = re.search(r'<meta[^>]+property="og:title"[^>]+content="([^"]+)"', page) or re.search(r"<title>([^<]+)</title>", page)
+        t = html.unescape(m.group(1)).strip() if m else sl.replace("-", " ").title()
+        t = re.sub(r"\s*[|–-]\s*Best ?Sex ?Positions.*$", "", t, flags=re.I)[:90]
+        has_img = bool(re.search(r'<meta[^>]+property="og:image"', page))
+        kind, cat = found[sl]
+        new[sl] = {"t": t, "k": kind, "c": cat, "at": now.date().isoformat(), "img": has_img, **({"old": 1} if first else {})}
+    st["at"] = now.date().isoformat() if len(todo) < 12 else ""   # ще є нерозібрані — продовжимо наступного запуску, не чекаючи тижня
+    st["seen"] = len(found)
+    if len(todo) < 12:
+        st["done1"] = 1
+    if len(new) > 150:                                # тримаємо 150 найновіших
+        for sl in sorted(new, key=lambda k: new[k]["at"])[:len(new) - 150]:
+            new.pop(sl)
+    print(f"📘 bestsexpositions: сторінок перевірено {ok_pages}, нових у боті {len(todo)}, усього нових {len(new)}"
+          + (f" — {', '.join(new[s]['t'] for s in todo[:5])}" if todo else ""))
+    return True
+
+
+
+# ---------- 🖼 badgirlsbible.com/best-sex-positions: раз на тиждень — нові пози атласу (категорія — за заголовком H2 на сторінці) ----------
+BGB_KNOWN = set("""69 acrobat amazon anvil asian-cowgirl back-seat-driver ballerina bassett-hound bended-knee bent-spoon betty-rocker big-dipper blooming-orchid bodyguard book-ends bouncing-spoon bow-and-arrow bridge brute bulldog burning-man butterfly chair-riding coital-alignment-technique corkscrew corner-cowgirl corner-doggy-style cowboy cowgirl crab criss-cross cross dancer deckchair deep-impact doggy-style down-stroke drill eiffel-tower exposed-eagle face-off face-to-face-intimate-romantic final-furlong fire-hydrant flatiron frog-leap full-nelson g-spot golden-gate hang-loose helicopter high-chair intersection irish-garden italian-chandelier jellyfish jockey jugghead kneeling lap-dance launch-pad lazy-dog lazy-wheelbarrow leapfrog leg-glider legs-on-shoulder life-raft little-dipper lotus lunge man-missionary mastery missionary octopus pearly-gates piledriver piston poles-apart praying-mantis pretzel prone-bone pump rear-entry reverse-cowgirl reverse-missionary right-angle sandwich scissors screw sea-shell see-saw side-ride side-saddle sideways sitting slow-dance sockets sofa-spooning sofa-surprise speed-bump spooning spread-legs stairway-to-heaven stand-carry standing standing-69 straddle superwoman sybian teaspooning thigh-tide triceratops tug-of-love turtle twister viennese-oyster washing-machine wheel-barrow woman-on-top x-marks-the-spot""".split())          # 120 поз, вбудованих у worker.js (BGB_RAW) — 09.12.2026
+BGB_CATS = [("girl on top", 0), ("lap", 3), ("sitting", 1), ("standing", 2), ("exotic", 4), ("side", 5), ("back", 6), ("stomach", 7), ("doggy", 8), ("kneeling", 9), ("69", 10)]
+
+
+def sx_bgb_watch(db_: dict, now: datetime) -> bool:
+    st = db_.setdefault("bgbw", {})
+    if st.get("at", "") >= (now.date() - timedelta(days=7)).isoformat():
+        return False
+    first = not st.get("at")                         # 1-й прохід: те, чого просто не було в боті, — без позначки 🆕
+    try:
+        page = http_text("https://badgirlsbible.com/best-sex-positions")
+    except Exception as e:
+        print(f"🖼 badgirlsbible: {err_text(e)[:80]}")
+        return False
+    new, found, cat = db_.setdefault("bgbnew", {}), 0, -1
+    for part in re.split(r"(?=<h2[\s>])", page, flags=re.I):            # секції між заголовками H2
+        h = re.match(r"<h2[^>]*>(.*?)</h2>", part, re.I | re.S)
+        if h:
+            ht = re.sub(r"<[^>]+>", "", h.group(1)).lower()
+            cat = next((k for w, k in BGB_CATS if w in ht and "more" not in ht and "quiz" not in ht), -1)
+        for sl, txt in re.findall(r'<a[^>]+href="https?://(?:www\.)?badgirlsbible\.com/([a-z0-9-]+?)-sex-position/?"[^>]*>(.*?)</a>', part, re.I | re.S):
+            found += 1
+            if sl in BGB_KNOWN or sl in new:
+                continue
+            t = html.unescape(re.sub(r"<[^>]+>", "", txt)).strip() or sl.replace("-", " ").title()
+            t = re.sub(r"\s*sex position\s*$", "", t, flags=re.I)[:60]
+            new[sl] = {"t": t, "c": cat, "at": now.date().isoformat(), **({"old": 1} if first else {})}
+            print(f"🖼 badgirlsbible: нова поза «{t}» (категорія {cat})")
+    st["at"], st["seen"] = now.date().isoformat(), found
+    if not found:
+        print("🖼 badgirlsbible: на сторінці не знайдено жодної пози — можливо, змінилась верстка або сайт блокує GitHub")
+    else:
+        print(f"🖼 badgirlsbible: поз на сторінці {found}, нових у боті {len(new)}")
+    return True
+
+
 def sx_pose_images(db_: dict, now: datetime) -> bool:
     """🛏 Малюнки поз: зображення зі статей Вікіпедії про пози + їхні підписи → поза, яку описує підпис (до 3 варіантів на позу).
     Статті — по 3 за запуск, оновлення раз на 90 днів; невдалі малюнки адмін/користувачі позначають «🚩» у боті (pos_bad)."""
@@ -3917,8 +4019,9 @@ def sx_pose_images(db_: dict, now: datetime) -> bool:
     print(f"🛏 Пози: статей з зображеннями {len(arts_ok)}/{len(POSE_ARTS)}, зображень {len(uniq)}, з підписом {sum(1 for x in uniq if x.get('cap'))}"
           + (" · Вікіпедія обмежила запити — пауза" if _time.time() < WIKI_BLOCK["until"] else ""))
     for en in names:                                  # підпис у статті + опис файлу на Commons + назва файлу
-        hit = [x for x in uniq if pose_match(en, f"{x.get('cap', '')} {x.get('title', '')}", x["file"])]
-        hit.sort(key=lambda x: (x["kind"] == "photo", not x.get("cap")))   # спершу малюнки-схеми з підписом, потім історична графіка
+        hit = [x for x in uniq if pose_match(en, f"{x.get('cap', '')} {x.get('title', '')}", x["file"])
+               and not x.get("old") and not OLD_RX.search(f"{x.get('cap', '')} {x.get('title', '')} {x['file']} {x.get('by', '')}")]   # 🎨 без картин, скульптур, гравюр (09.12.2026)
+        hit.sort(key=lambda x: (x["kind"] == "photo", not x.get("cap")))   # спершу малюнки-схеми з підписом
         if hit:
             out[en] = hit[:3]
     cs = db_.setdefault("posimg_cs", {})            # 🛟 обхід: пошук Commons для поз без підписаного малюнка (по 3 за запуск, повтор раз на 30 днів)
@@ -4088,7 +4191,7 @@ def pose_commons(en: str) -> list:
     out = []
     for f, x in info.items():
         blob_ = f"{f} {x.get('title', '')} {x.get('by', '')}"
-        if (x["kind"] == "draw" and not GAL_SKIP.search(f) and pose_match(en, x.get("title", ""), f)
+        if (x["kind"] == "draw" and not x.get("old") and not GAL_SKIP.search(f) and pose_match(en, x.get("title", ""), f)
                 and re.search(r"\bsex|position|coit|intercourse|erotic|kama ?sutra|seedfeeder|making love", blob_, re.I)):   # лише сексуальний контекст (не «метелик-комаха»)
             out.append({**x, "file": f, "cap": x.get("title", "")[:140]})
     out.sort(key=lambda x: "seedfeeder" not in (x.get("by", "") + x["file"]).lower())
@@ -6799,6 +6902,14 @@ def sexed_refresh(st: dict, now: datetime) -> None:
         sx_size_chart()
     except Exception as e:
         print(f"Секс-освіта (каталог/мистецтво): {err_text(e)[:100]}")
+    try:
+        extra_ch |= sx_bsp_watch(db_, now)            # 📘 нові пози й статті bestsexpositions.com — раз на тиждень
+    except Exception as e:
+        print(f"📘 bestsexpositions: {err_text(e)[:100]}")
+    try:
+        extra_ch |= sx_bgb_watch(db_, now)            # 🖼 нові пози атласу badgirlsbible.com — раз на тиждень
+    except Exception as e:
+        print(f"🖼 badgirlsbible: {err_text(e)[:100]}")
     covered = {x["topic"] for x in db_["items"]}
     seeding = n_study < 40 or n_survey < 40 or any(q[0] not in covered and db_["done_q"].get(q[0]) != "seed" for q in SX_QUERIES)
     if n_survey < 40 and all(db_["done_q"].get(q[0] + " · опитування") == "seed" for q in SX_QUERIES):
