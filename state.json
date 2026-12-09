@@ -770,7 +770,7 @@
   "t95480",
   "t46296"
  ],
- "gh_beat": "2026-12-09T14:25:56.780874+02:00",
+ "gh_beat": "2026-12-09T14:30:57.417787+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -30703,7 +30703,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "74483e4e5c1f",
+  "gs": "286b17fe9ed6",
   "quiz_pool.json": "7deb48cd0889",
   "fact.png": "3d41f00830fd",
   "sexed.json": "6e5f8d59cf4c",
@@ -48483,7 +48483,7 @@
  "silpo_snap": "2026-12-02",
  "live_day": "2026-12-09",
  "silpo_week": "2026-49",
- "sbm_at": 1796819159.4856257,
+ "sbm_at": 1796819462.3759003,
  "sbm_hist": [
   [
    "12:30",
@@ -52153,9 +52153,10 @@
   "tech": 1796219970.3643587,
   "kit": 1796221460.8562808,
   "chem": 1796222978.7735243,
-  "care": 1796224353.0046508
+  "care": 1796224353.0046508,
+  "kids": 1796225617.1803265
  },
- "ideas_t": 1796818258.0970345,
+ "ideas_t": 1796819462.3760428,
  "rz_off": 1796742086.7442734,
  "content_at": 1796807112.7643259,
  "ideas_lim_note": "2026-12-09",
@@ -52477,14 +52478,14 @@
    ]
   },
   "✨ Подарунки й покупки": {
-   "t": "09.12 14:12",
-   "ts": 1796818353,
+   "t": "09.12 14:33",
+   "ts": 1796819617,
    "ok": true,
-   "d": 94.9,
+   "d": 154.8,
    "l": [
-    "Gemini gemma-4-26b-a4b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL",
+    "Gemini gemma-4-26b-a4b-it: The read operation timed out",
     "Запасна модель: The read operation timed out",
-    "✨ Ідеї «💆 Догляд і здоровʼя»: ШІ дав 0 ідей (денний ліміт Gemini) — лишаю минулий список"
+    "✨ Ідеї «🧸 Для дітей»: ШІ дав 0 ідей (денний ліміт Gemini) — лишаю минулий список"
    ]
   },
   "📏 Розміри брендів": {
