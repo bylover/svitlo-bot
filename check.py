@@ -417,13 +417,13 @@ def _transient(e) -> bool:
     return bool(TRANSIENT_RX.search(str(e)))
 
 
-def http_json(url: str, payload: dict | None = None, headers: dict | None = None):
+def http_json(url: str, payload: dict | None = None, headers: dict | None = None, timeout: int = 30):
     data = json.dumps(payload).encode() if payload is not None else None
     for attempt in range(2):                          # 🔁 один повтор через 2 с при обриві мережі / 502–504 (для безпечних запитів)
         req = urllib.request.Request(url, data=data, headers={
             "User-Agent": "Mozilla/5.0", "Content-Type": "application/json", **(headers or {})})
         try:
-            with urllib.request.urlopen(req, timeout=30) as r:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
                 body = r.read()
             if attempt:
                 NET_STATS["ok"] += 1
@@ -1475,7 +1475,7 @@ def gemini(prompt: str, json_mode: bool = False, relaxed: bool = False, max_toke
         for attempt in range(3):                 # перевантаження (503/429) або модель без «думання» — ще спроба
             try:
                 r = http_json(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
-                              f"?key={urllib.parse.quote(gkey)}", body)
+                              f"?key={urllib.parse.quote(gkey)}", body, timeout=90 if model.startswith("gemma") else 45)   # Gemma 31B відповідає повільно — 30 с замало (09.12: «read operation timed out»)
                 cand = (r.get("candidates") or [{}])[0]
                 parts = (cand.get("content") or {}).get("parts") or []
                 text = "".join(p_.get("text", "") for p_ in parts if not p_.get("thought")).strip()
@@ -2379,8 +2379,8 @@ CONTENT_FEEDS = [
     ("Harper's Bazaar", "https://www.harpersbazaar.com/rss/all.xml/", "article", 14, True),
     ("Kinsey Institute", "https://blogs.iu.edu/kinseyinstitute/feed/", "article", 60, False),            # 🎓 науково-освітні джерела
     ("Scarleteen", "https://www.scarleteen.com/rss.xml", "article", 60, False),
-    ("Kinkly", "https://www.kinkly.com/feed", "article", 45, False),                                     # ➕ 09.12.2026 (рекомендовані освітні; якщо стрічка не відповідає — журнал покаже)
-    ("Our Bodies Ourselves", "https://ourbodiesourselves.org/feed/", "article", 60, True),
+    ("Kinkly", "https://blog.kinkly.com/feed", "article", 45, False),   # 09.12: www.kinkly.com/feed → 404, блог переїхав на blog.kinkly.com                                     # ➕ 09.12.2026 (рекомендовані освітні; якщо стрічка не відповідає — журнал покаже)
+    # ("Our Bodies Ourselves", "https://ourbodiesourselves.org/feed/", "article", 60, True),   # 09.12: стрічки немає (404) — сайт оновився без RSS; лишається посиланням
     ("ASHA Sexual Health", "https://www.ashasexualhealth.org/feed/", "article", 60, True),
     ("Sex & U (SOGC)", "https://www.sexandu.ca/feed/", "article", 90, True),
     ("PsyPost", "https://www.psypost.org/feed/", "article", 14, True),
@@ -3706,7 +3706,7 @@ def commons_photos(k: str, have: list) -> list:
 
 # 🗂 категорії Commons — доповнення галерей анатомії (вільні ліцензії; 09.12.2026: «Human male reproductive system» — 44 файли)
 WIKI_CAT = {"male": "Human male reproductive system", "female": "Human female reproductive system", "clitoris": "Clitoris", "mast": "Masturbation",
-            "vulva": "Vulva", "penis": "Penis"}                # ➕ 09.12.2026: фото вульви й пеніса (тварин відсіює ANIMAL_RX)
+            "vulva": "Vulva", "penis": "Human penis|Human penis facing left", "size": "Human penis facing right"}  # ➕ v4: лише людські категорії (кілька — через «|»)
 
 
 def commons_cat(cat: str, have: list, n: int = 8) -> list:
@@ -3996,6 +3996,8 @@ def sx_bgb_watch(db_: dict, now: datetime) -> bool:
 SIO_HOME = "https://sexinfoonline.com/"
 SIO_DIAG_RX = re.compile(r"diagram|anatom|label|cross[- ]?section|reproductive|vulva|clitor|labia|hymen|vagin|uter|ovar|cervix|fallopian|breast|g-spot|"
                          r"penis|penile|testi|scrot|prostat|semen|sperm|epididym|vas deferens|cowper|foreskin|circumcis|menstrua|cycle|response|ejaculat|puberty|repro", re.I)
+SIO_NO_RX = re.compile(r"teen corner|puberty|daughter|period|menarche|parent|school|sex ed|teaching|lesson|icebreaker|abstinence|breastfeed|pump|contracep|pill|iud|implant|"
+                       r"condom|sponge|sterili|cancer|meningitis|gonorrhea|suicide|anorexia|crisis|bdsm|kink|porn|stories|history of|mastectomy|infertility|fertility|vaginitis|pap smear|douching", re.I)
 SIO_SKIP_RX = re.compile(r"logo|icon|avatar|gravatar|emoji|banner|button|sexperts|facebook|instagram|twitter|wikimedia\.org|placeholder|spinner|\.gif", re.I)
 
 
@@ -4009,6 +4011,8 @@ def _sio_imgs(html_: str, link: str, title: str, now: datetime) -> list:
         src = urllib.parse.urljoin(link, src).split("?")[0]
         src = re.sub(r"-\d{2,4}x\d{2,4}(\.\w+)$", r"\1", src)   # повний розмір замість мініатюри WordPress
         if "sexinfoonline.com/wp-content/uploads/" not in src or not SIO_DIAG_RX.search(f"{alt} {src.rsplit('/', 1)[-1]}"):
+            continue
+        if SIO_NO_RX.search(title or ""):                # дитяче/підліткове, контрацепція, хвороби, уроки — не про будову
             continue
         out.append({"img": src, "alt": re.sub(r"\s+", " ", alt)[:220], "url": link, "t": title[:90], "at": now.date().isoformat()})
     return out
@@ -4347,11 +4351,11 @@ def sx_galleries(db_: dict, now: datetime) -> bool:
             for v_ in d_.values():
                 v_["at"] = ""                         # старі зображення лишаються, доки не прийдуть нові
         db_["gal_ver"] = 3
-    if db_.get("gal_cat_ver") != 3:                   # 🔁 одноразово: галереї з категоріями Commons — оновити зараз, а не через 90 днів (v3: + вульва, пеніс, без тварин)
+    if db_.get("gal_cat_ver") != 4:                   # 🔁 одноразово: галереї з категоріями Commons — оновити зараз, а не через 90 днів (v3: + вульва, пеніс, без тварин)
         for k_ in [*WIKI_CAT, "vagina", "erection", "size", "orgasm"]:
             if (db_.get("gal") or {}).get(k_):
                 db_["gal"][k_]["at"] = ""
-        db_["gal_cat_ver"] = 3
+        db_["gal_cat_ver"] = 4
     gal, pg, ch = db_.setdefault("gal", {}), db_.setdefault("posgal", {}), False
     fresh = lambda x: x and x.get("at", "") >= (now.date() - timedelta(days=90)).isoformat()
     todo = [("g", k, a) for k, a in WIKI_GAL.items() if not fresh(gal.get(k))] + [("p", k, a) for k, a in WIKI_POS.items() if not fresh(pg.get(k))]
@@ -4377,7 +4381,9 @@ def sx_galleries(db_: dict, now: datetime) -> bool:
                 print(f"Галерея «{art}»: фото з Commons — {err_text(e)[:50]}")
         if typ == "g" and k in WIKI_CAT and sx_img_ok():   # 🗂 + схеми й фото з категорії Commons
             try:
-                extra = commons_cat(WIKI_CAT[k], [x["url"] for x in items])
+                extra = []
+                for cat_ in WIKI_CAT[k].split("|"):        # кілька категорій: по 8 з кожної, без дублів
+                    extra += commons_cat(cat_, [x["url"] for x in items + extra])
                 items = items + extra
                 print(f"Галерея «{art}»: + категорія Commons «{WIKI_CAT[k]}» — {len(extra)}")
             except Exception as e:
