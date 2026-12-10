@@ -772,7 +772,7 @@
   "t95480",
   "t46296"
  ],
- "gh_beat": "2026-12-10T20:00:59.358212+02:00",
+ "gh_beat": "2026-12-10T20:05:56.897072+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -783,11 +783,11 @@
   "groups": [
    "GPV3.1"
   ],
-  "updated": "19:46 10.12.2026",
+  "updated": "20:01 10.12.2026",
   "emergency": false,
   "city_emergency": false,
   "city_text": "Повідомити про аварійні ситуації",
-  "checked": "2026-12-10T19:53:07.748241+02:00",
+  "checked": "2026-12-10T20:03:11.085775+02:00",
   "address": "вул. Кульженків Сім’ї, 35",
   "street_ok": "вул. Кульженків Сім’ї",
   "planned": false
@@ -3017,14 +3017,14 @@
    "note": ""
   },
   "🥗 ПП-страви": {
-   "at": "10.12 20:04",
-   "ts": 1796925845,
+   "at": "10.12 20:09",
+   "ts": 1796926156,
    "ok": true,
    "note": ""
   },
   "пп-страви": {
-   "at": "10.12 20:04",
-   "ts": 1796925845,
+   "at": "10.12 20:09",
+   "ts": 1796926156,
    "ok": true,
    "note": ""
   },
@@ -3209,10 +3209,10 @@
    "note": "6 болів"
   },
   "📏 Розміри брендів": {
-   "at": "10.12 13:54",
-   "ts": 1796903667,
+   "at": "10.12 20:07",
+   "ts": 1796926042,
    "ok": true,
-   "note": "Hugo Boss"
+   "note": "Skechers"
   }
  },
  "kino_ver": 2,
@@ -31264,7 +31264,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "bbc16d2373b1",
+  "gs": "36ae1efe6e71",
   "quiz_pool.json": "7deb48cd0889",
   "fact.png": "3d41f00830fd",
   "sexed.json": "76139b70a744",
@@ -50570,7 +50570,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-09",
  "silpo_week": "2026-50",
- "sbm_at": 1796925669.7009368,
+ "sbm_at": 1796925960.2193158,
  "sbm_hist": [
   [
    "12:30",
@@ -54270,10 +54270,10 @@
    ]
   },
   "🥗 ПП-страви": {
-   "t": "10.12 20:04",
-   "ts": 1796925845,
+   "t": "10.12 20:09",
+   "ts": 1796926156,
    "ok": true,
-   "d": 149.4,
+   "d": 112.2,
    "l": [
     "Gemini gemma-4-31b-it: 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Thinking level is not supported for this model.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
     "ПП-страви: прибрано з неправдоподібним КБЖВ — 1: ['Куркума-лате']",
@@ -54578,14 +54578,13 @@
    ]
   },
   "📏 Розміри брендів": {
-   "t": "10.12 17:04",
-   "ts": 1796915094,
+   "t": "10.12 20:07",
+   "ts": 1796926042,
    "ok": true,
-   "d": 203.7,
+   "d": 81.9,
    "l": [
-    "Gemini gemma-4-26b-a4b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL",
-    "Запасна модель: The read operation timed out",
-    "📏 Розміри «Ecco»: офіційну таблицю не зчитано (денний ліміт Gemini) — повтор за 3 дні"
+    "Gemini gemma-4-31b-it: 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Thinking level is not supported for this model.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
+    "📏 Розміри «Skechers»: таблиць 2 з 2 (m_shoe, f_shoe) · джерел пошуку 0 · брендів готово 2 з 28"
    ]
   },
   "🧴 Аромати: розділи": {
@@ -54707,9 +54706,10 @@
   "Massimo Dutti": 1794548626.1687133,
   "COS": 1794559918.0040195,
   "Hugo Boss": 1796903667.6098235,
-  "Ecco": 1794582294.3817213
+  "Ecco": 1794582294.3817213,
+  "Skechers": 1796926042.1049824
  },
- "szb_t": 1796914890.722613,
+ "szb_t": 1796925960.2194483,
  "sbm_off": 1796511359.8922932,
  "net_good": {
   "Triolan": {
@@ -55010,7 +55010,7 @@
  "gem_used": {
   "day": "2026-12-10",
   "n": {
-   "sizes_build": 3,
+   "sizes_build": 4,
    "ideas_build": 7,
    "toys_build": 13
   }
