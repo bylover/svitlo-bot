@@ -3699,7 +3699,7 @@ ANIMAL_RX = re.compile(r"\b(dogs?|cats?|kittens?|horses?|stallions?|mares?|cows?
                        r"birds?|chickens?|roosters?|ducks? ?bill|fish|snakes?|lizards?|turtles?|insects?|spiders?|whales?|dolphins?|bats?|echidnas?|kangaroos?|tigers?|lions?|elephants?|"
                        r"animals?|mammals?|feline|canine|equine|bovine|veterinar\w*|felis|katzen?|hunde?|pferde?|konj\w*)\b|german[_ ]shepherd|chlorocebus", re.I)
 is_animal = lambda x: bool(ANIMAL_RX.search(re.sub(r"[_%()]+", " ", urllib.parse.unquote(f"{x.get('file', '')} {x.get('url', '')} {x.get('title', '')} {x.get('cap', '')}"))))
-PHOTO_ALWAYS = ("vulva", "clitoris", "penis")             # 📷 тут фото з Commons додаються завжди (не лише коли їх < 3)
+PHOTO_ALWAYS = ("vulva", "clitoris", "penis", "mast", "mutual")             # 📷 тут фото з Commons додаються завжди (не лише коли їх < 3)
 
 PHOTO_Q = {"vulva": ("human vulva", r"vulva|labia"), "clitoris": ("clitoris", r"clitor"), "vagina": ("human vagina", r"vagin"),
            "penis": ("human penis", r"penis"), "erection": ("erect penis", r"erect"), "size": ("human penis", r"penis"), "testicle": ("human scrotum testicles", r"scrot|testic"),
@@ -3710,9 +3710,25 @@ PHOTO_Q = {"vulva": ("human vulva", r"vulva|labia"), "clitoris": ("clitoris", r"
            "pregnancy": ("pregnant woman belly", r"pregnan"), "bondage": ("rope bondage", r"bondage|shibari|rope"), "bdsm": ("BDSM", r"bdsm|bondage|fetish")}
 
 
-def commons_photos(k: str, have: list) -> list:
+PHOTO_QX = {"mast": [("female masturbation", r"masturbat"), ("male masturbation", r"masturbat"), ("masturbation technique", r"masturbat")],   # ➕ 10.12: кілька запитів — більше навчальних фото й схем
+            "mutual": [("mutual masturbation couple", r"masturbat|mutual")]}
+
+
+def commons_photos_x(k: str, have: list) -> list:
+    out = commons_photos(k, have)
+    for q_ in PHOTO_QX.get(k, []):
+        try:
+            out += commons_photos(k, have + [x["url"] for x in out], q_, n=6)
+        except Exception as e:
+            if "429" in str(e):
+                raise
+            print(f"Commons «{q_[0]}»: {err_text(e)[:50]}")
+    return out
+
+
+def commons_photos(k: str, have: list, qm: tuple = None, n: int = 4) -> list:
     """📷 Обхід: сучасні фото з Commons за темою (лише JPEG, вільна ліцензія, після 1990, не мистецтво, тема в назві/описі)."""
-    q, must = PHOTO_Q[k]
+    q, must = qm or PHOTO_Q[k]
     _time.sleep(1.2)
     r = http_json("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode({
         "action": "query", "format": "json", "list": "search", "srnamespace": 6, "srlimit": 25, "srsearch": f"{q} filetype:bitmap"}), headers=WIKI_UA)
@@ -3722,7 +3738,7 @@ def commons_photos(k: str, have: list) -> list:
     for f, x in info.items():
         if x["kind"] == "photo" and not x.get("old") and not is_animal({**x, "file": f}) and x["url"] not in have and re.search(must, f"{f} {x.get('title', '')}", re.I):
             out.append({**x, "cap": x.get("title", "")[:140]})
-    return out[:4]
+    return out[:n]
 
 
 # 🗂 категорії Commons — доповнення галерей анатомії (вільні ліцензії; 09.12.2026: «Human male reproductive system» — 44 файли)
@@ -4372,11 +4388,11 @@ def sx_galleries(db_: dict, now: datetime) -> bool:
             for v_ in d_.values():
                 v_["at"] = ""                         # старі зображення лишаються, доки не прийдуть нові
         db_["gal_ver"] = 3
-    if db_.get("gal_cat_ver") != 4:                   # 🔁 одноразово: галереї з категоріями Commons — оновити зараз, а не через 90 днів (v3: + вульва, пеніс, без тварин)
-        for k_ in [*WIKI_CAT, "vagina", "erection", "size", "orgasm"]:
+    if db_.get("gal_cat_ver") != 5:                   # 🔁 одноразово: галереї з категоріями Commons — оновити зараз, а не через 90 днів (v3: + вульва, пеніс, без тварин)
+        for k_ in [*WIKI_CAT, "vagina", "erection", "size", "orgasm", "mutual"]:
             if (db_.get("gal") or {}).get(k_):
                 db_["gal"][k_]["at"] = ""
-        db_["gal_cat_ver"] = 4
+        db_["gal_cat_ver"] = 5
     gal, pg, ch = db_.setdefault("gal", {}), db_.setdefault("posgal", {}), False
     fresh = lambda x: x and x.get("at", "") >= (now.date() - timedelta(days=90)).isoformat()
     todo = [("g", k, a) for k, a in WIKI_GAL.items() if not fresh(gal.get(k))] + [("p", k, a) for k, a in WIKI_POS.items() if not fresh(pg.get(k))]
@@ -4395,7 +4411,7 @@ def sx_galleries(db_: dict, now: datetime) -> bool:
         items = [x for x in items if not is_animal(x)]   # 🐾 без тварин
         if typ == "g" and k in PHOTO_Q and (k in PHOTO_ALWAYS or sum(1 for x in items if x["kind"] == "photo") < 3) and sx_img_ok():   # 📷 мало сучасних фото — доповнюємо з Commons
             try:
-                items = [x for x in items if x["kind"] == "photo"] + commons_photos(k, [x["url"] for x in items]) + [x for x in items if x["kind"] != "photo"]
+                items = [x for x in items if x["kind"] == "photo"] + commons_photos_x(k, [x["url"] for x in items]) + [x for x in items if x["kind"] != "photo"]
             except Exception as e:
                 if "429" in str(e):
                     WIKI_BLOCK["until"] = _time.time() + 3600
@@ -4415,7 +4431,7 @@ def sx_galleries(db_: dict, now: datetime) -> bool:
         if not items and old_:                        # 🛟 обхід: стаття тимчасово без вільних зображень / збій — лишаємо попередні
             print(f"Галерея «{art}»: нових зображень 0 — лишаю попередні ({len(old_)})")
             items = old_
-        (gal if typ == "g" else pg)[k] = {"at": now.date().isoformat(), "items": items[:20 if k in PHOTO_ALWAYS else 16 if k in WIKI_CAT else 10]}
+        (gal if typ == "g" else pg)[k] = {"at": now.date().isoformat(), "items": [x for x in items if not re.search(r"rare books|onanism|self-pollution|venereal", f"{x.get('title', '')} {x.get('cap', '')}", re.I)][:20 if k in PHOTO_ALWAYS else 16 if k in WIKI_CAT else 10]}
         ch = True
         print(f"Галерея «{art}»: схем {sum(1 for x in items if x['kind'] == 'draw')}, фото {sum(1 for x in items if x['kind'] == 'photo')}")
     return ch
