@@ -771,7 +771,7 @@
   "t95480",
   "t46296"
  ],
- "gh_beat": "2026-12-10T15:25:56.189402+02:00",
+ "gh_beat": "2026-12-10T15:30:54.136514+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3009,14 +3009,14 @@
    "note": ""
   },
   "🥗 ПП-страви": {
-   "at": "10.12 15:24",
-   "ts": 1796909071,
+   "at": "10.12 15:33",
+   "ts": 1796909636,
    "ok": true,
    "note": ""
   },
   "пп-страви": {
-   "at": "10.12 15:24",
-   "ts": 1796909071,
+   "at": "10.12 15:33",
+   "ts": 1796909636,
    "ok": true,
    "note": ""
   },
@@ -16309,8 +16309,7 @@
   "Nz9lkQ:gemini-flash-lite-latest": "2026-12-11T10:05:00+02:00",
   "iDpywg:gemini-3.8-flash": "2026-12-11T10:05:00+02:00",
   "iDpywg:gemini-flash-latest": "2026-12-11T10:05:00+02:00",
-  "iDpywg:gemini-flash-lite-latest": "2026-12-11T10:05:00+02:00",
-  "Nz9lkQ:gemma-4-31b-it": "2026-12-10T15:28:10.293419+02:00"
+  "iDpywg:gemini-flash-lite-latest": "2026-12-11T10:05:00+02:00"
  },
  "omdb_cache": {
   "tt0473444": [
@@ -31201,7 +31200,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "4c162bc254d9",
+  "gs": "d7ff7162ad38",
   "quiz_pool.json": "7deb48cd0889",
   "fact.png": "3d41f00830fd",
   "sexed.json": "72a0716d548b",
@@ -49760,7 +49759,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-09",
  "silpo_week": "2026-50",
- "sbm_at": 1796909161.0953753,
+ "sbm_at": 1796909458.905295,
  "sbm_hist": [
   [
    "12:30",
@@ -53460,12 +53459,12 @@
    ]
   },
   "🥗 ПП-страви": {
-   "t": "10.12 15:24",
-   "ts": 1796909071,
+   "t": "10.12 15:33",
+   "ts": 1796909636,
    "ok": true,
-   "d": 134.3,
+   "d": 175.0,
    "l": [
-    "Gemini gemma-4-31b-it: 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Thinking level is not supported for this model.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
+    "Gemini gemma-4-26b-a4b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL",
     "ПП-страви: прибрано з неправдоподібним КБЖВ — 1: ['Куркума-лате']",
     "ПП-страви: усього 258 (🌍 108, 🇺🇦 150, 🇷🇺 0), нових за запуск 1"
    ]
