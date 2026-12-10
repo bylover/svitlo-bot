@@ -771,7 +771,7 @@
   "t95480",
   "t46296"
  ],
- "gh_beat": "2026-12-10T10:19:44.504139+02:00",
+ "gh_beat": "2026-12-10T10:26:01.954919+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -31070,7 +31070,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "f359208d0247",
+  "gs": "7560478e8cf1",
   "quiz_pool.json": "7deb48cd0889",
   "fact.png": "3d41f00830fd",
   "sexed.json": "72a0716d548b",
@@ -49285,7 +49285,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-09",
  "silpo_week": "2026-50",
- "sbm_at": 1796890788.094486,
+ "sbm_at": 1796891165.9152124,
  "sbm_hist": [
   [
    "12:30",
@@ -49873,7 +49873,7 @@
   }
  },
  "sbm_grp": {},
- "net_at": 1796890206.3882918,
+ "net_at": 1796891165.9152207,
  "net_asn": {
   "triolan": [
    "13188",
@@ -52796,7 +52796,7 @@
  "warned": "2026-11-13",
  "toyn_week": "202650",
  "toys_v": 3,
- "toys_last": 1796889848.773727,
+ "toys_last": 1796891181.7229755,
  "toy_ban": [],
  "aro_v": 2,
  "arob_v": 2,
@@ -52827,7 +52827,7 @@
   "together": 1796848911.8775043,
   "anal": 1796879146.9732053,
   "lubes": 1796889848.7737277,
-  "vib": 1796823957.7704644,
+  "vib": 1796891181.722977,
   "new": 1796854945.3787534,
   "puls": 1796888473.8262646,
   "prost": 1796421361.3853776,
@@ -52996,10 +52996,10 @@
    ]
   },
   "🌐 Мережі провайдерів": {
-   "t": "10.12 10:10",
-   "ts": 1796890230,
+   "t": "10.12 10:26",
+   "ts": 1796891179,
    "ok": true,
-   "d": 24.5,
+   "d": 13.8,
    "l": [
     "Мережі: Triolan ok (AS13188), SunNet ok (AS47889), Київстар ok (AS15895), Воля ok (AS25229), Ланет ok (AS39608), Датагруп ok (AS3326), Укртелеком ok (AS6849), Vodafone ok (AS21497), lifecell ok (AS34058)"
    ]
@@ -53183,14 +53183,14 @@
    ]
   },
   "🧸 Іграшки 18+": {
-   "t": "10.12 10:09",
-   "ts": 1796890169,
+   "t": "10.12 10:31",
+   "ts": 1796891510,
    "ok": true,
-   "d": 322.3,
+   "d": 330.2,
    "l": [
-    "Gemini gemini-flash-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILAB",
-    "Gemini gemini-flash-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILAB",
-    "🧸 «lubes» ✨ Силіконові лубриканти: ШІ (Gemini (фоновий ключ)) 15 → у топі 12 · ✗ 7 (бренд/перевірка 5, пошук 2) · готово розділів 36/36"
+    "Gemini gemma-4-31b-it: 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Thinking level is not supported for this model.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
+    "Gemini gemma-4-31b-it: The read operation timed out",
+    "🧸 «vib» 💗 Вібратори й «кролики»: ШІ (Gemma (фоновий ключ)) 15 → у топі 9 · ✗ 6 (вид 6) · готово розділів 36/36"
    ]
   },
   "🎯 Вікторини": {
@@ -53432,39 +53432,39 @@
  "net_good": {
   "Triolan": {
    "st": "ok",
-   "at": "10.12 10:10"
+   "at": "10.12 10:26"
   },
   "SunNet": {
    "st": "ok",
-   "at": "10.12 10:10"
+   "at": "10.12 10:26"
   },
   "Київстар": {
    "st": "ok",
-   "at": "10.12 10:10"
+   "at": "10.12 10:26"
   },
   "Воля": {
    "st": "ok",
-   "at": "10.12 10:10"
+   "at": "10.12 10:26"
   },
   "Ланет": {
    "st": "ok",
-   "at": "10.12 10:10"
+   "at": "10.12 10:26"
   },
   "Датагруп": {
    "st": "ok",
-   "at": "10.12 10:10"
+   "at": "10.12 10:26"
   },
   "Укртелеком": {
    "st": "ok",
-   "at": "10.12 10:10"
+   "at": "10.12 10:26"
   },
   "Vodafone": {
    "st": "ok",
-   "at": "10.12 10:10"
+   "at": "10.12 10:26"
   },
   "lifecell": {
    "st": "ok",
-   "at": "10.12 10:10"
+   "at": "10.12 10:26"
   }
  },
  "gq_tr_off": 1796745107.6620767,
