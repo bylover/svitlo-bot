@@ -771,7 +771,7 @@
   "t95480",
   "t46296"
  ],
- "gh_beat": "2026-12-10T12:44:50.519805+02:00",
+ "gh_beat": "2026-12-10T12:54:46.158753+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -782,11 +782,11 @@
   "groups": [
    "GPV3.1"
   ],
-  "updated": "12:18 10.12.2026",
+  "updated": "12:34 10.12.2026",
   "emergency": false,
   "city_emergency": false,
   "city_text": "Повідомити про аварійні ситуації",
-  "checked": "2026-12-10T12:33:00.063918+02:00",
+  "checked": "2026-12-10T12:43:06.686602+02:00",
   "address": "вул. Кульженків Сім’ї, 35",
   "street_ok": "вул. Кульженків Сім’ї",
   "planned": false
@@ -31073,7 +31073,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "1929855b823a",
+  "gs": "4ce4b745ed52",
   "quiz_pool.json": "7deb48cd0889",
   "fact.png": "3d41f00830fd",
   "sexed.json": "72a0716d548b",
@@ -49288,7 +49288,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-09",
  "silpo_week": "2026-50",
- "sbm_at": 1796899494.8355913,
+ "sbm_at": 1796900090.3180356,
  "sbm_hist": [
   [
    "12:30",
@@ -49876,7 +49876,7 @@
   }
  },
  "sbm_grp": {},
- "net_at": 1796899147.5106506,
+ "net_at": 1796900090.318045,
  "net_asn": {
   "triolan": [
    "13188",
@@ -52799,17 +52799,17 @@
  "warned": "2026-11-13",
  "toyn_week": "202650",
  "toys_v": 3,
- "toys_last": 1796899499.4063034,
+ "toys_last": 1796900108.5931072,
  "toy_ban": [],
  "aro_v": 2,
  "arob_v": 2,
  "aro_sub_s": 5,
  "aro_sub_k": 4,
  "jobs_last": 1796898074.3516123,
- "nmt_last": 1796899495.4183025,
+ "nmt_last": 1796900104.7474487,
  "kino_v": 2,
  "yt_v": 4,
- "toycat_last": 1796896323.0023465,
+ "toycat_last": 1796900324.9777977,
  "toy_la": {
   "dildo": 1796898112.669626,
   "kegel": 1796880357.7562332,
@@ -52841,7 +52841,7 @@
   "pump": 1796886457.1607366,
   "bdsm": 1796860093.9900944,
   "lubecool": 1796846067.0453565,
-  "lubeanal": 1796899499.4063048,
+  "lubeanal": 1796900108.5931084,
   "prolong": 1796844288.602294,
   "tap": 1796307411.5368915,
   "wand": 1796881859.0852172,
@@ -52999,10 +52999,10 @@
    ]
   },
   "🌐 Мережі провайдерів": {
-   "t": "10.12 12:39",
-   "ts": 1796899160,
+   "t": "10.12 12:55",
+   "ts": 1796900104,
    "ok": true,
-   "d": 13.0,
+   "d": 13.9,
    "l": [
     "Мережі: Triolan ok (AS13188), SunNet ok (AS47889), Київстар ok (AS15895), Воля ok (AS25229), Ланет ok (AS39608), Датагруп ok (AS3326), Укртелеком ok (AS6849), Vodafone ok (AS21497), lifecell ok (AS34058)"
    ]
@@ -53186,14 +53186,14 @@
    ]
   },
   "🧸 Іграшки 18+": {
-   "t": "10.12 12:54",
-   "ts": 1796900059,
+   "t": "10.12 12:58",
+   "ts": 1796900324,
    "ok": true,
-   "d": 561.5,
+   "d": 217.4,
    "l": [
-    "Gemini gemma-4-31b-it: The read operation timed out",
-    "Gemini gemma-4-26b-a4b-it: The read operation timed out",
-    "Запасна модель: The read operation timed out"
+    "Gemini gemma-4-31b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n ",
+    "Gemini gemma-4-26b-a4b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL",
+    "🧸 «lubeanal» 🔻 Анальні лубриканти: ШІ (Gemma) 15 → у топі 15 · ✗ 0 · готово розділів 36/36"
    ]
   },
   "🎯 Вікторини": {
@@ -53434,39 +53434,39 @@
  "net_good": {
   "Triolan": {
    "st": "ok",
-   "at": "10.12 12:39"
+   "at": "10.12 12:54"
   },
   "SunNet": {
    "st": "ok",
-   "at": "10.12 12:39"
+   "at": "10.12 12:54"
   },
   "Київстар": {
    "st": "ok",
-   "at": "10.12 12:39"
+   "at": "10.12 12:54"
   },
   "Воля": {
    "st": "ok",
-   "at": "10.12 12:39"
+   "at": "10.12 12:54"
   },
   "Ланет": {
    "st": "ok",
-   "at": "10.12 12:39"
+   "at": "10.12 12:54"
   },
   "Датагруп": {
    "st": "ok",
-   "at": "10.12 12:39"
+   "at": "10.12 12:54"
   },
   "Укртелеком": {
    "st": "ok",
-   "at": "10.12 12:39"
+   "at": "10.12 12:54"
   },
   "Vodafone": {
    "st": "ok",
-   "at": "10.12 12:39"
+   "at": "10.12 12:54"
   },
   "lifecell": {
    "st": "ok",
-   "at": "10.12 12:39"
+   "at": "10.12 12:54"
   }
  },
  "gq_tr_off": 1796745107.6620767,
@@ -53732,7 +53732,7 @@
   "n": {
    "sizes_build": 1,
    "ideas_build": 5,
-   "toys_build": 9
+   "toys_build": 11
   }
  }
 }
