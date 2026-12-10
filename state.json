@@ -771,7 +771,7 @@
   "t95480",
   "t46296"
  ],
- "gh_beat": "2026-12-10T12:11:26.149503+02:00",
+ "gh_beat": "2026-12-10T12:18:47.437868+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -786,7 +786,7 @@
   "emergency": false,
   "city_emergency": false,
   "city_text": "Повідомити про аварійні ситуації",
-  "checked": "2026-12-10T12:03:01.668372+02:00",
+  "checked": "2026-12-10T12:13:03.316575+02:00",
   "address": "вул. Кульженків Сім’ї, 35",
   "street_ok": "вул. Кульженків Сім’ї",
   "planned": false
@@ -3189,8 +3189,8 @@
    "note": "208 постів"
   },
   "🔥 Тренди Google": {
-   "at": "10.12 09:18",
-   "ts": 1796887108,
+   "at": "10.12 12:20",
+   "ts": 1796898040,
    "ok": true,
    "note": "10 у RSS"
   },
@@ -31073,7 +31073,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "35804335f406",
+  "gs": "3f797de7bb12",
   "quiz_pool.json": "7deb48cd0889",
   "fact.png": "3d41f00830fd",
   "sexed.json": "72a0716d548b",
@@ -49288,7 +49288,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-09",
  "silpo_week": "2026-50",
- "sbm_at": 1796897489.9301958,
+ "sbm_at": 1796897931.6989098,
  "sbm_hist": [
   [
    "12:30",
@@ -52939,7 +52939,7 @@
   "UCL7Vqph7xNpidbgjmfxpNyg": "2026-12-07"
  },
  "fest_fail": 1796829419.9473853,
- "gtr_at": 1796887048.058856,
+ "gtr_at": 1796897931.6989586,
  "gq_at": 1796745076.2105436,
  "ideas_at": {
   "wife": 1796269430.4982285,
@@ -53260,14 +53260,14 @@
    ]
   },
   "🔎 Тренди Google": {
-   "t": "10.12 09:18",
-   "ts": 1796887108,
+   "t": "10.12 12:20",
+   "ts": 1796898040,
    "ok": true,
-   "d": 60.4,
+   "d": 109.0,
    "l": [
     "Gemini gemma-4-31b-it: 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Thinking level is not supported for this model.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
     "Gemini gemma-4-31b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n ",
-    "🔥 Тренди Google: у RSS 10, нових 2 · за тиждень 411 · в архіві 411 · сфера від ШІ 411, за словами 0"
+    "🔥 Тренди Google: у RSS 10, нових 7 · за тиждень 418 · в архіві 418 · сфера від ШІ 418, за словами 0"
    ]
   },
   "🧵 Threads UA": {
