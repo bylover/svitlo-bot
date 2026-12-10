@@ -771,7 +771,7 @@
   "t95480",
   "t46296"
  ],
- "gh_beat": "2026-12-10T04:36:19.166811+02:00",
+ "gh_beat": "2026-12-10T04:42:45.579970+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -30772,7 +30772,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "aeeb174b683d",
+  "gs": "a5e1a2bdc99a",
   "quiz_pool.json": "7deb48cd0889",
   "fact.png": "3d41f00830fd",
   "sexed.json": "72a0716d548b",
@@ -48792,7 +48792,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-09",
  "silpo_week": "2026-49",
- "sbm_at": 1796870184.1643279,
+ "sbm_at": 1796870568.482721,
  "sbm_hist": [
   [
    "12:30",
@@ -52303,14 +52303,14 @@
  "warned": "2026-11-13",
  "toyn_week": "202650",
  "toys_v": 3,
- "toys_last": 1796868625.0515258,
+ "toys_last": 1796870572.1378012,
  "toy_ban": [],
  "aro_v": 2,
  "arob_v": 2,
  "aro_sub_s": 5,
  "aro_sub_k": 4,
  "jobs_last": 1796868588.08135,
- "nmt_last": 1796868622.0414848,
+ "nmt_last": 1796870569.13236,
  "kino_v": 2,
  "yt_v": 4,
  "toycat_last": 1796868556.3775449,
@@ -52318,7 +52318,7 @@
   "dildo": 1796860554.2297373,
   "kegel": 1796484376.666917,
   "sleeve": 1796545573.055023,
-  "plug": 1796396172.2625284,
+  "plug": 1796870572.1378021,
   "game": 1796473572.7170846,
   "lubew": 1796856284.413714,
   "lubeh": 1796466064.6087081,
@@ -52690,14 +52690,14 @@
    ]
   },
   "🧸 Іграшки 18+": {
-   "t": "10.12 04:14",
-   "ts": 1796868895,
+   "t": "10.12 04:48",
+   "ts": 1796870902,
    "ok": true,
-   "d": 271.2,
+   "d": 331.2,
    "l": [
-    "Gemini gemma-4-31b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n ",
-    "Gemini gemma-4-26b-a4b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL",
-    "🧸 «mast» ✊ Мастурбатори: ШІ (Gemma (фоновий ключ)) 15 → у топі 15 · ✗ 3 (вид 3) · готово розділів 36/36"
+    "Gemini gemma-4-31b-it: 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Thinking level is not supported for this model.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
+    "Gemini gemma-4-31b-it: The read operation timed out",
+    "🧸 «plug» 🔻 Анальні пробки: ШІ (Gemma (фоновий ключ)) 15 → у топі 15 · ✗ 2 (вид 2) · готово розділів 36/36"
    ]
   },
   "🎯 Вікторини": {
