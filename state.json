@@ -771,7 +771,7 @@
   "t95480",
   "t46296"
  ],
- "gh_beat": "2026-12-10T07:35:53.530861+02:00",
+ "gh_beat": "2026-12-10T07:40:53.913458+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -31024,7 +31024,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "39f36115d497",
+  "gs": "a66016e0f909",
   "quiz_pool.json": "7deb48cd0889",
   "fact.png": "3d41f00830fd",
   "sexed.json": "72a0716d548b",
@@ -49239,7 +49239,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-09",
  "silpo_week": "2026-49",
- "sbm_at": 1796880958.732624,
+ "sbm_at": 1796881257.557413,
  "sbm_hist": [
   [
    "12:30",
@@ -49827,7 +49827,7 @@
   }
  },
  "sbm_grp": {},
- "net_at": 1796880092.237705,
+ "net_at": 1796881257.557422,
  "net_asn": {
   "triolan": [
    "13188",
@@ -52950,10 +52950,10 @@
    ]
   },
   "🌐 Мережі провайдерів": {
-   "t": "10.12 07:21",
-   "ts": 1796880106,
+   "t": "10.12 07:41",
+   "ts": 1796881270,
    "ok": true,
-   "d": 14.4,
+   "d": 12.9,
    "l": [
     "Мережі: Triolan ok (AS13188), SunNet ok (AS47889), Київстар ok (AS15895), Воля ok (AS25229), Ланет ok (AS39608), Датагруп ok (AS3326), Укртелеком ok (AS6849), Vodafone ok (AS21497), lifecell ok (AS34058)"
    ]
@@ -53251,14 +53251,14 @@
    ]
   },
   "📏 Розміри брендів": {
-   "t": "10.12 04:42",
-   "ts": 1796870537,
+   "t": "10.12 07:43",
+   "ts": 1796881426,
    "ok": true,
-   "d": 353.1,
+   "d": 155.7,
    "l": [
-    "Gemini gemma-4-26b-a4b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL",
-    "Gemini gemma-4-26b-a4b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL",
-    "📏 Розміри «Lacoste»: офіційну таблицю не зчитано (денний ліміт Gemini) — повтор за 3 дні"
+    "Gemini gemma-4-31b-it: 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Thinking level is not supported for this model.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
+    "Gemini gemma-4-31b-it: The read operation timed out",
+    "📏 Розміри «Massimo Dutti»: офіційну таблицю не зчитано (немає даних) — повтор за 3 дні"
    ]
   },
   "🧴 Аромати: розділи": {
@@ -53376,46 +53376,47 @@
   "Levi's": 1794503617.3551118,
   "Tommy Hilfiger": 1794515222.7279427,
   "Calvin Klein": 1794526376.2343686,
-  "Lacoste": 1794537737.2233672
+  "Lacoste": 1794537737.2233672,
+  "Massimo Dutti": 1794548626.1687133
  },
- "szb_t": 1796870184.1644409,
+ "szb_t": 1796881270.4425313,
  "sbm_off": 1796511359.8922932,
  "net_good": {
   "Triolan": {
    "st": "ok",
-   "at": "10.12 07:21"
+   "at": "10.12 07:40"
   },
   "SunNet": {
    "st": "ok",
-   "at": "10.12 07:21"
+   "at": "10.12 07:40"
   },
   "Київстар": {
    "st": "ok",
-   "at": "10.12 07:21"
+   "at": "10.12 07:40"
   },
   "Воля": {
    "st": "ok",
-   "at": "10.12 07:21"
+   "at": "10.12 07:40"
   },
   "Ланет": {
    "st": "ok",
-   "at": "10.12 07:21"
+   "at": "10.12 07:40"
   },
   "Датагруп": {
    "st": "ok",
-   "at": "10.12 07:21"
+   "at": "10.12 07:40"
   },
   "Укртелеком": {
    "st": "ok",
-   "at": "10.12 07:21"
+   "at": "10.12 07:40"
   },
   "Vodafone": {
    "st": "ok",
-   "at": "10.12 07:21"
+   "at": "10.12 07:40"
   },
   "lifecell": {
    "st": "ok",
-   "at": "10.12 07:21"
+   "at": "10.12 07:40"
   }
  },
  "gq_tr_off": 1796745107.6620767,
