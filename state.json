@@ -771,7 +771,7 @@
   "t95480",
   "t46296"
  ],
- "gh_beat": "2026-12-10T11:19:27.131571+02:00",
+ "gh_beat": "2026-12-10T11:23:36.268918+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -31071,7 +31071,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "a5024dbe840a",
+  "gs": "6004d9bfa737",
   "quiz_pool.json": "7deb48cd0889",
   "fact.png": "3d41f00830fd",
   "sexed.json": "72a0716d548b",
@@ -49286,7 +49286,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-09",
  "silpo_week": "2026-50",
- "sbm_at": 1796894370.5851443,
+ "sbm_at": 1796894620.6289055,
  "sbm_hist": [
   [
    "12:30",
@@ -52957,13 +52957,13 @@
   "kit": 1796295374.7567346,
   "chem": 1796297132.730472,
   "care": 1796299307.1967187,
-  "kids": 1796300584.984068,
+  "kids": 1796300984.4606586,
   "sport": 1796262225.278664,
   "car": 1796264121.5170274,
   "souv": 1796266000.5379038,
   "blk": 1796267846.406739
  },
- "ideas_t": 1796894370.5852847,
+ "ideas_t": 1796894620.629027,
  "rz_off": 1796742086.7442734,
  "content_at": 1796878032.5956895,
  "ideas_lim_note": "2026-12-09",
@@ -53289,12 +53289,12 @@
    ]
   },
   "✨ Подарунки й покупки": {
-   "t": "10.12 11:23",
-   "ts": 1796894584,
+   "t": "10.12 11:29",
+   "ts": 1796894984,
    "ok": true,
-   "d": 214.4,
+   "d": 363.8,
    "l": [
-    "Gemini gemma-4-26b-a4b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL",
+    "Gemini gemma-4-26b-a4b-it: The read operation timed out",
     "Запасна модель: The read operation timed out",
     "✨ Ідеї «🧸 Для дітей»: ШІ дав 0 ідей (денний ліміт Gemini) — лишаю минулий список"
    ]
