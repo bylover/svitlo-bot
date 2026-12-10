@@ -771,7 +771,7 @@
   "t95480",
   "t46296"
  ],
- "gh_beat": "2026-12-10T12:39:04.499276+02:00",
+ "gh_beat": "2026-12-10T12:44:50.519805+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -31073,7 +31073,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "137e7175c0c0",
+  "gs": "1929855b823a",
   "quiz_pool.json": "7deb48cd0889",
   "fact.png": "3d41f00830fd",
   "sexed.json": "72a0716d548b",
@@ -49288,7 +49288,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-09",
  "silpo_week": "2026-50",
- "sbm_at": 1796899147.5106416,
+ "sbm_at": 1796899494.8355913,
  "sbm_hist": [
   [
    "12:30",
@@ -52799,14 +52799,14 @@
  "warned": "2026-11-13",
  "toyn_week": "202650",
  "toys_v": 3,
- "toys_last": 1796898112.6696246,
+ "toys_last": 1796899499.4063034,
  "toy_ban": [],
  "aro_v": 2,
  "arob_v": 2,
  "aro_sub_s": 5,
  "aro_sub_k": 4,
  "jobs_last": 1796898074.3516123,
- "nmt_last": 1796897203.2774177,
+ "nmt_last": 1796899495.4183025,
  "kino_v": 2,
  "yt_v": 4,
  "toycat_last": 1796896323.0023465,
@@ -52841,7 +52841,7 @@
   "pump": 1796886457.1607366,
   "bdsm": 1796860093.9900944,
   "lubecool": 1796846067.0453565,
-  "lubeanal": 1796865949.398795,
+  "lubeanal": 1796899499.4063048,
   "prolong": 1796844288.602294,
   "tap": 1796307411.5368915,
   "wand": 1796881859.0852172,
@@ -53186,12 +53186,12 @@
    ]
   },
   "🧸 Іграшки 18+": {
-   "t": "10.12 12:31",
-   "ts": 1796898674,
+   "t": "10.12 12:54",
+   "ts": 1796900059,
    "ok": true,
-   "d": 562.5,
+   "d": 561.5,
    "l": [
-    "Gemini gemma-4-31b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n ",
+    "Gemini gemma-4-31b-it: The read operation timed out",
     "Gemini gemma-4-26b-a4b-it: The read operation timed out",
     "Запасна модель: The read operation timed out"
    ]
