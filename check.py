@@ -1449,12 +1449,33 @@ PARA_FALLBACK = [
 
 
 GEMINI_BLOCK: dict = {}                               # {модель: до якого часу не використовувати}
+# 🧮 Бюджет Gemini на добу для «ненажерливих» збірок: щоб іграшки й подібне не з'їдали денний ліміт до того,
+#    як свої матеріали зберуть 18+ (статті, каталог поз), Секс-освіта, English тощо. Доба — від скидання ліміту (~10:00 Київ).
+GEM_CAP = {"toys_build": 12, "toys_news": 6, "toy_catalog_build": 6, "toys_verify": 4, "aroma_monthly": 8, "sizes_build": 6, "ideas_build": 6}
+GEM_USED: dict = {}                                   # {"day": "YYYY-MM-DD", "n": {збірка: викликів}}
+CUR_JOB: list = []                                    # стек поточних збірок (_bj_wrap)
+
+
+def _gem_day() -> str:
+    n = datetime.now(TZ)
+    return (n - timedelta(hours=10, minutes=5)).strftime("%Y-%m-%d")   # доба ліміту Google: з ~10:05 до ~10:05
 
 
 def gemini(prompt: str, json_mode: bool = False, relaxed: bool = False, max_tokens: int = 800, search: bool = False) -> str | None:
     keys = [k for k in dict.fromkeys([GEMINI_KEY_BG, GEMINI_KEY]) if k]
     if not keys:
         return None
+    job = CUR_JOB[-1] if CUR_JOB else ""
+    if job in GEM_CAP:                                   # 🧮 денний бюджет збірки
+        if GEM_USED.get("day") != _gem_day():
+            GEM_USED.clear(); GEM_USED.update({"day": _gem_day(), "n": {}})
+        used = GEM_USED.setdefault("n", {}).get(job, 0)
+        if used >= GEM_CAP[job]:
+            if used == GEM_CAP[job]:
+                print(f"🧮 Gemini: бюджет «{job}» на добу ({GEM_CAP[job]}) вичерпано — решта ліміту для 18+, освіти й інших")
+                GEM_USED["n"][job] = used + 1
+            return None
+        GEM_USED["n"][job] = used + 1
     cfg = {"temperature": 0.7 if json_mode else 1.0, "maxOutputTokens": max(max_tokens, 1500) + 2500,
            "thinkingConfig": {"thinkingLevel": "low"}}      # «думати» коротко, щоб текст не обрізався
     if json_mode:
@@ -5748,6 +5769,8 @@ def fantasy_refresh(st: dict, now: datetime) -> None:
         import base64, subprocess, tempfile
         with tempfile.TemporaryDirectory() as td:
             Path(td, "a.pcm").write_bytes(base64.b64decode(b64))
+            if not __import__("shutil").which("ffmpeg"):     # на раннері GitHub ffmpeg може не бути — ставимо раз (~30 с, лише для озвучки)
+                subprocess.run("sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg", shell=True, check=False, timeout=240)
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "s16le", "-ar", "24000", "-ac", "1", "-i", f"{td}/a.pcm", "-c:a", "libopus", "-b:a", "32k", f"{td}/a.ogg"], check=True, timeout=120)
             res = tg_multipart("sendVoice", {"chat_id": CHAT_IDS[0], "caption": "🎧 Фантазія тижня — озвучка готова (службове)", "disable_notification": "true"},
                                "voice", "fantasy.ogg", Path(td, "a.ogg").read_bytes(), "audio/ogg")
@@ -11212,7 +11235,7 @@ def dec(s: str | None) -> list:
 
 GS_KEYS = ["upd", "silpo_last", "silpo_more", "silpo_stores", "yt_last", "smm_last", "fact", "fact_day", "fact_png", "emerg", "addr",
            "gh_beat", "kino_q", "kino_gq", "silpo_by", "kino_last",
-           "content_pool", "content_seen", "exp_pool", "exp_pool_seen", "para_articles", "kino_seen", "art_seen", "reddit_seen", "push", "gem_block", "thr_spend", "bj"]   # матеріали 18+ з журналів тощо
+           "content_pool", "content_seen", "exp_pool", "exp_pool_seen", "para_articles", "kino_seen", "art_seen", "reddit_seen", "push", "gem_block", "gem_used", "thr_spend", "bj"]   # матеріали 18+ з журналів тощо
 
 
 def mark_upd(st: dict, name: str, ok: bool = True, note: str = "") -> None:
@@ -11459,6 +11482,7 @@ def main() -> None:
     cut_ = (datetime.now(TZ).date() - timedelta(days=30)).isoformat()
     OMDB_CACHE.update({k: v for k, v in (st.get("omdb_cache") or {}).items() if len(v) > 3 and v[3] >= cut_})
     GEMINI_BLOCK.update(st.get("gem_block") or {})
+    GEM_USED.update(st.get("gem_used") or {})
     raw_subs = dec(st.get("subs"))               # {chat_id: [теми]}; старий формат — список id
     subs: dict[str, list[str]] = ({str(x): list(DEFAULT_TOPICS) for x in raw_subs} if isinstance(raw_subs, list)
                                   else {str(k): list(v) for k, v in raw_subs.items()})
@@ -12498,6 +12522,7 @@ def main() -> None:
         st["subs"] = enc(subs)
 
     st["gem_block"] = {m: t for m, t in GEMINI_BLOCK.items() if t > now.isoformat()}
+    st["gem_used"] = GEM_USED
     st["omdb_cache"] = dict(list({k: v for k, v in OMDB_CACHE.items() if isinstance(v, list)}.items())[-4000:])
     keep_from = (now.date() - timedelta(days=1)).isoformat()
     st["fp"] = {k: v for k, v in fp.items() if k >= keep_from}
@@ -12551,6 +12576,7 @@ BJ_ALL: dict = {}
 def _bj_wrap(fname: str, label: str, fn):
     def run(*a, **k):
         i0, t0, err, ok = len(ALL_LOG), _time.time(), "", True
+        CUR_JOB.append(fname)
         try:
             return fn(*a, **k)
         except Exception as e:
@@ -12567,6 +12593,8 @@ def _bj_wrap(fname: str, label: str, fn):
                         rec["e"], rec["et"] = err, rec["t"]
             except Exception:
                 pass
+            if CUR_JOB:
+                CUR_JOB.pop()
     run.__name__ = fname
     return run
 
