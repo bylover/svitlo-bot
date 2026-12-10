@@ -771,7 +771,7 @@
   "t95480",
   "t46296"
  ],
- "gh_beat": "2026-12-10T10:58:02.536960+02:00",
+ "gh_beat": "2026-12-10T11:02:10.596627+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -814,7 +814,8 @@
   "368433217": "2026-12-10",
   "793378623": "2026-12-10",
   "936688574": "2026-12-10",
-  "8283670046": "2026-12-10"
+  "8283670046": "2026-12-10",
+  "396425365": "2026-12-10"
  },
  "log": [
   "27.11 00:00 Завтра 2026-11-28 WaitingForSchedule: без відключень",
@@ -31070,7 +31071,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "f9e9deb29bf2",
+  "gs": "2271e368a149",
   "quiz_pool.json": "7deb48cd0889",
   "fact.png": "3d41f00830fd",
   "sexed.json": "72a0716d548b",
@@ -49248,7 +49249,7 @@
  "kino_week": "2026-49",
  "rz_day": "2026-10-23",
  "rz_force": true,
- "morning_sent": "2026-12-10T10:02:57.768670+02:00",
+ "morning_sent": "2026-12-10T11:02:10.686196+02:00",
  "prom_v": 8,
  "prom_last_n": 1266,
  "para_i": 14,
@@ -49285,7 +49286,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-09",
  "silpo_week": "2026-50",
- "sbm_at": 1796893086.140954,
+ "sbm_at": 1796893335.0286484,
  "sbm_hist": [
   [
    "12:30",
@@ -52796,17 +52797,17 @@
  "warned": "2026-11-13",
  "toyn_week": "202650",
  "toys_v": 3,
- "toys_last": 1796891181.7229755,
+ "toys_last": 1796893338.9527626,
  "toy_ban": [],
  "aro_v": 2,
  "arob_v": 2,
  "aro_sub_s": 5,
  "aro_sub_k": 4,
  "jobs_last": 1796890231.41575,
- "nmt_last": 1796890269.3115807,
+ "nmt_last": 1796893335.7396927,
  "kino_v": 2,
  "yt_v": 4,
- "toycat_last": 1796890271.6004496,
+ "toycat_last": 1796893605.3114839,
  "toy_la": {
   "dildo": 1796860554.2297373,
   "kegel": 1796880357.7562332,
@@ -52832,7 +52833,7 @@
   "puls": 1796888473.8262646,
   "prost": 1796421361.3853776,
   "strap": 1796858208.466241,
-  "couple": 1796826438.2631843,
+  "couple": 1796893338.9527638,
   "remote": 1796828516.3119998,
   "clean": 1796882206.956084,
   "pump": 1796886457.1607366,
@@ -53183,14 +53184,14 @@
    ]
   },
   "🧸 Іграшки 18+": {
-   "t": "10.12 10:31",
-   "ts": 1796891510,
+   "t": "10.12 11:06",
+   "ts": 1796893605,
    "ok": true,
-   "d": 330.2,
+   "d": 267.5,
    "l": [
-    "Gemini gemma-4-31b-it: 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Thinking level is not supported for this model.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
-    "Gemini gemma-4-31b-it: The read operation timed out",
-    "🧸 «vib» 💗 Вібратори й «кролики»: ШІ (Gemma (фоновий ключ)) 15 → у топі 9 · ✗ 6 (вид 6) · готово розділів 36/36"
+    "Gemini gemma-4-31b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n ",
+    "Gemini gemma-4-31b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n ",
+    "🧸 «couple» 👫 Вібратори для пар: ШІ (Gemma) 15 → у топі 15 · ✗ 2 (вид 2) · готово розділів 36/36"
    ]
   },
   "🎯 Вікторини": {
@@ -53730,7 +53731,8 @@
   "day": "2026-12-10",
   "n": {
    "sizes_build": 1,
-   "ideas_build": 1
+   "ideas_build": 1,
+   "toys_build": 2
   }
  }
 }
