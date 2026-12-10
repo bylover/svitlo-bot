@@ -771,7 +771,7 @@
   "t95480",
   "t46296"
  ],
- "gh_beat": "2026-12-10T09:47:39.140868+02:00",
+ "gh_beat": "2026-12-10T09:52:20.941153+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -31062,7 +31062,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "5c842b9a8f9d",
+  "gs": "27d887fa50be",
   "quiz_pool.json": "7deb48cd0889",
   "fact.png": "3d41f00830fd",
   "sexed.json": "72a0716d548b",
@@ -49277,7 +49277,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-09",
  "silpo_week": "2026-50",
- "sbm_at": 1796888862.035607,
+ "sbm_at": 1796889144.4154088,
  "sbm_hist": [
   [
    "12:30",
@@ -52945,7 +52945,7 @@
   "any": 1796289585.2686293,
   "home": 1796291742.0736341,
   "tech": 1796293766.3304458,
-  "kit": 1796295113.633524,
+  "kit": 1796295374.7567346,
   "chem": 1796256864.9682891,
   "care": 1796258501.05149,
   "kids": 1796260530.3352938,
@@ -52954,7 +52954,7 @@
   "souv": 1796266000.5379038,
   "blk": 1796267846.406739
  },
- "ideas_t": 1796888876.4411223,
+ "ideas_t": 1796889144.4155476,
  "rz_off": 1796742086.7442734,
  "content_at": 1796878032.5956895,
  "ideas_lim_note": "2026-12-09",
@@ -53280,10 +53280,10 @@
    ]
   },
   "✨ Подарунки й покупки": {
-   "t": "10.12 09:51",
-   "ts": 1796889113,
+   "t": "10.12 09:56",
+   "ts": 1796889374,
    "ok": true,
-   "d": 237.2,
+   "d": 230.3,
    "l": [
     "Gemini gemma-4-26b-a4b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL",
     "Запасна модель: The read operation timed out",
