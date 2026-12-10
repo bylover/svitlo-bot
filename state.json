@@ -771,7 +771,7 @@
   "t95480",
   "t46296"
  ],
- "gh_beat": "2026-12-10T07:21:29.047466+02:00",
+ "gh_beat": "2026-12-10T07:25:52.676893+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -782,11 +782,11 @@
   "groups": [
    "GPV3.1"
   ],
-  "updated": "07:01 10.12.2026",
+  "updated": "07:18 10.12.2026",
   "emergency": false,
   "city_emergency": false,
-  "city_text": "",
-  "checked": "2026-12-10T07:12:59.476755+02:00",
+  "city_text": "Повідомити про аварійні ситуації",
+  "checked": "2026-12-10T07:22:56.979363+02:00",
   "address": "вул. Кульженків Сім’ї, 35",
   "street_ok": "вул. Кульженків Сім’ї",
   "planned": false
@@ -31024,7 +31024,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "58f22a9485d9",
+  "gs": "f683f111d2b0",
   "quiz_pool.json": "7deb48cd0889",
   "fact.png": "3d41f00830fd",
   "sexed.json": "72a0716d548b",
@@ -52750,7 +52750,7 @@
  "warned": "2026-11-13",
  "toyn_week": "202650",
  "toys_v": 3,
- "toys_last": 1796879146.9732041,
+ "toys_last": 1796880357.756231,
  "toy_ban": [],
  "aro_v": 2,
  "arob_v": 2,
@@ -52760,10 +52760,10 @@
  "nmt_last": 1796879143.4109695,
  "kino_v": 2,
  "yt_v": 4,
- "toycat_last": 1796873411.305108,
+ "toycat_last": 1796880610.7535195,
  "toy_la": {
   "dildo": 1796860554.2297373,
-  "kegel": 1796484376.666917,
+  "kegel": 1796880357.7562332,
   "sleeve": 1796545573.055023,
   "plug": 1796870572.1378021,
   "game": 1796473572.7170846,
@@ -53137,14 +53137,14 @@
    ]
   },
   "🧸 Іграшки 18+": {
-   "t": "10.12 07:14",
-   "ts": 1796879673,
+   "t": "10.12 07:30",
+   "ts": 1796880610,
    "ok": true,
-   "d": 527.6,
+   "d": 253.9,
    "l": [
-    "Gemini gemma-4-31b-it: The read operation timed out",
-    "Gemini gemma-4-26b-a4b-it: The read operation timed out",
-    "Запасна модель: The read operation timed out"
+    "Gemini gemma-4-26b-a4b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL",
+    "Gemini gemma-4-31b-it: 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Thinking level is not supported for this model.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
+    "🧸 «kegel» 🏋️ Вагінальні кульки й тренажери Кегеля: ШІ (Gemma (фоновий ключ)) 15 → у топі 15 · ✗ 0 · готово розділів 36/36"
    ]
   },
   "🎯 Вікторини": {
