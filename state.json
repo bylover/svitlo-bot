@@ -771,7 +771,7 @@
   "t95480",
   "t46296"
  ],
- "gh_beat": "2026-12-10T17:36:31.207740+02:00",
+ "gh_beat": "2026-12-10T17:40:58.967814+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3009,14 +3009,14 @@
    "note": ""
   },
   "🥗 ПП-страви": {
-   "at": "10.12 17:35",
-   "ts": 1796916959,
+   "at": "10.12 17:43",
+   "ts": 1796917421,
    "ok": true,
    "note": ""
   },
   "пп-страви": {
-   "at": "10.12 17:35",
-   "ts": 1796916959,
+   "at": "10.12 17:43",
+   "ts": 1796917421,
    "ok": true,
    "note": ""
   },
@@ -31218,7 +31218,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "03d4761f15d5",
+  "gs": "5deb9640f520",
   "quiz_pool.json": "7deb48cd0889",
   "fact.png": "3d41f00830fd",
   "sexed.json": "d900637b1c9d",
@@ -53840,12 +53840,12 @@
    ]
   },
   "🥗 ПП-страви": {
-   "t": "10.12 17:35",
-   "ts": 1796916959,
+   "t": "10.12 17:43",
+   "ts": 1796917421,
    "ok": true,
-   "d": 257.1,
+   "d": 156.6,
    "l": [
-    "Gemini gemma-4-31b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n ",
+    "Gemini gemma-4-31b-it: 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Thinking level is not supported for this model.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
     "ПП-страви: прибрано з неправдоподібним КБЖВ — 1: ['Куркума-лате']",
     "ПП-страви: усього 258 (🌍 108, 🇺🇦 150, 🇷🇺 0), нових за запуск 1"
    ]
