@@ -771,7 +771,7 @@
   "t95480",
   "t46296"
  ],
- "gh_beat": "2026-12-10T12:18:47.437868+02:00",
+ "gh_beat": "2026-12-10T12:21:07.825945+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3189,8 +3189,8 @@
    "note": "208 постів"
   },
   "🔥 Тренди Google": {
-   "at": "10.12 12:20",
-   "ts": 1796898040,
+   "at": "10.12 12:21",
+   "ts": 1796898073,
    "ok": true,
    "note": "10 у RSS"
   },
@@ -31073,7 +31073,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "3f797de7bb12",
+  "gs": "f89f69035dd8",
   "quiz_pool.json": "7deb48cd0889",
   "fact.png": "3d41f00830fd",
   "sexed.json": "72a0716d548b",
@@ -49288,7 +49288,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-09",
  "silpo_week": "2026-50",
- "sbm_at": 1796897931.6989098,
+ "sbm_at": 1796898071.4898832,
  "sbm_hist": [
   [
    "12:30",
@@ -52799,19 +52799,19 @@
  "warned": "2026-11-13",
  "toyn_week": "202650",
  "toys_v": 3,
- "toys_last": 1796897207.1088257,
+ "toys_last": 1796898112.6696246,
  "toy_ban": [],
  "aro_v": 2,
  "arob_v": 2,
  "aro_sub_s": 5,
  "aro_sub_k": 4,
- "jobs_last": 1796890231.41575,
+ "jobs_last": 1796898074.3516123,
  "nmt_last": 1796897203.2774177,
  "kino_v": 2,
  "yt_v": 4,
  "toycat_last": 1796896323.0023465,
  "toy_la": {
-  "dildo": 1796860554.2297373,
+  "dildo": 1796898112.669626,
   "kegel": 1796880357.7562332,
   "sleeve": 1796884423.764142,
   "plug": 1796870572.1378021,
@@ -52939,7 +52939,7 @@
   "UCL7Vqph7xNpidbgjmfxpNyg": "2026-12-07"
  },
  "fest_fail": 1796829419.9473853,
- "gtr_at": 1796897931.6989586,
+ "gtr_at": 1796898071.4899383,
  "gq_at": 1796745076.2105436,
  "ideas_at": {
   "wife": 1796269430.4982285,
@@ -53186,12 +53186,12 @@
    ]
   },
   "🧸 Іграшки 18+": {
-   "t": "10.12 12:10",
-   "ts": 1796897456,
+   "t": "10.12 12:31",
+   "ts": 1796898674,
    "ok": true,
-   "d": 250.3,
+   "d": 562.5,
    "l": [
-    "Gemini gemma-4-26b-a4b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL",
+    "Gemini gemma-4-31b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n ",
     "Gemini gemma-4-26b-a4b-it: The read operation timed out",
     "Запасна модель: The read operation timed out"
    ]
@@ -53260,14 +53260,12 @@
    ]
   },
   "🔎 Тренди Google": {
-   "t": "10.12 12:20",
-   "ts": 1796898040,
+   "t": "10.12 12:21",
+   "ts": 1796898073,
    "ok": true,
-   "d": 109.0,
+   "d": 2.3,
    "l": [
-    "Gemini gemma-4-31b-it: 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Thinking level is not supported for this model.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
-    "Gemini gemma-4-31b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n ",
-    "🔥 Тренди Google: у RSS 10, нових 7 · за тиждень 418 · в архіві 418 · сфера від ШІ 418, за словами 0"
+    "🔥 Тренди Google: у RSS 10, нових 0 · за тиждень 418 · в архіві 418 · сфера від ШІ 418, за словами 0"
    ]
   },
   "🧵 Threads UA": {
@@ -53335,25 +53333,25 @@
    ]
   },
   "🧑‍💻 Вакансії": {
-   "t": "10.12 10:11",
-   "ts": 1796890269,
+   "t": "10.12 12:21",
+   "ts": 1796898112,
    "ok": true,
-   "d": 38.4,
+   "d": 38.3,
    "l": [
-    "🧑‍💻 Вакансії слово «support»: у стрічках 170, нових 1, у базі 200",
-    "🧑‍💻 Вакансії слово «team lead»: у стрічках 145, нових 0, у базі 200",
-    "🧑‍💻 Вакансії слово «teamlead»: у стрічках 145, нових 0, у базі 200"
+    "🧑‍💻 Вакансії слово «support»: у стрічках 170, нових 18, у базі 200",
+    "🧑‍💻 Вакансії слово «team lead»: у стрічках 145, нових 2, у базі 200",
+    "🧑‍💻 Вакансії слово «teamlead»: у стрічках 145, нових 2, у базі 200"
    ]
   },
   "🧑‍💻 Вакансії: напрями й слова": {
-   "t": "10.12 10:11",
-   "ts": 1796890269,
+   "t": "10.12 12:21",
+   "ts": 1796898112,
    "ok": true,
-   "d": 22.8,
+   "d": 22.2,
    "l": [
-    "🧑‍💻 Вакансії слово «support»: у стрічках 170, нових 1, у базі 200",
-    "🧑‍💻 Вакансії слово «team lead»: у стрічках 145, нових 0, у базі 200",
-    "🧑‍💻 Вакансії слово «teamlead»: у стрічках 145, нових 0, у базі 200"
+    "🧑‍💻 Вакансії слово «support»: у стрічках 170, нових 18, у базі 200",
+    "🧑‍💻 Вакансії слово «team lead»: у стрічках 145, нових 2, у базі 200",
+    "🧑‍💻 Вакансії слово «teamlead»: у стрічках 145, нових 2, у базі 200"
    ]
   },
   "🎓 НМТ": {
@@ -53734,7 +53732,7 @@
   "n": {
    "sizes_build": 1,
    "ideas_build": 4,
-   "toys_build": 7
+   "toys_build": 9
   }
  }
 }
