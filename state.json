@@ -771,7 +771,7 @@
   "t95480",
   "t46296"
  ],
- "gh_beat": "2026-12-10T01:47:10.504870+02:00",
+ "gh_beat": "2026-12-10T01:55:05.548986+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -30772,7 +30772,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "b3a87ce5b7d7",
+  "gs": "f8b8d3ece20c",
   "quiz_pool.json": "7deb48cd0889",
   "fact.png": "3d41f00830fd",
   "sexed.json": "72a0716d548b",
@@ -48792,7 +48792,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-09",
  "silpo_week": "2026-49",
- "sbm_at": 1796860033.5742679,
+ "sbm_at": 1796860509.0270014,
  "sbm_hist": [
   [
    "12:30",
@@ -52303,19 +52303,19 @@
  "warned": "2026-11-13",
  "toyn_week": "202650",
  "toys_v": 3,
- "toys_last": 1796860093.9900928,
+ "toys_last": 1796860554.229736,
  "toy_ban": [],
  "aro_v": 2,
  "arob_v": 2,
  "aro_sub_s": 5,
  "aro_sub_k": 4,
- "jobs_last": 1796860041.5821593,
- "nmt_last": 1796860088.3957891,
+ "jobs_last": 1796860509.5430841,
+ "nmt_last": 1796860550.1126137,
  "kino_v": 2,
  "yt_v": 4,
  "toycat_last": 1796858396.1362598,
  "toy_la": {
-  "dildo": 1796336206.802733,
+  "dildo": 1796860554.2297373,
   "kegel": 1796484376.666917,
   "sleeve": 1796545573.055023,
   "plug": 1796396172.2625284,
@@ -52690,14 +52690,14 @@
    ]
   },
   "🧸 Іграшки 18+": {
-   "t": "10.12 01:54",
-   "ts": 1796860469,
+   "t": "10.12 02:01",
+   "ts": 1796860875,
    "ok": true,
-   "d": 378.2,
+   "d": 322.5,
    "l": [
-    "Gemini gemma-4-26b-a4b-it: The read operation timed out",
-    "Gemini gemma-4-31b-it: 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Thinking level is not supported for this model.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
-    "🧸 «bdsm» ⛓ BDSM для початківців: ШІ (Gemma (фоновий ключ)) 15 → у топі 18 · ✗ 0 · готово розділів 36/36"
+    "Gemini gemma-4-26b-a4b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL",
+    "Gemini gemma-4-26b-a4b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL",
+    "🧸 «dildo» 🍆 Фалоімітатори: ШІ (запасна модель) 15 → у топі 11 · ✗ 8 (вид 8) · готово розділів 36/36"
    ]
   },
   "🎯 Вікторини": {
@@ -52838,23 +52838,23 @@
    ]
   },
   "🧑‍💻 Вакансії": {
-   "t": "10.12 01:48",
-   "ts": 1796860088,
+   "t": "10.12 01:55",
+   "ts": 1796860550,
    "ok": true,
-   "d": 47.5,
+   "d": 41.1,
    "l": [
-    "🧑‍💻 Вакансії слово «support»: у стрічках 170, нових 1, у базі 200",
+    "🧑‍💻 Вакансії слово «support»: у стрічках 170, нових 0, у базі 200",
     "🧑‍💻 Вакансії слово «team lead»: у стрічках 145, нових 0, у базі 200",
     "🧑‍💻 Вакансії слово «teamlead»: у стрічках 145, нових 0, у базі 200"
    ]
   },
   "🧑‍💻 Вакансії: напрями й слова": {
-   "t": "10.12 01:48",
-   "ts": 1796860088,
+   "t": "10.12 01:55",
+   "ts": 1796860550,
    "ok": true,
-   "d": 30.6,
+   "d": 25.5,
    "l": [
-    "🧑‍💻 Вакансії слово «support»: у стрічках 170, нових 1, у базі 200",
+    "🧑‍💻 Вакансії слово «support»: у стрічках 170, нових 0, у базі 200",
     "🧑‍💻 Вакансії слово «team lead»: у стрічках 145, нових 0, у базі 200",
     "🧑‍💻 Вакансії слово «teamlead»: у стрічках 145, нових 0, у базі 200"
    ]
