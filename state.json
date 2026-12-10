@@ -771,7 +771,7 @@
   "t95480",
   "t46296"
  ],
- "gh_beat": "2026-12-10T16:45:53.609864+02:00",
+ "gh_beat": "2026-12-10T16:50:52.910053+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3009,14 +3009,14 @@
    "note": ""
   },
   "🥗 ПП-страви": {
-   "at": "10.12 16:42",
-   "ts": 1796913741,
+   "at": "10.12 16:53",
+   "ts": 1796914387,
    "ok": true,
    "note": ""
   },
   "пп-страви": {
-   "at": "10.12 16:42",
-   "ts": 1796913741,
+   "at": "10.12 16:53",
+   "ts": 1796914387,
    "ok": true,
    "note": ""
   },
@@ -3039,8 +3039,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "10.12 16:44",
-   "ts": 1796913865,
+   "at": "10.12 16:55",
+   "ts": 1796914507,
    "ok": true,
    "note": ""
   },
@@ -31197,10 +31197,28 @@
    null,
    null,
    "2026-12-10"
+  ],
+  "tt5339440": [
+   8.1,
+   null,
+   null,
+   "2026-12-10"
+  ],
+  "tt3228420": [
+   8.1,
+   null,
+   null,
+   "2026-12-10"
+  ],
+  "tt2206767": [
+   7.7,
+   null,
+   null,
+   "2026-12-10"
   ]
  },
  "pushed_h": {
-  "gs": "aa83f510ff3c",
+  "gs": "549b355b4d5f",
   "quiz_pool.json": "7deb48cd0889",
   "fact.png": "3d41f00830fd",
   "sexed.json": "b0ddbe4ea11b",
@@ -49779,6 +49797,154 @@
    ],
    "ov": "Детектив Чарлі Хадсон працює в парі з ідеальним напарником, своєю професійно навченою службовою німецькою вівчаркою на ім'я Рекс.",
    "poster": "https://image.tmdb.org/t/p/w500/zpGV3X7ZmgNty3meMoVcwOEiXOJ.jpg"
+  },
+  "t3796": {
+   "title": "Хлопці з трейлерного парку",
+   "year": "2001",
+   "rating": 8.5,
+   "genres": [
+    "Комедія"
+   ],
+   "g": [
+    35
+   ],
+   "ov": "Follow the booze-fueled misadventures of three longtime pals and petty serial criminals who run scams from their Nova Scotia trailer park.",
+   "poster": "https://image.tmdb.org/t/p/w500/nIcIwVTYcZnW1BDzexGfFO7KmX1.jpg"
+  },
+  "t17174": {
+   "title": "Привиди",
+   "year": "2019",
+   "rating": 8.4,
+   "genres": [
+    "Комедія",
+    "Науково фантастичний"
+   ],
+   "g": [
+    35,
+    10765
+   ],
+   "ov": "A cash-strapped young couple inherits a grand country house, only to find it is both falling apart and teeming with the ghosts of former inhabitants.",
+   "poster": "https://image.tmdb.org/t/p/w500/3Xz4JtqISyVCKct96O94k4Mz5sU.jpg"
+  },
+  "t65495": {
+   "title": "Атланта",
+   "year": "2016",
+   "rating": 8.6,
+   "genres": [
+    "Комедія",
+    "Драма"
+   ],
+   "g": [
+    35,
+    18
+   ],
+   "ov": "Щоб витягнути своїм сім'ї з глибокої бідності, два кузена вирішують стати крутими і відомими реперами в Атланті.",
+   "poster": "https://image.tmdb.org/t/p/w500/iMLGE165IisWqOvKbhRY867So5o.jpg"
+  },
+  "t2282": {
+   "title": "Aquí no hay quien viva",
+   "year": "2003",
+   "rating": 8.2,
+   "genres": [
+    "Комедія"
+   ],
+   "g": [
+    35
+   ],
+   "ov": "A caustic satire of many of the 'types' found in Spanish society.",
+   "poster": "https://image.tmdb.org/t/p/w500/db9cSJfLugDSGfsW4tqMTPGupVT.jpg"
+  },
+  "t4608": {
+   "title": "Студія 30",
+   "year": "2006",
+   "rating": 8.3,
+   "genres": [
+    "Комедія"
+   ],
+   "g": [
+    35
+   ],
+   "ov": "Команді придуркуватих сценаристів популярного телешоу «The Girlie Show» на чолі з Ліз Лемон призначають нового боса - Джека Донагі. А той, у свою чергу, насамперед запрошує в шоу нову зірку - напівбожевільного чорного ко",
+   "poster": "https://image.tmdb.org/t/p/w500/h4TzHEYDiNKtuO11LXBDLJyFuxu.jpg"
+  },
+  "t276161": {
+   "title": "Дам тобі науку",
+   "year": "2026",
+   "rating": 8.4,
+   "genres": [
+    "Екшн і Пригоди",
+    "Драма",
+    "Комедія"
+   ],
+   "g": [
+    10759,
+    18,
+    35
+   ],
+   "ov": "Коли в школах зникає повага, прибувають незвичайні інспектори, що наводять лад за допомогою жорстких безкомпромісних уроків, яких не знайти в підручниках.",
+   "poster": "https://image.tmdb.org/t/p/w500/supW3Y9CjoPPBv6Ha3NOuPAV5ZV.jpg"
+  },
+  "t8624": {
+   "title": "Eastbound & Down",
+   "year": "2009",
+   "rating": 8.2,
+   "genres": [
+    "Комедія",
+    "Драма"
+   ],
+   "g": [
+    35,
+    18
+   ],
+   "ov": "Years after he turned his back on his hometown, a burned-out major league ballplayer returns to teach phys ed at his old middle school.",
+   "poster": "https://image.tmdb.org/t/p/w500/z8urEcscCYugJzu5jGwcVdZAGOw.jpg"
+  },
+  "t42350": {
+   "title": "Por ella soy Eva",
+   "year": "2012",
+   "rating": 7.7,
+   "genres": [
+    "Комедія",
+    "Драма"
+   ],
+   "g": [
+    35,
+    18
+   ],
+   "ov": "A handsome man, unjustly accused, transforms into a woman named Eva to win over Helena—the love of his life—and unmask the true culprits behind a financial fraud and the theft of Helena's project.",
+   "poster": "https://image.tmdb.org/t/p/w500/vERzXYHkNxQaHhenEgeO77D1Bmw.jpg"
+  },
+  "t93812": {
+   "title": "Велика",
+   "year": "2020",
+   "rating": 8.1,
+   "genres": [
+    "Драма",
+    "Комедія"
+   ],
+   "g": [
+    18,
+    35
+   ],
+   "ov": "Не надто достовірна історична трагікомедія, де юна Катерина ІІ знайомиться з російськими звичаями її чоловіка-тирана.",
+   "poster": "https://image.tmdb.org/t/p/w500/s7YRGfy3IyQzcAw5Rh77hRbPQTu.jpg"
+  },
+  "t86248": {
+   "title": "Завантаження",
+   "year": "2020",
+   "rating": 7.7,
+   "genres": [
+    "Комедія",
+    "Науково фантастичний",
+    "Драма"
+   ],
+   "g": [
+    35,
+    10765,
+    18
+   ],
+   "ov": "Події серіалу відбуваються в недалекому майбутньому. Технології настільки увірвалися в життя людей, що вже ніхто не уявляє себе без гаджетів і соціальних мереж. Натан - юний програміст, у якого повно ідей. Він з величезн",
+   "poster": "https://image.tmdb.org/t/p/w500/pxQVGCnI4ySxg4V6MLehLLCZ3Zo.jpg"
   }
  },
  "cofid_pushed": "07.12.2026",
@@ -49899,7 +50065,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-09",
  "silpo_week": "2026-50",
- "sbm_at": 1796913958.5218418,
+ "sbm_at": 1796914256.7157848,
  "sbm_hist": [
   [
    "12:30",
@@ -53417,10 +53583,10 @@
  "aro_sub_s": 5,
  "aro_sub_k": 4,
  "jobs_last": 1796912757.1374617,
- "nmt_last": 1796912476.0594544,
+ "nmt_last": 1796914257.2920845,
  "kino_v": 2,
  "yt_v": 4,
- "toycat_last": 1796912798.2837167,
+ "toycat_last": 1796914259.9326274,
  "toy_la": {
   "dildo": 1796913452.5843115,
   "kegel": 1796880357.7562332,
@@ -53599,13 +53765,13 @@
    ]
   },
   "🥗 ПП-страви": {
-   "t": "10.12 16:42",
-   "ts": 1796913741,
+   "t": "10.12 16:53",
+   "ts": 1796914387,
    "ok": true,
-   "d": 83.0,
+   "d": 126.7,
    "l": [
-    "Gemini gemma-4-31b-it: 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Thinking level is not supported for this model.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
-    "ПП-страви: прибрано з неправдоподібним КБЖВ — 1: ['Куркума-лате']",
+    "Gemini gemma-4-31b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n ",
+    "ПП-страви: прибрано з неправдоподібним КБЖВ — 1: ['Куркумовий лате']",
     "ПП-страви: усього 258 (🌍 108, 🇺🇦 150, 🇷🇺 0), нових за запуск 1"
    ]
   },
@@ -53641,14 +53807,14 @@
    ]
   },
   "🍿 Кіно: пули": {
-   "t": "10.12 16:44",
-   "ts": 1796913865,
+   "t": "10.12 16:55",
+   "ts": 1796914507,
    "ok": true,
-   "d": 123.9,
+   "d": 119.4,
    "l": [
-    "Gemini gemma-4-31b-it: 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Thinking level is not supported for this model.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
     "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
-    "Кіно: пул «ser_crime» — 25 кандидатів"
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
+    "Кіно: пул «ser_comedy» — 25 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
@@ -54328,7 +54494,7 @@
   "ser_hot": "2026-12-10T16:20:59.679662+02:00",
   "ser_new": "2026-12-10T16:30:51.751676+02:00",
   "ser_crime": "2026-12-10T16:40:52.922878+02:00",
-  "ser_comedy": "2026-12-09T08:45:49.050532+02:00",
+  "ser_comedy": "2026-12-10T16:50:53.028779+02:00",
   "ser_drama": "2026-12-09T09:10:57.448805+02:00",
   "ser_scifi": "2026-12-09T09:30:49.584687+02:00",
   "ser_mystery": "2026-12-09T09:41:00.553507+02:00"
