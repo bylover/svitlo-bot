@@ -772,7 +772,7 @@
   "t95480",
   "t46296"
  ],
- "gh_beat": "2026-12-10T21:01:23.405502+02:00",
+ "gh_beat": "2026-12-10T21:05:54.910464+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -783,11 +783,11 @@
   "groups": [
    "GPV3.1"
   ],
-  "updated": "20:49 10.12.2026",
+  "updated": "21:02 10.12.2026",
   "emergency": false,
   "city_emergency": false,
-  "city_text": "Повідомити про аварійні ситуації",
-  "checked": "2026-12-10T20:53:14.794055+02:00",
+  "city_text": "Через аварію в мережі знеструмлений частково Деснянський район. Тут графіки не діють. Повідомити про аварійні ситуації",
+  "checked": "2026-12-10T21:02:57.170073+02:00",
   "address": "вул. Кульженків Сім’ї, 35",
   "street_ok": "вул. Кульженків Сім’ї",
   "planned": false
@@ -3078,14 +3078,14 @@
    "note": ""
   },
   "🎓 Секс-освіта": {
-   "at": "10.12 20:56",
-   "ts": 1796929000,
+   "at": "10.12 21:06",
+   "ts": 1796929570,
    "ok": true,
    "note": ""
   },
   "🎯 Вікторини": {
-   "at": "10.12 21:00",
-   "ts": 1796929254,
+   "at": "10.12 21:13",
+   "ts": 1796929980,
    "ok": true,
    "note": ""
   },
@@ -3108,8 +3108,8 @@
    "note": ""
   },
   "🔥 Фільми 18+": {
-   "at": "10.12 20:56",
-   "ts": 1796929000,
+   "at": "10.12 21:06",
+   "ts": 1796929569,
    "ok": true,
    "note": ""
   },
@@ -31265,7 +31265,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "9535d77beb53",
+  "gs": "8dca7c51f54c",
   "quiz_pool.json": "7deb48cd0889",
   "fact.png": "3d41f00830fd",
   "sexed.json": "76139b70a744",
@@ -50461,8 +50461,8 @@
   "new": "2026-12-10T20:52:17.586462+02:00",
   "best": "2026-12-10T20:56:02.377813+02:00",
   "women": "2026-12-10T20:56:02.377813+02:00",
-  "rom": "2026-12-09T11:55:52.500643+02:00",
-  "cpl": "2026-12-09T11:55:52.500643+02:00",
+  "rom": "2026-12-10T21:05:55.015887+02:00",
+  "cpl": "2026-12-10T21:05:55.015887+02:00",
   "mas": "2026-12-09T15:08:34.286447+02:00",
   "lin": "2026-12-09T15:08:34.286447+02:00",
   "wet": "2026-12-09T16:55:53.605565+02:00",
@@ -54351,14 +54351,14 @@
    ]
   },
   "🔥 Фільми 18+": {
-   "t": "10.12 20:56",
-   "ts": 1796929000,
+   "t": "10.12 21:06",
+   "ts": 1796929569,
    "ok": true,
-   "d": 15.3,
+   "d": 10.2,
    "l": [
-    "ThePornDB: 429 {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-10",
-    "ThePornDB: 429 {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-10",
-    "Фільми 18+: розділ women — 21 кандидатів"
+    "StashDB приклад полів: ['id', 'title', 'release_date', 'details', 'duration', 'urls', 'images', 'studio', 'performers', 'tags', '_date']",
+    "Фільми 18+: розділ rom — 2 кандидатів",
+    "Фільми 18+: розділ cpl — 4 кандидатів"
    ]
   },
   "▶️ YouTube тижня": {
@@ -54479,12 +54479,12 @@
    ]
   },
   "🎯 Вікторини": {
-   "t": "10.12 21:00",
-   "ts": 1796929254,
+   "t": "10.12 21:13",
+   "ts": 1796929980,
    "ok": true,
-   "d": 253.7,
+   "d": 410.1,
    "l": [
-    "Gemini gemma-4-26b-a4b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL",
+    "Gemini gemma-4-26b-a4b-it: The read operation timed out",
     "Запасна модель: The read operation timed out",
     "Вікторина: тема «🇺🇦 Україна» — замало питань (0), спробую пізніше"
    ]
