@@ -217,7 +217,7 @@ SOURCES_TEXT = (
     "📈 <b>SMM і таргет</b>\n"
     "<blockquote>• Новини — Meta Newsroom, The Keyword (блог Google), Social Media Today, Marketing Dive і Google News — лише за останні 7 днів\n"
     "• Перегляди статей ці сайти не публікують, тож важливість визначаємо так: тема, про яку пишуть кілька джерел, — головна новина тижня; далі офіційні анонси Meta і Google та свіжість\n"
-    "• Фішки практиків — блоги Jon Loomer, Social Media Examiner, AdEspresso, Hootsuite, Buffer, Later і Medium (теги про рекламу)\n"
+    "• Фішки практиків — блоги Jon Loomer, Social Media Examiner, AdEspresso, Hootsuite, Buffer і Medium (теги про рекламу)\n"
     "• Відбір 8–10 найважливіших, переклад і переказ — ШІ Gemini; у кожному пункті — посилання на джерело</blockquote>\n"
     "§§\n"
     "💞 <b>Поради 18+</b>\n"
@@ -1897,7 +1897,7 @@ def _gnews_days(q: str, lang: str, days: int) -> list:
 
 SMM_TOOL_FEEDS = [("Hootsuite", "https://blog.hootsuite.com/feed/"), ("Buffer", "https://buffer.com/resources/rss/"), ("Sprout Social", "https://sproutsocial.com/insights/feed/"),
              ("Social Media Today", "https://www.socialmediatoday.com/feeds/news/"), ("HubSpot", "https://blog.hubspot.com/marketing/rss.xml"),
-             ("Meta Newsroom", "https://about.fb.com/news/feed/"), ("Social Media Examiner", "https://www.socialmediaexaminer.com/feed/"), ("Later", "https://later.com/blog/rss.xml")]
+             ("Meta Newsroom", "https://about.fb.com/news/feed/"), ("Social Media Examiner", "https://www.socialmediaexaminer.com/feed/")]   # Later: RSS віддає 404 (10.12.2026) — прибрано
 SMM_KEYS = {"grid": re.compile(r"grid|feed|aesthetic|profile|carousel|visual|branding|content (ideas|trends)|instagram (design|layout)", re.I),
             "ai": re.compile(r"\bAI\b|artificial intelligence|ChatGPT|generative|Gemini|Claude|Copilot|AI[- ]powered|AI tools?", re.I),
             "bench": re.compile(r"benchmark|\bCPM\b|\bCPC\b|\bCTR\b|cost per|ad costs?|engagement rates?|report \d{4}|statistics|stats", re.I),
@@ -4739,8 +4739,27 @@ def mkey(artist: str, title: str) -> str:
     return re.sub(r"[^a-zа-яіїєґ0-9|]+", "", t)
 
 
+LF_DEAD = {"on": not LASTFM_KEY}                       # 10.12.2026: Last.fm API лише для Pro ($4.99/міс) — 403 «Pro Required» → вимикаємо до кінця запуску
+
+
 def lastfm(method: str, **kw) -> dict:
-    return http_json("https://ws.audioscrobbler.com/2.0/?" + urllib.parse.urlencode({"method": method, "api_key": LASTFM_KEY, "format": "json", **kw}))
+    if LF_DEAD["on"]:
+        raise RuntimeError("Last.fm вимкнено (потрібен Pro)")
+    try:
+        return http_json("https://ws.audioscrobbler.com/2.0/?" + urllib.parse.urlencode({"method": method, "api_key": LASTFM_KEY, "format": "json", **kw}))
+    except Exception as e:
+        if "Pro Required" in err_text(e) or "403" in err_text(e)[:5]:
+            LF_DEAD["on"] = True
+        raise
+
+
+def deezer_tag_tracks(tag: str, limit: int = 40) -> list:
+    """🎧 Жанр без чарту Deezer: найпопулярніший плейлист за тегом → треки (rank — популярність Deezer)."""
+    pl = http_json("https://api.deezer.com/search/playlist?" + urllib.parse.urlencode({"q": tag, "limit": 5})).get("data", [])
+    pl = [p_ for p_ in pl if int(p_.get("nb_tracks") or 0) >= 15] or pl
+    if not pl:
+        return []
+    return http_json(f"https://api.deezer.com/playlist/{pl[0]['id']}/tracks?limit={limit}").get("data", [])
 
 
 def music_snapshot(db_: dict, code: str, now: datetime) -> None:
@@ -4749,7 +4768,7 @@ def music_snapshot(db_: dict, code: str, now: datetime) -> None:
     today = now.date().isoformat()
     tr = db_.setdefault("tracks", {})
     found = []
-    if LASTFM_KEY:
+    if LASTFM_KEY and not LF_DEAD["on"]:
         try:
             if code == "ua":
                 lst = lastfm("geo.gettoptracks", country="Ukraine", limit=50).get("tracks", {}).get("track", [])
@@ -4766,6 +4785,8 @@ def music_snapshot(db_: dict, code: str, now: datetime) -> None:
             dzl = http_json("https://api.deezer.com/chart/0/tracks?limit=50").get("data", [])
         elif dz:
             dzl = http_json(f"https://api.deezer.com/chart/{dz}/tracks?limit=40").get("data", [])
+        else:                                         # ➕ без Last.fm: жанри без чарту — з популярного плейлиста Deezer
+            dzl = deezer_tag_tracks("ukraine hits" if code == "ua" else tag)
     except Exception as e:
         print(f"Deezer ({code}): {err_text(e)[:80]}")
     for i, t in enumerate(dzl):
@@ -4775,6 +4796,7 @@ def music_snapshot(db_: dict, code: str, now: datetime) -> None:
         x.update(dzid=t.get("id"), dzurl=t.get("link"), prev=t.get("preview"), cover=(t.get("album") or {}).get("cover_xl"),
                  aid=(t.get("artist") or {}).get("id"))
         x["dz"][today] = int(t.get("rank") or 0)
+        x.setdefault("dp", {})[f"{code}:{today}"] = i + 1       # позиція в чарті/плейлисті жанру (для «росте»)
         if code not in x["g"]:
             x["g"].append(code)
     for a, n in found:
@@ -4791,7 +4813,7 @@ def music_snapshot(db_: dict, code: str, now: datetime) -> None:
             return k, int(r.get("playcount") or 0), int(r.get("listeners") or 0)
         except Exception:
             return k, 0, 0
-    if LASTFM_KEY and keys:
+    if LASTFM_KEY and keys and not LF_DEAD["on"]:
         from concurrent.futures import ThreadPoolExecutor
         with ThreadPoolExecutor(8) as ex:
             for k, pc, ls in ex.map(info, keys):
@@ -4838,6 +4860,7 @@ def music_charts(db_: dict, now: datetime) -> dict:
         span = (datetime.fromisoformat(ds[-1]).date() - datetime.fromisoformat(base_d).date()).days
         return (last - series[base_d]) if span >= 1 else None, span
 
+    lf_live = any(x.get("lf") and (today - datetime.fromisoformat(max(x["lf"])).date()).days <= 3 for x in tr.values())   # Last.fm живий?
     for code in list(MUSIC_GENRES) + ["ua", "world"]:
         items = [(k, x) for k, x in tr.items() if code in x.get("g", [])]
         if not items:
@@ -4846,10 +4869,15 @@ def music_charts(db_: dict, now: datetime) -> dict:
         for per, days in (("w", 7), ("m", 30), ("y", 365)):
             rows_ = []
             for k, x in items:
-                dl, sl = delta(x.get("lf", {}), days)
+                if lf_live:
+                    dl, sl = delta(x.get("lf", {}), days)
+                else:                                 # без Last.fm: скільки днів трек тримається в чарті Deezer за період
+                    dd_ = [d for d in (x.get("dz") or {}) if (today - datetime.fromisoformat(d).date()).days < days]
+                    dl, sl = (len(dd_) or None), (len(dd_) if dd_ else 0)
                 dy, sy = delta(x.get("yt", {}), days)
                 dzr = (x.get("dz") or {}).get(max(x["dz"])) if x.get("dz") else None
-                base = (x.get("lf") or {}).get(min(x["lf"])) if x.get("lf") else None
+                src_ = x.get("lf" if lf_live else "dz") or {}
+                base = src_.get(min(src_)) if src_ else None
                 rows_.append({"k": k, "dl": dl, "dy": dy, "dz": dzr, "span": max(sl, sy), "base": base or 0})
 
             def pct(vals: list) -> dict:              # перцентиль у жанрі (стійко до різних масштабів джерел)
@@ -4863,12 +4891,21 @@ def music_charts(db_: dict, now: datetime) -> dict:
                 if len(parts) >= 2 and max(v for _, v in parts) >= 0.95 and min(v for _, v in parts) < 0.3:
                     sc *= 0.7                          # стрибок лише в одному джерелі — схоже на накрутку
                 r["sc"] = round(sc, 4)
-                r["rise"] = (r["dl"] / r["base"]) if r["dl"] and r["base"] > 1000 else 0
+                if lf_live:
+                    r["rise"] = (r["dl"] / r["base"]) if r["dl"] and r["base"] > 1000 else 0
+                else:                                 # «росте»: піднявся в чарті жанру за період (позиція тоді → зараз)
+                    ps_ = sorted((k_.split(":")[1], v_) for k_, v_ in (dict(items).get(r["k"], {}).get("dp") or {}).items()
+                                 if k_.startswith(code + ":") and (today - datetime.fromisoformat(k_.split(":")[1]).date()).days < days)
+                    r["rise"] = (ps_[0][1] - ps_[-1][1]) if len(ps_) >= 2 and ps_[0][1] > ps_[-1][1] else 0
+                    r["pos"] = ps_[-1][1] if ps_ else 0
             top = sorted(rows_, key=lambda r: -r["sc"])[:20]
             rise = sorted([r for r in rows_ if r["rise"] > 0], key=lambda r: -r["rise"])[:20]
-            res[per] = {"top": [[r["k"], r["dl"], r["dy"], r["span"]] for r in top], "rise": [[r["k"], r["dl"], round(r["rise"] * 100, 1), r["span"]] for r in rise]}
-        alltime = sorted(items, key=lambda kx: -max(kx[1].get("lf", {}).values() or [0]))[:20]
-        res["all"] = {"top": [[k, max(x.get("lf", {}).values() or [0]), None, 0] for k, x in alltime]}
+            res[per] = {"top": [[r["k"], r["dl"], r["dy"], r["span"]] for r in top],
+                        "rise": [[r["k"], r["dl"], round(r["rise"] * 100, 1), r["span"]] if lf_live else [r["k"], r.get("pos", 0), r["rise"], r["span"]] for r in rise]}
+        days_ = lambda x: len(x.get("dz") or {})      # без Last.fm: «усі часи» — найдовше в чартах Deezer
+        alltime = sorted(items, key=lambda kx: -(max(kx[1].get("lf", {}).values() or [0]) if lf_live else days_(kx[1])))[:20]
+        res["all"] = {"top": [[k, (max(x.get("lf", {}).values() or [0]) if lf_live else days_(x)), None, 0] for k, x in alltime]}
+        res["src"] = "lf" if lf_live else "dz"
         out[code] = res
     return out
 
@@ -4892,7 +4929,11 @@ def music_refresh(st: dict, now: datetime) -> None:
             s_ = x.get(src) or {}
             for d in [d for d in s_ if d < cut and datetime.fromisoformat(d).weekday() != 0]:
                 del s_[d]
+        dp_ = x.get("dp") or {}
+        for k_ in [k_ for k_ in dp_ if k_.split(":")[-1] < (now.date() - timedelta(days=400)).isoformat()]:
+            del dp_[k_]
     charts = music_charts(db_, now)
+    msrc = "dz" if "dz" in [c.pop("src", "lf") for c in charts.values()] else "lf"   # джерело лічильників (Last.fm або Deezer)
     meta = {k: {kk: x.get(kk) for kk in ("a", "t", "g", "dzurl", "dzid", "prev", "cover", "aid", "ytid", "ls")} for k, x in db_["tracks"].items()
             if any(k in [r[0] for per in c.values() for lst in per.values() for r in lst] for c in charts.values())}
     sid = lambda k: hashlib.md5(k.encode()).hexdigest()[:10]   # короткі ключі для кнопок Telegram (≤ 64 байти)
@@ -4901,7 +4942,7 @@ def music_refresh(st: dict, now: datetime) -> None:
     MUSIC_FILE.write_text(json.dumps(db_, ensure_ascii=False, separators=(",", ":")), "utf-8")
     try:
         http_json(f"{SYNC_URL}/filepush?key={urllib.parse.quote(SYNC_KEY)}",
-                  {"name": "music.json", "json": {"charts": charts, "meta": meta, "updated": now.strftime("%d.%m %H:%M"),
+                  {"name": "music.json", "json": {"charts": charts, "meta": meta, "updated": now.strftime("%d.%m %H:%M"), "src": msrc,
                                                   "names": {k: v[0] for k, v in MUSIC_GENRES.items()}}})
         print(f"Музика: жанрів зі знімком сьогодні {sum(1 for v in db_['snap'].values() if v == today)}, треків {len(db_['tracks'])}")
     except Exception as e:
@@ -5598,6 +5639,8 @@ def match_refresh(st: dict, now: datetime) -> None:
 def ps_deals_refresh(st: dict, now: datetime) -> None:
     if not WORKER_MODE or st.get("ps_day") == now.date().isoformat() or not GAMES_FILE.exists():
         return
+    if int(st.get("ps_fail") or 0) >= 7 and now.weekday() != 0:   # PSPrices блокує тиждень поспіль — далі пробуємо лише щопонеділка
+        return
     st["ps_day"] = now.date().isoformat()
     try:
         g = json.loads(GAMES_FILE.read_text("utf-8"))
@@ -5612,7 +5655,11 @@ def ps_deals_refresh(st: dict, now: datetime) -> None:
         try:
             h = http_text(f"https://psprices.com/region-ua/discounts?platform=PS5&sort=popularity&page={page}")
         except Exception as e:
-            print(f"Знижки PS Store: {err_text(e)[:60]}"); break
+            if page == 1:
+                st["ps_fail"] = int(st.get("ps_fail") or 0) + 1
+                print(f"Знижки PS Store: {err_text(e)[:60]} · збій {st['ps_fail']} дн. поспіль" + (" — далі перевіряю лише щопонеділка" if st["ps_fail"] >= 7 else ""))
+            break
+        st["ps_fail"] = 0
         for m in re.finditer(r'<a[^>]+href="(/region-ua/game/[^"]+)"[^>]*>([\s\S]{0,1500}?)</a>', h):
             blk = re.sub(r"<[^>]+>", " ", m.group(2)); blk = re.sub(r"\s+", " ", blk).strip()
             title_m = re.search(r'title="([^"]+)"|alt="([^"]+)"', m.group(0))
@@ -12377,7 +12424,8 @@ def main() -> None:
         if (by.get(b) or {}).get("week") == sp_week and now.weekday() == SILPO_WEEKDAY and now.hour >= 13 \
                 and (st.get("silpo_sent_by") or {}).get(b) != sp_week:          # чт 13:00 — розсилка своїм підписникам
             st.setdefault("silpo_sent_by", {})[b] = sp_week
-            direct_m += [(c, by[b]["text"], None) for c, sb in sub_store.items() if sb == b and "silpo" in subs.get(c, [])]
+            if f"spb:{b}:{sp_week}" in claim([f"spb:{b}:{sp_week}"], 6 * 86400):   # не дублюємо, якщо паралельний запуск уже розіслав
+                direct_m += [(c, by[b]["text"], None) for c, sb in sub_store.items() if sb == b and "silpo" in subs.get(c, [])]
         for c in req_c:
             direct_m.append((c, (by.get(b) or {}).get("text") or "🛒 Не вдалося отримати акції вашого магазину, спробуйте пізніше.", None))
 
@@ -12392,9 +12440,14 @@ def main() -> None:
                 data = json.loads(Path(f"silpo/{key or 'm'}.json").read_text("utf-8"))
             except Exception:
                 continue
-            hits = [(f, it) for f in fv["items"] for it in data.get("items", []) if fav_match(f, it)]
+            hits, seen_ = [], set()                       # один товар під кількома ⭐ (або двічі в даних) — показуємо раз
+            for f in fv["items"]:
+                for it in data.get("items", []):
+                    k_ = (str(it[1]).strip().lower(), it[4])
+                    if k_ not in seen_ and fav_match(f, it):
+                        seen_.add(k_); hits.append((f, it))
             fs[c] = sp_week
-            if not hits:
+            if not hits or f"fav:{c}:{sp_week}" not in claim([f"fav:{c}:{sp_week}"], 6 * 86400):   # паралельний запуск уже надіслав
                 continue
             hits.sort(key=lambda x: -x[1][6])
             lines = [f"• {esc(it[1])} — <b>{it[4]:g} ₴</b> <s>{it[5]:g} ₴</s> {esc(it[7] or '')} −{it[6]}%" for _, it in hits[:10]]
