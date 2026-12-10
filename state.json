@@ -772,7 +772,7 @@
   "t95480",
   "t46296"
  ],
- "gh_beat": "2026-12-10T23:05:53.434262+02:00",
+ "gh_beat": "2026-12-10T23:10:55.060507+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -31265,7 +31265,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "324dbae438b8",
+  "gs": "d6b49e353809",
   "quiz_pool.json": "7deb48cd0889",
   "fact.png": "3d41f00830fd",
   "sexed.json": "76139b70a744",
@@ -50571,7 +50571,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-09",
  "silpo_week": "2026-50",
- "sbm_at": 1796936756.5625443,
+ "sbm_at": 1796937059.1794145,
  "sbm_hist": [
   [
    "12:30",
@@ -54579,13 +54579,14 @@
    ]
   },
   "📏 Розміри брендів": {
-   "t": "10.12 20:07",
-   "ts": 1796926042,
+   "t": "10.12 23:17",
+   "ts": 1796937448,
    "ok": true,
-   "d": 81.9,
+   "d": 389.4,
    "l": [
-    "Gemini gemma-4-31b-it: 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Thinking level is not supported for this model.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
-    "📏 Розміри «Skechers»: таблиць 2 з 2 (m_shoe, f_shoe) · джерел пошуку 0 · брендів готово 2 з 28"
+    "Gemini gemma-4-31b-it: The read operation timed out",
+    "Gemini gemma-4-26b-a4b-it: The read operation timed out",
+    "📏 Розміри «Converse»: офіційну таблицю не зчитано (денний ліміт Gemini) — повтор за 3 дні"
    ]
   },
   "🧴 Аромати: розділи": {
@@ -54708,9 +54709,10 @@
   "COS": 1794559918.0040195,
   "Hugo Boss": 1796903667.6098235,
   "Ecco": 1794582294.3817213,
-  "Skechers": 1796926042.1049824
+  "Skechers": 1796926042.1049824,
+  "Converse": 1794604648.6018615
  },
- "szb_t": 1796925960.2194483,
+ "szb_t": 1796937059.179547,
  "sbm_off": 1796511359.8922932,
  "net_good": {
   "Triolan": {
@@ -55011,7 +55013,7 @@
  "gem_used": {
   "day": "2026-12-10",
   "n": {
-   "sizes_build": 4,
+   "sizes_build": 5,
    "ideas_build": 7,
    "toys_build": 13
   }
