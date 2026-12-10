@@ -771,7 +771,7 @@
   "t95480",
   "t46296"
  ],
- "gh_beat": "2026-12-10T10:14:56.622874+02:00",
+ "gh_beat": "2026-12-10T10:19:44.504139+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -786,7 +786,7 @@
   "emergency": false,
   "city_emergency": false,
   "city_text": "Повідомити про аварійні ситуації",
-  "checked": "2026-12-10T10:03:12.120414+02:00",
+  "checked": "2026-12-10T10:13:13.596544+02:00",
   "address": "вул. Кульженків Сім’ї, 35",
   "street_ok": "вул. Кульженків Сім’ї",
   "planned": false
@@ -16204,8 +16204,8 @@
  },
  "subs": "iIja4nHufWu7m7s8iWBH5/nde81WrjQxl3xI+4YkXgowwmdQTz4ecF5Asb6X+ZmTwjjnsktRoz/OP53BRxHgFuAyp9aJs9ZVpHlVPZ4v3sdfCeOLPcUY6Ff6R4wwAWY7Em+ILVlvIP9aBLnWQZRuUhJPk7ngU7huCRT2FvztPo4a5MWkOzK8xe+P6oEwrxIu601ChyFX84K7O8hRcnKgpYE1GxSo3JUYpwQl1tU=",
  "gem_block": {
-  "Nz9lkQ:gemini-flash-latest": "2026-12-11T10:05:00+02:00",
   "Nz9lkQ:gemini-3.8-flash": "2026-12-11T10:05:00+02:00",
+  "Nz9lkQ:gemini-flash-latest": "2026-12-11T10:05:00+02:00",
   "Nz9lkQ:gemini-flash-lite-latest": "2026-12-11T10:05:00+02:00",
   "iDpywg:gemini-3.8-flash": "2026-12-11T10:05:00+02:00",
   "iDpywg:gemini-flash-latest": "2026-12-11T10:05:00+02:00",
@@ -31070,7 +31070,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "5c3c828777e6",
+  "gs": "f359208d0247",
   "quiz_pool.json": "7deb48cd0889",
   "fact.png": "3d41f00830fd",
   "sexed.json": "72a0716d548b",
@@ -49285,7 +49285,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-09",
  "silpo_week": "2026-50",
- "sbm_at": 1796890500.001077,
+ "sbm_at": 1796890788.094486,
  "sbm_hist": [
   [
    "12:30",
@@ -52954,7 +52954,7 @@
   "home": 1796291742.0736341,
   "tech": 1796293766.3304458,
   "kit": 1796295374.7567346,
-  "chem": 1796296759.6732888,
+  "chem": 1796297132.730472,
   "care": 1796258501.05149,
   "kids": 1796260530.3352938,
   "sport": 1796262225.278664,
@@ -52962,7 +52962,7 @@
   "souv": 1796266000.5379038,
   "blk": 1796267846.406739
  },
- "ideas_t": 1796890500.0012164,
+ "ideas_t": 1796890788.094625,
  "rz_off": 1796742086.7442734,
  "content_at": 1796878032.5956895,
  "ideas_lim_note": "2026-12-09",
@@ -53288,12 +53288,12 @@
    ]
   },
   "✨ Подарунки й покупки": {
-   "t": "10.12 10:19",
-   "ts": 1796890759,
+   "t": "10.12 10:25",
+   "ts": 1796891132,
    "ok": true,
-   "d": 259.7,
+   "d": 344.6,
    "l": [
-    "Gemini gemma-4-26b-a4b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL",
+    "Gemini gemma-4-26b-a4b-it: The read operation timed out",
     "Запасна модель: The read operation timed out",
     "✨ Ідеї «🧴 Побутова хімія й прибирання»: ШІ дав 0 ідей (денний ліміт Gemini) — лишаю минулий список"
    ]
