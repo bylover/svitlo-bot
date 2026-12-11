@@ -775,7 +775,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-11T16:35:57.607292+02:00",
+ "gh_beat": "2026-12-11T16:40:51.637596+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -805,7 +805,7 @@
   "сайт ДТЕК": false
  },
  "fact": {
-  "last": 3090,
+  "last": 3091,
   "events": []
  },
  "fact_png": "2026-12-06 18|1|2026-12-04T18:26:28+02:00",
@@ -3013,14 +3013,14 @@
    "note": ""
   },
   "🥗 ПП-страви": {
-   "at": "11.12 16:37",
-   "ts": 1796999872,
+   "at": "11.12 16:42",
+   "ts": 1797000169,
    "ok": true,
    "note": ""
   },
   "пп-страви": {
-   "at": "11.12 16:37",
-   "ts": 1796999872,
+   "at": "11.12 16:42",
+   "ts": 1797000169,
    "ok": true,
    "note": ""
   },
@@ -3043,8 +3043,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "11.12 16:22",
-   "ts": 1796998963,
+   "at": "11.12 16:45",
+   "ts": 1797000325,
    "ok": true,
    "note": ""
   },
@@ -31007,10 +31007,16 @@
    19,
    null,
    "2026-12-11"
+  ],
+  "tt0908454": [
+   8.2,
+   null,
+   null,
+   "2026-12-11"
   ]
  },
  "pushed_h": {
-  "gs": "3ddd9293feec",
+  "gs": "5dc9c72f5a6f",
   "quiz_pool.json": "7deb48cd0889",
   "fact.png": "3d41f00830fd",
   "sexed.json": "76139b70a744",
@@ -51261,6 +51267,34 @@
    ],
    "ov": "Втративши старшого сина внаслідок воєнних дій на сході України, Мустафа вирішує поховати його на батьківщині у Криму. Разом із молодшим сином вони вирушають у подорож, яка залишить глибокий слід на їхніх стосунках.",
    "poster": "https://image.tmdb.org/t/p/w500/cU5SynnNXlUBR0fGZ45mIw5mPCS.jpg"
+  },
+  "t3696": {
+   "title": "Gavin & Stacey",
+   "year": "2007",
+   "rating": 8.2,
+   "genres": [
+    "Комедія",
+    "Драма"
+   ],
+   "g": [
+    35,
+    18
+   ],
+   "ov": "Essex and Wales collide when Gavin and Stacey fall in love - bringing their friends, family and baggage with them.",
+   "poster": "https://image.tmdb.org/t/p/w500/jNpySE7Rwq1DlhHadMZnGquralv.jpg"
+  },
+  "t14069": {
+   "title": "In Treatment",
+   "year": "2008",
+   "rating": 8.2,
+   "genres": [
+    "Драма"
+   ],
+   "g": [
+    18
+   ],
+   "ov": "The intimate confines of psychotherapy sessions are seen from the perspective of a therapist and individual patients.",
+   "poster": "https://image.tmdb.org/t/p/w500/gytzjthKWMji7olvAnBGohbGmWS.jpg"
   }
  },
  "cofid_pushed": "07.12.2026",
@@ -51382,7 +51416,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-11",
  "silpo_week": "2026-50",
- "sbm_at": 1796999760.6287475,
+ "sbm_at": 1797000055.4560583,
  "sbm_hist": [
   [
    "12:30",
@@ -55082,10 +55116,10 @@
    ]
   },
   "🥗 ПП-страви": {
-   "t": "11.12 16:37",
-   "ts": 1796999872,
+   "t": "11.12 16:42",
+   "ts": 1797000169,
    "ok": true,
-   "d": 108.5,
+   "d": 112.1,
    "l": [
     "Gemini gemma-4-31b-it: 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Thinking level is not supported for this model.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
     "ПП-страви: прибрано з неправдоподібним КБЖВ — 1: ['Куркума-лате']",
@@ -55124,14 +55158,14 @@
    ]
   },
   "🍿 Кіно: пули": {
-   "t": "11.12 16:09",
-   "ts": 1796998154,
+   "t": "11.12 16:45",
+   "ts": 1797000325,
    "ok": true,
-   "d": 333.2,
+   "d": 156.2,
    "l": [
     "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
     "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
-    "Кіно: пул «ser_best» — 25 кандидатів"
+    "Кіно: пул «ser_gems» — 25 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
@@ -55829,7 +55863,7 @@
   "now": "2026-12-11T15:30:52.389965+02:00",
   "gems": "2026-12-11T15:47:25.340399+02:00",
   "ser_best": "2026-12-11T16:01:36.608874+02:00",
-  "ser_gems": "2026-12-11T04:20:53.900769+02:00",
+  "ser_gems": "2026-12-11T16:40:51.775309+02:00",
   "ser_hot": "2026-12-11T04:45:52.015428+02:00",
   "ser_new": "2026-12-11T04:50:51.746196+02:00",
   "ser_crime": "2026-12-11T04:55:50.152372+02:00",
