@@ -775,7 +775,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-11T12:17:55.164295+02:00",
+ "gh_beat": "2026-12-11T12:24:21.014668+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -30968,7 +30968,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "6523d816c238",
+  "gs": "911f3b9ce1c9",
   "quiz_pool.json": "7deb48cd0889",
   "fact.png": "3d41f00830fd",
   "sexed.json": "76139b70a744",
@@ -51297,7 +51297,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-11",
  "silpo_week": "2026-50",
- "sbm_at": 1796984280.3093262,
+ "sbm_at": 1796984664.1004431,
  "sbm_hist": [
   [
    "12:30",
@@ -54808,17 +54808,17 @@
  "warned": "2026-11-13",
  "toyn_week": "202650",
  "toys_v": 3,
- "toys_last": 1796981966.475788,
+ "toys_last": 1796984667.5807931,
  "toy_ban": [],
  "aro_v": 2,
  "arob_v": 2,
  "aro_sub_s": 5,
  "aro_sub_k": 4,
  "jobs_last": 1796979983.9651601,
- "nmt_last": 1796981963.7475724,
+ "nmt_last": 1796984664.7284002,
  "kino_v": 2,
  "yt_v": 4,
- "toycat_last": 1796974914.457123,
+ "toycat_last": 1796984903.5804815,
  "toy_la": {
   "dildo": 1796981966.4757893,
   "kegel": 1796880357.7562332,
@@ -54832,7 +54832,7 @@
   "massage": 1796538953.9013186,
   "vac": 1796895447.6939652,
   "gspot": 1796873193.5221574,
-  "wear": 1796970094.072851,
+  "wear": 1796984667.5807943,
   "mast": 1796868625.0515273,
   "auto": 1796871671.1382923,
   "ring": 1796518559.655647,
@@ -55194,14 +55194,14 @@
    ]
   },
   "🧸 Іграшки 18+": {
-   "t": "11.12 11:45",
-   "ts": 1796982333,
+   "t": "11.12 12:28",
+   "ts": 1796984903,
    "ok": true,
-   "d": 367.5,
+   "d": 236.7,
    "l": [
-    "Gemini gemma-4-26b-a4b-it: The read operation timed out",
+    "Gemini gemma-4-26b-a4b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL",
     "Gemini gemma-4-31b-it: 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Thinking level is not supported for this model.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
-    "🧸 «dildo» 🍆 Фалоімітатори: ШІ (Gemma (фоновий ключ)) 15 → у топі 15 · ✗ 4 (вид 4) · готово розділів 36/36"
+    "🧸 «wear» 📱 Для носіння та з додатком: ШІ (Gemma (фоновий ключ)) 15 → у топі 15 · ✗ 1 (вид 1) · готово розділів 36/36"
    ]
   },
   "🎯 Вікторини": {
@@ -55767,7 +55767,7 @@
   "day": "2026-12-11",
   "n": {
    "ideas_build": 5,
-   "toys_build": 5,
+   "toys_build": 6,
    "sizes_build": 1
   }
  },
