@@ -772,7 +772,7 @@
   "t95480",
   "t46296"
  ],
- "gh_beat": "2026-12-11T03:20:50.643639+02:00",
+ "gh_beat": "2026-12-11T03:25:55.752371+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -783,11 +783,11 @@
   "groups": [
    "GPV3.1"
   ],
-  "updated": "03:01 11.12.2026",
+  "updated": "03:17 11.12.2026",
   "emergency": false,
   "city_emergency": false,
   "city_text": "Повідомити про аварійні ситуації",
-  "checked": "2026-12-11T03:13:01.535613+02:00",
+  "checked": "2026-12-11T03:23:03.967713+02:00",
   "address": "вул. Кульженків Сім’ї, 35",
   "street_ok": "вул. Кульженків Сім’ї",
   "planned": false
@@ -3033,8 +3033,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "11.12 03:17",
-   "ts": 1796951827,
+   "at": "11.12 03:32",
+   "ts": 1796952740,
    "ok": true,
    "note": ""
   },
@@ -3165,8 +3165,8 @@
    "note": ""
   },
   "найкращі аромати й догляд": {
-   "at": "11.12 03:16",
-   "ts": 1796951762,
+   "at": "11.12 03:26",
+   "ts": 1796952363,
    "ok": true,
    "note": ""
   },
@@ -31144,7 +31144,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "aa3efe63088f",
+  "gs": "8a26874580e4",
   "quiz_pool.json": "7deb48cd0889",
   "fact.png": "3d41f00830fd",
   "sexed.json": "76139b70a744",
@@ -49503,7 +49503,7 @@
     18
    ],
    "ov": "Звичайна сором’язлива жінка несподівано отримує головну роль у місцевому театральному мюзиклі. Вона починає опановувати тонкощі акторської майстерності під керівництвом досвідченого, вольового та рішучого режисера.",
-   "poster": "https://image.tmdb.org/t/p/w500/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg"
+   "poster": "https://image.tmdb.org/t/p/w500/44t7DN1a0DC7aF5QuEQAa9RGhIg.jpg"
   },
   "m504": {
    "title": "Монстр",
@@ -50758,7 +50758,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-09",
  "silpo_week": "2026-50",
- "sbm_at": 1796952053.7732906,
+ "sbm_at": 1796952360.2000597,
  "sbm_hist": [
   [
    "12:30",
@@ -54500,14 +54500,14 @@
    ]
   },
   "🍿 Кіно: пули": {
-   "t": "11.12 03:17",
-   "ts": 1796951827,
+   "t": "11.12 03:32",
+   "ts": 1796952740,
    "ok": true,
-   "d": 65.4,
+   "d": 377.0,
    "l": [
-    "Gemini gemma-4-31b-it: 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Thinking level is not supported for this model.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
-    "Gemini gemma-4-31b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n ",
-    "Кіно: пул «ua» — 25 кандидатів"
+    "Gemini gemma-4-31b-it: The read operation timed out",
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
+    "Кіно: пул «now» — 20 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
@@ -55202,7 +55202,7 @@
   "romance": "2026-12-11T02:10:51.684977+02:00",
   "series": "2026-12-11T03:08:10.153096+02:00",
   "ua": "2026-12-11T03:15:54.863694+02:00",
-  "now": "2026-12-10T15:00:53.379604+02:00",
+  "now": "2026-12-11T03:25:55.923177+02:00",
   "gems": "2026-12-10T15:25:56.278168+02:00",
   "ser_best": "2026-12-10T15:35:54.653334+02:00",
   "ser_gems": "2026-12-10T15:45:54.110211+02:00",
