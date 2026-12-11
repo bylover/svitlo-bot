@@ -171,7 +171,8 @@
   "https://www.cosmopolitan.com/entertainment/celebs/a74378284/cosmopolitan-couples-of-the-year-2026/",
   "https://mashable.com/life/dec-9-lelo-cyber-monday-sale",
   "https://medium.com/because-joy-matters/what-shared-travel-teaches-us-about-partnership-ce53a592d3b6?source=rss------relationships-5",
-  "https://mashable.com/tech/nvidia-jensen-huang-pay-cut-1-dollar"
+  "https://mashable.com/tech/nvidia-jensen-huang-pay-cut-1-dollar",
+  "https://www.cosmopolitan.com/relationships/a74666746/the-hunting-wives-open-relationships/"
  ],
  "kino_seen": [
   "m414906",
@@ -775,7 +776,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-11T17:56:47.398706+02:00",
+ "gh_beat": "2026-12-11T18:00:59.229955+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -786,11 +787,11 @@
   "groups": [
    "GPV3.1"
   ],
-  "updated": "17:34 11.12.2026",
+  "updated": "17:50 11.12.2026",
   "emergency": false,
   "city_emergency": false,
   "city_text": "Повідомити про аварійні ситуації",
-  "checked": "2026-12-11T17:42:59.140905+02:00",
+  "checked": "2026-12-11T17:53:07.644616+02:00",
   "address": "вул. Кульженків Сім’ї, 35",
   "street_ok": "вул. Кульженків Сім’ї",
   "planned": false
@@ -3013,14 +3014,14 @@
    "note": ""
   },
   "🥗 ПП-страви": {
-   "at": "11.12 18:00",
-   "ts": 1797004810,
+   "at": "11.12 18:03",
+   "ts": 1797005011,
    "ok": true,
    "note": ""
   },
   "пп-страви": {
-   "at": "11.12 18:00",
-   "ts": 1797004810,
+   "at": "11.12 18:03",
+   "ts": 1797005011,
    "ok": true,
    "note": ""
   },
@@ -31023,7 +31024,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "3f48ee722a4c",
+  "gs": "506c5bcbe333",
   "quiz_pool.json": "a935fd18c6f8",
   "fact.png": "3d41f00830fd",
   "sexed.json": "76139b70a744",
@@ -51483,7 +51484,7 @@
  "morning_sent": "2026-12-11T11:06:03.431669+02:00",
  "prom_v": 8,
  "prom_last_n": 1257,
- "para_i": 14,
+ "para_i": 15,
  "para_titles": [
   "Експеримент із позою «Сяюча троянда»",
   "Секрет гармонії з вібратором для пари",
@@ -51498,10 +51499,11 @@
   "Темп і ритм у інтимних стосунках",
   "Створення інтимної атмосфери вдома",
   "Нова поза для справжнього задоволення",
-  "Інтимна іграшка для нових відчуттів"
+  "Інтимна іграшка для нових відчуттів",
+  "Секрети ритму та сили дотиків"
  ],
  "para_bag": [],
- "para_sent": "2026-12-09",
+ "para_sent": "2026-12-11",
  "fan_wk": "2026-50",
  "weather": "2026-12-10",
  "prom_i": 4,
@@ -51511,8 +51513,8 @@
  "yt_fav": [],
  "ytch_week": "202650",
  "content_last": {
-  "kind": "experience",
-  "src": "Medium"
+  "kind": "article",
+  "src": "Cosmopolitan"
  },
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-11",
@@ -55089,7 +55091,9 @@
  "toys_idle": 1796300760.3307188,
  "toy_seed2": 1,
  "toy_bmsg": "2026-11-28 23",
- "pa_got": {},
+ "pa_got": {
+  "160603556": "2026-12-11"
+ },
  "jobs_nv": 1795429854566,
  "yt_polch": {
   "UCthfjHehYgSyhf8ONjzJMUw": "2026-11-30",
@@ -55225,10 +55229,10 @@
    ]
   },
   "🥗 ПП-страви": {
-   "t": "11.12 18:00",
-   "ts": 1797004810,
+   "t": "11.12 18:03",
+   "ts": 1797005011,
    "ok": true,
-   "d": 177.9,
+   "d": 141.6,
    "l": [
     "Gemini gemma-4-31b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n ",
     "ПП-страви: прибрано з неправдоподібним КБЖВ — 1: ['Куркума-лате']",
