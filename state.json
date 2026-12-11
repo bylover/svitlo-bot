@@ -772,7 +772,7 @@
   "t95480",
   "t46296"
  ],
- "gh_beat": "2026-12-11T05:09:52.621074+02:00",
+ "gh_beat": "2026-12-11T05:12:08.913617+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3003,14 +3003,14 @@
    "note": ""
   },
   "🥗 ПП-страви": {
-   "at": "11.12 05:09",
-   "ts": 1796958555,
+   "at": "11.12 05:14",
+   "ts": 1796958867,
    "ok": true,
    "note": ""
   },
   "пп-страви": {
-   "at": "11.12 05:09",
-   "ts": 1796958555,
+   "at": "11.12 05:14",
+   "ts": 1796958867,
    "ok": true,
    "note": ""
   },
@@ -3033,8 +3033,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "11.12 05:11",
-   "ts": 1796958696,
+   "at": "11.12 05:20",
+   "ts": 1796959217,
    "ok": true,
    "note": ""
   },
@@ -31174,7 +31174,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "856b5da24ff3",
+  "gs": "624b726a52cb",
   "quiz_pool.json": "7deb48cd0889",
   "fact.png": "3d41f00830fd",
   "sexed.json": "76139b70a744",
@@ -50811,10 +50811,23 @@
    "ov": "Колишній слідчий страхової компанії Нейт Форд, який був обманутий радою директорів, вирішує помститись сильним світу цього і створив свою команду месників. До його групи увійшли: комп'ютерний шахрай Хардисон, професійна ",
    "poster": "https://image.tmdb.org/t/p/w500/o45uMYsEv9AO2QQJuKAF5PqVLV0.jpg"
   },
-  "t900": {
-   "title": "Молокососи",
-   "year": "2007",
-   "rating": 8.2,
+  "t69017": {
+   "title": "Живемо сьогоднішнім днем",
+   "year": "2017",
+   "rating": 8.1,
+   "genres": [
+    "Комедія"
+   ],
+   "g": [
+    35
+   ],
+   "ov": "In a reimagining of the TV classic, a newly single Latina mother raises her teen daughter and tween son with the \"help\" of her old-school mom.",
+   "poster": "https://image.tmdb.org/t/p/w500/yiQcmPm6pTYyAAp3Q9Ge2xMkf8b.jpg"
+  },
+  "t94796": {
+   "title": "Crash Landing on You",
+   "year": "2019",
+   "rating": 8.7,
    "genres": [
     "Драма",
     "Комедія"
@@ -50823,38 +50836,21 @@
     18,
     35
    ],
-   "ov": "Телесеріал розповідає про життя групи друзів 16-18 років, які живуть у Брістолі. Популярний і розбещений юнак Тоні, його сестра Еффі і дівчина Мішель, мусульманин Анвар, блондин нетрадиційної орієнтації Максі, що стражда",
-   "poster": "https://image.tmdb.org/t/p/w500/3MzeYoQ0AZVvdojlY3SU4GrKcDL.jpg"
+   "ov": "Під час польоту на параплані південнокорейська спадкоємиця випадково опиняється в Північній Кореї та стає частиною життя військового, який допомагає їй сховатися.",
+   "poster": "https://image.tmdb.org/t/p/w500/mvy18bPg93JNLwTQHHP2ZjPYP0A.jpg"
   },
-  "t1906": {
-   "title": "Shameless",
-   "year": "2004",
-   "rating": 8.0,
+  "t62649": {
+   "title": "Супермаркет",
+   "year": "2015",
+   "rating": 7.8,
    "genres": [
-    "Комедія",
-    "Драма"
-   ],
-   "g": [
-    35,
-    18
-   ],
-   "ov": "The story of a young group of siblings pretty much abandoned by their parents, surviving by their wits - and humor - on a rough Manchester council estate. Whilst they won't admit it, they need help and find it in Steve, ",
-   "poster": "https://image.tmdb.org/t/p/w500/kE30UWJvJZ03KIIJMmL6m6YoG0l.jpg"
-  },
-  "t33301": {
-   "title": "Франклін та Беш",
-   "year": "2011",
-   "rating": 7.6,
-   "genres": [
-    "Драма",
     "Комедія"
    ],
    "g": [
-    18,
     35
    ],
-   "ov": "Двоє молодих, вуличних адвоката, після великого виграшу справи над легендарною юридичною фірмою були прийняті на роботу її засновником, однак через його неетичної поведінки адвокати постійно опиняються в неприємності.",
-   "poster": "https://image.tmdb.org/t/p/w500/zTnDmR73Q2VLBdSB4oqWeSc8z73.jpg"
+   "ov": "Серіал про великий різношерстий колектив працівників гіпермаркету, які на своєму робочому місці переживають безліч пригод, незважаючи на те, що територія їх проживання обмежується стінами магазину.",
+   "poster": "https://image.tmdb.org/t/p/w500/tbFz1fWpQWKAu62yMvo2VhYUfmm.jpg"
   }
  },
  "cofid_pushed": "07.12.2026",
@@ -50976,7 +50972,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-09",
  "silpo_week": "2026-50",
- "sbm_at": 1796958595.2494566,
+ "sbm_at": 1796958731.4892132,
  "sbm_hist": [
   [
    "12:30",
@@ -54676,12 +54672,12 @@
    ]
   },
   "🥗 ПП-страви": {
-   "t": "11.12 05:09",
-   "ts": 1796958555,
+   "t": "11.12 05:14",
+   "ts": 1796958867,
    "ok": true,
-   "d": 326.2,
+   "d": 134.8,
    "l": [
-    "Gemini gemma-4-26b-a4b-it: The read operation timed out",
+    "Gemini gemma-4-31b-it: 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Thinking level is not supported for this model.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
     "ПП-страви: прибрано з неправдоподібним КБЖВ — 1: ['Куркума-лате']",
     "ПП-страви: усього 258 (🌍 108, 🇺🇦 150, 🇷🇺 0), нових за запуск 1"
    ]
@@ -54718,13 +54714,13 @@
    ]
   },
   "🍿 Кіно: пули": {
-   "t": "11.12 05:11",
-   "ts": 1796958696,
+   "t": "11.12 05:20",
+   "ts": 1796959217,
    "ok": true,
-   "d": 98.6,
+   "d": 350.4,
    "l": [
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_778'}",
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_768'}",
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_258'}",
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_247'}",
     "Кіно: пул «ser_comedy» — 25 кандидатів"
    ]
   },
@@ -55428,7 +55424,7 @@
   "ser_hot": "2026-12-11T04:45:52.015428+02:00",
   "ser_new": "2026-12-11T04:50:51.746196+02:00",
   "ser_crime": "2026-12-11T04:55:50.152372+02:00",
-  "ser_comedy": "2026-12-11T05:09:52.681288+02:00",
+  "ser_comedy": "2026-12-11T05:12:08.937036+02:00",
   "ser_drama": "2026-12-10T17:05:55.629931+02:00",
   "ser_scifi": "2026-12-10T17:24:05.557471+02:00",
   "ser_mystery": "2026-12-10T18:00:53.273686+02:00"
