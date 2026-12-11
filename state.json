@@ -776,7 +776,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-12T00:17:04.380401+02:00",
+ "gh_beat": "2026-12-12T00:23:30.003727+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -30938,7 +30938,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "840c8ca6d6b6",
+  "gs": "4f623b760ebf",
   "quiz_pool.json": "a935fd18c6f8",
   "fact.png": "3d41f00830fd",
   "sexed.json": "76139b70a744",
@@ -51776,7 +51776,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-11",
  "silpo_week": "2026-50",
- "sbm_at": 1797027429.373585,
+ "sbm_at": 1797027813.794519,
  "sbm_hist": [
   [
    "12:30",
@@ -55788,14 +55788,14 @@
    ]
   },
   "📏 Розміри брендів": {
-   "t": "11.12 21:22",
-   "ts": 1797016962,
+   "t": "12.12 00:29",
+   "ts": 1797028147,
    "ok": true,
-   "d": 282.2,
+   "d": 333.7,
    "l": [
-    "Gemini gemma-4-26b-a4b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL",
-    "Gemini gemma-4-26b-a4b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL",
-    "📏 Розміри «Reserved»: офіційну таблицю не зчитано (денний ліміт Gemini) — повтор за 3 дні"
+    "Gemini gemma-4-31b-it: The read operation timed out",
+    "Gemini gemma-4-26b-a4b-it: The read operation timed out",
+    "📏 Розміри «Uniqlo»: офіційну таблицю не зчитано (денний ліміт Gemini) — повтор за 3 дні"
    ]
   },
   "🧴 Аромати: розділи": {
@@ -55899,7 +55899,7 @@
   "H&M": 1796994487.431425,
   "Mango": 1794673234.738712,
   "Reserved": 1794684162.4726412,
-  "Uniqlo": 1793779581.3559515,
+  "Uniqlo": 1794695347.4649587,
   "LC Waikiki": 1793866025.1871066,
   "Bershka": 1793952373.5717342,
   "Pull&Bear": 1794038791.8417475,
@@ -55924,7 +55924,7 @@
   "Timberland": 1794627728.916122,
   "Dr. Martens": 1794639202.7604392
  },
- "szb_t": 1797016680.2760336,
+ "szb_t": 1797027813.7946434,
  "sbm_off": 1796511359.8922932,
  "net_good": {
   "Triolan": {
@@ -56249,7 +56249,7 @@
   "n": {
    "ideas_build": 7,
    "toys_build": 13,
-   "sizes_build": 4
+   "sizes_build": 5
   }
  },
  "thr_note": "2026-12",
