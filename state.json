@@ -772,7 +772,7 @@
   "t95480",
   "t46296"
  ],
- "gh_beat": "2026-12-11T03:15:54.747882+02:00",
+ "gh_beat": "2026-12-11T03:20:50.643639+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3003,14 +3003,14 @@
    "note": ""
   },
   "🥗 ПП-страви": {
-   "at": "11.12 03:15",
-   "ts": 1796951721,
+   "at": "11.12 03:23",
+   "ts": 1796952200,
    "ok": true,
    "note": ""
   },
   "пп-страви": {
-   "at": "11.12 03:15",
-   "ts": 1796951721,
+   "at": "11.12 03:23",
+   "ts": 1796952200,
    "ok": true,
    "note": ""
   },
@@ -31144,7 +31144,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "cfa59dff26bd",
+  "gs": "aa3efe63088f",
   "quiz_pool.json": "7deb48cd0889",
   "fact.png": "3d41f00830fd",
   "sexed.json": "76139b70a744",
@@ -50758,7 +50758,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-09",
  "silpo_week": "2026-50",
- "sbm_at": 1796951546.1674974,
+ "sbm_at": 1796952053.7732906,
  "sbm_hist": [
   [
    "12:30",
@@ -54458,13 +54458,13 @@
    ]
   },
   "🥗 ПП-страви": {
-   "t": "11.12 03:15",
-   "ts": 1796951721,
+   "t": "11.12 03:23",
+   "ts": 1796952200,
    "ok": true,
-   "d": 146.7,
+   "d": 144.6,
    "l": [
-    "Gemini gemma-4-31b-it: 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Thinking level is not supported for this model.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
-    "ПП-страви: прибрано з неправдоподібним КБЖВ — 1: ['Куркума-лате']",
+    "Gemini gemma-4-26b-a4b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL",
+    "ПП-страви: прибрано з неправдоподібним КБЖВ — 1: ['Куркумовий лате']",
     "ПП-страви: усього 258 (🌍 108, 🇺🇦 150, 🇷🇺 0), нових за запуск 1"
    ]
   },
