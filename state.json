@@ -772,7 +772,7 @@
   "t95480",
   "t46296"
  ],
- "gh_beat": "2026-12-11T06:45:56.515595+02:00",
+ "gh_beat": "2026-12-11T06:50:55.154778+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3003,14 +3003,14 @@
    "note": ""
   },
   "🥗 ПП-страви": {
-   "at": "11.12 06:43",
-   "ts": 1796964200,
+   "at": "11.12 06:53",
+   "ts": 1796964802,
    "ok": true,
    "note": ""
   },
   "пп-страви": {
-   "at": "11.12 06:43",
-   "ts": 1796964200,
+   "at": "11.12 06:53",
+   "ts": 1796964802,
    "ok": true,
    "note": ""
   },
@@ -31174,7 +31174,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "6366cf61970f",
+  "gs": "fcf6a059fd70",
   "quiz_pool.json": "7deb48cd0889",
   "fact.png": "3d41f00830fd",
   "sexed.json": "76139b70a744",
@@ -51252,7 +51252,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-09",
  "silpo_week": "2026-50",
- "sbm_at": 1796964361.6074429,
+ "sbm_at": 1796964658.2216687,
  "sbm_hist": [
   [
    "12:30",
@@ -54952,13 +54952,13 @@
    ]
   },
   "🥗 ПП-страви": {
-   "t": "11.12 06:43",
-   "ts": 1796964200,
+   "t": "11.12 06:53",
+   "ts": 1796964802,
    "ok": true,
-   "d": 144.9,
+   "d": 142.4,
    "l": [
-    "Gemini gemma-4-31b-it: 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Thinking level is not supported for this model.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
-    "ПП-страви: прибрано з неправдоподібним КБЖВ — 1: ['Куркума-лате']",
+    "Gemini gemma-4-31b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n ",
+    "ПП-страви: прибрано з неправдоподібним КБЖВ — 1: ['Куркумова латте (Золоте молоко)']",
     "ПП-страви: усього 258 (🌍 108, 🇺🇦 150, 🇷🇺 0), нових за запуск 1"
    ]
   },
