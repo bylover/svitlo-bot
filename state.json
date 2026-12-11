@@ -772,7 +772,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-11T09:30:50.440576+02:00",
+ "gh_beat": "2026-12-11T09:35:49.352824+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -787,7 +787,7 @@
   "emergency": false,
   "city_emergency": false,
   "city_text": "Повідомити про аварійні ситуації",
-  "checked": "2026-12-11T09:23:03.222120+02:00",
+  "checked": "2026-12-11T09:33:03.223390+02:00",
   "address": "вул. Кульженків Сім’ї, 35",
   "street_ok": "вул. Кульженків Сім’ї",
   "planned": false
@@ -3003,14 +3003,14 @@
    "note": ""
   },
   "🥗 ПП-страви": {
-   "at": "11.12 09:32",
-   "ts": 1796974340,
+   "at": "11.12 09:37",
+   "ts": 1796974675,
    "ok": true,
    "note": ""
   },
   "пп-страви": {
-   "at": "11.12 09:32",
-   "ts": 1796974340,
+   "at": "11.12 09:37",
+   "ts": 1796974675,
    "ok": true,
    "note": ""
   },
@@ -30950,7 +30950,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "4ca76c4f62b4",
+  "gs": "8b81c2ef18d1",
   "quiz_pool.json": "7deb48cd0889",
   "fact.png": "3d41f00830fd",
   "sexed.json": "76139b70a744",
@@ -51279,7 +51279,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-09",
  "silpo_week": "2026-50",
- "sbm_at": 1796974253.8772552,
+ "sbm_at": 1796974552.393163,
  "sbm_hist": [
   [
    "12:30",
@@ -54979,12 +54979,12 @@
    ]
   },
   "🥗 ПП-страви": {
-   "t": "11.12 09:32",
-   "ts": 1796974340,
+   "t": "11.12 09:37",
+   "ts": 1796974675,
    "ok": true,
-   "d": 85.7,
+   "d": 121.8,
    "l": [
-    "Gemini gemma-4-31b-it: 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Thinking level is not supported for this model.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
+    "Gemini gemma-4-31b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n ",
     "ПП-страви: прибрано з неправдоподібним КБЖВ — 1: ['Куркумовий лате']",
     "ПП-страви: усього 258 (🌍 108, 🇺🇦 150, 🇷🇺 0), нових за запуск 1"
    ]
