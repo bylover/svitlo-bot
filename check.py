@@ -112,7 +112,7 @@ GEMINI_KEY = (os.environ.get("GEMINI_KEY") or "").strip()  # безкоштов�
 APIFY_TOKEN = (os.environ.get("APIFY_TOKEN") or "").strip()     # 🧵 Threads (Apify, безкоштовні $5/міс): про що говорять в UA
 GEMINI_KEY_BG = (os.environ.get("GEMINI_KEY_BG") or "").strip()   # окремий проєкт для фонових збірок (свій денний ліміт); спершу він, потім основний
 GEMINI_MODELS = [m.strip() for m in (os.environ.get("GEMINI_MODEL") or "").split(",") if m.strip()] or \
-    ["gemini-3.8-flash", "gemini-flash-latest", "gemini-flash-lite-latest", "gemma-4-31b-it", "gemma-4-26b-a4b-it"]   # Gemma — запас: окремі денні ліміти на тому ж ключі (~1,5 тис./добу кожна)
+    ["gemini-3.8-flash", "gemini-4-hydrogen", "gemini-flash-latest", "gemini-flash-lite-latest", "gemma-4-31b-it", "gemma-4-26b-a4b-it"]   # Gemma — запас: окремі денні ліміти на тому ж ключі (~1,5 тис./добу кожна)
 GIPHY_KEY = (os.environ.get("GIPHY_KEY") or "").strip()    # безкоштовний ключ developers.giphy.com
 SMM_WEEKDAY, SMM_HOUR = 0, 8                                # SMM і таргет: пн, збираємо з 8:00 (за замовч. надсилаємо о 13:00)
 SMM_SUBS = ["FacebookAds", "PPC", "socialmedia", "TikTokAds", "InstagramMarketing"]   # «Фішки від практиків»
@@ -1493,6 +1493,8 @@ def gemini(prompt: str, json_mode: bool = False, relaxed: bool = False, max_toke
         bk = f"{gkey[-6:]}:{model}"
         if blocked.get(bk, "") > datetime.now(TZ).isoformat():
             continue                                 # денний ліміт моделі на цьому ключі вичерпано
+        if model.startswith("gemma"):
+            cfg.pop("thinkingConfig", None)          # Gemma не підтримує «думання» — одразу без параметра (без зайвої 400)
         for attempt in range(3):                 # перевантаження (503/429) або модель без «думання» — ще спроба
             try:
                 r = http_json(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
@@ -7526,6 +7528,8 @@ def build_silpo(st: dict, now: datetime, branch: str | None = None, label: str |
             hits_ = sorted({it[0]: it for it in hits_}.values(), key=lambda it: -it[6])[:12]
             txt_ = "⭐ <b>Обране в топі акцій Сільпо</b> — нове серед найвигідніших:\n\n" + "\n".join(
                 f"• <code>{esc(it[1])}</code> <a href=\"https://silpo.ua/product/{esc(it[8])}\">🔗</a> — <b>{it[4]:g} ₴</b> <s>{it[5]:g} ₴</s> {esc(it[7] or '')} −{it[6]}%" for it in hits_) + "\n\n<i>Усі акції на обране — 🛒 Сільпо → ⭐ Акції для обраного.</i>"
+            if f"ftop:{cid_}:{day_}" not in claim([f"ftop:{cid_}:{day_}"], 86400):
+                rec_["day"] = day_; sent_[str(cid_)] = rec_; continue   # 🔒 уже надіслав паралельний запуск
             try:
                 send(str(cid_), txt_); rec_["ids"] = (rec_.get("ids") or []) + [str(it[0]) for it in hits_]; rec_["day"] = day_; sent_[str(cid_)] = rec_
             except Exception as e:
@@ -12500,6 +12504,7 @@ def main() -> None:
             jobs += [(cid, text, mk) if cid in family else (cid, plain, None) for cid in audience(topic)]
     DEF_H = {"kino": 11, "yt": 11, "smm": 13, "silpo": 13, "radar": 13}
     DEF_D = {"kino": [KINO_WEEKDAY], "yt": [0], "smm": [SMM_WEEKDAY], "silpo": [SILPO_WEEKDAY], "radar": [0]}   # день виходу; у ⚙️ кожен обирає свої дні
+    due_pd: list = []
     for topic, pd in list(pend.items()):
         if datetime.fromisoformat(pd["exp"]) < now:
             del pend[topic]
@@ -12515,7 +12520,14 @@ def main() -> None:
             if first_run or (now.weekday() in days_ and now.hour >= int(h_)):
                 g_[cid] = pd["id"]
                 if not first_run:
-                    jobs.append((cid, pd["t"], pd["mk"]) if cid in family else (cid, pd["p"], None))
+                    due_pd.append((f"pd:{topic}:{pd['id']}:{cid}", (cid, pd["t"], pd["mk"]) if cid in family else (cid, pd["p"], None)))
+    if due_pd:                                        # 🔒 паралельний запуск (cron + натискання) має свій «got» — бронюємо кожну доставку
+        ok_pd = set()
+        for i_ in range(0, len(due_pd), 200):
+            ok_pd |= claim([k_ for k_, _ in due_pd[i_:i_ + 200]], 8 * 86400)
+        jobs += [j_ for k_, j_ in due_pd if k_ in ok_pd]
+        if len(ok_pd) < len(due_pd):
+            print(f"Тижневі розсилки: {len(due_pd) - len(ok_pd)} уже надіслав паралельний запуск — пропускаю")
     expanded = []                                     # довгі підбірки (Сільпо, SMM) — кількома повідомленнями
     for cid, text, mk in jobs:
         if type(text) is str and (SPLIT in text or "\n§KB:" in text or "\n§KN:" in text or "\n§RT:" in text or "\n§SN:" in text):
@@ -12547,6 +12559,18 @@ def main() -> None:
         else:
             expanded.append((cid, text, mk))
     jobs = expanded
+    if jobs:                                          # 🔒 страховка від дублів: однаковий текст тій самій людині за 10 хв не надсилаємо двічі (два паралельні запуски)
+        keys_ = [f"snd:{c_}:{hashlib.md5(str(t_).encode()).hexdigest()[:14]}" for c_, t_, _ in jobs]
+        ok_k = set()
+        for i_ in range(0, len(keys_), 200):
+            ok_k |= claim(keys_[i_:i_ + 200], 600)
+        seen_k, jobs_ = set(), []
+        for k_, j_ in zip(keys_, jobs):
+            if k_ in ok_k and k_ not in seen_k:
+                seen_k.add(k_); jobs_.append(j_)
+        if len(jobs_) < len(jobs):
+            print(f"Дублі: {len(jobs) - len(jobs_)} повідомл. уже надіслано (паралельний запуск або повтор у черзі) — пропускаю")
+        jobs = jobs_
     removed: set[str] = set()
     for cid, text, mk in jobs:
         if cid in removed:
