@@ -772,7 +772,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-11T11:21:09.706592+02:00",
+ "gh_beat": "2026-12-11T11:27:01.335513+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -783,11 +783,11 @@
   "groups": [
    "GPV3.1"
   ],
-  "updated": "11:03 11.12.2026",
+  "updated": "11:17 11.12.2026",
   "emergency": false,
   "city_emergency": false,
   "city_text": "Повідомити про аварійні ситуації",
-  "checked": "2026-12-11T11:13:00.636292+02:00",
+  "checked": "2026-12-11T11:23:07.086198+02:00",
   "address": "вул. Кульженків Сім’ї, 35",
   "street_ok": "вул. Кульженків Сім’ї",
   "planned": false
@@ -30963,7 +30963,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "2b953603ecb8",
+  "gs": "431cf085b999",
   "quiz_pool.json": "7deb48cd0889",
   "fact.png": "3d41f00830fd",
   "sexed.json": "76139b70a744",
@@ -51292,7 +51292,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-11",
  "silpo_week": "2026-50",
- "sbm_at": 1796980872.8249388,
+ "sbm_at": 1796981224.2156808,
  "sbm_hist": [
   [
    "12:30",
@@ -54803,7 +54803,7 @@
  "warned": "2026-11-13",
  "toyn_week": "202650",
  "toys_v": 3,
- "toys_last": 1796980034.110417,
+ "toys_last": 1796981225.71433,
  "toy_ban": [],
  "aro_v": 2,
  "arob_v": 2,
@@ -54815,7 +54815,7 @@
  "yt_v": 4,
  "toycat_last": 1796974914.457123,
  "toy_la": {
-  "dildo": 1796968148.4254503,
+  "dildo": 1796981225.7143314,
   "kegel": 1796880357.7562332,
   "sleeve": 1796973656.380004,
   "plug": 1796870572.1378021,
@@ -55189,12 +55189,12 @@
    ]
   },
   "🧸 Іграшки 18+": {
-   "t": "11.12 11:13",
-   "ts": 1796980382,
+   "t": "11.12 11:38",
+   "ts": 1796981921,
    "ok": true,
-   "d": 350.0,
+   "d": 696.3,
    "l": [
-    "Gemini gemma-4-31b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n ",
+    "Gemini gemma-4-31b-it: The read operation timed out",
     "Gemini gemma-4-26b-a4b-it: The read operation timed out",
     "Запасна модель: The read operation timed out"
    ]
@@ -55760,7 +55760,7 @@
   "day": "2026-12-11",
   "n": {
    "ideas_build": 3,
-   "toys_build": 3
+   "toys_build": 4
   }
  },
  "thr_note": "2026-12",
