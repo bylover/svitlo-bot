@@ -775,7 +775,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-11T12:49:31.445189+02:00",
+ "gh_beat": "2026-12-11T12:55:31.507165+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -30968,7 +30968,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "3d6ae11366e4",
+  "gs": "f7835ce8e6b7",
   "quiz_pool.json": "7deb48cd0889",
   "fact.png": "3d41f00830fd",
   "sexed.json": "76139b70a744",
@@ -51297,7 +51297,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-11",
  "silpo_week": "2026-50",
- "sbm_at": 1796986174.4828887,
+ "sbm_at": 1796986536.744843,
  "sbm_hist": [
   [
    "12:30",
@@ -54808,14 +54808,14 @@
  "warned": "2026-11-13",
  "toyn_week": "202650",
  "toys_v": 3,
- "toys_last": 1796984667.5807931,
+ "toys_last": 1796986541.4450984,
  "toy_ban": [],
  "aro_v": 2,
  "arob_v": 2,
  "aro_sub_s": 5,
  "aro_sub_k": 4,
  "jobs_last": 1796979983.9651601,
- "nmt_last": 1796984664.7284002,
+ "nmt_last": 1796986537.6215572,
  "kino_v": 2,
  "yt_v": 4,
  "toycat_last": 1796984903.5804815,
@@ -54827,7 +54827,7 @@
   "game": 1796473572.7170846,
   "lubew": 1796856284.413714,
   "lubeh": 1796466064.6087081,
-  "lubewarm": 1796971282.9194827,
+  "lubewarm": 1796986541.4450996,
   "liquid": 1796856464.8861713,
   "massage": 1796538953.9013186,
   "vac": 1796895447.6939652,
@@ -55194,14 +55194,14 @@
    ]
   },
   "🧸 Іграшки 18+": {
-   "t": "11.12 12:28",
-   "ts": 1796984903,
+   "t": "11.12 13:04",
+   "ts": 1796987089,
    "ok": true,
-   "d": 236.7,
+   "d": 549.3,
    "l": [
-    "Gemini gemma-4-26b-a4b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL",
-    "Gemini gemma-4-31b-it: 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Thinking level is not supported for this model.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
-    "🧸 «wear» 📱 Для носіння та з додатком: ШІ (Gemma (фоновий ключ)) 15 → у топі 15 · ✗ 1 (вид 1) · готово розділів 36/36"
+    "Gemini gemma-4-31b-it: The read operation timed out",
+    "Gemini gemma-4-26b-a4b-it: The read operation timed out",
+    "Запасна модель: The read operation timed out"
    ]
   },
   "🎯 Вікторини": {
@@ -55767,7 +55767,7 @@
   "day": "2026-12-11",
   "n": {
    "ideas_build": 6,
-   "toys_build": 6,
+   "toys_build": 8,
    "sizes_build": 1
   }
  },
