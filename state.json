@@ -776,7 +776,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-11T18:25:51.701488+02:00",
+ "gh_beat": "2026-12-11T18:33:38.694002+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3014,14 +3014,14 @@
    "note": ""
   },
   "🥗 ПП-страви": {
-   "at": "11.12 18:24",
-   "ts": 1797006258,
+   "at": "11.12 18:36",
+   "ts": 1797007004,
    "ok": true,
    "note": ""
   },
   "пп-страви": {
-   "at": "11.12 18:24",
-   "ts": 1797006258,
+   "at": "11.12 18:36",
+   "ts": 1797007004,
    "ok": true,
    "note": ""
   },
@@ -31025,7 +31025,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "a4b414cb6501",
+  "gs": "31afae7f9974",
   "quiz_pool.json": "a935fd18c6f8",
   "fact.png": "3d41f00830fd",
   "sexed.json": "76139b70a744",
@@ -51535,7 +51535,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-11",
  "silpo_week": "2026-50",
- "sbm_at": 1797006355.8995638,
+ "sbm_at": 1797006822.036012,
  "sbm_hist": [
   [
    "12:30",
@@ -55061,7 +55061,7 @@
  "aro_sub_s": 5,
  "aro_sub_k": 4,
  "jobs_last": 1797002760.4908223,
- "nmt_last": 1797006356.6975718,
+ "nmt_last": 1797006822.7424073,
  "kino_v": 2,
  "yt_v": 4,
  "toycat_last": 1797006090.0373793,
@@ -55245,12 +55245,12 @@
    ]
   },
   "🥗 ПП-страви": {
-   "t": "11.12 18:24",
-   "ts": 1797006258,
+   "t": "11.12 18:36",
+   "ts": 1797007004,
    "ok": true,
-   "d": 164.4,
+   "d": 177.7,
    "l": [
-    "Gemini gemma-4-26b-a4b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL",
+    "Gemini gemma-4-31b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n ",
     "ПП-страви: прибрано з неправдоподібним КБЖВ — 1: ['Куркумова лате']",
     "ПП-страви: усього 258 (🌍 108, 🇺🇦 150, 🇷🇺 0), нових за запуск 1"
    ]
