@@ -776,7 +776,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-12T13:09:48.909750+02:00",
+ "gh_beat": "2026-12-12T13:17:03.532846+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -30831,7 +30831,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "2507ed47a111",
+  "gs": "a9bf2f186e15",
   "quiz_pool.json": "a935fd18c6f8",
   "fact.png": "3d41f00830fd",
   "sexed.json": "76139b70a744",
@@ -52225,7 +52225,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-12",
  "silpo_week": "2026-50",
- "sbm_at": 1797073792.2605114,
+ "sbm_at": 1797074226.7221758,
  "sbm_hist": [
   [
    "12:30",
@@ -52813,7 +52813,7 @@
   }
  },
  "sbm_grp": {},
- "net_at": 1797073792.2605197,
+ "net_at": 1797074226.7221842,
  "net_asn": {
   "triolan": [
    "13188",
@@ -55744,14 +55744,14 @@
  "warned": "2026-11-13",
  "toyn_week": "202650",
  "toys_v": 3,
- "toys_last": 1797073828.8935268,
+ "toys_last": 1797074245.3701596,
  "toy_ban": [],
  "aro_v": 2,
  "arob_v": 2,
  "aro_sub_s": 5,
  "aro_sub_k": 4,
  "jobs_last": 1797069966.6260166,
- "nmt_last": 1797073826.0129013,
+ "nmt_last": 1797074242.775587,
  "kino_v": 2,
  "yt_v": 4,
  "toycat_last": 1797063974.6146631,
@@ -55777,7 +55777,7 @@
   "lubes": 1796889848.7737277,
   "vib": 1796964053.3790784,
   "new": 1797070013.805997,
-  "puls": 1797073828.8935273,
+  "puls": 1797074245.3701603,
   "prost": 1796421361.3853776,
   "strap": 1796858208.466241,
   "couple": 1796826438.2631843,
@@ -55944,10 +55944,10 @@
    ]
   },
   "🌐 Мережі провайдерів": {
-   "t": "12.12 13:10",
-   "ts": 1797073825,
+   "t": "12.12 13:17",
+   "ts": 1797074242,
    "ok": true,
-   "d": 33.1,
+   "d": 15.6,
    "l": [
     "Мережі: Triolan ok (AS13188), SunNet ok (AS47889), Київстар ok (AS15895), Воля ok (AS25229), Ланет ok (AS39608), Датагруп ok (AS3326), Укртелеком ok (AS6849), Vodafone ok (AS21497), lifecell ok (AS34058)"
    ]
@@ -56130,12 +56130,12 @@
    ]
   },
   "🧸 Іграшки 18+": {
-   "t": "12.12 13:16",
-   "ts": 1797074196,
+   "t": "12.12 13:23",
+   "ts": 1797074639,
    "ok": true,
-   "d": 368.0,
+   "d": 394.5,
    "l": [
-    "Gemini gemma-4-26b-a4b-it: The read operation timed out",
+    "Gemini gemma-4-31b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n ",
     "Gemini gemma-4-31b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n ",
     "🧸 «puls» 🔁 Пульсатори (thrusting): ШІ (Gemma (фоновий ключ)) 15 → у топі 2 · ✗ 13 (вид 13) · готово розділів 36/36"
    ]
@@ -56383,39 +56383,39 @@
  "net_good": {
   "Triolan": {
    "st": "ok",
-   "at": "12.12 13:09"
+   "at": "12.12 13:17"
   },
   "SunNet": {
    "st": "ok",
-   "at": "12.12 13:09"
+   "at": "12.12 13:17"
   },
   "Київстар": {
    "st": "ok",
-   "at": "12.12 13:09"
+   "at": "12.12 13:17"
   },
   "Воля": {
    "st": "ok",
-   "at": "12.12 13:09"
+   "at": "12.12 13:17"
   },
   "Ланет": {
    "st": "ok",
-   "at": "12.12 13:09"
+   "at": "12.12 13:17"
   },
   "Датагруп": {
    "st": "ok",
-   "at": "12.12 13:09"
+   "at": "12.12 13:17"
   },
   "Укртелеком": {
    "st": "ok",
-   "at": "12.12 13:09"
+   "at": "12.12 13:17"
   },
   "Vodafone": {
    "st": "ok",
-   "at": "12.12 13:09"
+   "at": "12.12 13:17"
   },
   "lifecell": {
    "st": "ok",
-   "at": "12.12 13:09"
+   "at": "12.12 13:17"
   }
  },
  "gq_tr_off": 1796745107.6620767,
