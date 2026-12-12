@@ -776,7 +776,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-12T06:35:54.645108+02:00",
+ "gh_beat": "2026-12-12T06:40:51.035602+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3007,14 +3007,14 @@
    "note": ""
   },
   "🥗 ПП-страви": {
-   "at": "12.12 06:34",
-   "ts": 1797050048,
+   "at": "12.12 06:42",
+   "ts": 1797050576,
    "ok": true,
    "note": ""
   },
   "пп-страви": {
-   "at": "12.12 06:34",
-   "ts": 1797050048,
+   "at": "12.12 06:42",
+   "ts": 1797050576,
    "ok": true,
    "note": ""
   },
@@ -3037,8 +3037,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "12.12 06:37",
-   "ts": 1797050240,
+   "at": "12.12 06:44",
+   "ts": 1797050697,
    "ok": true,
    "note": ""
   },
@@ -30956,7 +30956,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "625900a16a8f",
+  "gs": "3e77bfa28506",
   "quiz_pool.json": "a935fd18c6f8",
   "fact.png": "3d41f00830fd",
   "sexed.json": "76139b70a744",
@@ -51820,6 +51820,68 @@
    ],
    "ov": "Історія про три абсолютно різні американські сім’ї: Клер — мати-домогосподарка у звичайній традиційній сім’ї, її батько Джей одружений із жінкою, що майже у два рази молодша за нього та брат Мітчелл який разом зі своїм п",
    "poster": "https://image.tmdb.org/t/p/w500/sfkx2c5DyfumT7vnNvnxbL1h7VU.jpg"
+  },
+  "t307423": {
+   "title": "Doménica Montero",
+   "year": "2025",
+   "rating": 8.3,
+   "genres": [
+    "Драма",
+    "Мильна опера"
+   ],
+   "g": [
+    18,
+    10766
+   ],
+   "ov": "A respected and renowned businesswoman and philanthropist, considered one of the most sought-after brides in the country, who is left at the altar on her wedding day. Humiliated, betrayed, and turned into a target of pub",
+   "poster": "https://image.tmdb.org/t/p/w500/A02M5F5DcQ3glHrvBUSGnzTlvW1.jpg"
+  },
+  "t285838": {
+   "title": "Якби бажання вбивали",
+   "year": "2026",
+   "rating": 8.0,
+   "genres": [
+    "Драма",
+    "Детектив"
+   ],
+   "g": [
+    18,
+    9648
+   ],
+   "ov": "Таємничий застосунок обіцяє здійснення бажань, а потім запускає відлік до смерті. Потрапивши в цю пастку, група підлітків мусить розірвати смертельний ланцюг, щоб вижити.",
+   "poster": "https://image.tmdb.org/t/p/w500/oKSt05GBc2ZZ5G2BxTqLikNml1V.jpg"
+  },
+  "t229480": {
+   "title": "손해 보기 싫어서",
+   "year": "2024",
+   "rating": 7.5,
+   "genres": [
+    "Драма",
+    "Комедія"
+   ],
+   "g": [
+    18,
+    35
+   ],
+   "ov": "Son Hae-yeong seeks out a fake wedding with her neighbourhood convenience store employee, Kim Ji-uk, to avoid missing out on a promotion.",
+   "poster": "https://image.tmdb.org/t/p/w500/9Us60HDlGuNm52xFPA4C8xStK0F.jpg"
+  },
+  "t252372": {
+   "title": "Вбивайте усвідомлено",
+   "year": "2024",
+   "rating": 7.4,
+   "genres": [
+    "Драма",
+    "Комедія",
+    "Кримінал"
+   ],
+   "g": [
+    18,
+    35,
+    80
+   ],
+   "ov": "Мафіозний адвокат Бйорн прагне балансу між роботою та життям і відвідує семінар з усвідомленості, де дізнається про нові стратегії боротьби зі стресом, як-от убивство.",
+   "poster": "https://image.tmdb.org/t/p/w500/nXFaUkUj1M1lJfBJxcOudMT5XuV.jpg"
   }
  },
  "cofid_pushed": "07.12.2026",
@@ -51943,7 +52005,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-12",
  "silpo_week": "2026-50",
- "sbm_at": 1797050159.6024914,
+ "sbm_at": 1797050454.8597057,
  "sbm_hist": [
   [
    "12:30",
@@ -55469,7 +55531,7 @@
  "aro_sub_s": 5,
  "aro_sub_k": 4,
  "jobs_last": 1797046821.8138363,
- "nmt_last": 1797048743.419249,
+ "nmt_last": 1797050455.3587039,
  "kino_v": 2,
  "yt_v": 4,
  "toycat_last": 1797050161.9152598,
@@ -55651,10 +55713,10 @@
    ]
   },
   "🥗 ПП-страви": {
-   "t": "12.12 06:34",
-   "ts": 1797050048,
+   "t": "12.12 06:42",
+   "ts": 1797050576,
    "ok": true,
-   "d": 117.5,
+   "d": 118.3,
    "l": [
     "ПП-страви (РФ): посилань 29, нових рецептів 0",
     "ПП-страви: прибрано з неправдоподібним КБЖВ — 1: ['Куркума-лате']",
@@ -55693,13 +55755,14 @@
    ]
   },
   "🍿 Кіно: пули": {
-   "t": "12.12 06:37",
-   "ts": 1797050240,
+   "t": "12.12 06:44",
+   "ts": 1797050697,
    "ok": true,
-   "d": 76.3,
+   "d": 121.3,
    "l": [
-    "Gemini gemma-4-31b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n ",
-    "Кіно: пул «ser_hot» — 13 кандидатів"
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
+    "Кіно: пул «ser_new» — 25 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
@@ -56401,7 +56464,7 @@
   "ser_best": "2026-12-12T06:00:49.846568+02:00",
   "ser_gems": "2026-12-12T06:25:47.384070+02:00",
   "ser_hot": "2026-12-12T06:35:54.746041+02:00",
-  "ser_new": "2026-12-11T16:50:52.976154+02:00",
+  "ser_new": "2026-12-12T06:40:51.161862+02:00",
   "ser_crime": "2026-12-11T16:55:54.082822+02:00",
   "ser_comedy": "2026-12-11T17:10:53.383909+02:00",
   "ser_drama": "2026-12-11T17:50:43.998221+02:00",
