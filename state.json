@@ -776,7 +776,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-12T12:18:25.226633+02:00",
+ "gh_beat": "2026-12-12T12:25:32.030600+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -30831,7 +30831,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "1d18d02df4a0",
+  "gs": "4b5ec5b587a8",
   "quiz_pool.json": "a935fd18c6f8",
   "fact.png": "3d41f00830fd",
   "sexed.json": "76139b70a744",
@@ -52225,7 +52225,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-12",
  "silpo_week": "2026-50",
- "sbm_at": 1797070708.5502682,
+ "sbm_at": 1797071137.1974475,
  "sbm_hist": [
   [
    "12:30",
@@ -55744,7 +55744,7 @@
  "warned": "2026-11-13",
  "toyn_week": "202650",
  "toys_v": 3,
- "toys_last": 1797070013.8059955,
+ "toys_last": 1797071139.120579,
  "toy_ban": [],
  "aro_v": 2,
  "arob_v": 2,
@@ -55783,7 +55783,7 @@
   "couple": 1796826438.2631843,
   "remote": 1797069415.4469414,
   "clean": 1796882206.956084,
-  "pump": 1797065640.2544587,
+  "pump": 1797071139.120581,
   "bdsm": 1796860093.9900944,
   "lubecool": 1796846067.0453565,
   "lubeanal": 1796900108.5931084,
@@ -56130,14 +56130,14 @@
    ]
   },
   "🧸 Іграшки 18+": {
-   "t": "12.12 12:14",
-   "ts": 1797070462,
+   "t": "12.12 12:30",
+   "ts": 1797071433,
    "ok": true,
-   "d": 449.3,
+   "d": 296.0,
    "l": [
     "Gemini gemma-4-26b-a4b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL",
-    "Gemini gemma-4-26b-a4b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL",
-    "🧸 «remote» 🌍 Іграшки на відстані: ШІ (запасна модель) 15 → у топі 15 · ✗ 1 (вид 1) · готово розділів 36/36"
+    "Gemini gemma-4-31b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n ",
+    "🧸 «pump» ⬆️ Помпи: ШІ (Gemma (фоновий ключ)) 8 → у топі 14 · ✗ 0 · готово розділів 36/36"
    ]
   },
   "🎯 Вікторини": {
@@ -56699,7 +56699,7 @@
  "gem_used": {
   "day": "2026-12-12",
   "n": {
-   "toys_build": 9,
+   "toys_build": 10,
    "ideas_build": 4
   }
  },
