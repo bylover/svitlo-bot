@@ -776,7 +776,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-12T09:15:59.564030+02:00",
+ "gh_beat": "2026-12-12T09:20:51.763702+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3007,14 +3007,14 @@
    "note": ""
   },
   "🥗 ПП-страви": {
-   "at": "12.12 09:19",
-   "ts": 1797059965,
+   "at": "12.12 09:24",
+   "ts": 1797060259,
    "ok": true,
    "note": ""
   },
   "пп-страви": {
-   "at": "12.12 09:19",
-   "ts": 1797059965,
+   "at": "12.12 09:24",
+   "ts": 1797060259,
    "ok": true,
    "note": ""
   },
@@ -15967,10 +15967,7 @@
   "iDpywg:gemini-flash-latest": "2026-12-12T10:05:00+02:00",
   "iDpywg:gemini-flash-lite-latest": "2026-12-12T10:05:00+02:00",
   "Nz9lkQ:gemini-4-hydrogen": "2026-12-12T10:05:00+02:00",
-  "iDpywg:gemini-4-hydrogen": "2026-12-12T10:05:00+02:00",
-  "Nz9lkQ:gemma-4-31b-it": "2026-12-12T09:15:00.894433+02:00",
-  "Nz9lkQ:gemma-4-26b-a4b-it": "2026-12-12T09:15:05.579568+02:00",
-  "iDpywg:gemma-4-31b-it": "2026-12-12T09:15:09.173258+02:00"
+  "iDpywg:gemini-4-hydrogen": "2026-12-12T10:05:00+02:00"
  },
  "omdb_cache": {
   "tt39325975": [
@@ -30825,7 +30822,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "b832516f67ca",
+  "gs": "f56031a4c42a",
   "quiz_pool.json": "a935fd18c6f8",
   "fact.png": "3d41f00830fd",
   "sexed.json": "76139b70a744",
@@ -52118,7 +52115,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-12",
  "silpo_week": "2026-50",
- "sbm_at": 1797059762.6135347,
+ "sbm_at": 1797060055.9726467,
  "sbm_hist": [
   [
    "12:30",
@@ -55826,10 +55823,10 @@
    ]
   },
   "🥗 ПП-страви": {
-   "t": "12.12 09:19",
-   "ts": 1797059965,
+   "t": "12.12 09:24",
+   "ts": 1797060259,
    "ok": true,
-   "d": 177.0,
+   "d": 202.1,
    "l": [
     "Gemini gemma-4-31b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n ",
     "ПП-страви: прибрано з неправдоподібним КБЖВ — 1: ['Куркума-лате']",
