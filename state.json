@@ -776,7 +776,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-12T08:35:34.773919+02:00",
+ "gh_beat": "2026-12-12T08:43:24.369093+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -787,11 +787,11 @@
   "groups": [
    "GPV3.1"
   ],
-  "updated": "08:19 12.12.2026",
+  "updated": "08:32 12.12.2026",
   "emergency": false,
   "city_emergency": false,
   "city_text": "Повідомити про аварійні ситуації",
-  "checked": "2026-12-12T08:22:58.409856+02:00",
+  "checked": "2026-12-12T08:33:11.987118+02:00",
   "address": "вул. Кульженків Сім’ї, 35",
   "street_ok": "вул. Кульженків Сім’ї",
   "planned": false
@@ -3007,14 +3007,14 @@
    "note": ""
   },
   "🥗 ПП-страви": {
-   "at": "12.12 08:22",
-   "ts": 1797056570,
+   "at": "12.12 08:45",
+   "ts": 1797057949,
    "ok": true,
    "note": ""
   },
   "пп-страви": {
-   "at": "12.12 08:22",
-   "ts": 1797056570,
+   "at": "12.12 08:45",
+   "ts": 1797057949,
    "ok": true,
    "note": ""
   },
@@ -3037,8 +3037,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "12.12 08:42",
-   "ts": 1797057778,
+   "at": "12.12 08:53",
+   "ts": 1797058423,
    "ok": true,
    "note": ""
   },
@@ -30816,7 +30816,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "bcd7f0a31cf9",
+  "gs": "ef01a5fdf151",
   "quiz_pool.json": "a935fd18c6f8",
   "fact.png": "3d41f00830fd",
   "sexed.json": "76139b70a744",
@@ -51939,22 +51939,35 @@
    "ov": "1896 рік. В Нью-Йорку відбуваються жорстокі вбивства дітей, але поліція не поспішає з пошуками вбивці. Після чергового випадку за справу беруться психіатр-алієніст Ласло Крайцлер і його друг Джон Мур. Комісар поліції Тео",
    "poster": "https://image.tmdb.org/t/p/w500/kQA1x4pqKUAUxzYb8R97mpWwzCI.jpg"
   },
-  "m493529": {
-   "title": "Підземелля і дракони: Честь злодіїв",
-   "year": "2023",
+  "m203801": {
+   "title": "Агенти U.N.C.L.E.",
+   "year": "2015",
    "rating": 7.2,
    "genres": [
-    "Пригоди",
-    "Фентезі",
+    "Комедія",
+    "Бойовик",
+    "Пригоди"
+   ],
+   "g": [
+    35,
+    28,
+    12
+   ],
+   "ov": "Головні герої – агенти спецслужб. Наполеон Соло — кращий співробітник ЦРУ, а Ілля Курякін — наймолодший і дуже перспективний агент КДБ. Непримиренні вороги повинні об'єднатися для виконання загального завдання. Їм доведе",
+   "poster": "https://image.tmdb.org/t/p/w500/yySLEljzdrp7Hc8Cmnpf2e93ulp.jpg"
+  },
+  "m212778": {
+   "title": "Повар на колесах",
+   "year": "2014",
+   "rating": 7.3,
+   "genres": [
     "Комедія"
    ],
    "g": [
-    12,
-    14,
     35
    ],
-   "ov": "Чарівний злодій та група умілих авантюристів вирішують здійснити епічне пограбування, щоб повернути втрачену реліквію. Але все йде шкереберть, коли на шляху героїв постає неочікувана перешкода...",
-   "poster": "https://image.tmdb.org/t/p/w500/hVD5Ko9cewbSXRLh320IYgSK8wz.jpg"
+   "ov": "Карл Каспер – неперевершений кухар, але у нього не склалися стосунки в сім'ї і власник ресторану не дає йому жодної свободи. Він вирішує покинути роботу і купити харчовий фургон, де він зможе готувати власні страви. На х",
+   "poster": "https://image.tmdb.org/t/p/w500/dM6ldPN0aDQtcyLQMZwjz8ICc5a.jpg"
   }
  },
  "cofid_pushed": "07.12.2026",
@@ -52078,7 +52091,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-12",
  "silpo_week": "2026-50",
- "sbm_at": 1797057340.3487735,
+ "sbm_at": 1797057808.2141345,
  "sbm_hist": [
   [
    "12:30",
@@ -52666,7 +52679,7 @@
   }
  },
  "sbm_grp": {},
- "net_at": 1797057340.348783,
+ "net_at": 1797057808.2141435,
  "net_asn": {
   "triolan": [
    "13188",
@@ -55597,7 +55610,7 @@
  "warned": "2026-11-13",
  "toyn_week": "202650",
  "toys_v": 3,
- "toys_last": 1797057357.33952,
+ "toys_last": 1797057824.4811761,
  "toy_ban": [],
  "aro_v": 2,
  "arob_v": 2,
@@ -55607,7 +55620,7 @@
  "nmt_last": 1797056930.2689645,
  "kino_v": 2,
  "yt_v": 4,
- "toycat_last": 1797056220.215157,
+ "toycat_last": 1797057825.3802488,
  "toy_la": {
   "dildo": 1796981966.4757893,
   "kegel": 1796880357.7562332,
@@ -55626,7 +55639,7 @@
   "auto": 1796871671.1382923,
   "ring": 1796518559.655647,
   "together": 1796895088.4945736,
-  "anal": 1797057357.339521,
+  "anal": 1797057824.481177,
   "lubes": 1796889848.7737277,
   "vib": 1796964053.3790784,
   "new": 1797054710.7837238,
@@ -55736,7 +55749,7 @@
   "UCVVNJJXC7TQgPpAjQdgrqNw": "2026-12-07",
   "UCL7Vqph7xNpidbgjmfxpNyg": "2026-12-07"
  },
- "fest_fail": 1797057421.3039825,
+ "fest_fail": 1797058009.2342875,
  "gtr_at": 1797053238.3122346,
  "gq_at": 1796918204.4004655,
  "ideas_at": {
@@ -55748,7 +55761,7 @@
   "k47": 1796459280.9924698,
   "k812": 1796460706.462673,
   "teen": 1796462218.1993659,
-  "gf": 1796430656.3015969,
+  "gf": 1796463823.0918996,
   "fr": 1796432038.3376777,
   "col": 1796433446.7996228,
   "any": 1796434854.8940158,
@@ -55763,7 +55776,7 @@
   "souv": 1796447764.9074311,
   "blk": 1796450040.2394829
  },
- "ideas_t": 1797056217.0167582,
+ "ideas_t": 1797057821.6735425,
  "rz_off": 1796742086.7442734,
  "content_at": 1797056221.161212,
  "ideas_lim_note": "2026-12-09",
@@ -55786,10 +55799,10 @@
    ]
   },
   "🥗 ПП-страви": {
-   "t": "12.12 08:22",
-   "ts": 1797056570,
+   "t": "12.12 08:45",
+   "ts": 1797057949,
    "ok": true,
-   "d": 111.7,
+   "d": 122.9,
    "l": [
     "ПП-страви (РФ): посилань 29, нових рецептів 0",
     "ПП-страви: прибрано з неправдоподібним КБЖВ — 1: ['Куркума-лате']",
@@ -55797,10 +55810,10 @@
    ]
   },
   "🌐 Мережі провайдерів": {
-   "t": "12.12 08:35",
-   "ts": 1797057355,
+   "t": "12.12 08:43",
+   "ts": 1797057821,
    "ok": true,
-   "d": 15.3,
+   "d": 13.5,
    "l": [
     "Мережі: Triolan ok (AS13188), SunNet ok (AS47889), Київстар ok (AS15895), Воля ok (AS25229), Ланет ok (AS39608), Датагруп ok (AS3326), Укртелеком ok (AS6849), Vodafone ok (AS21497), lifecell ok (AS34058)"
    ]
@@ -55828,13 +55841,13 @@
    ]
   },
   "🍿 Кіно: пули": {
-   "t": "12.12 08:42",
-   "ts": 1797057778,
+   "t": "12.12 08:53",
+   "ts": 1797058423,
    "ok": true,
-   "d": 417.2,
+   "d": 474.6,
    "l": [
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_361'}",
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_350'}",
+    "Gemini gemma-4-26b-a4b-it: The read operation timed out",
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
     "Кіно: пул «mix» — 20 кандидатів"
    ]
   },
@@ -56083,12 +56096,12 @@
    ]
   },
   "✨ Подарунки й покупки": {
-   "t": "12.12 08:16",
-   "ts": 1797056218,
+   "t": "12.12 08:43",
+   "ts": 1797057823,
    "ok": true,
-   "d": 1.2,
+   "d": 1.4,
    "l": [
-    "✨ Ідеї «🧑 Підлітку 13–17»: ШІ дав 0 ідей (порожня/некоректна відповідь) — лишаю минулий список"
+    "✨ Ідеї «👭 Подрузі»: ШІ дав 0 ідей (порожня/некоректна відповідь) — лишаю минулий список"
    ]
   },
   "📏 Розміри брендів": {
@@ -56232,39 +56245,39 @@
  "net_good": {
   "Triolan": {
    "st": "ok",
-   "at": "12.12 08:35"
+   "at": "12.12 08:43"
   },
   "SunNet": {
    "st": "ok",
-   "at": "12.12 08:35"
+   "at": "12.12 08:43"
   },
   "Київстар": {
    "st": "ok",
-   "at": "12.12 08:35"
+   "at": "12.12 08:43"
   },
   "Воля": {
    "st": "ok",
-   "at": "12.12 08:35"
+   "at": "12.12 08:43"
   },
   "Ланет": {
    "st": "ok",
-   "at": "12.12 08:35"
+   "at": "12.12 08:43"
   },
   "Датагруп": {
    "st": "ok",
-   "at": "12.12 08:35"
+   "at": "12.12 08:43"
   },
   "Укртелеком": {
    "st": "ok",
-   "at": "12.12 08:35"
+   "at": "12.12 08:43"
   },
   "Vodafone": {
    "st": "ok",
-   "at": "12.12 08:35"
+   "at": "12.12 08:43"
   },
   "lifecell": {
    "st": "ok",
-   "at": "12.12 08:35"
+   "at": "12.12 08:43"
   }
  },
  "gq_tr_off": 1796745107.6620767,
@@ -56522,7 +56535,7 @@
  },
  "smm_prev": "📈 <b>SMM І ТАРГЕТ · ДАЙДЖЕСТ ЗА ТИЖДЕНЬ</b> · 30.11–07.12\n<blockquote>🆕 <b>1.</b> <a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE9MNlpTX3dxd3JpbURWc0FNbjhyZ183VkJNNXZTT1JZNzFUWTljQVA4MHhWbE5hU0laZjFqcXRzb25HNkpDSTNfVktQRDI4ODJN?oc=5\">Реклама в TikTok у 2027 році: стратегія, витрати та найкращі практики – Shopify</a>\n<i>TikTok Ads in 2027: Strategy, Costs &amp; Best Practices - Shopify</i> · 🔤</blockquote>\n<blockquote>🆕 <b>2.</b> <a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxORkpMOWlIbU1YX25fTktJZENfakZaMWJzOXlkT2JnR1dBazBmanhrYlRZcFlzY3R4MnlodUtjTDZSOXg3T3lQa3ZvS0oySnFFR1hieUZtZTZQakJVNnpPQXFvMDljZUFWdFFXdFJVYVlocFZnVUxSNjhpWU9MeW9KWTFKcGpGRFJRckNod3RRRFIyR0ZRT3ZzS3Z0ZTAyME0tQ2lxa3NNdGFuNlFXMThUdjZScFlKS3FleHlGOGV1TQ?oc=5\">ШІ TikTok розширює формати пошуку, креативів і реклами для продавців 06.10.2026 – MediaPost</a>\n<i>TikTok AI Expands Search, Creative, Merchant Ad Formats 10/06/2026 - MediaPost</i> · 🔤</blockquote>\n<blockquote>🆕 <b>3.</b> <a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE4tU2xhQVVIUHZBTVJ3ZEhBazBPSWY1WFJaSWtGXy1jYW9rY1VVOXVZYWptOXc5blZWMmdfTDFMc09EM0pCeXljMXdOUVI4cVNDbjdTWGxJLUJkWkpR?oc=5\">Маркетинг у TikTok у 2026 році: стратегія, поради та приклади – Shopify</a>\n<i>TikTok Marketing in 2026: Strategy, Tips, and Examples - Shopify</i> · 🔤</blockquote>\n<blockquote>🆕 <b>4.</b> <a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE5hUnhiMklaUkhqTW1tQmpJUDlWVGxLWmk4U2QtTWRlU1JVRDNGT01rR1FXUUM1SUJ4TEJxQmc4SExqTFI4ZThEQS1pSzVrV0VKZmtzZS1qZ0xlM0Nk?oc=5\">TikTok для електронної комерції: посібник, поради та приклади (2026) – Shopify</a>\n<i>TikTok for Ecommerce: Guide, Tips, and Examples (2026) - Shopify</i> · 🔤</blockquote>\n<blockquote>🆕 <b>5.</b> <a href=\"https://about.fb.com/news/2026/12/how-to-make-your-posts-go-further-on-threads/\">Дізнайтеся, як зробити так, щоб ваші дописи в Threads мали більший охоплення</a>\n<i>Learn How to Make Your Posts Go Further on Threads</i> · 🔤</blockquote>\n<blockquote>🆕 <b>6.</b> <a href=\"https://www.marketingdive.com/news/advertisers-undervalued-creator-media-by-50b-in-2026-comscore/876519/\">Рекламодавці недооцінили медіаконтент авторів на 50 млрд дол. США у 2026 році: Comscore</a>\n<i>Advertisers undervalued creator media by $50B in 2026: Comscore</i> · 🔤</blockquote>\n<blockquote>🆕 <b>7.</b> <a href=\"https://www.marketingdive.com/news/why-ro-gave-mindy-kaling-creative-control-on-a-glp-1-ad-campaign/876299/\">Чоми компанія Ro надала Мінді Калінг творчий контроль над рекламною кампанією ГПП-1</a>\n<i>Why Ro gave Mindy Kaling creative control on a GLP-1 ad campaign</i> · 🔤</blockquote>\n<blockquote>🆕 <b>8.</b> <a href=\"https://www.marketingdive.com/news/sociable-snapchat-expands-ai-powered-bot-assistance-to-all-advertisers/876292/\">Sociable: Snapchat розширює допомогу ботів на основі ШІ для всіх рекламодавців</a>\n<i>Sociable: Snapchat expands AI-powered bot assistance to all advertisers</i> · 🔤</blockquote>\n<blockquote>🆕 <b>9.</b> <a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxPSzEtR2dqTG44Z2Y5c3BtTGpMU2dnNHpvSlpGSndFR0Q4Mm5lTnhFNzk2cFZxeFRNczVLeUhIWmthbXNoLVQxOXR2cG5JSk9VRWdSVGZEa1AzTlBEWlBHdF9qcC04Sk1JSF9xeEJlam1jY01KRklsWmRxdEdZVkNtLVR6T2JtdkdWN2dJa0hKRFdlMThkdy1UMmgybTd3MGdqSUNxS2JtWG43MnlrN1RLbjVoNGpBbnk0QW9QVmxrWUNXOHpK?oc=5\">Facebook активніше просуває онлайн-знайомства за допомогою ШІ та оновлень Instagram – Bloomberg.com</a>\n<i>Facebook Pushes Deeper Into Online Dating With AI, Instagram Updates - Bloomberg.com</i> · 🔤</blockquote>\n<blockquote>🆕 <b>10.</b> <a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE44VUY2XzFaVXhURUtGeElia3pUWnFKTnlYMmdRMjdLT3R6VjY4OGV0SDQtMHYzcDFQNm5Ua0Q1WFgxLXpVLXBIX0ttNDZEQTZhYWFKa3d6MkYxMUluRHQ2ZUNZN1JUc3V3?oc=5\">Instagram розширює функції шопінгу, щоб конкурувати з Amazon – Mashable</a>\n<i>Instagram expands shopping features to take on Amazon - Mashable</i> · 🔤</blockquote>\n\n<i>🆕 нова функція · 🎯 реклама · 📊 алгоритми · 👀 тести й чутки</i>\n<i>🔤 ШІ недоступний — заголовки перекладено автоматично (MyMemory / Google), без пояснень; 🇬🇧 — не вдалося перекласти</i>\n§RT:smm:202650\n§§\n💬 <b>ФІШКИ ВІД ПРАКТИКІВ</b> · за тиждень\n<blockquote>💬 <b>1. Не робіть висновків про наміри на основі дій у Meta Ads</b> · Jon Loomer · 🔤 автопереклад\n<a href=\"https://www.jonloomer.com/assume-intent-meta-ads/\">джерело</a></blockquote>\n<blockquote>💬 <b>2. Просувайте до 5 дописів в одному оголошенні</b> · Jon Loomer · 🔤 автопереклад\n<a href=\"https://www.jonloomer.com/qvt/promote-up-to-5-posts/\">джерело</a></blockquote>\n<blockquote>💬 <b>3. Оновлення звітності про атрибуцію кліків, що набуває чинності 5 листопада</b> · Jon Loomer · 🔤 автопереклад\n<a href=\"https://www.jonloomer.com/qvt/click-attribution-reporting-update/\">джерело</a></blockquote>\n<blockquote>💬 <b>4. Як розвивати свій бізнес за допомогою реклами на Facebook та Instagram за 5 доларів на день</b> · Social Media Examiner · 🔤 автопереклад\n<a href=\"https://www.socialmediaexaminer.com/how-to-grow-your-business-with-5-a-day-facebook-and-instagram-ads/\">джерело</a></blockquote>\n<blockquote>💬 <b>5. Управління навичками ШІ, агенти Grok Bot Chief of Staff та новини галузі</b> · Social Media Examiner · 🔤 автопереклад\n<a href=\"https://www.socialmediaexaminer.com/ai-skills-management-grok-bot-chief-of-staff-agents-and-industry-news/\">джерело</a></blockquote>\n<blockquote>💬 <b>6. Як створити мозок ШІ: ніколи не пояснюйте, не повторюйте та не завантажуйте повторно</b> · Social Media Examiner · 🔤 автопереклад\n<a href=\"https://www.socialmediaexaminer.com/how-to-build-an-ai-brain-never-re-explain-repeat-or-re-upload-again/\">джерело</a></blockquote>\n<blockquote>💬 <b>7. Редагування рілсів, функції конвертації для TikTok та новини галузі</b> · Social Media Examiner · 🔤 автопереклад\n<a href=\"https://www.socialmediaexaminer.com/reels-edits-tiktok-conversion-features-and-industry-news/\">джерело</a></blockquote>\n<blockquote>💬 <b>8. Як використовувати нові функції коментування в TikTok для пришвидшення конверсії</b> · Social Media Examiner · 🔤 автопереклад\n<a href=\"https://www.socialmediaexaminer.com/how-to-use-new-tiktok-comment-features-to-speed-up-conversion/\">джерело</a></blockquote>\n<blockquote>💬 <b>9. Виправлення результатів роботи ШІ, централізовані робочі простори ШІ та новини галузі</b> · Social Media Examiner · 🔤 автопереклад\n<a href=\"https://www.socialmediaexaminer.com/fixing-ai-output-centralized-ai-workspaces-and-industry-news/\">джерело</a></blockquote>\n<blockquote>💬 <b>10. Найкращий час для публікації в Instagram [дані за 2027 рік]</b> · Hootsuite · 🔤 автопереклад\n<a href=\"https://blog.hootsuite.com/best-time-to-post-on-instagram/\">джерело</a></blockquote>\n§RT:smm:202650p",
  "kp_at": {
-  "mix": "2026-12-12T08:35:35.363553+02:00",
+  "mix": "2026-12-12T08:43:24.559847+02:00",
   "drama": "2026-12-11T19:07:05.018701+02:00",
   "thriller": "2026-12-11T19:17:26.981832+02:00",
   "comedy": "2026-12-11T19:40:51.390089+02:00",
