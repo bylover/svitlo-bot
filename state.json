@@ -776,7 +776,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-12T15:46:36.360675+02:00",
+ "gh_beat": "2026-12-12T15:52:42.315209+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -30906,7 +30906,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "f11b1479b4b2",
+  "gs": "3a476964dfe1",
   "quiz_pool.json": "a935fd18c6f8",
   "fact.png": "3d41f00830fd",
   "sexed.json": "76139b70a744",
@@ -52521,7 +52521,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-12",
  "silpo_week": "2026-50",
- "sbm_at": 1797083199.3952532,
+ "sbm_at": 1797083566.4255486,
  "sbm_hist": [
   [
    "12:30",
@@ -56534,14 +56534,14 @@
    ]
   },
   "📏 Розміри брендів": {
-   "t": "12.12 12:54",
-   "ts": 1797072899,
+   "t": "12.12 15:55",
+   "ts": 1797083715,
    "ok": true,
-   "d": 332.3,
+   "d": 149.0,
    "l": [
     "Gemini gemma-4-26b-a4b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL",
-    "Gemini gemma-4-26b-a4b-it: The read operation timed out",
-    "📏 Розміри «Nike»: офіційну таблицю не зчитано (денний ліміт Gemini) — повтор за 3 дні"
+    "Запасна модель: The read operation timed out",
+    "📏 Розміри «Adidas»: офіційну таблицю не зчитано (денний ліміт Gemini) — повтор за 3 дні"
    ]
   },
   "🧴 Аромати: розділи": {
@@ -56650,7 +56650,7 @@
   "Bershka": 1794717126.6669035,
   "Pull&Bear": 1794728152.530143,
   "Nike": 1794740099.8600373,
-  "Adidas": 1794211555.6937542,
+  "Adidas": 1794750915.4396255,
   "Puma": 1794297998.0054111,
   "New Balance": 1794408394.7126453,
   "Under Armour": 1794470892.5010521,
@@ -56670,7 +56670,7 @@
   "Timberland": 1794627728.916122,
   "Dr. Martens": 1794639202.7604392
  },
- "szb_t": 1797072567.5434031,
+ "szb_t": 1797083566.425693,
  "sbm_off": 1796511359.8922932,
  "net_good": {
   "Triolan": {
@@ -56995,7 +56995,7 @@
   "n": {
    "toys_build": 13,
    "ideas_build": 7,
-   "sizes_build": 1
+   "sizes_build": 2
   }
  },
  "thr_note": "2026-12",
