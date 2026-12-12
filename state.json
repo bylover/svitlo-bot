@@ -776,7 +776,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-12T22:47:49.815469+02:00",
+ "gh_beat": "2026-12-12T22:53:21.009490+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3022,14 +3022,14 @@
    "note": ""
   },
   "🥗 ПП-страви": {
-   "at": "12.12 22:47",
-   "ts": 1797108435,
+   "at": "12.12 22:57",
+   "ts": 1797109030,
    "ok": true,
    "note": ""
   },
   "пп-страви": {
-   "at": "12.12 22:47",
-   "ts": 1797108435,
+   "at": "12.12 22:57",
+   "ts": 1797109030,
    "ok": true,
    "note": ""
   },
@@ -3202,8 +3202,8 @@
    "note": "208 постів"
   },
   "🔥 Тренди Google": {
-   "at": "12.12 19:53",
-   "ts": 1797097991,
+   "at": "12.12 22:54",
+   "ts": 1797108876,
    "ok": true,
    "note": "10 у RSS"
   },
@@ -30936,7 +30936,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "bd09fca7377a",
+  "gs": "eab9d4f76e5f",
   "quiz_pool.json": "a935fd18c6f8",
   "fact.png": "3d41f00830fd",
   "sexed.json": "76139b70a744",
@@ -52883,7 +52883,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-12",
  "silpo_week": "2026-50",
- "sbm_at": 1797108474.1333048,
+ "sbm_at": 1797108804.3730876,
  "sbm_hist": [
   [
    "12:30",
@@ -56409,7 +56409,7 @@
  "aro_sub_s": 5,
  "aro_sub_k": 4,
  "jobs_last": 1797106742.2286096,
- "nmt_last": 1797107154.9688728,
+ "nmt_last": 1797108876.9745357,
  "kino_v": 2,
  "yt_v": 4,
  "toycat_last": 1797108476.0399482,
@@ -56542,7 +56542,7 @@
   "UCL7Vqph7xNpidbgjmfxpNyg": "2026-12-07"
  },
  "fest_fail": 1797107782.8431926,
- "gtr_at": 1797097898.5167525,
+ "gtr_at": 1797108804.373152,
  "gq_at": 1797091606.291989,
  "ideas_at": {
   "wife": 1796487972.1903298,
@@ -56591,13 +56591,13 @@
    ]
   },
   "🥗 ПП-страви": {
-   "t": "12.12 22:47",
-   "ts": 1797108435,
+   "t": "12.12 22:57",
+   "ts": 1797109030,
    "ok": true,
-   "d": 176.2,
+   "d": 150.8,
    "l": [
     "Gemini gemma-4-31b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n ",
-    "ПП-страви: прибрано з неправдоподібним КБЖВ — 1: ['Куркума-лате']",
+    "ПП-страви: прибрано з неправдоподібним КБЖВ — 1: ['Куркумовий лате']",
     "ПП-страви: усього 258 (🌍 108, 🇺🇦 150, 🇷🇺 0), нових за запуск 1"
    ]
   },
@@ -56860,14 +56860,13 @@
    ]
   },
   "🔎 Тренди Google": {
-   "t": "12.12 19:53",
-   "ts": 1797097991,
+   "t": "12.12 22:54",
+   "ts": 1797108876,
    "ok": true,
-   "d": 93.3,
+   "d": 71.9,
    "l": [
     "Gemini gemma-4-31b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n ",
-    "Gemini gemma-4-31b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n ",
-    "🔥 Тренди Google: у RSS 10, нових 8 · за тиждень 418 · в архіві 561 · сфера від ШІ 561, за словами 0"
+    "🔥 Тренди Google: у RSS 10, нових 9 · за тиждень 420 · в архіві 570 · сфера від ШІ 570, за словами 0"
    ]
   },
   "🧵 Threads UA": {
