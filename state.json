@@ -776,7 +776,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-12T10:26:11.230759+02:00",
+ "gh_beat": "2026-12-12T10:30:49.988672+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3193,8 +3193,8 @@
    "note": "208 постів"
   },
   "🔥 Тренди Google": {
-   "at": "12.12 07:27",
-   "ts": 1797053279,
+   "at": "12.12 10:31",
+   "ts": 1797064304,
    "ok": true,
    "note": "10 у RSS"
   },
@@ -15965,7 +15965,16 @@
   }
  },
  "subs": "iIja4nHufWu7m7s8iWBH5/nde81WrjQxl3xI+4YkXgowwmdQTz4ecF5Asb6X+ZmTwjjnsktRoz/OP53BRxHgFuAyp9aJs9ZVpHlVPZ4v3sdfCeOLPcUY6Ff6R4wwAWY7Em+ILVlvIP9aBLnWQZRuUhJPk7ngU7huCRT2FvztPo4a5MWkOzK8xe+P6oEwrxIu601ChyFX84K7O8hRcnKgpYE1GxSo3JUYpwQl1tU=",
- "gem_block": {},
+ "gem_block": {
+  "Nz9lkQ:gemini-3.8-flash": "2026-12-13T10:05:00+02:00",
+  "Nz9lkQ:gemini-4-hydrogen": "2026-12-13T10:05:00+02:00",
+  "Nz9lkQ:gemini-flash-latest": "2026-12-13T10:05:00+02:00",
+  "Nz9lkQ:gemini-flash-lite-latest": "2026-12-13T10:05:00+02:00",
+  "iDpywg:gemini-3.8-flash": "2026-12-13T10:05:00+02:00",
+  "iDpywg:gemini-4-hydrogen": "2026-12-13T10:05:00+02:00",
+  "iDpywg:gemini-flash-latest": "2026-12-13T10:05:00+02:00",
+  "iDpywg:gemini-flash-lite-latest": "2026-12-13T10:05:00+02:00"
+ },
  "omdb_cache": {
   "tt39325975": [
    null,
@@ -30819,7 +30828,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "eb234ad4d82c",
+  "gs": "302a588683ad",
   "quiz_pool.json": "a935fd18c6f8",
   "fact.png": "3d41f00830fd",
   "sexed.json": "76139b70a744",
@@ -52213,7 +52222,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-12",
  "silpo_week": "2026-50",
- "sbm_at": 1797063974.1980884,
+ "sbm_at": 1797064253.8703241,
  "sbm_hist": [
   [
    "12:30",
@@ -55872,7 +55881,7 @@
   "UCL7Vqph7xNpidbgjmfxpNyg": "2026-12-07"
  },
  "fest_fail": 1797058009.2342875,
- "gtr_at": 1797053238.3122346,
+ "gtr_at": 1797064253.870376,
  "gq_at": 1796918204.4004655,
  "ideas_at": {
   "wife": 1796451360.447258,
@@ -55887,7 +55896,7 @@
   "fr": 1796465785.7653232,
   "col": 1796467258.9748054,
   "any": 1796469387.0675597,
-  "home": 1796436060.8648405,
+  "home": 1796470718.7384462,
   "tech": 1796437564.7560074,
   "kit": 1796439227.472003,
   "chem": 1796440557.1417475,
@@ -55898,7 +55907,7 @@
   "souv": 1796447764.9074311,
   "blk": 1796450040.2394829
  },
- "ideas_t": 1797062994.524777,
+ "ideas_t": 1797064304.4217799,
  "rz_off": 1796742086.7442734,
  "content_at": 1797056221.161212,
  "ideas_lim_note": "2026-12-09",
@@ -56190,13 +56199,13 @@
    ]
   },
   "🔎 Тренди Google": {
-   "t": "12.12 07:27",
-   "ts": 1797053279,
+   "t": "12.12 10:31",
+   "ts": 1797064304,
    "ok": true,
-   "d": 41.6,
+   "d": 50.6,
    "l": [
-    "Gemini gemma-4-31b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n ",
-    "🔥 Тренди Google: у RSS 10, нових 8 · за тиждень 423 · в архіві 530 · сфера від ШІ 530, за словами 0"
+    "Gemini gemini-3.8-flash: The read operation timed out",
+    "🔥 Тренди Google: у RSS 10, нових 8 · за тиждень 421 · в архіві 538 · сфера від ШІ 538, за словами 0"
    ]
   },
   "🧵 Threads UA": {
@@ -56218,14 +56227,14 @@
    ]
   },
   "✨ Подарунки й покупки": {
-   "t": "12.12 10:16",
-   "ts": 1797063387,
+   "t": "12.12 10:38",
+   "ts": 1797064718,
    "ok": true,
-   "d": 392.5,
+   "d": 414.3,
    "l": [
     "Gemini gemma-4-26b-a4b-it: The read operation timed out",
     "Запасна модель: The read operation timed out",
-    "✨ Ідеї «🎁 Кому завгодно»: ШІ дав 0 ідей (денний ліміт Gemini) — лишаю минулий список"
+    "✨ Ідеї «🏠 Дім і затишок»: ШІ дав 0 ідей (денний ліміт Gemini) — лишаю минулий список"
    ]
   },
   "📏 Розміри брендів": {
@@ -56686,7 +56695,8 @@
  "gem_used": {
   "day": "2026-12-12",
   "n": {
-   "toys_build": 2
+   "toys_build": 2,
+   "ideas_build": 1
   }
  },
  "thr_note": "2026-12",
