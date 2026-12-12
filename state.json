@@ -776,7 +776,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-12T20:40:52.740720+02:00",
+ "gh_beat": "2026-12-12T20:45:53.058469+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -791,7 +791,7 @@
   "emergency": false,
   "city_emergency": false,
   "city_text": "Повідомити про аварійні ситуації",
-  "checked": "2026-12-12T20:32:56.987073+02:00",
+  "checked": "2026-12-12T20:42:55.147858+02:00",
   "address": "вул. Кульженків Сім’ї, 35",
   "street_ok": "вул. Кульженків Сім’ї",
   "planned": false
@@ -3051,8 +3051,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "12.12 20:37",
-   "ts": 1797100665,
+   "at": "12.12 20:48",
+   "ts": 1797101292,
    "ok": true,
    "note": ""
   },
@@ -3177,20 +3177,20 @@
    "note": ""
   },
   "smm-інструменти": {
-   "at": "12.12 20:36",
-   "ts": 1797100571,
+   "at": "12.12 20:46",
+   "ts": 1797101163,
    "ok": true,
    "note": ""
   },
   "найкращі аромати й догляд": {
-   "at": "12.12 20:36",
-   "ts": 1797100573,
+   "at": "12.12 20:46",
+   "ts": 1797101164,
    "ok": true,
    "note": ""
   },
   "аромати": {
-   "at": "12.12 20:36",
-   "ts": 1797100571,
+   "at": "12.12 20:46",
+   "ts": 1797101163,
    "ok": true,
    "note": ""
   },
@@ -30927,7 +30927,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "243cad32ea7f",
+  "gs": "0509bd9fb08d",
   "quiz_pool.json": "a935fd18c6f8",
   "fact.png": "3d41f00830fd",
   "sexed.json": "76139b70a744",
@@ -52544,6 +52544,23 @@
    ],
    "ov": "Знаменитість і її перекладач, які подорожують світом, знімаючи телешоу, мають труднощі з перекладом емоцій. Чи знайде кохання власну мову?",
    "poster": "https://image.tmdb.org/t/p/w500/7sQ7BjfFzgozrYxPvMSwTTUOGYD.jpg"
+  },
+  "t2343": {
+   "title": "Lewis",
+   "year": "2007",
+   "rating": 8.2,
+   "genres": [
+    "Кримінал",
+    "Драма",
+    "Детектив"
+   ],
+   "g": [
+    80,
+    18,
+    9648
+   ],
+   "ov": "Inspector Robert Lewis and Sergeant James Hathaway solve the tough cases that the learned inhabitants of Oxford throw at them.",
+   "poster": "https://image.tmdb.org/t/p/w500/etyCA64joFB2jGJFWZPUYczVbvf.jpg"
   }
  },
  "cofid_pushed": "07.12.2026",
@@ -52668,7 +52685,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-12",
  "silpo_week": "2026-50",
- "sbm_at": 1797100855.949248,
+ "sbm_at": 1797101156.902413,
  "sbm_hist": [
   [
    "12:30",
@@ -56187,14 +56204,14 @@
  "warned": "2026-11-13",
  "toyn_week": "202650",
  "toys_v": 3,
- "toys_last": 1797100016.2029757,
+ "toys_last": 1797101161.1265686,
  "toy_ban": [],
  "aro_v": 2,
  "arob_v": 2,
  "aro_sub_s": 5,
  "aro_sub_k": 4,
  "jobs_last": 1797099058.7242472,
- "nmt_last": 1797099355.9766338,
+ "nmt_last": 1797101157.4443724,
  "kino_v": 2,
  "yt_v": 4,
  "toycat_last": 1797100017.1438553,
@@ -56220,7 +56237,7 @@
   "lubes": 1796889848.7737277,
   "vib": 1796964053.3790784,
   "new": 1797100016.2029767,
-  "puls": 1797099090.3117664,
+  "puls": 1797101161.1265695,
   "prost": 1796421361.3853776,
   "strap": 1796858208.466241,
   "couple": 1796826438.2631843,
@@ -56418,14 +56435,14 @@
    ]
   },
   "🍿 Кіно: пули": {
-   "t": "12.12 20:37",
-   "ts": 1797100665,
+   "t": "12.12 20:48",
+   "ts": 1797101292,
    "ok": true,
-   "d": 92.7,
+   "d": 128.0,
    "l": [
-    "Gemini gemma-4-31b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n ",
-    "Gemini gemma-4-31b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n ",
-    "Кіно: пул «ser_new» — 25 кандидатів"
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
+    "Кіно: пул «ser_crime» — 25 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
@@ -57129,7 +57146,7 @@
   "ser_gems": "2026-12-12T18:46:16.839506+02:00",
   "ser_hot": "2026-12-12T19:15:51.569570+02:00",
   "ser_new": "2026-12-12T20:36:04.260605+02:00",
-  "ser_crime": "2026-12-12T06:45:55.266515+02:00",
+  "ser_crime": "2026-12-12T20:45:53.182954+02:00",
   "ser_comedy": "2026-12-12T06:51:01.330603+02:00",
   "ser_drama": "2026-12-12T07:40:51.658052+02:00",
   "ser_scifi": "2026-12-12T08:06:00.818703+02:00",
