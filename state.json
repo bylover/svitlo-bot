@@ -776,7 +776,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-13T01:44:39.256973+02:00",
+ "gh_beat": "2026-12-13T01:48:13.769394+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -791,7 +791,7 @@
   "emergency": false,
   "city_emergency": false,
   "city_text": "Повідомити про аварійні ситуації",
-  "checked": "2026-12-13T01:32:58.999708+02:00",
+  "checked": "2026-12-13T01:43:04.028994+02:00",
   "address": "вул. Кульженків Сім’ї, 35",
   "street_ok": "вул. Кульженків Сім’ї",
   "planned": false
@@ -30831,7 +30831,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "41715be7d7d9",
+  "gs": "dbf72ad1ea76",
   "quiz_pool.json": "a935fd18c6f8",
   "fact.png": "3d41f00830fd",
   "sexed.json": "76139b70a744",
@@ -52829,7 +52829,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-12",
  "silpo_week": "2026-50",
- "sbm_at": 1797119082.3346286,
+ "sbm_at": 1797119298.4485297,
  "sbm_hist": [
   [
    "12:30",
@@ -56843,14 +56843,14 @@
    ]
   },
   "📏 Розміри брендів": {
-   "t": "12.12 22:18",
-   "ts": 1797106693,
+   "t": "13.12 01:54",
+   "ts": 1797119688,
    "ok": true,
-   "d": 292.2,
+   "d": 389.7,
    "l": [
-    "Gemini gemma-4-26b-a4b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL",
-    "Запасна модель: The read operation timed out",
-    "📏 Розміри «New Balance»: офіційну таблицю не зчитано (денний ліміт Gemini) — повтор за 3 дні"
+    "Gemini gemma-4-31b-it: The read operation timed out",
+    "Gemini gemma-4-26b-a4b-it: The read operation timed out",
+    "📏 Розміри «Under Armour»: офіційну таблицю не зчитано (денний ліміт Gemini) — повтор за 3 дні"
    ]
   },
   "🧴 Аромати: розділи": {
@@ -56962,7 +56962,7 @@
   "Adidas": 1794750915.4396255,
   "Puma": 1794762540.897551,
   "New Balance": 1794773893.042074,
-  "Under Armour": 1794470892.5010521,
+  "Under Armour": 1794786888.1013882,
   "Reebok": 1794481974.017854,
   "Asics": 1794492786.5902803,
   "Levi's": 1794503617.3551118,
@@ -56979,8 +56979,8 @@
   "Timberland": 1794627728.916122,
   "Dr. Martens": 1794639202.7604392
  },
- "szb_t": 1797106400.8304257,
- "sbm_off": 1797119082.8444033,
+ "szb_t": 1797119298.4486523,
+ "sbm_off": 1797118633.4403026,
  "net_good": {
   "Triolan": {
    "st": "ok",
@@ -57303,7 +57303,7 @@
   "n": {
    "toys_build": 13,
    "ideas_build": 7,
-   "sizes_build": 4
+   "sizes_build": 5
   }
  },
  "thr_note": "2026-12",
