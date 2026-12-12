@@ -776,7 +776,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-12T12:14:49.469597+02:00",
+ "gh_beat": "2026-12-12T12:18:25.226633+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -791,7 +791,7 @@
   "emergency": false,
   "city_emergency": false,
   "city_text": "Повідомити про аварійні ситуації",
-  "checked": "2026-12-12T12:03:11.205291+02:00",
+  "checked": "2026-12-12T12:13:02.007164+02:00",
   "address": "вул. Кульженків Сім’ї, 35",
   "street_ok": "вул. Кульженків Сім’ї",
   "planned": false
@@ -30831,7 +30831,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "f4ab79dbde71",
+  "gs": "1d18d02df4a0",
   "quiz_pool.json": "a935fd18c6f8",
   "fact.png": "3d41f00830fd",
   "sexed.json": "76139b70a744",
@@ -52225,7 +52225,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-12",
  "silpo_week": "2026-50",
- "sbm_at": 1797070492.605376,
+ "sbm_at": 1797070708.5502682,
  "sbm_hist": [
   [
    "12:30",
@@ -55902,7 +55902,7 @@
   "home": 1796471154.91455,
   "tech": 1796473195.1459775,
   "kit": 1796475344.0966759,
-  "chem": 1796476678.7653592,
+  "chem": 1796477099.7441938,
   "care": 1796441763.9333305,
   "kids": 1796443745.9658754,
   "sport": 1796445128.4449623,
@@ -55910,7 +55910,7 @@
   "souv": 1796447764.9074311,
   "blk": 1796450040.2394829
  },
- "ideas_t": 1797070505.9150915,
+ "ideas_t": 1797070708.5504003,
  "rz_off": 1796742086.7442734,
  "content_at": 1797056221.161212,
  "ideas_lim_note": "2026-12-09",
@@ -56231,10 +56231,10 @@
    ]
   },
   "✨ Подарунки й покупки": {
-   "t": "12.12 12:17",
-   "ts": 1797070678,
+   "t": "12.12 12:24",
+   "ts": 1797071099,
    "ok": true,
-   "d": 172.9,
+   "d": 391.2,
    "l": [
     "Gemini gemma-4-26b-a4b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL",
     "Запасна модель: The read operation timed out",
@@ -56699,7 +56699,7 @@
  "gem_used": {
   "day": "2026-12-12",
   "n": {
-   "toys_build": 8,
+   "toys_build": 9,
    "ideas_build": 4
   }
  },
