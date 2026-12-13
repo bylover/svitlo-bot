@@ -776,7 +776,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-13T05:55:54.109890+02:00",
+ "gh_beat": "2026-12-13T06:00:52.423301+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3007,14 +3007,14 @@
    "note": ""
   },
   "🥗 ПП-страви": {
-   "at": "13.12 05:58",
-   "ts": 1797134324,
+   "at": "13.12 06:03",
+   "ts": 1797134583,
    "ok": true,
    "note": ""
   },
   "пп-страви": {
-   "at": "13.12 05:58",
-   "ts": 1797134324,
+   "at": "13.12 06:03",
+   "ts": 1797134583,
    "ok": true,
    "note": ""
   },
@@ -3037,8 +3037,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "13.12 05:27",
-   "ts": 1797132422,
+   "at": "13.12 06:04",
+   "ts": 1797134669,
    "ok": true,
    "note": ""
   },
@@ -30867,7 +30867,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "4deeb3bc78ce",
+  "gs": "97a5ed8eb974",
   "quiz_pool.json": "a935fd18c6f8",
   "fact.png": "3d41f00830fd",
   "sexed.json": "76139b70a744",
@@ -52944,6 +52944,19 @@
    ],
    "ov": "An eccentric, triple board-certified virtuoso surgeon leaves a top job in Seoul and ends up at a provincial hospital, where he mentors young doctors.",
    "poster": "https://image.tmdb.org/t/p/w500/dmVgWSrtEj39DUv1QEjT6nGpX3L.jpg"
+  },
+  "m60981": {
+   "title": "Щастя моє",
+   "year": "2010",
+   "rating": 6.8,
+   "genres": [
+    "Драма"
+   ],
+   "g": [
+    18
+   ],
+   "ov": "Дія фільму відбувається в пострадянській глибинці. Водій-далекобійник Георгій залишає удома невірну дружину і вирушає в черговий рейс. Його вантажівка повільно рухається до мети, а сам він здійснює занурення у світ страх",
+   "poster": "https://image.tmdb.org/t/p/w500/8BtnVy6B4X5jQZlySrTeXWY9EpH.jpg"
   }
  },
  "cofid_pushed": "07.12.2026",
@@ -53068,7 +53081,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-12",
  "silpo_week": "2026-50",
- "sbm_at": 1797134159.1160076,
+ "sbm_at": 1797134456.35955,
  "sbm_hist": [
   [
    "12:30",
@@ -56587,7 +56600,7 @@
  "warned": "2026-11-13",
  "toyn_week": "202650",
  "toys_v": 3,
- "toys_last": 1797133296.8410256,
+ "toys_last": 1797134457.8303158,
  "toy_ban": [],
  "aro_v": 2,
  "arob_v": 2,
@@ -56620,7 +56633,7 @@
   "lubes": 1796889848.7737277,
   "vib": 1796964053.3790784,
   "new": 1797133296.8410268,
-  "puls": 1797131601.1980634,
+  "puls": 1797134457.8303173,
   "prost": 1796421361.3853776,
   "strap": 1796858208.466241,
   "couple": 1796826438.2631843,
@@ -56776,10 +56789,10 @@
    ]
   },
   "🥗 ПП-страви": {
-   "t": "13.12 05:58",
-   "ts": 1797134324,
+   "t": "13.12 06:03",
+   "ts": 1797134583,
    "ok": true,
-   "d": 163.0,
+   "d": 123.4,
    "l": [
     "ПП-страви (РФ): посилань 29, нових рецептів 0",
     "ПП-страви: прибрано з неправдоподібним КБЖВ — 1: ['Куркума-лате']",
@@ -56818,14 +56831,14 @@
    ]
   },
   "🍿 Кіно: пули": {
-   "t": "13.12 05:27",
-   "ts": 1797132422,
+   "t": "13.12 06:04",
+   "ts": 1797134669,
    "ok": true,
-   "d": 104.6,
+   "d": 85.9,
    "l": [
-    "Gemini gemma-4-31b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n ",
-    "Gemini gemma-4-31b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n ",
-    "Кіно: пул «series» — 25 кандидатів"
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
+    "Кіно: пул «ua» — 25 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
@@ -57519,7 +57532,7 @@
   "scifi": "2026-12-13T03:26:45.003490+02:00",
   "romance": "2026-12-13T04:46:29.191881+02:00",
   "series": "2026-12-13T05:23:07.240926+02:00",
-  "ua": "2026-12-12T17:05:50.119695+02:00",
+  "ua": "2026-12-13T06:00:52.662777+02:00",
   "now": "2026-12-12T17:19:21.493444+02:00",
   "gems": "2026-12-12T17:28:40.032812+02:00",
   "ser_best": "2026-12-12T18:35:54.280981+02:00",
