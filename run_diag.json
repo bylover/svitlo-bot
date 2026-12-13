@@ -876,9 +876,55 @@
      "save",
      435
     ]
+   ]
+  },
+  {
+   "t": "13.12 22:54",
+   "run": "49161627470",
+   "ev": "workflow_dispatch",
+   "sec": 318,
+   "ok": true,
+   "heavy": [],
+   "hot": {
+    "kino_pool_refresh": 300,
+    "http_json": 230,
+    "gemini": 216,
+    "review_summaries": 216,
+    "kino_page": 78,
+    "telegraph_page": 78,
+    "pick_titles": 6,
+    "fill": 6,
+    "kino_candidates": 6
+   },
+   "self": {
+    "http_json": 230,
+    "telegraph_page": 72,
+    "pick_titles": 6
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     15
+    ],
+    [
+     "heavy:кіно, пули",
+     15
+    ],
+    [
+     "tail",
+     315
+    ],
+    [
+     "save",
+     315
+    ]
    ],
    "hang": {
-    "t": "13.12 22:41",
+    "t": "13.12 22:48",
     "task": "кіно, пули",
     "sec": 300,
     "stack": [
@@ -1003,7 +1049,7 @@
    ]
   },
   {
-   "t": "13.12 22:41",
+   "t": "13.12 22:48",
    "task": "кіно, пули",
    "sec": 300,
    "stack": [
