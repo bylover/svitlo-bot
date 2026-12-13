@@ -985,6 +985,54 @@
      200
     ]
    ]
+  },
+  {
+   "t": "13.12 23:06",
+   "run": "49163191358",
+   "ev": "workflow_dispatch",
+   "sec": 177,
+   "ok": true,
+   "heavy": [
+    [
+     "пп-страви",
+     165
+    ]
+   ],
+   "hot": {
+    "recipes_refresh": 166,
+    "http_json": 100,
+    "gemini": 96,
+    "http_text": 70,
+    "rc_ru": 48,
+    "rc_bbc": 20
+   },
+   "self": {
+    "http_json": 100,
+    "http_text": 70,
+    "gemini": 6
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     10
+    ],
+    [
+     "heavy:пп-страви",
+     10
+    ],
+    [
+     "tail",
+     175
+    ],
+    [
+     "save",
+     175
+    ]
+   ]
   }
  ],
  "hangs": [
