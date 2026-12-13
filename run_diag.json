@@ -490,6 +490,72 @@
      135
     ]
    ]
+  },
+  {
+   "t": "13.12 22:05",
+   "run": "49156782985",
+   "ev": "workflow_dispatch",
+   "sec": 296,
+   "ok": true,
+   "heavy": [
+    [
+     "пп-страви",
+     114
+    ],
+    [
+     "кіно, пули",
+     165
+    ]
+   ],
+   "hot": {
+    "kino_pool_refresh": 164,
+    "http_json": 146,
+    "gemini": 116,
+    "recipes_refresh": 114,
+    "http_text": 76,
+    "review_summaries": 76,
+    "kino_candidates": 68,
+    "wd_festivals": 60,
+    "rc_ru": 42,
+    "rc_bbc": 30,
+    "telegraph_page": 16,
+    "kino_page": 16,
+    "fill": 8,
+    "pick_titles": 8,
+    "push_to_worker": 6
+   },
+   "self": {
+    "http_json": 146,
+    "http_text": 76,
+    "wd_festivals": 60,
+    "pick_titles": 6
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     13
+    ],
+    [
+     "heavy:пп-страви",
+     13
+    ],
+    [
+     "heavy:кіно, пули",
+     127
+    ],
+    [
+     "tail",
+     292
+    ],
+    [
+     "save",
+     292
+    ]
+   ]
   }
  ],
  "hangs": [
