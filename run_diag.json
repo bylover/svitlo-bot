@@ -17,23 +17,22 @@
    "heavy": []
   },
   {
-   "t": "13.12 20:44",
-   "run": "49147237395",
+   "t": "13.12 20:50",
+   "run": "49148294331",
    "ev": "workflow_dispatch",
-   "sec": 467,
+   "sec": 357,
    "ok": true,
    "heavy": [],
    "hot": {
-    "http_json": 426,
-    "gemini": 420,
-    "sizes_build": 384,
-    "gtr_build": 40,
-    "net_status": 30
+    "http_json": 318,
+    "gemini": 304,
+    "sizes_build": 294,
+    "net_status": 32,
+    "gtr_build": 14
    },
    "self": {
-    "http_json": 426,
-    "net_status": 30,
-    "gemini": 6
+    "http_json": 318,
+    "net_status": 30
    },
    "ph": [
     [
@@ -42,15 +41,15 @@
     ],
     [
      "pre-heavy",
-     462
+     354
     ],
     [
      "tail",
-     462
+     354
     ],
     [
      "save",
-     464
+     354
     ]
    ]
   }

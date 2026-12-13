@@ -779,7 +779,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-13T20:36:41.997168+02:00",
+ "gh_beat": "2026-12-13T20:44:56.604677+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -790,11 +790,11 @@
   "groups": [
    "GPV3.1"
   ],
-  "updated": "20:16 13.12.2026",
+  "updated": "20:32 13.12.2026",
   "emergency": false,
   "city_emergency": false,
   "city_text": "Повідомити про аварійні ситуації",
-  "checked": "2026-12-13T20:22:55.758494+02:00",
+  "checked": "2026-12-13T20:33:02.926386+02:00",
   "street_vi": 0,
   "planned": false
  },
@@ -3203,8 +3203,8 @@
    "note": "208 постів"
   },
   "🔥 Тренди Google": {
-   "at": "13.12 20:37",
-   "ts": 1797187076,
+   "at": "13.12 20:45",
+   "ts": 1797187549,
    "ok": true,
    "note": "10 у RSS"
   },
@@ -3215,10 +3215,10 @@
    "note": "6 болів"
   },
   "📏 Розміри брендів": {
-   "at": "12.12 03:32",
-   "ts": 1797039127,
+   "at": "13.12 20:50",
+   "ts": 1797187844,
    "ok": true,
-   "note": "LC Waikiki"
+   "note": "Calvin Klein"
   }
  },
  "kino_ver": 2,
@@ -30863,7 +30863,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "8eb055a930d2",
+  "gs": "714925ced70b",
   "quiz_pool.json": "a935fd18c6f8",
   "fact.png": "3d41f00830fd",
   "sexed.json": "76139b70a744",
@@ -53166,7 +53166,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-12",
  "silpo_week": "2026-50",
- "sbm_at": 1797187006.5281985,
+ "sbm_at": 1797187503.4924805,
  "sbm_hist": [
   [
    "12:30",
@@ -53754,7 +53754,7 @@
   }
  },
  "sbm_grp": {},
- "net_at": 1797187006.5282087,
+ "net_at": 1797187503.4924912,
  "net_asn": {
   "triolan": [
    "13188",
@@ -56825,7 +56825,7 @@
   "UCL7Vqph7xNpidbgjmfxpNyg": "2026-12-07"
  },
  "fest_fail": 1797107782.8431926,
- "gtr_at": 1797187037.7909915,
+ "gtr_at": 1797187535.0774093,
  "gq_at": 1797091606.291989,
  "ideas_at": {
   "wife": 1796578038.513703,
@@ -56885,10 +56885,10 @@
    ]
   },
   "🌐 Мережі провайдерів": {
-   "t": "13.12 20:37",
-   "ts": 1797187037,
+   "t": "13.12 20:45",
+   "ts": 1797187535,
    "ok": true,
-   "d": 31.3,
+   "d": 31.6,
    "l": [
     "Мережі: IODA не встигла за 30 с (9 з 9) — наступна спроба через 30 хв",
     "Мережі: IODA: IODA не відповіла за 30 с — показано останній успішний стан; повтор через ~30 хв",
@@ -57145,14 +57145,14 @@
    ]
   },
   "🔎 Тренди Google": {
-   "t": "13.12 20:37",
-   "ts": 1797187076,
+   "t": "13.12 20:45",
+   "ts": 1797187549,
    "ok": true,
-   "d": 38.5,
+   "d": 14.2,
    "l": [
     "Gemini gemma-4-31b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n ",
     "Gemini gemma-4-31b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n ",
-    "🔥 Тренди Google: у RSS 10, нових 9 · за тиждень 410 · в архіві 613 · сфера від ШІ 613, за словами 0"
+    "🔥 Тренди Google: у RSS 10, нових 1 · за тиждень 411 · в архіві 614 · сфера від ШІ 614, за словами 0"
    ]
   },
   "🧵 Threads UA": {
@@ -57185,14 +57185,14 @@
    ]
   },
   "📏 Розміри брендів": {
-   "t": "13.12 20:44",
-   "ts": 1797187460,
+   "t": "13.12 20:50",
+   "ts": 1797187844,
    "ok": true,
-   "d": 384.1,
+   "d": 294.8,
    "l": [
-    "Gemini gemma-4-26b-a4b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL",
     "Gemini gemma-4-26b-a4b-it: The read operation timed out",
-    "📏 Розміри «Calvin Klein»: офіційну таблицю не зчитано (денний ліміт Gemini) — повтор за 3 дні"
+    "Gemini gemma-4-31b-it: The read operation timed out",
+    "📏 Розміри «Calvin Klein»: таблиць 4 з 4 (m_top, m_bot, f_top, f_bot) · джерел пошуку 0 · брендів готово 6 з 28"
    ]
   },
   "🧴 Аромати: розділи": {
@@ -57309,7 +57309,7 @@
   "Asics": 1794810267.4433975,
   "Levi's": 1794824069.6414387,
   "Tommy Hilfiger": 1794837886.112452,
-  "Calvin Klein": 1794854660.3396125,
+  "Calvin Klein": 1797187844.0642817,
   "Lacoste": 1794537737.2233672,
   "Massimo Dutti": 1794548626.1687133,
   "COS": 1794559918.0040195,
@@ -57321,7 +57321,7 @@
   "Timberland": 1794627728.916122,
   "Dr. Martens": 1794639202.7604392
  },
- "szb_t": 1797187076.277903,
+ "szb_t": 1797187549.2543833,
  "sbm_off": 1797119082.8444033,
  "net_good": {
   "Triolan": {
@@ -57653,7 +57653,8 @@
    "sizes_build": 5
   },
   "ok": {
-   "gtr_build|gemma-4-26b-a4b-it": 1
+   "gtr_build|gemma-4-26b-a4b-it": 1,
+   "sizes_build|gemma-4-26b-a4b-it": 1
   }
  },
  "thr_note": "2026-12",
@@ -57667,5 +57668,5 @@
  },
  "sbm_off_pushed": 1,
  "heavy_to": {},
- "net_pause": 1797188837.3314655
+ "net_pause": 1797189334.295784
 }
