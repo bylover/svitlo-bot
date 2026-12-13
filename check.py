@@ -1490,6 +1490,8 @@ def gemini(prompt: str, json_mode: bool = False, relaxed: bool = False, max_toke
             "HARM_CATEGORY_SEXUALLY_EXPLICIT", "HARM_CATEGORY_HARASSMENT",
             "HARM_CATEGORY_HATE_SPEECH", "HARM_CATEGORY_DANGEROUS_CONTENT")]
     blocked = GEMINI_BLOCK
+    g_t0 = _time.time()                          # ⏱ 13.12: один виклик (Gemma × 2 ключі × 3 спроби по 90 с) з'їв 384 с запуску
+    g_dl = min(150, max(30, 560 - (g_t0 - RUN_T0) - 120))   #    → загальний дедлайн на виклик, з запасом на збереження запуску
     for gkey, model in [(k_, m_) for k_ in keys for m_ in GEMINI_MODELS]:   # фоновий ключ → основний; у кожного — свої моделі й ліміти
         bk = f"{gkey[-6:]}:{model}"
         if blocked.get(bk, "") > datetime.now(TZ).isoformat():
@@ -1497,6 +1499,9 @@ def gemini(prompt: str, json_mode: bool = False, relaxed: bool = False, max_toke
         if model.startswith("gemma"):
             cfg.pop("thinkingConfig", None)          # Gemma не підтримує «думання» — одразу без параметра (без зайвої 400)
         for attempt in range(3):                 # перевантаження (503/429) або модель без «думання» — ще спроба
+            if _time.time() - g_t0 > g_dl:
+                print(f"⏱ Gemini: дедлайн {g_dl:.0f} с на виклик вичерпано ({job or '?'}) — пропуск, спробуємо наступного запуску")
+                return None
             try:
                 rq_ = GEM_USED.setdefault("req", {}); rq_[job or "?"] = rq_.get(job or "?", 0) + 1   # 🧪 хто скільки запитів шле (для монітора)
                 r = http_json(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
