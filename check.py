@@ -22,6 +22,7 @@ import math
 import os
 import random
 import re
+import signal
 import sys
 import time as _time
 import urllib.error
@@ -11303,7 +11304,7 @@ def dec(s: str | None) -> list:
 
 
 GS_KEYS = ["upd", "silpo_last", "silpo_more", "silpo_stores", "yt_last", "smm_last", "fact", "fact_day", "fact_png", "emerg", "addr",
-           "gh_beat", "kino_q", "kino_gq", "silpo_by", "kino_last",
+           "gh_beat", "heavy_to_last", "kino_q", "kino_gq", "silpo_by", "kino_last",
            "content_pool", "content_seen", "exp_pool", "exp_pool_seen", "para_articles", "kino_seen", "art_seen", "reddit_seen", "push", "gem_block", "gem_used", "thr_spend", "bj"]   # матеріали 18+ з журналів тощо
 
 
@@ -11523,6 +11524,70 @@ SX_IMG_T0 = {"t": 0.0}
 def sx_img_ok() -> bool:
     """⏱ Картинки 18+: не довше 2 хв за запуск і не пізніше 7 хв від старту — решту доберуть наступні запуски (інакше GitHub не встигає зберегти стан)."""
     return _time.time() - (SX_IMG_T0["t"] or _time.time()) < 120 and budget_ok(420)
+
+
+class HeavyTimeout(BaseException):                    # BaseException — щоб «except Exception» усередині задач не ковтнули
+    pass
+
+
+def _heavy_alarm(sig, frm):
+    DIAG["hang_stack"] = diag_stack(frm)
+    raise HeavyTimeout("зависло")
+
+
+# ---------- 🧪 Діагностика запусків → run_diag.json у репозиторії (лише назви задач, тривалість і стек нашого коду — без даних і ключів) ----------
+DIAG_FILE = Path("run_diag.json")
+DIAG: dict = {"heavy": [], "phase": "", "ok": False, "hang": None, "hang_stack": None}
+
+
+def diag_stack(frm=None) -> list:
+    import traceback
+    fr = traceback.extract_stack(frm or sys._getframe(1))[-14:]
+    return [f"{Path(f.filename).name}:{f.lineno} {f.name} | {(f.line or '')[:110]}" for f in fr]
+
+
+def _diag_load() -> dict:
+    try:
+        return json.loads(DIAG_FILE.read_text("utf-8"))
+    except Exception:
+        return {"runs": [], "hangs": []}
+
+
+def diag_mark(phase: str, task: str = "") -> None:
+    """Пишемо на диск ДО початку кроку: якщо GitHub уб'є запуск, у файлі лишиться, де саме."""
+    DIAG["phase"] = phase
+    try:
+        d = _diag_load()
+        d["cur"] = {"t": datetime.now(TZ).strftime("%d.%m %H:%M:%S"), "run": os.environ.get("GITHUB_RUN_ID", ""), "phase": phase, "task": task,
+                    "sec": round(_time.time() - RUN_T0)}
+        DIAG_FILE.write_text(json.dumps(d, ensure_ascii=False, indent=1), "utf-8")
+    except Exception:
+        pass
+
+
+def diag_finish() -> None:
+    try:
+        d = _diag_load()
+        run = {"t": datetime.now(TZ).strftime("%d.%m %H:%M"), "run": os.environ.get("GITHUB_RUN_ID", ""), "ev": os.environ.get("GITHUB_EVENT_NAME", ""),
+               "sec": round(_time.time() - RUN_T0), "ok": DIAG["ok"], "heavy": DIAG["heavy"]}
+        if not DIAG["ok"]:                            # не дійшли до кінця main (виняток або GitHub перервав) — фіксуємо де
+            run["stopped"] = (d.get("cur") or {}) | {"stack": DIAG.get("int_stack")}
+        if DIAG["hang"]:
+            run["hang"] = DIAG["hang"]
+            d["hangs"] = ((d.get("hangs") or []) + [DIAG["hang"]])[-20:]
+        if run.get("stopped"):
+            d["hangs"] = ((d.get("hangs") or []) + [{"t": run["t"], "task": run["stopped"].get("task"), "phase": run["stopped"].get("phase"),
+                                                     "sec": run["sec"], "stack": run["stopped"].get("stack"), "killed": 1}])[-20:]
+        d["runs"] = ((d.get("runs") or []) + [run])[-40:]
+        d["cur"] = None
+        DIAG_FILE.write_text(json.dumps(d, ensure_ascii=False, indent=1), "utf-8")
+    except Exception as e:
+        print(f"diag: {e}")
+
+
+def _diag_sigint(sig, frm):                           # GitHub зупиняє крок (timeout/скасування) — спершу SIGINT: запам'ятовуємо стек
+    DIAG["int_stack"] = diag_stack(frm)
+    raise KeyboardInterrupt
 
 
 def budget_ok(sec: int) -> bool:
@@ -12233,21 +12298,42 @@ def main() -> None:
         slot = 0
         done_ = [h[0] for h in heavy[:3] if h[0] in forced]   # позапланові — до 3 за запуск (якщо встигаємо за часом)
         st["force_heavy"] = [f_ for f_ in (st.get("force_heavy") or []) if f_ not in done_]
+    diag_mark("pre-heavy")
+    hto = {k: v for k, v in (st.get("heavy_to") or {}).items() if v > _time.time()}   # 🐕 задачі, що зависали, — пауза 6 год
+    st["heavy_to"] = hto
     for k_ in range(len(heavy)):
         name_, fn_ = heavy[(slot + k_) % len(heavy)]
+        if name_ in hto and name_ not in (st.get("force_heavy") or []):
+            continue
         if not budget_ok(100 if k_ == 0 else (170 if forced and k_ < 3 else 60)):   # позапланові (🔄 Оновити підбірки) — до 3 за запуск
             break
         t_ = _time.time()
+        lim_ = int(max(45, min(300, 540 - (_time.time() - RUN_T0))))
+        diag_mark("heavy", name_)   # сторож: запуск має встигнути зберегтись до таймауту job (12 хв)
+        old_h = signal.signal(signal.SIGALRM, _heavy_alarm)
+        signal.alarm(lim_)
         try:
             fn_()
             mark_upd(st, {"кіно, пули": "🍿 Кіно (пули)", "фільми 18+": "🔥 Фільми 18+", "секс-освіта": "🎓 Секс-освіта", "вікторина": "🎯 Вікторини",
                           "ранковий імпульс": "🌅 Імпульс / 🕯 класика", "музика": "🎵 Музика", "здоров'я": "❤️ Здоровʼя"}.get(name_, name_))
+        except HeavyTimeout:
+            hto[name_] = _time.time() + 6 * 3600
+            DIAG["hang"] = {"t": now.strftime("%d.%m %H:%M"), "task": name_, "sec": lim_, "stack": DIAG.get("hang_stack")}
+            st["heavy_to_last"] = {"n": name_, "t": now.strftime("%d.%m %H:%M"), "s": lim_}
+            mark_upd(st, name_, False, f"зависло понад {lim_} с — перервано, пауза 6 год")
+            print(f"🐕 {name_}: зависло понад {lim_} с — перервано сторожем, пауза 6 год")
+            break
         except Exception as e:
             mark_upd(st, name_, False, err_text(e)[:60])
             print(f"{name_}: {err_text(e)[:120]}")
+        finally:
+            signal.alarm(0)
+            signal.signal(signal.SIGALRM, old_h)
         print(f"⏱ {name_}: {(_time.time() - t_):.0f} с")
+        DIAG["heavy"].append([name_, round(_time.time() - t_)])
         if _time.time() - t_ > 20 and not (forced and k_ < 2 and budget_ok(150)):
             break                                     # важка задача забрала час — решту в наступних запусках
+    diag_mark("tail")
     if para_due:
         pm = build_para(st, now, header="💞 <b>ПОРАДА 18+</b>")
         rk = rate_kb("p18", hashlib.md5(str(pm)[:80].encode()).hexdigest()[:8])
@@ -12623,6 +12709,7 @@ def main() -> None:
     st["fp"] = {k: v for k, v in fp.items() if k >= keep_from}
     st["reminded"] = sorted(k for k in rem
                             if datetime.fromisoformat(k.split("|", 1)[1]) > now - timedelta(days=1))
+    diag_mark("save")
     for k_ in ("tc_cache", "tc_first", "tc_slot"):    # ТЦ тепер у tc_state.json — тут не тримаємо
         st.pop(k_, None)
     STATE_FILE.write_text(json.dumps(st, ensure_ascii=False, indent=1), "utf-8")
@@ -12728,10 +12815,18 @@ if __name__ == "__main__":
     import atexit
     bj_install()                                      # 📋 журнал збірок — обгортаємо всі підбірки
     atexit.register(diag_push)                        # 🧪 логи по темах — в бот (і при помилці теж)
+    atexit.register(diag_finish)                      # 🧪 run_diag.json — останнім (atexit — у зворотному порядку → виконається першим)
+    signal.signal(signal.SIGINT, _diag_sigint)
+    signal.signal(signal.SIGTERM, _diag_sigint)
+    import faulthandler
+    _tb_f = open("/tmp/run_tb.txt", "w")                   # «чорна скринька»: якщо через 9 хв ще працюємо — стеки всіх потоків у файл
+    faulthandler.dump_traceback_later(540, exit=False, file=_tb_f)
+    diag_mark("start")
     atexit.register(lambda: NET_STATS["retry"] and print(f"🔁 Мережа: повторних спроб {NET_STATS['retry']}, з них вдалих {NET_STATS['ok']}"))   # виконається до diag_push
     try:
         if not cart_only():                           # ⚡ cart.yml — лише пошук «🧺», без повного запуску
             main()
+        DIAG["ok"] = True
     except SystemExit:
         raise                                         # справжня проблема налаштувань (токен тощо) — падаємо, щоб прийшов лист
     except Exception as e_:                           # будь-яка інша помилка: у лог і в бота (🧪 стан), без «Run failed» на пошті
