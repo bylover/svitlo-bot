@@ -214,7 +214,7 @@ def dur_s(iso: str) -> int:
     return d * 86400 + h * 3600 + mi * 60 + s
 
 
-RU_W = re.compile(r"(?<![\w])(и|что|это|меня|тебя|любовь|любви|когда|где|как|нет|если|он|мы|вы|ещё|еще|только|сердце|мамочка|навсегда|"
+RU_W = re.compile(r"(?<![\w])(и|что|это|меня|тебя|любовь|любви|когда|где|как|нет|если|он|мы|вы|ещё|еще|только|сердце|мамочка|навсегда|мужчина|женщина|девочка|ночи|глаза|жизнь|город|города|"
                   r"мой|твой|свой|такой|другой|без тебя|для тебя|премьера|клипа|клип|песня|официальн\w*)(?![\w])", re.I)
 UA_W = re.compile(r"(?<![\w])(і|й|та|що|це|мене|тебе|кохання|коли|де|як|ні|якщо|він|ми|ви|лише|серце|назавжди|мій|твій|свій|"
                   r"без тебе|для тебе|прем[ʼ'’]?єра|кліпу|кліп|пісня|офіційн\w*)(?![\w])", re.I)
@@ -236,13 +236,15 @@ def lang_of(title: str, dal: str, hint: str, ch_country: str, pub: str = "") -> 
         ua = bool(UA_L.search(t2)) or bool(UA_W.search(t2))
         if ua != ru:
             return "ua" if ua else "ru"
-        if dal and not dal.startswith(("uk", "ru")):
-            return "x"                                # казахська/киргизька тощо без «своїх» літер (тег kk, ky…)
+        if hint in ("ua", "ru"):                      # Вікідані: «мова твору» — надійніше за тег YouTube (у KAZKA — en-US)
+            return hint
         if dal.startswith("uk"):
             return "ua"
         if dal.startswith("ru"):
             return "ru?" if uah else "ru"
         return "ua?" if uah else "ru?"
+    if hint == "uaa" and ch_country not in ("", "UA") and not dal.startswith("uk"):
+        return "x"                                    # латиниця від «укр.» артиста з каналу іншої країни (нім. реп Capital Bra тощо)
     if dal.startswith("uk"):                          # латиниця з тегом uk (Go_A, TVORCHI) — укр. артист
         return "ua" if uah else "x"
     if dal.startswith("ru"):                          # латиниця з тегом ru (MORGENSHTERN, IC3PEAK) — так, але узбецьке/казахське — ні
@@ -590,14 +592,14 @@ def main() -> None:
         new = channels_new(db, today)
         log(f"Нове з каналів → кліпів {details(db, new, 'u', today)}")
         stats_all(db, today)
-        if db.get("lang_v") != 6:                     # нові правила мови/фільтра — перераховуємо збережене без витрати квоти
+        if db.get("lang_v") != 7:                     # нові правила мови/фільтра — перераховуємо збережене без витрати квоти
             for x in db["v"].values():
                 if x.get("rt"):
                     x["l"] = lang_of(x["rt"], x.get("dl", ""), x.get("wl", ""), db["ch"].get(x.get("ch", ""), {}).get("co", ""), x.get("p", ""))
                     if x.get("ok") and (NEG.search(x["rt"]) or ("a" in x.get("src", "") and "w" not in x.get("src", "") and not POS.search(x["rt"])
                                                                    and not re.search(r"\s[-–—|]\s|[«\"“]", x["rt"]))):
                         x["ok"] = 0
-            db["lang_v"] = 6
+            db["lang_v"] = 7
         old = [v for v, x in db["v"].items() if x.get("ok") and "tp" not in x][:6000]   # перерахунок мови/жанру за новими правилами (~120 од., один раз)
         if old:
             details(db, old, "", today)
