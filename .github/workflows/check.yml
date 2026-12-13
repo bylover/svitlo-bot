@@ -49,6 +49,8 @@ jobs:
       - name: Install Pillow
         run: pip install -q pillow
       - name: Run bot
+        id: run
+        timeout-minutes: 10            # крок зупиняється раніше за job → «Save state» встигне зберегти діагностику
         run: python3 check.py
         env:
           BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
@@ -79,9 +81,18 @@ jobs:
           REQ_YT: ${{ inputs.yt }}
           SEND_NOW: ${{ github.event_name == 'workflow_dispatch' && inputs.send != '0' && '1' || '' }}
       - name: Save state
+        if: always()                   # і після збою/таймауту — щоб у репо потрапив run_diag.json (що саме зависло)
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898208+github-actions[bot]@users.noreply.github.com"
+          if [ "${{ steps.run.outcome }}" != "success" ]; then   # бот не завершився — state.json не чіпаємо, лише діагностику
+            [ -s /tmp/run_tb.txt ] && cp /tmp/run_tb.txt run_tb.txt && git add run_tb.txt
+            git add run_diag.json 2>/dev/null || true
+            git diff --cached --quiet && exit 0
+            git commit -m "diag"
+            for i in 1 2 3 4 5; do git pull --rebase -X theirs -q && git push -q && exit 0; sleep 5; done
+            exit 0
+          fi
           git add state.json
           [ -f silpo_prices.json ] && git add silpo_prices.json
           [ -f fact.png ] && git add fact.png
@@ -100,6 +111,8 @@ jobs:
           [ -f en_live.json ] && git add en_live.json
           [ -f sb_stats.json ] && git add sb_stats.json
           [ -d sx ] && git add sx
+          [ -f run_diag.json ] && git add run_diag.json
+          [ -s /tmp/run_tb.txt ] && cp /tmp/run_tb.txt run_tb.txt && git add run_tb.txt
           git diff --cached --quiet && exit 0
           git commit -m "state"
           for i in 1 2 3 4 5; do
