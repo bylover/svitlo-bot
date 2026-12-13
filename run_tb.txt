@@ -1,5 +1,5 @@
 Timeout (0:09:00)!
-Thread 0x00007f9b5d0bd200 [python3] (most recent call first):
+Thread 0x000078ad603b1200 [python3] (most recent call first):
   File "/usr/lib/python3.14/ssl.py", line 1138 in read
   File "/usr/lib/python3.14/ssl.py", line 1304 in recv_into
   File "/usr/lib/python3.14/socket.py", line 725 in readinto
@@ -13,7 +13,7 @@ Thread 0x00007f9b5d0bd200 [python3] (most recent call first):
   File "/usr/lib/python3.14/urllib/request.py", line 487 in open
   File "/usr/lib/python3.14/urllib/request.py", line 187 in urlopen
   File "/home/runner/work/svitlo-bot/svitlo-bot/check.py", line 427 in http_json
-  File "/home/runner/work/svitlo-bot/svitlo-bot/check.py", line 6468 in _ioda_ratio
+  File "/home/runner/work/svitlo-bot/svitlo-bot/check.py", line 6462 in _ioda_ratio
   File "/home/runner/work/svitlo-bot/svitlo-bot/check.py", line 6494 in net_status
   File "/home/runner/work/svitlo-bot/svitlo-bot/check.py", line 12765 in run
   File "/home/runner/work/svitlo-bot/svitlo-bot/check.py", line 12123 in main
