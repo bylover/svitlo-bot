@@ -817,6 +817,73 @@
      205
     ]
    ]
+  },
+  {
+   "t": "13.12 22:40",
+   "run": "49160565717",
+   "ev": "workflow_dispatch",
+   "sec": 298,
+   "ok": true,
+   "heavy": [
+    [
+     "аромати",
+     0
+    ],
+    [
+     "найкращі аромати й догляд",
+     1
+    ],
+    [
+     "кіно, пули",
+     285
+    ]
+   ],
+   "hot": {
+    "kino_pool_refresh": 284,
+    "telegraph_page": 152,
+    "kino_page": 152,
+    "http_json": 146,
+    "gemini": 120,
+    "review_summaries": 120,
+    "kino_candidates": 8,
+    "pick_titles": 8,
+    "fill": 8
+   },
+   "self": {
+    "http_json": 146,
+    "telegraph_page": 138,
+    "pick_titles": 8
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     10
+    ],
+    [
+     "heavy:аромати",
+     10
+    ],
+    [
+     "heavy:найкращі аромати й догляд",
+     10
+    ],
+    [
+     "heavy:кіно, пули",
+     11
+    ],
+    [
+     "tail",
+     295
+    ],
+    [
+     "save",
+     295
+    ]
+   ]
   }
  ],
  "hangs": [
