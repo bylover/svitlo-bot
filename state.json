@@ -779,7 +779,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-13T21:34:17.057230+02:00",
+ "gh_beat": "2026-12-13T21:41:00.356260+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -790,11 +790,11 @@
   "groups": [
    "GPV3.1"
   ],
-  "updated": "21:18 13.12.2026",
+  "updated": "21:32 13.12.2026",
   "emergency": false,
   "city_emergency": false,
-  "city_text": "Повідомити про аварійні ситуації",
-  "checked": "2026-12-13T21:23:00.092342+02:00",
+  "city_text": "",
+  "checked": "2026-12-13T21:33:02.888145+02:00",
   "street_vi": 0,
   "planned": false
  },
@@ -3024,14 +3024,14 @@
    "note": ""
   },
   "🥗 ПП-страви": {
-   "at": "13.12 21:36",
-   "ts": 1797190591,
+   "at": "13.12 21:42",
+   "ts": 1797190976,
    "ok": true,
    "note": ""
   },
   "пп-страви": {
-   "at": "13.12 21:36",
-   "ts": 1797190591,
+   "at": "13.12 21:42",
+   "ts": 1797190976,
    "ok": true,
    "note": ""
   },
@@ -3054,8 +3054,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "13.12 21:40",
-   "ts": 1797190829,
+   "at": "13.12 21:46",
+   "ts": 1797191174,
    "ok": true,
    "note": ""
   },
@@ -30888,7 +30888,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "2b92f1519d49",
+  "gs": "a7355182e408",
   "quiz_pool.json": "a935fd18c6f8",
   "fact.png": "3d41f00830fd",
   "sexed.json": "76139b70a744",
@@ -53148,6 +53148,23 @@
    ],
    "ov": "Leyla ile Mecnun is a Turkish television comedy series. The show is set in Istanbul, Turkey and premiered in 2011 on TRT. The series is a surreal and absurd comedy that revolves around the fictional love story between Le",
    "poster": "https://image.tmdb.org/t/p/w500/3jPLJJXbFabb29mOxZOK0xctcy6.jpg"
+  },
+  "t90761": {
+   "title": "Неприборканий",
+   "year": "2019",
+   "rating": 8.7,
+   "genres": [
+    "Екшн і Пригоди",
+    "Драма",
+    "Детектив"
+   ],
+   "g": [
+    10759,
+    18,
+    9648
+   ],
+   "ov": "Вей Усянь і Лань Ванцзи - двоє абсолютно різних людей з різних світів. Лань Ванцзи, з відомого клану Ґусу Лань, завдяки своїм великим досягненням та незаплямованій репутації, отримав титул Ханґуан-Цзюня, що означає \"той,",
+   "poster": "https://image.tmdb.org/t/p/w500/1KS9QjE0JlKe7Dk30yPLO42J7Kd.jpg"
   }
  },
  "cofid_pushed": "07.12.2026",
@@ -53273,7 +53290,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-12",
  "silpo_week": "2026-50",
- "sbm_at": 1797190460.3017502,
+ "sbm_at": 1797190863.027052,
  "sbm_hist": [
   [
    "12:30",
@@ -53861,7 +53878,7 @@
   }
  },
  "sbm_grp": {},
- "net_at": 1797190460.3017602,
+ "net_at": 1797190863.027062,
  "net_asn": {
   "triolan": [
    "13188",
@@ -56792,7 +56809,7 @@
  "warned": "2026-11-13",
  "toyn_week": "202650",
  "toys_v": 3,
- "toys_last": 1797189781.5469937,
+ "toys_last": 1797190864.2434134,
  "toy_ban": [],
  "aro_v": 2,
  "arob_v": 2,
@@ -56825,7 +56842,7 @@
   "lubes": 1796889848.7737277,
   "vib": 1796964053.3790784,
   "new": 1797189781.5469947,
-  "puls": 1797188287.0492373,
+  "puls": 1797190864.243415,
   "prost": 1796421361.3853776,
   "strap": 1796858208.466241,
   "couple": 1796826438.2631843,
@@ -56981,12 +56998,12 @@
    ]
   },
   "🥗 ПП-страви": {
-   "t": "13.12 21:36",
-   "ts": 1797190591,
+   "t": "13.12 21:42",
+   "ts": 1797190976,
    "ok": true,
-   "d": 126.3,
+   "d": 109.4,
    "l": [
-    "Gemini gemma-4-31b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n ",
+    "ПП-страви (РФ): посилань 29, нових рецептів 0",
     "ПП-страви: прибрано з неправдоподібним КБЖВ — 1: ['Куркума-лате']",
     "ПП-страви: усього 258 (🌍 108, 🇺🇦 150, 🇷🇺 0), нових за запуск 1"
    ]
@@ -57025,10 +57042,10 @@
    ]
   },
   "🍿 Кіно: пули": {
-   "t": "13.12 21:40",
-   "ts": 1797190829,
+   "t": "13.12 21:46",
+   "ts": 1797191174,
    "ok": true,
-   "d": 238.1,
+   "d": 198.1,
    "l": [
     "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
     "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
@@ -57739,7 +57756,7 @@
   "ser_comedy": "2026-12-13T20:57:29.356757+02:00",
   "ser_drama": "2026-12-13T21:11:48.036793+02:00",
   "ser_scifi": "2026-12-13T21:22:55.661877+02:00",
-  "ser_mystery": "2026-12-13T21:34:17.165417+02:00"
+  "ser_mystery": "2026-12-13T21:41:00.420631+02:00"
  },
  "kb_probe2": "2026-50",
  "sx_img_runs": 0,
@@ -57757,12 +57774,14 @@
    "gtr_build": 3,
    "sizes_build": 5,
    "recipes_refresh": 14,
-   "kino_pool_refresh": 13
+   "sexed_refresh": 5,
+   "quiz_refresh": 5,
+   "kino_pool_refresh": 2
   },
   "ok": {
    "gtr_build|gemma-4-26b-a4b-it": 1,
    "recipes_refresh|gemma-4-26b-a4b-it": 4,
-   "kino_pool_refresh|gemma-4-26b-a4b-it": 3,
+   "kino_pool_refresh|gemma-4-26b-a4b-it": 2,
    "recipes_refresh|gemma-4-31b-it": 1
   }
  },
