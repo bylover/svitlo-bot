@@ -1467,9 +1467,9 @@ def gemini(prompt: str, json_mode: bool = False, relaxed: bool = False, max_toke
     if not keys:
         return None
     job = CUR_JOB[-1] if CUR_JOB else ""
+    if GEM_USED.get("day") != _gem_day():
+        GEM_USED.clear(); GEM_USED.update({"day": _gem_day(), "n": {}, "req": {}, "ok": {}})
     if job in GEM_CAP:                                   # 🧮 денний бюджет збірки
-        if GEM_USED.get("day") != _gem_day():
-            GEM_USED.clear(); GEM_USED.update({"day": _gem_day(), "n": {}})
         used = GEM_USED.setdefault("n", {}).get(job, 0)
         if used >= GEM_CAP[job]:
             if used == GEM_CAP[job]:
@@ -1498,6 +1498,7 @@ def gemini(prompt: str, json_mode: bool = False, relaxed: bool = False, max_toke
             cfg.pop("thinkingConfig", None)          # Gemma не підтримує «думання» — одразу без параметра (без зайвої 400)
         for attempt in range(3):                 # перевантаження (503/429) або модель без «думання» — ще спроба
             try:
+                rq_ = GEM_USED.setdefault("req", {}); rq_[job or "?"] = rq_.get(job or "?", 0) + 1   # 🧪 хто скільки запитів шле (для монітора)
                 r = http_json(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
                               f"?key={urllib.parse.quote(gkey)}", body, timeout=90 if model.startswith("gemma") else 45)   # Gemma 31B відповідає повільно — 30 с замало (09.12: «read operation timed out»)
                 cand = (r.get("candidates") or [{}])[0]
@@ -1511,6 +1512,7 @@ def gemini(prompt: str, json_mode: bool = False, relaxed: bool = False, max_toke
                     GEM_STATE["gr"] = len(((cand.get("groundingMetadata") or {}).get("groundingChunks")) or [])   # скільки джерел знайшов пошук
                     if json_mode and not cfg.get("responseMimeType"):
                         text = re.sub(r"^```(?:json)?\s*|\s*```$", "", text.strip())
+                    ok_ = GEM_USED.setdefault("ok", {}); ok_[f"{job or '?'}|{model}"] = ok_.get(f"{job or '?'}|{model}", 0) + 1
                     GEM_STATE["src"] = ("Gemma" if model.startswith("gemma") else "Gemini") + (" (фоновий ключ)" if gkey == GEMINI_KEY_BG and GEMINI_KEY_BG != GEMINI_KEY else "")
                     return text
                 print(f"Gemini {model}: порожня відповідь ({(r.get('candidates') or [{}])[0].get('finishReason')})")
