@@ -350,37 +350,21 @@
    ]
   },
   {
-   "t": "13.12 21:46",
-   "run": "49154176056",
+   "t": "13.12 21:49",
+   "run": "49155223112",
    "ev": "workflow_dispatch",
-   "sec": 320,
+   "sec": 194,
    "ok": true,
-   "heavy": [
-    [
-     "пп-страви",
-     109
-    ],
-    [
-     "кіно, пули",
-     198
-    ]
-   ],
+   "heavy": [],
    "hot": {
-    "http_json": 238,
-    "gemini": 220,
-    "kino_pool_refresh": 198,
-    "review_summaries": 168,
-    "recipes_refresh": 108,
-    "http_text": 60,
-    "rc_ru": 38,
-    "telegraph_page": 24,
-    "kino_page": 24,
-    "rc_bbc": 18
+    "collect_content": 178,
+    "http_json": 74,
+    "http_text": 40
    },
    "self": {
-    "http_json": 238,
-    "http_text": 60,
-    "telegraph_page": 20
+    "collect_content": 78,
+    "http_json": 74,
+    "http_text": 40
    },
    "ph": [
     [
@@ -389,23 +373,15 @@
     ],
     [
      "pre-heavy",
-     10
-    ],
-    [
-     "heavy:пп-страви",
-     10
-    ],
-    [
-     "heavy:кіно, пули",
-     120
+     191
     ],
     [
      "tail",
-     318
+     191
     ],
     [
      "save",
-     318
+     191
     ]
    ]
   }
