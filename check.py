@@ -6459,13 +6459,13 @@ def _ioda_ratio(asn: str):
     base_u = f"https://api.ioda.inetintel.cc.gatech.edu/v2/signals/raw/asn/{asn}?from={now_ - 86400}&until={now_}"
     series, errs = [], []
     try:                                              # спершу один запит на всі джерела
-        d = http_json(base_u)
+        d = http_json(base_u, timeout=12)
         series = [s_ for grp in (d.get("data") or []) for s_ in (grp if isinstance(grp, list) else [grp]) if isinstance(s_, dict)]
     except Exception as e:                            # 500 часто дає одне «зламане» джерело — пробуємо потрібні окремо
         errs.append(e)
         for ds_ in ("ping-slash24", "bgp"):
             try:
-                d = http_json(base_u + f"&datasource={ds_}")
+                d = http_json(base_u + f"&datasource={ds_}", timeout=10)
                 series += [s_ for grp in (d.get("data") or []) for s_ in (grp if isinstance(grp, list) else [grp]) if isinstance(s_, dict)]
             except Exception as e2:
                 errs.append(e2)
@@ -6485,13 +6485,37 @@ def net_status(st: dict, now: datetime) -> None:
     if not WORKER_MODE or (st.get("net_at") and _time.time() - float(st.get("net_at")) < 870):
         return                                        # раз на ~15 хв
     st["net_at"] = _time.time()
+    if st.get("net_pause", 0) > _time.time():
+        return                                        # IODA нещодавно не відповідала — не гальмуємо кожен запуск
     prev, rows, ioda_err = st.get("net_prev") or {}, [], ""
+    import threading                                  # ⏱ 13.12: IODA відповідала по хвилині на провайдера → запуск вилітав за 10 хв.
+    asns = {name: _asn_find(st, name, q) for name, q in NET_PROV}   #    Тепер усі паралельно і з загальним дедлайном 30 с.
+    res: dict = {}
+
+    def one(nm, asn):
+        try:
+            res[nm] = ("ok", _ioda_ratio(asn))
+        except Exception as e_:
+            res[nm] = ("err", e_)
+    ths = [threading.Thread(target=one, args=(nm, a[0]), daemon=True) for nm, a in asns.items() if a]
+    for t_ in ths:
+        t_.start()
+    dl_ = _time.time() + 30
+    for t_ in ths:
+        t_.join(max(0.1, dl_ - _time.time()))
+    late = [nm for nm, a in asns.items() if a and nm not in res]
+    if late:
+        st["net_pause"] = _time.time() + 1800
+        print(f"Мережі: IODA не встигла за 30 с ({len(late)} з {len(ths)}) — наступна спроба через 30 хв")
     for name, q in NET_PROV:
-        a = _asn_find(st, name, q)
+        a = asns.get(name)
         if not a:
             rows.append({"n": name, "st": "?", "note": "не знайдено в реєстрі"}); continue
         try:
-            r = _ioda_ratio(a[0])
+            kind, val = res.get(name) or ("err", TimeoutError("IODA не відповіла за 30 с"))
+            if kind == "err":
+                raise val
+            r = val
         except Exception as e:
             code = getattr(e, "code", None)
             clean = re.sub(r"<[^>]*>|\s+", " ", err_text(e)).strip()[:40]
@@ -6515,7 +6539,7 @@ def net_status(st: dict, now: datetime) -> None:
     except Exception as e:
         print(f"Мережі → бот: {err_text(e)[:60]}")
     if ioda_err:
-        print(f"Мережі: {ioda_err} — показано останній успішний стан; повтор через ~15 хв")
+        print(f"Мережі: {ioda_err} — показано останній успішний стан; повтор через ~{30 if st.get('net_pause', 0) > _time.time() else 15} хв")
     print("Мережі: " + ", ".join(f"{r['n']} {r['st']}" + (f" (AS{r['asn']})" if r.get("asn") else "") for r in rows))
 
 
@@ -11548,6 +11572,30 @@ def diag_stack(frm=None) -> list:
     return [f"{Path(f.filename).name}:{f.lineno} {f.name} | {(f.line or '')[:110]}" for f in fr]
 
 
+DIAG_HOT: dict = {}                                   # функція → секунд (включно з вкладеними), семпл кожні 2 с
+DIAG_SELF: dict = {}                                  # де саме стоїмо (найглибша функція check.py)
+
+
+def diag_sampler() -> None:
+    """Фоновий «профайлер»: кожні 2 с дивиться, яка функція головного потоку зараз працює — так видно, що їсть час запуску."""
+    import threading
+
+    def loop():
+        mid = threading.main_thread().ident
+        while True:
+            _time.sleep(2)
+            f, names = sys._current_frames().get(mid), []
+            while f is not None:
+                if f.f_code.co_filename.endswith("check.py") and f.f_code.co_name not in ("<module>", "run", "<lambda>", "<listcomp>", "<genexpr>"):
+                    names.append(f.f_code.co_name)
+                f = f.f_back
+            for n in set(names):
+                DIAG_HOT[n] = DIAG_HOT.get(n, 0) + 2
+            if names:
+                DIAG_SELF[names[0]] = DIAG_SELF.get(names[0], 0) + 2
+    threading.Thread(target=loop, daemon=True).start()
+
+
 def _diag_load() -> dict:
     try:
         return json.loads(DIAG_FILE.read_text("utf-8"))
@@ -11558,6 +11606,7 @@ def _diag_load() -> dict:
 def diag_mark(phase: str, task: str = "") -> None:
     """Пишемо на диск ДО початку кроку: якщо GitHub уб'є запуск, у файлі лишиться, де саме."""
     DIAG["phase"] = phase
+    DIAG.setdefault("ph", []).append([phase + (f":{task}" if task else ""), round(_time.time() - RUN_T0)])
     try:
         d = _diag_load()
         d["cur"] = {"t": datetime.now(TZ).strftime("%d.%m %H:%M:%S"), "run": os.environ.get("GITHUB_RUN_ID", ""), "phase": phase, "task": task,
@@ -11571,7 +11620,10 @@ def diag_finish() -> None:
     try:
         d = _diag_load()
         run = {"t": datetime.now(TZ).strftime("%d.%m %H:%M"), "run": os.environ.get("GITHUB_RUN_ID", ""), "ev": os.environ.get("GITHUB_EVENT_NAME", ""),
-               "sec": round(_time.time() - RUN_T0), "ok": DIAG["ok"], "heavy": DIAG["heavy"]}
+               "sec": round(_time.time() - RUN_T0), "ok": DIAG["ok"], "heavy": DIAG["heavy"],
+               "hot": dict(sorted(((k, v) for k, v in DIAG_HOT.items() if k != "main" and v >= 6), key=lambda x: -x[1])[:15]),
+               "self": dict(sorted(((k, v) for k, v in DIAG_SELF.items() if v >= 6), key=lambda x: -x[1])[:10]),
+               "ph": DIAG.get("ph", [])}
         if not DIAG["ok"]:                            # не дійшли до кінця main (виняток або GitHub перервав) — фіксуємо де
             run["stopped"] = (d.get("cur") or {}) | {"stack": DIAG.get("int_stack")}
         if DIAG["hang"]:
@@ -12824,6 +12876,7 @@ if __name__ == "__main__":
     _tb_f = open("/tmp/run_tb.txt", "w")                   # «чорна скринька»: якщо через 9 хв ще працюємо — стеки всіх потоків у файл
     faulthandler.dump_traceback_later(540, exit=False, file=_tb_f)
     diag_mark("start")
+    diag_sampler()
     atexit.register(lambda: NET_STATS["retry"] and print(f"🔁 Мережа: повторних спроб {NET_STATS['retry']}, з них вдалих {NET_STATS['ok']}"))   # виконається до diag_push
     try:
         if not cart_only():                           # ⚡ cart.yml — лише пошук «🧺», без повного запуску
