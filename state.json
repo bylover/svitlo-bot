@@ -779,7 +779,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-13T11:57:34.438821+02:00",
+ "gh_beat": "2026-12-13T12:00:53.050008+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -790,11 +790,11 @@
   "groups": [
    "GPV3.1"
   ],
-  "updated": "11:33 13.12.2026",
+  "updated": "11:50 13.12.2026",
   "emergency": false,
   "city_emergency": false,
   "city_text": "Повідомити про аварійні ситуації",
-  "checked": "2026-12-13T11:43:04.206379+02:00",
+  "checked": "2026-12-13T11:53:00.061993+02:00",
   "address": "вул. Кульженків Сім’ї, 35",
   "street_ok": "вул. Кульженків Сім’ї",
   "planned": false
@@ -3197,8 +3197,8 @@
    "note": "208 постів"
   },
   "🔥 Тренди Google": {
-   "at": "13.12 08:24",
-   "ts": 1797143067,
+   "at": "13.12 12:01",
+   "ts": 1797156092,
    "ok": true,
    "note": "10 у RSS"
   },
@@ -15887,7 +15887,9 @@
  "fav_sent": {
   "160603556": "2026-12-10"
  },
- "imp_sent": {},
+ "imp_sent": {
+  "396425365": "2026-12-13"
+ },
  "ero_sent": {},
  "pend": {
   "yt": {
@@ -30845,7 +30847,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "2949d5dc3e49",
+  "gs": "171a0c925a58",
   "quiz_pool.json": "a935fd18c6f8",
   "fact.png": "3d41f00830fd",
   "sexed.json": "76139b70a744",
@@ -56806,7 +56808,7 @@
   "UCL7Vqph7xNpidbgjmfxpNyg": "2026-12-07"
  },
  "fest_fail": 1797107782.8431926,
- "gtr_at": 1797143064.4384174,
+ "gtr_at": 1797156057.5010886,
  "gq_at": 1797091606.291989,
  "ideas_at": {
   "wife": 1796526415.4453845,
@@ -57126,12 +57128,14 @@
    ]
   },
   "🔎 Тренди Google": {
-   "t": "13.12 08:24",
-   "ts": 1797143067,
+   "t": "13.12 12:01",
+   "ts": 1797156092,
    "ok": true,
-   "d": 3.0,
+   "d": 35.2,
    "l": [
-    "🔥 Тренди Google: у RSS 10, нових 0 · за тиждень 417 · в архіві 586 · сфера від ШІ 586, за словами 0"
+    "Gemini gemma-4-31b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n ",
+    "Gemini gemma-4-31b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n ",
+    "🔥 Тренди Google: у RSS 10, нових 10 · за тиждень 417 · в архіві 596 · сфера від ШІ 596, за словами 0"
    ]
   },
   "🧵 Threads UA": {
@@ -57164,13 +57168,14 @@
    ]
   },
   "📏 Розміри брендів": {
-   "t": "13.12 08:24",
-   "ts": 1797143067,
+   "t": "13.12 12:07",
+   "ts": 1797156452,
    "ok": true,
-   "d": 0.0,
+   "d": 359.9,
    "l": [
-    "🧮 Gemini: бюджет «sizes_build» на добу (6) вичерпано — решта ліміту для 18+, освіти й інших",
-    "📏 Розміри «Asics»: офіційну таблицю не зчитано (немає даних) — повтор за 3 дні"
+    "Gemini gemma-4-26b-a4b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL",
+    "Запасна модель: The read operation timed out",
+    "📏 Розміри «Levi's»: офіційну таблицю не зчитано (денний ліміт Gemini) — повтор за 3 дні"
    ]
   },
   "🧴 Аромати: розділи": {
@@ -57285,7 +57290,7 @@
   "Under Armour": 1794787269.6352441,
   "Reebok": 1794798608.2201018,
   "Asics": 1794810267.4433975,
-  "Levi's": 1794503617.3551118,
+  "Levi's": 1794823652.681159,
   "Tommy Hilfiger": 1794515222.7279427,
   "Calvin Klein": 1794526376.2343686,
   "Lacoste": 1794537737.2233672,
@@ -57299,7 +57304,7 @@
   "Timberland": 1794627728.916122,
   "Dr. Martens": 1794639202.7604392
  },
- "szb_t": 1797143067.4433599,
+ "szb_t": 1797156092.738374,
  "sbm_off": 1797119082.8444033,
  "net_good": {
   "Triolan": {
@@ -57622,7 +57627,8 @@
   "day": "2026-12-13",
   "n": {
    "ideas_build": 2,
-   "toys_build": 3
+   "toys_build": 3,
+   "sizes_build": 1
   }
  },
  "thr_note": "2026-12",
