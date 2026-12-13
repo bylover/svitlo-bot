@@ -310,6 +310,72 @@
     "ssl.py:1304 recv_into | return self.read(nbytes, buffer)",
     "ssl.py:1138 read | return self._sslobj.read(len, buffer)"
    ]
+  },
+  {
+   "t": "13.12 21:29",
+   "run": "49152566358",
+   "ev": "workflow_dispatch",
+   "sec": 372,
+   "ok": true,
+   "heavy": [
+    [
+     "пп-страви",
+     123
+    ],
+    [
+     "кіно, пули",
+     234
+    ]
+   ],
+   "hot": {
+    "http_json": 272,
+    "gemini": 256,
+    "kino_pool_refresh": 234,
+    "review_summaries": 196,
+    "recipes_refresh": 122,
+    "http_text": 66,
+    "rc_ru": 48,
+    "kino_page": 28,
+    "telegraph_page": 28,
+    "rc_bbc": 14,
+    "series_candidates": 6,
+    "fill": 6,
+    "pick_titles": 6,
+    "kino_candidates": 6
+   },
+   "self": {
+    "http_json": 272,
+    "http_text": 66,
+    "telegraph_page": 18,
+    "gemini": 10,
+    "pick_titles": 6
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     13
+    ],
+    [
+     "heavy:пп-страви",
+     13
+    ],
+    [
+     "heavy:кіно, пули",
+     135
+    ],
+    [
+     "tail",
+     370
+    ],
+    [
+     "save",
+     370
+    ]
+   ]
   }
  ],
  "cur": null
