@@ -50,13 +50,18 @@ GETHOME_JS = """async (street) => {
             }"""
 
 
+def street_index(v) -> int:
+    base = list(dict.fromkeys([STREET, STREET.replace("'", "’"), STREET.replace("'", "ʼ"), STREET.replace("’", "'"), STREET.replace("ʼ", "'")]))
+    return base.index(v) if v in base else -1
+
+
 def street_variants(s: str) -> list[str]:
-    try:                                             # спершу — варіант, який спрацював минулого разу
-        good = json.loads(STATE.read_text("utf-8")).get("street_ok")
+    base = list(dict.fromkeys([s, s.replace("'", "’"), s.replace("'", "ʼ"), s.replace("’", "'"), s.replace("ʼ", "'")]))
+    try:                                             # спершу — варіант, який спрацював минулого разу (у файлі лише його номер: репо публічне)
+        i = int(json.loads(STATE.read_text("utf-8")).get("street_vi", -1))
     except Exception:
-        good = None
-    v = ([good] if good else []) + [s, s.replace("'", "’"), s.replace("'", "ʼ"), s.replace("’", "'"), s.replace("ʼ", "'")]
-    return list(dict.fromkeys(v))
+        i = -1
+    return ([base[i]] if 0 <= i < len(base) else []) + [x for j, x in enumerate(base) if j != i]
 
 
 def dtek_live_push(page, city: str = "") -> None:
@@ -253,7 +258,7 @@ def main() -> None:
     print(f"Екстрені по місту (сторінка ДТЕК): {'ТАК' if city_em else 'ні'}")
     cur = {"active": active, **info, "emergency": bool(re.search(r"екстрен", info["reason"], re.I)),   # аварія на лінії ≠ екстрені
            "city_emergency": city_em, "city_text": banner[:300],
-           "checked": now.isoformat(), "address": f"{STREET}, {HOUSE}", "street_ok": data.get("_street")}
+           "checked": now.isoformat(), "street_vi": street_index(data.get("_street"))}      # 🔒 без адреси: репо публічне
     msgs = []
     addr = f"🏠 {esc(STREET)}, {esc(HOUSE)}"
     planned = bool(re.search(r"стабілізаційн|планов", info["reason"], re.I))  # за графіком — про це вже є нагадування
@@ -633,7 +638,7 @@ def _yget(url: str):
 
 
 YASNO_IDS = {"kyiv": (25, 902), "dnipro": (3, 301)}
-YASNO_CITY = {"dnipro": "Дніпро"}                          # у регіоні Дніпра YASNO шукає вулицю в межах міста (cityId) — без нього «вул. Робоча» з усієї області
+YASNO_CITY = {"dnipro": "Дніпро"}                          # у регіоні Дніпра YASNO шукає вулицю в межах міста (cityId) — без нього однойменні вулиці з усієї області
 _YCITY: dict = {}       # regionId, dsoId: Київ — ДТЕК КЕМ, Дніпро — ДТЕК ДнЕМ (YASNO обслуговує обидва)
 
 

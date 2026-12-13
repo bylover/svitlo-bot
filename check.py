@@ -11646,7 +11646,7 @@ def main() -> None:
     first_run = not fp
     global EMERG_ACTIVE
     try:                                              # стан за адресою (окремий процес із браузером, кожні ~10 хв)
-        st["addr"] = json.loads(Path("addr_state.json").read_text("utf-8"))
+        st["addr"] = {k: v for k, v in json.loads(Path("addr_state.json").read_text("utf-8")).items() if k not in ("address", "street_ok")}   # 🔒 репо публічне
     except Exception:
         st.pop("addr", None)
     global ADDR_NOW, FACT_EV

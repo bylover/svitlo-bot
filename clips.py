@@ -131,6 +131,11 @@ NEG = re.compile(r"lyric|lyrics|\baudio\b|visuali[sz]er|karaoke|instrumental|\b8
 POS = re.compile(r"official\s*(music\s*)?video|music\s*video|official\s*clip|\bm/?v\b|кліп|клип|official\s*4k|офіційн|официальн|vevo", re.I)
 GENRES = {"pop": r"/Pop_music", "rap": r"/Hip_hop_music", "rock": r"/Rock_music|/Heavy_metal", "edm": r"/Electronic_music",
           "rnb": r"/Rhythm_and_blues|/Soul_music", "latin": r"/Music_of_Latin_America|/Reggaeton", "asia": r"/Music_of_Asia|/K-pop", "indie": r"/Independent_music"}
+def genres_of(tops: str) -> list:
+    g = [k for k, rx in GENRES.items() if re.search(rx, tops)]
+    return [k for k in g if k != "pop"] or g
+
+
 UA_L = re.compile(r"[іїєґІЇЄҐ]")
 RU_L = re.compile(r"[ыэъёЫЭЪЁ]")
 CYR = re.compile(r"[а-яА-Я]")
@@ -146,10 +151,13 @@ def dur_s(iso: str) -> int:
 
 def lang_of(title: str, dal: str, hint: str, ch_country: str) -> str:
     dal = (dal or "").lower()
-    if dal.startswith("uk") or (UA_L.search(title) and not RU_L.search(title)):
+    cyr = bool(CYR.search(title))
+    if (dal.startswith("uk") and (cyr or hint in ("ua", "uaa"))) or (UA_L.search(title) and not RU_L.search(title)):
         return "ua"
-    if dal.startswith("ru") or RU_L.search(title):
+    if (dal.startswith("ru") and (cyr or hint in ("ru", "rua"))) or RU_L.search(title):
         return "ru"
+    if dal.startswith(("uk", "ru")):
+        return "x"                                    # латиниця з тегом ru/uk — зазвичай узбецька, казахська тощо
     if CYR.search(title):                             # кирилиця без «видаючих» літер — за підказкою Вікіданих / країною каналу
         if hint in ("ua", "uaa") or ch_country == "UA":
             return "ua"
@@ -209,10 +217,11 @@ def apply_details(db: dict, items: list, src: str, today: date) -> int:
         good = POS.search(title) or "vevo" in ch.lower() or "w" in x["src"]
         if "p" in x["src"] and not good:              # популярне без ознак офіційного кліпу — лише якщо канал уже давав кліпи
             good = C.get(sn.get("channelId", ""), {}).get("ok", 0) >= 2
+        x["tp"] = tops; x["dl"] = sn.get("defaultAudioLanguage") or sn.get("defaultLanguage") or ""; x["rt"] = title
         x.update({"t": clean_title(title, ch), "c": ch, "ch": sn.get("channelId", ""), "p": (sn.get("publishedAt") or "")[:10], "d": d,
                   "l": lang_of(title, sn.get("defaultAudioLanguage") or sn.get("defaultLanguage") or "", x.get("wl", ""),
                                C.get(sn.get("channelId", ""), {}).get("co", "")),
-                  "ok": 0 if bad else (1 if good else 0), "g": [g for g, rx in GENRES.items() if re.search(rx, tops)]})
+                  "ok": 0 if bad else (1 if good else 0), "g": genres_of(tops)})
         snap(x, st_, today)
         if x["ok"]:
             c = C.setdefault(x["ch"], {"t": ch})
@@ -353,7 +362,7 @@ def delta(x: dict, days: int, today: date):
     if len(h) >= 2 and h[-1][0] > h[0][0]:
         span = h[-1][0] - h[0][0]
         return int((last_v - h[0][1]) * days / span), True
-    if age:
+    if age and age <= 365:
         return int(last_v / max(age, 1) * days), True   # перший день — середній темп з публікації
     return None, False
 
@@ -378,7 +387,7 @@ def in_lang(x: dict, L: str) -> bool:
     if L == "all":
         return True
     if L == "ua":
-        return l == "ua" or (x.get("wl") == "uaa" and l != "ru")
+        return l == "ua" or (x.get("wl") == "uaa" and l == "en")
     return l == L
 
 
@@ -470,7 +479,7 @@ def main() -> None:
         new = channels_new(db, today)
         log(f"Нове з каналів → кліпів {details(db, new, 'u', today)}")
         stats_all(db, today)
-        old = [v for v, x in db["v"].items() if x.get("ok") and "g" not in x][:1000]   # жанри для старих записів — до 20 од./добу
+        old = [v for v, x in db["v"].items() if x.get("ok") and "tp" not in x][:6000]   # перерахунок мови/жанру за новими правилами (~120 од., один раз)
         if old:
             details(db, old, "", today)
         for v, x in list(db["v"].items()):           # прибираємо «не кліпи» й дрібне нове, що не вистрілило (щоб база не росла)
