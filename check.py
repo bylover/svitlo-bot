@@ -1451,7 +1451,7 @@ PARA_FALLBACK = [
 GEMINI_BLOCK: dict = {}                               # {модель: до якого часу не використовувати}
 # 🧮 Бюджет Gemini на добу для «ненажерливих» збірок: щоб іграшки й подібне не з'їдали денний ліміт до того,
 #    як свої матеріали зберуть 18+ (статті, каталог поз), Секс-освіта, English тощо. Доба — від скидання ліміту (~10:00 Київ).
-GEM_CAP = {"toys_build": 12, "toys_news": 6, "toy_catalog_build": 6, "toys_verify": 4, "aroma_monthly": 8, "sizes_build": 6, "ideas_build": 6}
+GEM_CAP = {"toys_build": 5, "toys_news": 3, "toy_catalog_build": 3, "toys_verify": 2, "aroma_monthly": 5, "sizes_build": 3, "ideas_build": 4}   # 12.12: безкоштовний ліміт малий — лишаємо запас освіті 18+ і перекладам
 GEM_USED: dict = {}                                   # {"day": "YYYY-MM-DD", "n": {збірка: викликів}}
 CUR_JOB: list = []                                    # стек поточних збірок (_bj_wrap)
 
@@ -4460,6 +4460,9 @@ def sx_positions_catalog(db_: dict) -> bool:
         db_["poscat_prev"], db_["poscat"] = db_["poscat"], []
     db_["cat_half"] = half_
     cat = db_.get("poscat") or []
+    if 0 < len(cat) < 10 and db_.get("cat_try") != f"{datetime.now():%Y-%m-%d}":   # 🩹 ШІ колись повернув обрізаний список (1 поза) — перебудовуємо, раз на добу
+        db_["cat_try"] = f"{datetime.now():%Y-%m-%d}"
+        db_["poscat_prev"], cat = cat, []
     if not cat:
         try:
             r = http_json("https://en.wikipedia.org/w/api.php?" + urllib.parse.urlencode({
@@ -5441,7 +5444,7 @@ def ab_ratings(orig: str, author: str) -> tuple:
     return (round(tot / n, 2) if n else None, n)
 
 
-def _num(x: str) -> int:
+def _cnt(x: str) -> int:
     return int(re.sub(r"[^\d]", "", x) or 0)
 
 
@@ -5449,7 +5452,7 @@ def ab_goodreads(orig: str, author: str) -> tuple:
     """Goodreads: «avg rating 4.27 — 1,234,567 ratings» на сторінці пошуку."""
     h = http_text("https://www.goodreads.com/search?q=" + urllib.parse.quote(f"{orig} {author}"))
     m = re.search(r"avg rating\s*([\d.]+)\s*(?:&mdash;|—|-)\s*([\d,\s]+)\s*rating", h)
-    return (float(m.group(1)), _num(m.group(2))) if m else (None, 0)
+    return (float(m.group(1)), _cnt(m.group(2))) if m else (None, 0)
 
 
 def ab_livelib(orig: str, author: str) -> tuple:
@@ -5457,7 +5460,7 @@ def ab_livelib(orig: str, author: str) -> tuple:
     h = http_text("https://www.livelib.ru/find/books/" + urllib.parse.quote(f"{orig} {author.split()[-1]}"))
     m = re.search(r'rating-value[^>]*>\s*([\d.,]+)\s*<', h)
     c = re.search(r'(\d[\d\s]*)\s*(?:оцен|рейтинг)', h)
-    return (float(m.group(1).replace(",", ".")), _num(c.group(1)) if c else 50) if m else (None, 0)
+    return (float(m.group(1).replace(",", ".")), _cnt(c.group(1)) if c else 50) if m else (None, 0)
 
 
 def ab_litres(orig: str, author: str) -> tuple:
@@ -5465,7 +5468,7 @@ def ab_litres(orig: str, author: str) -> tuple:
     h = http_text("https://www.litres.ru/search/?q=" + urllib.parse.quote(f"{orig} {author.split()[-1]}"))
     m = re.search(r'"ratingValue"\s*:\s*"?([\d.]+)', h) or re.search(r'rating[^>]{0,80}>\s*([\d][.,]\d)\s*<', h)
     c = re.search(r'"ratingCount"\s*:\s*"?(\d+)', h) or re.search(r'(\d[\d\s]*)\s*оцен', h)
-    return (float(m.group(1).replace(",", ".")), _num(c.group(1)) if c else 30) if m else (None, 0)
+    return (float(m.group(1).replace(",", ".")), _cnt(c.group(1)) if c else 30) if m else (None, 0)
 
 
 def ab_audio(title_ua: str, author: str) -> dict:
@@ -7992,7 +7995,6 @@ def aroma_monthly(st: dict, now: datetime) -> None:
                     c_dup.append(n); continue              # дубль
                 if not ARO_BRANDS.search(n):
                     c_br.append(n); continue               # бренд не з білого списку
-                import hashlib
                 iid = f"x{sec}{hashlib.md5(n.lower().encode()).hexdigest()[:8]}"   # стабільний ID (між запусками)
                 if iid in banned:
                     continue                               # прибране адміністратором — не повертаємо
