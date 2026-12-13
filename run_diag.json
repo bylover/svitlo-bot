@@ -54,31 +54,37 @@
    ]
   },
   {
-   "t": "13.12 20:57",
-   "run": "49148831295",
+   "t": "13.12 21:00",
+   "run": "49149871266",
    "ev": "workflow_dispatch",
-   "sec": 323,
+   "sec": 205,
    "ok": true,
    "heavy": [
     [
-     "пп-страви",
-     267
+     "найкращі аромати й догляд",
+     1
+    ],
+    [
+     "кіно, пули",
+     158
     ]
    ],
    "hot": {
-    "recipes_refresh": 268,
-    "http_text": 170,
-    "http_json": 148,
-    "gemini": 126,
-    "rc_ru": 74,
-    "rc_bbc": 66,
-    "jobs_build": 38,
-    "_job_rss": 26,
-    "jobs_dirs_build": 22
+    "kino_pool_refresh": 156,
+    "http_json": 154,
+    "review_summaries": 122,
+    "gemini": 122,
+    "jobs_build": 30,
+    "kino_page": 26,
+    "telegraph_page": 26,
+    "http_text": 24,
+    "_job_rss": 20,
+    "jobs_dirs_build": 18
    },
    "self": {
-    "http_text": 170,
-    "http_json": 148
+    "http_json": 154,
+    "http_text": 24,
+    "telegraph_page": 18
    },
    "ph": [
     [
@@ -87,19 +93,23 @@
     ],
     [
      "pre-heavy",
-     54
+     43
     ],
     [
-     "heavy:пп-страви",
-     54
+     "heavy:найкращі аромати й догляд",
+     43
+    ],
+    [
+     "heavy:кіно, пули",
+     44
     ],
     [
      "tail",
-     321
+     202
     ],
     [
      "save",
-     321
+     202
     ]
    ]
   }
