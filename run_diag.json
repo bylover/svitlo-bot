@@ -1,87 +1,6 @@
 {
  "runs": [
   {
-   "t": "13.12 21:17",
-   "run": "49151488968",
-   "ev": "workflow_dispatch",
-   "sec": 360,
-   "ok": true,
-   "heavy": [
-    [
-     "пп-страви",
-     124
-    ],
-    [
-     "кіно, пули",
-     222
-    ]
-   ],
-   "hot": {
-    "http_json": 242,
-    "kino_pool_refresh": 222,
-    "gemini": 218,
-    "review_summaries": 184,
-    "recipes_refresh": 124,
-    "http_text": 92,
-    "rc_bbc": 44,
-    "rc_ru": 44,
-    "kino_page": 28,
-    "telegraph_page": 28
-   },
-   "self": {
-    "http_json": 242,
-    "http_text": 92,
-    "telegraph_page": 16
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     11
-    ],
-    [
-     "heavy:пп-страви",
-     11
-    ],
-    [
-     "heavy:кіно, пули",
-     134
-    ],
-    [
-     "tail",
-     356
-    ],
-    [
-     "save",
-     356
-    ]
-   ],
-   "hang": {
-    "t": "13.12 21:05",
-    "task": "секс-освіта",
-    "sec": 300,
-    "stack": [
-     "check.py:1502 gemini | r = http_json(f\"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent\"",
-     "check.py:427 http_json | with urllib.request.urlopen(req, timeout=timeout) as r:",
-     "request.py:187 urlopen | return opener.open(url, data, timeout)",
-     "request.py:487 open | response = self._open(req, data)",
-     "request.py:504 _open | result = self._call_chain(self.handle_open, protocol, protocol +",
-     "request.py:464 _call_chain | result = func(*args)",
-     "request.py:1369 https_open | return self.do_open(http.client.HTTPSConnection, req,",
-     "request.py:1325 do_open | r = h.getresponse()",
-     "client.py:1459 getresponse | response.begin()",
-     "client.py:336 begin | version, status, reason = self._read_status()",
-     "client.py:297 _read_status | line = str(self.fp.readline(_MAXLINE + 1), \"iso-8859-1\")",
-     "socket.py:725 readinto | return self._sock.recv_into(b)",
-     "ssl.py:1304 recv_into | return self.read(nbytes, buffer)",
-     "ssl.py:1138 read | return self._sslobj.read(len, buffer)"
-    ]
-   }
-  },
-  {
    "t": "13.12 21:22",
    "run": "49152030795",
    "ev": "workflow_dispatch",
@@ -2064,6 +1983,41 @@
     [
      "save",
      132
+    ]
+   ]
+  },
+  {
+   "t": "14.12 01:17",
+   "run": "49177580613",
+   "ev": "workflow_dispatch",
+   "sec": 123,
+   "ok": true,
+   "heavy": [],
+   "hot": {
+    "pl_build": 114,
+    "http_json": 16,
+    "_dz": 8
+   },
+   "self": {
+    "pl_build": 104,
+    "http_json": 16
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     121
+    ],
+    [
+     "tail",
+     121
+    ],
+    [
+     "save",
+     121
     ]
    ]
   }
