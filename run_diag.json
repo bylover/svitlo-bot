@@ -536,28 +536,54 @@
      "save",
      313
     ]
-   ],
-   "hang": {
-    "t": "13.12 22:06",
-    "task": "живий english",
-    "sec": 300,
-    "stack": [
-     "check.py:1507 gemini | r = http_json(f\"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent\"",
-     "check.py:427 http_json | with urllib.request.urlopen(req, timeout=timeout) as r:",
-     "request.py:187 urlopen | return opener.open(url, data, timeout)",
-     "request.py:487 open | response = self._open(req, data)",
-     "request.py:504 _open | result = self._call_chain(self.handle_open, protocol, protocol +",
-     "request.py:464 _call_chain | result = func(*args)",
-     "request.py:1369 https_open | return self.do_open(http.client.HTTPSConnection, req,",
-     "request.py:1325 do_open | r = h.getresponse()",
-     "client.py:1459 getresponse | response.begin()",
-     "client.py:336 begin | version, status, reason = self._read_status()",
-     "client.py:297 _read_status | line = str(self.fp.readline(_MAXLINE + 1), \"iso-8859-1\")",
-     "socket.py:725 readinto | return self._sock.recv_into(b)",
-     "ssl.py:1304 recv_into | return self.read(nbytes, buffer)",
-     "ssl.py:1138 read | return self._sslobj.read(len, buffer)"
+   ]
+  },
+  {
+   "t": "13.12 22:14",
+   "run": "49157869949",
+   "ev": "workflow_dispatch",
+   "sec": 156,
+   "ok": true,
+   "heavy": [
+    [
+     "пп-страви",
+     140
     ]
-   }
+   ],
+   "hot": {
+    "recipes_refresh": 140,
+    "http_text": 82,
+    "http_json": 72,
+    "gemini": 62,
+    "rc_bbc": 40,
+    "rc_ru": 38
+   },
+   "self": {
+    "http_text": 82,
+    "http_json": 72
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     13
+    ],
+    [
+     "heavy:пп-страви",
+     13
+    ],
+    [
+     "tail",
+     153
+    ],
+    [
+     "save",
+     153
+    ]
+   ]
   }
  ],
  "hangs": [
