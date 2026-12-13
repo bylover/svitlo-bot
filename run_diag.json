@@ -1,67 +1,6 @@
 {
  "runs": [
   {
-   "t": "13.12 21:40",
-   "run": "49153636349",
-   "ev": "workflow_dispatch",
-   "sec": 379,
-   "ok": true,
-   "heavy": [
-    [
-     "пп-страви",
-     126
-    ],
-    [
-     "кіно, пули",
-     238
-    ]
-   ],
-   "hot": {
-    "http_json": 292,
-    "gemini": 272,
-    "kino_pool_refresh": 238,
-    "review_summaries": 202,
-    "recipes_refresh": 128,
-    "http_text": 58,
-    "rc_ru": 32,
-    "kino_page": 26,
-    "telegraph_page": 26,
-    "rc_bbc": 24
-   },
-   "self": {
-    "http_json": 292,
-    "http_text": 58,
-    "telegraph_page": 18,
-    "gemini": 6
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     12
-    ],
-    [
-     "heavy:пп-страви",
-     12
-    ],
-    [
-     "heavy:кіно, пули",
-     138
-    ],
-    [
-     "tail",
-     376
-    ],
-    [
-     "save",
-     376
-    ]
-   ]
-  },
-  {
    "t": "13.12 21:49",
    "run": "49155223112",
    "ev": "workflow_dispatch",
@@ -2008,6 +1947,43 @@
     [
      "save",
      131
+    ]
+   ]
+  },
+  {
+   "t": "14.12 01:27",
+   "run": "49178622976",
+   "ev": "workflow_dispatch",
+   "sec": 118,
+   "ok": true,
+   "heavy": [],
+   "hot": {
+    "pl_build": 78,
+    "net_status": 32,
+    "http_json": 12,
+    "_dz": 6
+   },
+   "self": {
+    "pl_build": 70,
+    "net_status": 30,
+    "http_json": 12
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     116
+    ],
+    [
+     "tail",
+     116
+    ],
+    [
+     "save",
+     116
     ]
    ]
   }
