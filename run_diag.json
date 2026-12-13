@@ -289,50 +289,38 @@
    ]
   },
   {
-   "t": "13.12 21:33",
-   "run": "49153106263",
+   "t": "13.12 21:40",
+   "run": "49153636349",
    "ev": "workflow_dispatch",
-   "sec": 269,
+   "sec": 379,
    "ok": true,
    "heavy": [
     [
-     "музика",
-     4
-    ],
-    [
-     "здоров'я",
-     0
-    ],
-    [
-     "ігри PS5",
-     0
-    ],
-    [
-     "аудіокниги",
-     0
-    ],
-    [
-     "кіномэтч",
-     0
-    ],
-    [
      "пп-страви",
-     247
+     126
+    ],
+    [
+     "кіно, пули",
+     238
     ]
    ],
    "hot": {
-    "recipes_refresh": 248,
-    "http_json": 158,
-    "gemini": 152,
-    "http_text": 100,
-    "rc_ru": 48,
-    "rc_bbc": 46,
-    "channel_posts": 6
+    "http_json": 292,
+    "gemini": 272,
+    "kino_pool_refresh": 238,
+    "review_summaries": 202,
+    "recipes_refresh": 128,
+    "http_text": 58,
+    "rc_ru": 32,
+    "kino_page": 26,
+    "telegraph_page": 26,
+    "rc_bbc": 24
    },
    "self": {
-    "http_json": 158,
-    "http_text": 100,
-    "gemini": 10
+    "http_json": 292,
+    "http_text": 58,
+    "telegraph_page": 18,
+    "gemini": 6
    },
    "ph": [
     [
@@ -341,39 +329,23 @@
     ],
     [
      "pre-heavy",
-     15
-    ],
-    [
-     "heavy:музика",
-     15
-    ],
-    [
-     "heavy:здоров'я",
-     19
-    ],
-    [
-     "heavy:ігри PS5",
-     19
-    ],
-    [
-     "heavy:аудіокниги",
-     19
-    ],
-    [
-     "heavy:кіномэтч",
-     19
+     12
     ],
     [
      "heavy:пп-страви",
-     19
+     12
+    ],
+    [
+     "heavy:кіно, пули",
+     138
     ],
     [
      "tail",
-     266
+     376
     ],
     [
      "save",
-     266
+     376
     ]
    ]
   }
