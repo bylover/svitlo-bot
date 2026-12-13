@@ -779,7 +779,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-13T21:46:41.572934+02:00",
+ "gh_beat": "2026-12-13T21:50:50.459411+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3024,14 +3024,14 @@
    "note": ""
   },
   "🥗 ПП-страви": {
-   "at": "13.12 21:42",
-   "ts": 1797190976,
+   "at": "13.12 21:54",
+   "ts": 1797191669,
    "ok": true,
    "note": ""
   },
   "пп-страви": {
-   "at": "13.12 21:42",
-   "ts": 1797190976,
+   "at": "13.12 21:54",
+   "ts": 1797191669,
    "ok": true,
    "note": ""
   },
@@ -30888,7 +30888,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "5819d474a99d",
+  "gs": "18dace7fd0dd",
   "quiz_pool.json": "a935fd18c6f8",
   "fact.png": "3d41f00830fd",
   "sexed.json": "76139b70a744",
@@ -56998,12 +56998,12 @@
    ]
   },
   "🥗 ПП-страви": {
-   "t": "13.12 21:42",
-   "ts": 1797190976,
+   "t": "13.12 21:54",
+   "ts": 1797191669,
    "ok": true,
-   "d": 109.4,
+   "d": 214.4,
    "l": [
-    "ПП-страви (РФ): посилань 29, нових рецептів 0",
+    "Gemini gemma-4-31b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n ",
     "ПП-страви: прибрано з неправдоподібним КБЖВ — 1: ['Куркума-лате']",
     "ПП-страви: усього 258 (🌍 108, 🇺🇦 150, 🇷🇺 0), нових за запуск 1"
    ]
@@ -57773,7 +57773,7 @@
    "ideas_build": 6,
    "gtr_build": 3,
    "sizes_build": 5,
-   "recipes_refresh": 14,
+   "recipes_refresh": 16,
    "sexed_refresh": 5,
    "quiz_refresh": 5,
    "kino_pool_refresh": 2
@@ -57782,7 +57782,7 @@
    "gtr_build|gemma-4-26b-a4b-it": 1,
    "recipes_refresh|gemma-4-26b-a4b-it": 4,
    "kino_pool_refresh|gemma-4-26b-a4b-it": 2,
-   "recipes_refresh|gemma-4-31b-it": 1
+   "recipes_refresh|gemma-4-31b-it": 2
   }
  },
  "thr_note": "2026-12",
