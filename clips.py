@@ -214,7 +214,7 @@ def dur_s(iso: str) -> int:
     return d * 86400 + h * 3600 + mi * 60 + s
 
 
-RU_W = re.compile(r"(?<![\w])(и|что|это|меня|тебя|любовь|любви|когда|где|как|нет|если|он|мы|вы|ещё|еще|только|сердце|мама|мамочка|навсегда|"
+RU_W = re.compile(r"(?<![\w])(и|что|это|меня|тебя|любовь|любви|когда|где|как|нет|если|он|мы|вы|ещё|еще|только|сердце|мамочка|навсегда|"
                   r"мой|твой|свой|такой|другой|без тебя|для тебя|премьера|клипа|клип|песня|официальн\w*)(?![\w])", re.I)
 UA_W = re.compile(r"(?<![\w])(і|й|та|що|це|мене|тебе|кохання|коли|де|як|ні|якщо|він|ми|ви|лише|серце|назавжди|мій|твій|свій|"
                   r"без тебе|для тебе|прем[ʼ'’]?єра|кліпу|кліп|пісня|офіційн\w*)(?![\w])", re.I)
@@ -226,6 +226,8 @@ def lang_of(title: str, dal: str, hint: str, ch_country: str, pub: str = "") -> 
     dal = (dal or "").lower()
     if re.search(r"[\u0590-\u07ff\u0900-\u0dff\u0e00-\u0eff\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]", title) or OTHER_CYR.search(title):
         return "x"                                    # корейська, японська, гінді, арабська, казахська тощо
+    if dal[:2] in ("kk", "ky", "uz", "tg", "tt", "ba", "be", "az", "mn", "sr", "bg", "mk"):
+        return "x"                                    # тег YouTube: казахська, киргизька, білоруська, сербська тощо
     uah = hint in ("ua", "uaa") or ch_country == "UA"
     if CYR.search(title):                             # спершу — літери й слова назви, потім тег YouTube, потім канал/Вікідані
         song = re.split(r"\s[-–—]\s|\s/\s", title, maxsplit=1)
@@ -234,6 +236,8 @@ def lang_of(title: str, dal: str, hint: str, ch_country: str, pub: str = "") -> 
         ua = bool(UA_L.search(t2)) or bool(UA_W.search(t2))
         if ua != ru:
             return "ua" if ua else "ru"
+        if dal and not dal.startswith(("uk", "ru")):
+            return "x"                                # казахська/киргизька тощо без «своїх» літер (тег kk, ky…)
         if dal.startswith("uk"):
             return "ua"
         if dal.startswith("ru"):
@@ -243,6 +247,8 @@ def lang_of(title: str, dal: str, hint: str, ch_country: str, pub: str = "") -> 
         return "ua" if uah else "x"
     if dal.startswith("ru"):                          # латиниця з тегом ru (MORGENSHTERN, IC3PEAK) — так, але узбецьке/казахське — ні
         return "ru" if hint in ("ru", "rua") else ("ru?" if uah or ch_country in ("RU", "BY") else "x")
+    if re.search(r"punjabi|bollywood|haryanvi|bhojpuri|telugu|tamil|hindi|t-series|\bdesi\b|bhangra", title + " " + ch_country, re.I):
+        return "x"
     if dal.startswith("en"):
         return "en"
     if dal:
@@ -584,14 +590,14 @@ def main() -> None:
         new = channels_new(db, today)
         log(f"Нове з каналів → кліпів {details(db, new, 'u', today)}")
         stats_all(db, today)
-        if db.get("lang_v") != 5:                     # нові правила мови/фільтра — перераховуємо збережене без витрати квоти
+        if db.get("lang_v") != 6:                     # нові правила мови/фільтра — перераховуємо збережене без витрати квоти
             for x in db["v"].values():
                 if x.get("rt"):
                     x["l"] = lang_of(x["rt"], x.get("dl", ""), x.get("wl", ""), db["ch"].get(x.get("ch", ""), {}).get("co", ""), x.get("p", ""))
                     if x.get("ok") and (NEG.search(x["rt"]) or ("a" in x.get("src", "") and "w" not in x.get("src", "") and not POS.search(x["rt"])
                                                                    and not re.search(r"\s[-–—|]\s|[«\"“]", x["rt"]))):
                         x["ok"] = 0
-            db["lang_v"] = 5
+            db["lang_v"] = 6
         old = [v for v, x in db["v"].items() if x.get("ok") and "tp" not in x][:6000]   # перерахунок мови/жанру за новими правилами (~120 од., один раз)
         if old:
             details(db, old, "", today)
