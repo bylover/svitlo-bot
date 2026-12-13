@@ -937,6 +937,56 @@
      "check.py:1020 telegraph_page | _time.sleep(min(int(m_.group(1)) + 1, 5) if m_ else 1)"
     ]
    }
+  },
+  {
+   "t": "13.12 22:59",
+   "run": "49162155241",
+   "ev": "workflow_dispatch",
+   "sec": 304,
+   "ok": true,
+   "heavy": [
+    [
+     "пп-страви",
+     259
+    ]
+   ],
+   "hot": {
+    "recipes_refresh": 258,
+    "http_text": 196,
+    "rc_ru": 130,
+    "http_json": 106,
+    "gemini": 82,
+    "rc_bbc": 46,
+    "jobs_build": 32,
+    "_job_rss": 20,
+    "jobs_dirs_build": 18
+   },
+   "self": {
+    "http_text": 196,
+    "http_json": 106
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     43
+    ],
+    [
+     "heavy:пп-страви",
+     43
+    ],
+    [
+     "tail",
+     302
+    ],
+    [
+     "save",
+     302
+    ]
+   ]
   }
  ],
  "hangs": [
