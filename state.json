@@ -779,7 +779,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-13T23:35:51.099123+02:00",
+ "gh_beat": "2026-12-13T23:40:52.043991+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3024,14 +3024,14 @@
    "note": ""
   },
   "🥗 ПП-страви": {
-   "at": "13.12 23:38",
-   "ts": 1797197932,
+   "at": "13.12 23:42",
+   "ts": 1797198178,
    "ok": true,
    "note": ""
   },
   "пп-страви": {
-   "at": "13.12 23:38",
-   "ts": 1797197932,
+   "at": "13.12 23:42",
+   "ts": 1797198178,
    "ok": true,
    "note": ""
   },
@@ -3114,8 +3114,8 @@
    "note": ""
   },
   "🔥 Фільми 18+": {
-   "at": "13.12 23:23",
-   "ts": 1797196989,
+   "at": "13.12 23:43",
+   "ts": 1797198193,
    "ok": true,
    "note": ""
   },
@@ -30936,7 +30936,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "3e97cf23256c",
+  "gs": "3c6dcf2d1b0e",
   "quiz_pool.json": "a935fd18c6f8",
   "fact.png": "3d41f00830fd",
   "sexed.json": "76139b70a744",
@@ -53399,8 +53399,8 @@
   "lin": "2026-12-13T21:05:51.991844+02:00",
   "wet": "2026-12-13T23:20:51.416757+02:00",
   "out": "2026-12-13T23:20:51.416757+02:00",
-  "les": "2026-12-13T00:30:49.352888+02:00",
-  "ero": "2026-12-13T00:30:49.352888+02:00",
+  "les": "2026-12-13T23:40:52.198313+02:00",
+  "ero": "2026-12-13T23:40:52.198313+02:00",
   "pov": "2026-12-13T03:15:51.431706+02:00",
   "lat": "2026-12-13T03:15:51.431706+02:00",
   "asi": "2026-12-13T00:40:48.300427+02:00",
@@ -53507,7 +53507,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-12",
  "silpo_week": "2026-50",
- "sbm_at": 1797197754.77565,
+ "sbm_at": 1797198055.8262439,
  "sbm_hist": [
   [
    "12:30",
@@ -54095,7 +54095,7 @@
   }
  },
  "sbm_grp": {},
- "net_at": 1797197152.7580354,
+ "net_at": 1797198055.8262537,
  "net_asn": {
   "triolan": [
    "13188",
@@ -57215,12 +57215,12 @@
    ]
   },
   "🥗 ПП-страви": {
-   "t": "13.12 23:38",
-   "ts": 1797197932,
+   "t": "13.12 23:42",
+   "ts": 1797198178,
    "ok": true,
-   "d": 176.1,
+   "d": 121.1,
    "l": [
-    "Gemini gemma-4-31b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n ",
+    "ПП-страви (РФ): посилань 29, нових рецептів 0",
     "ПП-страви: прибрано з неправдоподібним КБЖВ — 1: ['Куркума-лате']",
     "ПП-страви: усього 258 (🌍 108, 🇺🇦 150, 🇷🇺 0), нових за запуск 1"
    ]
@@ -57297,14 +57297,14 @@
    ]
   },
   "🔥 Фільми 18+": {
-   "t": "13.12 23:23",
-   "ts": 1797196989,
+   "t": "13.12 23:43",
+   "ts": 1797198193,
    "ok": true,
-   "d": 13.9,
+   "d": 14.9,
    "l": [
-    "StashDB приклад полів: ['id', 'title', 'release_date', 'details', 'duration', 'urls', 'images', 'studio', 'performers', 'tags', '_date']",
-    "Фільми 18+: розділ wet — 7 кандидатів",
-    "Фільми 18+: розділ out — 8 кандидатів"
+    "ThePornDB: 429 {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-10",
+    "ThePornDB: 429 {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-10",
+    "Фільми 18+: розділ ero — 25 кандидатів"
    ]
   },
   "▶️ YouTube тижня": {
@@ -57990,7 +57990,7 @@
    "ideas_build": 6,
    "gtr_build": 3,
    "sizes_build": 5,
-   "recipes_refresh": 45,
+   "recipes_refresh": 46,
    "sexed_refresh": 5,
    "quiz_refresh": 7,
    "kino_pool_refresh": 16,
@@ -58000,7 +58000,7 @@
    "gtr_build|gemma-4-26b-a4b-it": 1,
    "recipes_refresh|gemma-4-26b-a4b-it": 9,
    "kino_pool_refresh|gemma-4-26b-a4b-it": 5,
-   "recipes_refresh|gemma-4-31b-it": 10
+   "recipes_refresh|gemma-4-31b-it": 11
   }
  },
  "thr_note": "2026-12",
