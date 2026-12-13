@@ -418,14 +418,35 @@ def _transient(e) -> bool:
     return bool(TRANSIENT_RX.search(str(e)))
 
 
+def _fetch_deadline(req, timeout: int) -> bytes:
+    """urlopen + read із ЗАГАЛЬНИМ лімітом часу. Звичайний timeout — лише на паузу між байтами: сервер, що віддає
+    відповідь «по краплі», тримав запит 5+ хв (13.12: Gemini у «Секс-освіті», Telegraph у «Кіно»). Тепер — максимум timeout×2+5 с."""
+    import threading
+    box: dict = {}
+
+    def run():
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                box["b"] = r.read()
+        except BaseException as e_:
+            box["e"] = e_
+    t = threading.Thread(target=run, daemon=True)
+    t.start()
+    t.join(timeout * 2 + 5)
+    if t.is_alive():
+        raise TimeoutError(f"timed out: загальний ліміт {timeout * 2 + 5} с")
+    if "e" in box:
+        raise box["e"]
+    return box["b"]
+
+
 def http_json(url: str, payload: dict | None = None, headers: dict | None = None, timeout: int = 30):
     data = json.dumps(payload).encode() if payload is not None else None
     for attempt in range(2):                          # 🔁 один повтор через 2 с при обриві мережі / 502–504 (для безпечних запитів)
         req = urllib.request.Request(url, data=data, headers={
             "User-Agent": "Mozilla/5.0", "Content-Type": "application/json", **(headers or {})})
         try:
-            with urllib.request.urlopen(req, timeout=timeout) as r:
-                body = r.read()
+            body = _fetch_deadline(req, timeout)
             if attempt:
                 NET_STATS["ok"] += 1
             break
@@ -11097,8 +11118,7 @@ def http_text(url: str) -> str:
     for attempt in range(2):                          # 🔁 один повтор при обриві / 502–504
         req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
         try:
-            with urllib.request.urlopen(req, timeout=30) as r:
-                out = r.read().decode("utf-8", "replace")
+            out = _fetch_deadline(req, 30).decode("utf-8", "replace")
             if attempt:
                 NET_STATS["ok"] += 1
             return out
