@@ -1208,6 +1208,64 @@
      126
     ]
    ]
+  },
+  {
+   "t": "13.12 23:23",
+   "run": "49165389058",
+   "ev": "workflow_dispatch",
+   "sec": 144,
+   "ok": true,
+   "heavy": [
+    [
+     "пп-страви",
+     118
+    ],
+    [
+     "фільми 18+",
+     14
+    ]
+   ],
+   "hot": {
+    "recipes_refresh": 118,
+    "http_json": 96,
+    "gemini": 74,
+    "http_text": 44,
+    "rc_ru": 32,
+    "x18_refresh": 12,
+    "rc_bbc": 10,
+    "stash_scenes": 8,
+    "stash_gql": 8
+   },
+   "self": {
+    "http_json": 96,
+    "http_text": 44
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     10
+    ],
+    [
+     "heavy:пп-страви",
+     10
+    ],
+    [
+     "heavy:фільми 18+",
+     128
+    ],
+    [
+     "tail",
+     142
+    ],
+    [
+     "save",
+     142
+    ]
+   ]
   }
  ],
  "hangs": [
