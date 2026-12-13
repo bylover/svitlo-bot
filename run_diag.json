@@ -1,66 +1,6 @@
 {
  "runs": [
   {
-   "t": "13.12 21:00",
-   "run": "49149871266",
-   "ev": "workflow_dispatch",
-   "sec": 205,
-   "ok": true,
-   "heavy": [
-    [
-     "найкращі аромати й догляд",
-     1
-    ],
-    [
-     "кіно, пули",
-     158
-    ]
-   ],
-   "hot": {
-    "kino_pool_refresh": 156,
-    "http_json": 154,
-    "review_summaries": 122,
-    "gemini": 122,
-    "jobs_build": 30,
-    "kino_page": 26,
-    "telegraph_page": 26,
-    "http_text": 24,
-    "_job_rss": 20,
-    "jobs_dirs_build": 18
-   },
-   "self": {
-    "http_json": 154,
-    "http_text": 24,
-    "telegraph_page": 18
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     43
-    ],
-    [
-     "heavy:найкращі аромати й догляд",
-     43
-    ],
-    [
-     "heavy:кіно, пули",
-     44
-    ],
-    [
-     "tail",
-     202
-    ],
-    [
-     "save",
-     202
-    ]
-   ]
-  },
-  {
    "t": "13.12 21:04",
    "run": "49150387125",
    "ev": "workflow_dispatch",
@@ -2102,6 +2042,41 @@
     [
      "save",
      178
+    ]
+   ]
+  },
+  {
+   "t": "14.12 01:07",
+   "run": "49176520558",
+   "ev": "workflow_dispatch",
+   "sec": 121,
+   "ok": true,
+   "heavy": [],
+   "hot": {
+    "pl_build": 110,
+    "http_json": 20,
+    "_dz": 12
+   },
+   "self": {
+    "pl_build": 96,
+    "http_json": 20
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     118
+    ],
+    [
+     "tail",
+     118
+    ],
+    [
+     "save",
+     118
     ]
    ]
   }
