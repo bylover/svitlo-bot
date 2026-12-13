@@ -776,7 +776,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-13T04:35:50.145796+02:00",
+ "gh_beat": "2026-12-13T04:40:58.884209+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3007,14 +3007,14 @@
    "note": ""
   },
   "🥗 ПП-страви": {
-   "at": "13.12 04:34",
-   "ts": 1797129245,
+   "at": "13.12 04:43",
+   "ts": 1797129792,
    "ok": true,
    "note": ""
   },
   "пп-страви": {
-   "at": "13.12 04:34",
-   "ts": 1797129245,
+   "at": "13.12 04:43",
+   "ts": 1797129792,
    "ok": true,
    "note": ""
   },
@@ -3037,8 +3037,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "13.12 04:12",
-   "ts": 1797127978,
+   "at": "13.12 04:45",
+   "ts": 1797129954,
    "ok": true,
    "note": ""
   },
@@ -30852,10 +30852,16 @@
    85,
    70,
    "2026-12-13"
+  ],
+  "tt4273886": [
+   7.3,
+   70,
+   48,
+   "2026-12-13"
   ]
  },
  "pushed_h": {
-  "gs": "5eeb55ee4f2f",
+  "gs": "616b3403b479",
   "quiz_pool.json": "a935fd18c6f8",
   "fact.png": "3d41f00830fd",
   "sexed.json": "76139b70a744",
@@ -52874,6 +52880,38 @@
    ],
    "ov": "П'ятеро друзів дитинства, що знову зібрались через 20 років, аби нарешті подолати епічний шлях пивного паломництва, випадково стають останньою надією на порятунок для усього людства.",
    "poster": "https://image.tmdb.org/t/p/w500/gRk2QgYHHoFtb1MCbtHkdw7YAj9.jpg"
+  },
+  "m581791": {
+   "title": "Блондин",
+   "year": "2019",
+   "rating": 7.3,
+   "genres": [
+    "Драма",
+    "Мелодрама"
+   ],
+   "g": [
+    18,
+    10749
+   ],
+   "ov": "Gabriel has just moved in with Juan. Shy and reserved, Gabo resists Juan’s wandering hands and intense gaze. With a parade of beauties filing out of Juan’s bedroom, his machismo seems firmly entrenched. Yet, the attracti",
+   "poster": "https://image.tmdb.org/t/p/w500/vJfUXFbLs1VtQ1TfYs6PACiqkjN.jpg"
+  },
+  "m362045": {
+   "title": "Баджірао Мастані",
+   "year": "2015",
+   "rating": 7.3,
+   "genres": [
+    "Історичний",
+    "Мелодрама",
+    "Драма"
+   ],
+   "g": [
+    36,
+    10749,
+    18
+   ],
+   "ov": "Історія кохання індуїстського воєначальника Баджірао I та мусульманської принцеси Мастані.",
+   "poster": "https://image.tmdb.org/t/p/w500/qMOYKLt9XtGp4d4vTTHGJ8viR0H.jpg"
   }
  },
  "cofid_pushed": "07.12.2026",
@@ -52998,7 +53036,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-12",
  "silpo_week": "2026-50",
- "sbm_at": 1797129353.667639,
+ "sbm_at": 1797129663.9505417,
  "sbm_hist": [
   [
    "12:30",
@@ -56706,13 +56744,13 @@
    ]
   },
   "🥗 ПП-страви": {
-   "t": "13.12 04:34",
-   "ts": 1797129245,
+   "t": "13.12 04:43",
+   "ts": 1797129792,
    "ok": true,
-   "d": 185.8,
+   "d": 126.4,
    "l": [
-    "Gemini gemma-4-26b-a4b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL",
-    "ПП-страви: прибрано з неправдоподібним КБЖВ — 1: ['Куркума-лате']",
+    "ПП-страви (РФ): посилань 29, нових рецептів 0",
+    "ПП-страви: прибрано з неправдоподібним КБЖВ — 1: ['Куркума-лате (Золоте молоко)']",
     "ПП-страви: усього 258 (🌍 108, 🇺🇦 150, 🇷🇺 0), нових за запуск 1"
    ]
   },
@@ -56748,14 +56786,14 @@
    ]
   },
   "🍿 Кіно: пули": {
-   "t": "13.12 03:33",
-   "ts": 1797125593,
+   "t": "13.12 04:45",
+   "ts": 1797129954,
    "ok": true,
-   "d": 366.0,
+   "d": 161.7,
    "l": [
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
-    "Кіно: пул «scifi» — 25 кандидатів"
+    "Gemini gemma-4-31b-it: The read operation timed out",
+    "Gemini gemma-4-26b-a4b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL",
+    "Кіно: пул «romance» — 25 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
@@ -57449,7 +57487,7 @@
   "comedy": "2026-12-12T23:49:25.386203+02:00",
   "horror": "2026-12-13T02:40:49.772704+02:00",
   "scifi": "2026-12-13T03:26:45.003490+02:00",
-  "romance": "2026-12-12T16:30:50.601008+02:00",
+  "romance": "2026-12-13T04:40:59.039287+02:00",
   "series": "2026-12-12T16:55:51.698395+02:00",
   "ua": "2026-12-12T17:05:50.119695+02:00",
   "now": "2026-12-12T17:19:21.493444+02:00",
