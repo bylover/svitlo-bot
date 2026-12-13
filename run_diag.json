@@ -52,6 +52,56 @@
      354
     ]
    ]
+  },
+  {
+   "t": "13.12 20:57",
+   "run": "49148831295",
+   "ev": "workflow_dispatch",
+   "sec": 323,
+   "ok": true,
+   "heavy": [
+    [
+     "пп-страви",
+     267
+    ]
+   ],
+   "hot": {
+    "recipes_refresh": 268,
+    "http_text": 170,
+    "http_json": 148,
+    "gemini": 126,
+    "rc_ru": 74,
+    "rc_bbc": 66,
+    "jobs_build": 38,
+    "_job_rss": 26,
+    "jobs_dirs_build": 22
+   },
+   "self": {
+    "http_text": 170,
+    "http_json": 148
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     54
+    ],
+    [
+     "heavy:пп-страви",
+     54
+    ],
+    [
+     "tail",
+     321
+    ],
+    [
+     "save",
+     321
+    ]
+   ]
   }
  ],
  "hangs": [],
