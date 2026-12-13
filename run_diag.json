@@ -15,14 +15,46 @@
    "sec": 418,
    "ok": true,
    "heavy": []
+  },
+  {
+   "t": "13.12 20:44",
+   "run": "49147237395",
+   "ev": "workflow_dispatch",
+   "sec": 467,
+   "ok": true,
+   "heavy": [],
+   "hot": {
+    "http_json": 426,
+    "gemini": 420,
+    "sizes_build": 384,
+    "gtr_build": 40,
+    "net_status": 30
+   },
+   "self": {
+    "http_json": 426,
+    "net_status": 30,
+    "gemini": 6
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     462
+    ],
+    [
+     "tail",
+     462
+    ],
+    [
+     "save",
+     464
+    ]
+   ]
   }
  ],
  "hangs": [],
- "cur": {
-  "t": "13.12 20:26:08",
-  "run": "49146180413",
-  "phase": "start",
-  "task": "",
-  "sec": 0
- }
+ "cur": null
 }
