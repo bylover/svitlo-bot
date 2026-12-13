@@ -492,43 +492,24 @@
    ]
   },
   {
-   "t": "13.12 22:05",
-   "run": "49156782985",
+   "t": "13.12 22:11",
+   "run": "49157337622",
    "ev": "workflow_dispatch",
-   "sec": 296,
+   "sec": 316,
    "ok": true,
    "heavy": [
     [
-     "пп-страви",
-     114
-    ],
-    [
-     "кіно, пули",
-     165
+     "youtube канали",
+     0
     ]
    ],
    "hot": {
-    "kino_pool_refresh": 164,
-    "http_json": 146,
-    "gemini": 116,
-    "recipes_refresh": 114,
-    "http_text": 76,
-    "review_summaries": 76,
-    "kino_candidates": 68,
-    "wd_festivals": 60,
-    "rc_ru": 42,
-    "rc_bbc": 30,
-    "telegraph_page": 16,
-    "kino_page": 16,
-    "fill": 8,
-    "pick_titles": 8,
-    "push_to_worker": 6
+    "http_json": 310,
+    "gemini": 300,
+    "en_live_fill": 300
    },
    "self": {
-    "http_json": 146,
-    "http_text": 76,
-    "wd_festivals": 60,
-    "pick_titles": 6
+    "http_json": 310
    },
    "ph": [
     [
@@ -540,22 +521,43 @@
      13
     ],
     [
-     "heavy:пп-страви",
+     "heavy:youtube канали",
      13
     ],
     [
-     "heavy:кіно, пули",
-     127
+     "heavy:живий english",
+     13
     ],
     [
      "tail",
-     292
+     313
     ],
     [
      "save",
-     292
+     313
     ]
-   ]
+   ],
+   "hang": {
+    "t": "13.12 22:06",
+    "task": "живий english",
+    "sec": 300,
+    "stack": [
+     "check.py:1507 gemini | r = http_json(f\"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent\"",
+     "check.py:427 http_json | with urllib.request.urlopen(req, timeout=timeout) as r:",
+     "request.py:187 urlopen | return opener.open(url, data, timeout)",
+     "request.py:487 open | response = self._open(req, data)",
+     "request.py:504 _open | result = self._call_chain(self.handle_open, protocol, protocol +",
+     "request.py:464 _call_chain | result = func(*args)",
+     "request.py:1369 https_open | return self.do_open(http.client.HTTPSConnection, req,",
+     "request.py:1325 do_open | r = h.getresponse()",
+     "client.py:1459 getresponse | response.begin()",
+     "client.py:336 begin | version, status, reason = self._read_status()",
+     "client.py:297 _read_status | line = str(self.fp.readline(_MAXLINE + 1), \"iso-8859-1\")",
+     "socket.py:725 readinto | return self._sock.recv_into(b)",
+     "ssl.py:1304 recv_into | return self.read(nbytes, buffer)",
+     "ssl.py:1138 read | return self._sslobj.read(len, buffer)"
+    ]
+   }
   }
  ],
  "hangs": [
@@ -644,6 +646,27 @@
      "save",
      370
     ]
+   ]
+  },
+  {
+   "t": "13.12 22:06",
+   "task": "живий english",
+   "sec": 300,
+   "stack": [
+    "check.py:1507 gemini | r = http_json(f\"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent\"",
+    "check.py:427 http_json | with urllib.request.urlopen(req, timeout=timeout) as r:",
+    "request.py:187 urlopen | return opener.open(url, data, timeout)",
+    "request.py:487 open | response = self._open(req, data)",
+    "request.py:504 _open | result = self._call_chain(self.handle_open, protocol, protocol +",
+    "request.py:464 _call_chain | result = func(*args)",
+    "request.py:1369 https_open | return self.do_open(http.client.HTTPSConnection, req,",
+    "request.py:1325 do_open | r = h.getresponse()",
+    "client.py:1459 getresponse | response.begin()",
+    "client.py:336 begin | version, status, reason = self._read_status()",
+    "client.py:297 _read_status | line = str(self.fp.readline(_MAXLINE + 1), \"iso-8859-1\")",
+    "socket.py:725 readinto | return self._sock.recv_into(b)",
+    "ssl.py:1304 recv_into | return self.read(nbytes, buffer)",
+    "ssl.py:1138 read | return self._sslobj.read(len, buffer)"
    ]
   }
  ],
