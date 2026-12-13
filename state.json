@@ -2,9 +2,9 @@
  "to_delete": [],
  "group": "3.1",
  "fp": {
-  "2026-12-12": "{\"s\": \"ScheduleApplies\", \"slots\": [{\"end\": 450, \"start\": 180, \"type\": \"Definite\"}, {\"end\": 1110, \"start\": 750, \"type\": \"Definite\"}, {\"end\": 1440, \"start\": 1350, \"type\": \"Definite\"}]}",
   "2026-12-13": "{\"s\": \"ScheduleApplies\", \"slots\": [{\"end\": 270, \"start\": 0, \"type\": \"Definite\"}, {\"end\": 900, \"start\": 600, \"type\": \"Definite\"}, {\"end\": 1440, \"start\": 1140, \"type\": \"Definite\"}]}",
-  "2026-12-14": "{\"s\": \"ScheduleApplies\", \"slots\": [{\"end\": 750, \"start\": 480, \"type\": \"Definite\"}, {\"end\": 1320, \"start\": 960, \"type\": \"Definite\"}]}"
+  "2026-12-14": "{\"s\": \"ScheduleApplies\", \"slots\": [{\"end\": 750, \"start\": 480, \"type\": \"Definite\"}, {\"end\": 1320, \"start\": 960, \"type\": \"Definite\"}]}",
+  "2026-12-15": "{\"s\": \"WaitingForSchedule\", \"slots\": []}"
  },
  "reminded": [],
  "taste": {
@@ -779,7 +779,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-13T23:55:59.632342+02:00",
+ "gh_beat": "2026-12-14T00:00:52.951176+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -816,16 +816,8 @@
   "total": "0 хв",
   "list": []
  },
- "mo_sent": {
-  "160603556": "2026-12-13",
-  "368433217": "2026-12-13",
-  "793378623": "2026-12-13",
-  "936688574": "2026-12-13",
-  "8283670046": "2026-12-13",
-  "396425365": "2026-12-13"
- },
+ "mo_sent": {},
  "log": [
-  "30.11 11:25 Сьогодні 2026-11-30 ScheduleApplies: 07:30–12:00, 16:30–21:30",
   "30.11 21:20 Завтра 2026-12-01 ScheduleApplies: 04:30–11:00, 12:30–19:00, 22:00–24:00",
   "01.12 00:00 Завтра 2026-12-02 WaitingForSchedule: без відключень",
   "01.12 22:35 Завтра 2026-12-02 ScheduleApplies: 00:00–06:30, 09:00–17:00, 19:30–24:00",
@@ -864,18 +856,11 @@
   "12.12 22:47 Завтра 2026-12-13 ScheduleApplies: 00:00–03:00, 10:30–15:00, 19:00–24:00",
   "12.12 23:57 Завтра 2026-12-13 ScheduleApplies: 00:00–04:30, 10:00–15:00, 19:00–24:00",
   "13.12 00:07 Завтра 2026-12-14 WaitingForSchedule: без відключень",
-  "13.12 21:01 Завтра 2026-12-14 ScheduleApplies: 08:00–12:30, 16:00–22:00"
+  "13.12 21:01 Завтра 2026-12-14 ScheduleApplies: 08:00–12:30, 16:00–22:00",
+  "14.12 00:00 Завтра 2026-12-15 WaitingForSchedule: без відключень"
  ],
  "week_fp": "{\"1\": [], \"2\": [], \"3\": [], \"4\": [], \"5\": [], \"6\": [], \"7\": []}",
- "we_sent": {
-  "368433217": "2026-12-13",
-  "396425365": "2026-12-13",
-  "590261825": "2026-12-13",
-  "793378623": "2026-12-13",
-  "936688574": "2026-12-13",
-  "8283670046": "2026-12-13",
-  "160603556": "2026-12-13"
- },
+ "we_sent": {},
  "tgph": "8d020e91ef2b6894855e405f8973a51da385fca8e1cfd990c9e41c2a32c2",
  "yt_try": "2026-12-07 13",
  "yt_seen": [
@@ -13858,7 +13843,7 @@
  },
  "silpo_last": "🛒 <b>АКЦІЇ СІЛЬПО</b> · актуально на 13.12 15:22 (оновлюється двічі на день)\n<i>🚚 Ціни — для доставки (як на сайті Сільпо). 🌐 «лише онлайн-замовлення» — ціна тільки при замовленні на сайті чи в застосунку. Великі знижки (від 50%) показуємо лише після підтвердження 2 дні поспіль.</i>\n<i>Сільпо · 🔥 — «Ціна тижня»</i>\n<i>Реальна вигода — порівняно з мінімальною ціною за останні тижні</i>\n🔥 <b>Топ-10 найвигідніших тижня</b>\n<blockquote>1. 🥤 📦 від 6 шт — 0.19 ₴/шт <code>Вода мінеральна «Моршинська» негазована</code> <a href=\"https://silpo.ua/product/voda-mineralna-morshynska-negazovana-16649\">🔗</a> — <b>0.19 ₴</b> <s>31.49 ₴</s> · −99%\n2. 🥤 📦 від 6 шт — 0.19 ₴/шт <code>Вода мінеральна «Моршинська» слабогазована</code> <a href=\"https://silpo.ua/product/voda-mineralna-morshynska-slabogazovana-39465\">🔗</a> — <b>0.19 ₴</b> <s>31.49 ₴</s> · −99%\n3. 🥤 📦 від 6 шт — 0.19 ₴/шт <code>Вода мінеральна «Моршинська» сильногазована</code> <a href=\"https://silpo.ua/product/voda-mineralna-morshynska-sylnogazovana-36629\">🔗</a> — <b>0.19 ₴</b> <s>31.49 ₴</s> · −99%\n4. 🍿 <code>Фісташки Wonderful смажені солоні</code> <a href=\"https://silpo.ua/product/fistashky-wonderful-smazheni-soloni-486133\">🔗</a> — <b>279 ₴</b> <s>749 ₴</s> · −65%\n5. 🥩 <code>Сосиски «Глобино» «Нямські» з індичатиною б/о в/ґ</code> <a href=\"https://silpo.ua/product/sosysky-globyno-niamski-z-indychatynoiu-b-o-v-g-830987\">🔗</a> — <b>69.99 ₴</b> <s>134 ₴</s> · −50%\n6. 🍫 <code>Шоколад молочний Корона Max Fun з мармеладом, печивом і карамеллю</code> <a href=\"https://silpo.ua/product/shokolad-molochnyi-korona-max-fun-z-marmeladom-pechyvom-i-karamelliu-918395\">🔗</a> — <b>99 ₴</b> <s>179 ₴</s> · −48%\n7. 🍿 <code>Снек-рол NoriGo норі пряний</code> <a href=\"https://silpo.ua/product/snek-rol-norigo-nori-prianyi-1014314\">🔗</a> — <b>19.99 ₴</b> <s>53.99 ₴</s> · −63%\n8. 🍿 <code>Снек-рол NoriGo норі класичний</code> <a href=\"https://silpo.ua/product/snek-rol-norigo-nori-klasychnyi-1014312\">🔗</a> — <b>19.99 ₴</b> <s>53.99 ₴</s> · −63%\n9. 🛒 <code>Набір Home&amp;Care чашка 280 мл +блюдце 1005344</code> <a href=\"https://silpo.ua/product/nabir-home-care-chashka-280-ml-bliudtse-1005344-1005344\">🔗</a> — <b>169 ₴</b> <s>399 ₴</s> · −58%\n10. 🍫 <code>Батончик Zentis марципан в чорному шоколаді</code> <a href=\"https://silpo.ua/product/batonchyk-zentis-martsypan-v-chornomu-shokoladi-673366\">🔗</a> — <b>64.99 ₴</b> <s>120 ₴</s> · −47%</blockquote>\n👇 <i>Оберіть категорію — покажу топ-5, далі «➕ ще 5»</i>\n§SN:m",
  "silpo_stores": {
-  "week": "2026-50",
+  "week": "2026-51",
   "v": 2,
   "kyiv": [
    [
@@ -15914,12 +15899,8 @@
  "fav_sent": {
   "160603556": "2026-12-10"
  },
- "imp_sent": {
-  "396425365": "2026-12-13"
- },
- "ero_sent": {
-  "936688574": "2026-12-13"
- },
+ "imp_sent": {},
+ "ero_sent": {},
  "pend": {
   "yt": {
    "id": "2026-12-07 08",
@@ -16012,78 +15993,6 @@
   "iDpywg:gemini-flash-lite-latest": "2026-12-14T10:05:00+02:00"
  },
  "omdb_cache": {
-  "tt3735246": [
-   7.3,
-   68,
-   null,
-   "2026-11-13"
-  ],
-  "tt0416394": [
-   8.3,
-   null,
-   null,
-   "2026-11-13"
-  ],
-  "tt1070874": [
-   7.7,
-   89,
-   76,
-   "2026-11-13"
-  ],
-  "tt0398883": [
-   7.5,
-   80,
-   null,
-   "2026-11-13"
-  ],
-  "tt0445336": [
-   7.4,
-   98,
-   81,
-   "2026-11-13"
-  ],
-  "tt1935094": [
-   5.7,
-   null,
-   null,
-   "2026-11-13"
-  ],
-  "tt0254481": [
-   7.2,
-   80,
-   null,
-   "2026-11-13"
-  ],
-  "tt0343818": [
-   7.1,
-   null,
-   59,
-   "2026-11-13"
-  ],
-  "tt1515193": [
-   8.1,
-   null,
-   null,
-   "2026-11-13"
-  ],
-  "tt14922556": [
-   8.4,
-   null,
-   null,
-   "2026-11-13"
-  ],
-  "tt8747430": [
-   7.5,
-   null,
-   null,
-   "2026-11-13"
-  ],
-  "tt1870479": [
-   8.6,
-   null,
-   null,
-   "2026-11-13"
-  ],
   "tt38515310": [
    null,
    null,
@@ -30936,7 +30845,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "a7f3c5959f3e",
+  "gs": "5c93e534d4be",
   "quiz_pool.json": "a935fd18c6f8",
   "fact.png": "3d41f00830fd",
   "sexed.json": "76139b70a744",
@@ -53507,7 +53416,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-12",
  "silpo_week": "2026-50",
- "sbm_at": 1797198964.7057962,
+ "sbm_at": 1797199256.0076733,
  "sbm_hist": [
   [
    "12:30",
@@ -56902,120 +56811,10 @@
  "aro_full": true,
  "aro_month": "2026-12",
  "pl_done": {
-  "_wk": "202650",
+  "_wk": "202651",
   "uafit": 1,
   "sport": 1,
-  "run": 1,
-  "fit_hiit": 1,
-  "fit_box": 1,
-  "fit_dance": 1,
-  "fit_cycle": 1,
-  "fit_stretch": 1,
-  "fit_phonk": 1,
-  "fit_rap": 1,
-  "fit_rock": 1,
-  "fit_edm": 1,
-  "fit_pop": 1,
-  "fit_retro": 1,
-  "motiv": 1,
-  "uanew": 1,
-  "ua90": 1,
-  "uarap": 1,
-  "uarock": 1,
-  "uafolk": 1,
-  "uapatr": 1,
-  "ualove": 1,
-  "uaedm": 1,
-  "uaindie": 1,
-  "uaradio": 1,
-  "uapop": 1,
-  "uachill": 1,
-  "uaparty": 1,
-  "x_mood": 1,
-  "x_fore": 1,
-  "x_sex": 1,
-  "x_after": 1,
-  "x_bdsm": 1,
-  "x_lovers": 1,
-  "x_massage": 1,
-  "x_rnb": 1,
-  "x_strip": 1,
-  "x_sexy": 1,
-  "new": 1,
-  "work": 1,
-  "party": 1,
-  "love": 1,
-  "chill": 1,
-  "sleep": 1,
-  "road": 1,
-  "morning": 1,
-  "yoga": 1,
-  "study": 1,
-  "cook": 1,
-  "sad": 1,
-  "dance": 1,
-  "gaming": 1,
-  "e60": 1,
-  "e80": 1,
-  "e90": 1,
-  "e00": 1,
-  "e10": 1,
-  "e20": 1,
-  "rap": 1,
-  "pop": 1,
-  "rock": 1,
-  "edm": 1,
-  "classic": 1,
-  "jazz": 1,
-  "metal": 1,
-  "house": 1,
-  "latin": 1,
-  "indie": 1,
-  "ost": 1,
-  "kpop": 1,
-  "wedding": 1,
-  "bday": 1,
-  "xmas": 1,
-  "summer": 1,
-  "kids": 1,
-  "us": 1,
-  "gb": 1,
-  "code": 1,
-  "read": 1,
-  "rain": 1,
-  "happy": 1,
-  "night": 1,
-  "walk": 1,
-  "clean": 1,
-  "lofi": 1,
-  "phonk": 1,
-  "synth": 1,
-  "deep": 1,
-  "dnb": 1,
-  "trance": 1,
-  "ifolk": 1,
-  "acoustic": 1,
-  "rnb": 1,
-  "neosoul": 1,
-  "jazzhop": 1,
-  "alt": 1,
-  "punk": 1,
-  "mcore": 1,
-  "ambient": 1,
-  "piano": 1,
-  "epic": 1,
-  "reggae": 1,
-  "cntry": 1,
-  "afro": 1,
-  "disco": 1,
-  "pl": 1,
-  "de": 1,
-  "es": 1,
-  "tr": 1,
-  "jp": 1,
-  "fr": 1,
-  "it": 1,
-  "x_tantra": 1
+  "run": 1
  },
  "aro_now_seen": "1794821583626",
  "arob_fail": {},
@@ -57345,12 +57144,14 @@
    ]
   },
   "🎧 Плейлисти Deezer": {
-   "t": "08.12 16:45",
-   "ts": 1796741132,
+   "t": "14.12 00:02",
+   "ts": 1797199363,
    "ok": true,
-   "d": 45.8,
+   "d": 107.0,
    "l": [
-    "🎧 Плейлисти «🧘 Тантра й медитація»: кандидатів 187, пройшли якість 34, у топі 25 (від слухачів 25)"
+    "🎧 Плейлисти «🇺🇦 Українське для тренувань»: кандидатів 0, пройшли якість 0, у топі 0 (від слухачів 0)",
+    "🎧 Плейлисти «💪 Силові й зал»: кандидатів 351, пройшли якість 65, у топі 25 (від слухачів 22)",
+    "🎧 Плейлисти «🏃 Біг»: кандидатів 225, пройшли якість 42, у топі 24 (від слухачів 21)"
    ]
   },
   "🎧 Аудіокниги": {
@@ -57617,12 +57418,14 @@
    ]
   },
   "🧩 yt_fit_build": {
-   "t": "11.12 00:56",
-   "ts": 1796943377,
+   "t": "14.12 00:02",
+   "ts": 1797199377,
    "ok": true,
-   "d": 6.4,
+   "d": 14.4,
    "l": [
-    "🔴 YouTube-плейлисти «🇮🇹 Італія»: кандидатів 46, перевірено 20, у топі 10"
+    "🔴 YouTube-плейлисти «🇺🇦 Українське для тренувань»: кандидатів 47, перевірено 20, у топі 10",
+    "🔴 YouTube-плейлисти «💪 Силові й зал»: кандидатів 44, перевірено 20, у топі 10",
+    "🔴 YouTube-плейлисти «🏃 Біг»: кандидатів 45, перевірено 20, у топі 10"
    ]
   }
  },
@@ -57700,120 +57503,14 @@
  "gq_tr_off": 1797091640.4635541,
  "pl_fitv": 2,
  "ytpl_done": {
-  "_wk": "202650",
+  "_wk": "202651",
   "uafit": 1,
   "sport": 1,
-  "run": 1,
-  "fit_hiit": 1,
-  "fit_box": 1,
-  "fit_dance": 1,
-  "fit_cycle": 1,
-  "fit_stretch": 1,
-  "fit_phonk": 1,
-  "fit_rap": 1,
-  "fit_rock": 1,
-  "fit_edm": 1,
-  "fit_pop": 1,
-  "fit_retro": 1,
-  "motiv": 1,
-  "uanew": 1,
-  "ua90": 1,
-  "uarap": 1,
-  "uarock": 1,
-  "uafolk": 1,
-  "uapatr": 1,
-  "ualove": 1,
-  "uaedm": 1,
-  "uaindie": 1,
-  "uaradio": 1,
-  "uapop": 1,
-  "uachill": 1,
-  "uaparty": 1,
-  "new": 1,
-  "work": 1,
-  "x_mood": 1,
-  "x_fore": 1,
-  "x_sex": 1,
-  "x_after": 1,
-  "x_bdsm": 1,
-  "x_massage": 1,
-  "x_tantra": 1,
-  "party": 1,
-  "love": 1,
-  "chill": 1,
-  "sleep": 1,
-  "road": 1,
-  "morning": 1,
-  "yoga": 1,
-  "study": 1,
-  "cook": 1,
-  "sad": 1,
-  "dance": 1,
-  "gaming": 1,
-  "e60": 1,
-  "e80": 1,
-  "e90": 1,
-  "e00": 1,
-  "e10": 1,
-  "e20": 1,
-  "rap": 1,
-  "pop": 1,
-  "rock": 1,
-  "edm": 1,
-  "classic": 1,
-  "jazz": 1,
-  "metal": 1,
-  "house": 1,
-  "latin": 1,
-  "indie": 1,
-  "ost": 1,
-  "kpop": 1,
-  "wedding": 1,
-  "bday": 1,
-  "xmas": 1,
-  "summer": 1,
-  "kids": 1,
-  "us": 1,
-  "gb": 1,
-  "code": 1,
-  "read": 1,
-  "rain": 1,
-  "happy": 1,
-  "night": 1,
-  "walk": 1,
-  "clean": 1,
-  "lofi": 1,
-  "phonk": 1,
-  "synth": 1,
-  "deep": 1,
-  "dnb": 1,
-  "trance": 1,
-  "ifolk": 1,
-  "acoustic": 1,
-  "rnb": 1,
-  "neosoul": 1,
-  "jazzhop": 1,
-  "alt": 1,
-  "punk": 1,
-  "mcore": 1,
-  "ambient": 1,
-  "piano": 1,
-  "epic": 1,
-  "reggae": 1,
-  "cntry": 1,
-  "afro": 1,
-  "disco": 1,
-  "pl": 1,
-  "de": 1,
-  "es": 1,
-  "tr": 1,
-  "jp": 1,
-  "fr": 1,
-  "it": 1
+  "run": 1
  },
  "ytpl_units": {
-  "d": "2026-12-13",
-  "n": 0
+  "d": "2026-12-14",
+  "n": 678
  },
  "fam_group": "3.1",
  "kino_q": [
