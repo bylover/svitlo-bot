@@ -819,39 +819,36 @@
    ]
   },
   {
-   "t": "13.12 22:40",
-   "run": "49160565717",
+   "t": "13.12 22:48",
+   "run": "49161095663",
    "ev": "workflow_dispatch",
-   "sec": 298,
+   "sec": 438,
    "ok": true,
    "heavy": [
     [
-     "аромати",
-     0
-    ],
-    [
-     "найкращі аромати й догляд",
-     1
-    ],
-    [
-     "кіно, пули",
-     285
+     "пп-страви",
+     117
     ]
    ],
    "hot": {
-    "kino_pool_refresh": 284,
-    "telegraph_page": 152,
-    "kino_page": 152,
-    "http_json": 146,
-    "gemini": 120,
-    "review_summaries": 120,
-    "kino_candidates": 8,
+    "kino_pool_refresh": 300,
+    "http_json": 178,
+    "kino_page": 176,
+    "telegraph_page": 176,
+    "gemini": 146,
+    "recipes_refresh": 118,
+    "review_summaries": 116,
+    "http_text": 90,
+    "rc_ru": 58,
+    "rc_bbc": 28,
+    "fill": 8,
     "pick_titles": 8,
-    "fill": 8
+    "kino_candidates": 8
    },
    "self": {
-    "http_json": 146,
-    "telegraph_page": 138,
+    "http_json": 178,
+    "telegraph_page": 160,
+    "http_text": 90,
     "pick_titles": 8
    },
    "ph": [
@@ -861,29 +858,39 @@
     ],
     [
      "pre-heavy",
-     10
+     17
     ],
     [
-     "heavy:аромати",
-     10
-    ],
-    [
-     "heavy:найкращі аромати й догляд",
-     10
+     "heavy:пп-страви",
+     17
     ],
     [
      "heavy:кіно, пули",
-     11
+     135
     ],
     [
      "tail",
-     295
+     435
     ],
     [
      "save",
-     295
+     435
     ]
-   ]
+   ],
+   "hang": {
+    "t": "13.12 22:41",
+    "task": "кіно, пули",
+    "sec": 300,
+    "stack": [
+     "check.py:12888 <module> | main()",
+     "check.py:12375 main | fn_()",
+     "check.py:12341 <lambda> | heavy = [(\"кіно, пули\", lambda: kino_pool_refresh(st, now)), (\"фільми 18+\", lambda: x18_refresh(st, now)),",
+     "check.py:12822 run | return fn(*a, **k)",
+     "check.py:1367 kino_pool_refresh | it[\"page\"] = kino_page(st, it)",
+     "check.py:1097 kino_page | return telegraph_page(st, f\"{title} ({year})\", nodes)",
+     "check.py:1020 telegraph_page | _time.sleep(min(int(m_.group(1)) + 1, 5) if m_ else 1)"
+    ]
+   }
   }
  ],
  "hangs": [
@@ -993,6 +1000,20 @@
     "socket.py:725 readinto | return self._sock.recv_into(b)",
     "ssl.py:1304 recv_into | return self.read(nbytes, buffer)",
     "ssl.py:1138 read | return self._sslobj.read(len, buffer)"
+   ]
+  },
+  {
+   "t": "13.12 22:41",
+   "task": "кіно, пули",
+   "sec": 300,
+   "stack": [
+    "check.py:12888 <module> | main()",
+    "check.py:12375 main | fn_()",
+    "check.py:12341 <lambda> | heavy = [(\"кіно, пули\", lambda: kino_pool_refresh(st, now)), (\"фільми 18+\", lambda: x18_refresh(st, now)),",
+    "check.py:12822 run | return fn(*a, **k)",
+    "check.py:1367 kino_pool_refresh | it[\"page\"] = kino_page(st, it)",
+    "check.py:1097 kino_page | return telegraph_page(st, f\"{title} ({year})\", nodes)",
+    "check.py:1020 telegraph_page | _time.sleep(min(int(m_.group(1)) + 1, 5) if m_ else 1)"
    ]
   }
  ],
