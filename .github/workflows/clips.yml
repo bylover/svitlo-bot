@@ -1,0 +1,41 @@
+name: Clips YouTube
+on:
+  schedule:
+    - cron: "40 2 * * *"          # щодня ~04:40 за Києвом (взимку; влітку 05:40)
+  workflow_dispatch:
+    inputs:
+      wd:
+        description: "Оновити канон з Вікіданих зараз (1 — так)"
+        default: "0"
+        required: false
+permissions:
+  contents: write
+concurrency:
+  group: clips-yt
+  cancel-in-progress: false
+jobs:
+  clips:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build clip charts
+        run: python3 -u clips.py
+        env:
+          YT_KEY: ${{ secrets.YT_KEY }}
+          SYNC_URL: ${{ secrets.SYNC_URL }}
+          SYNC_KEY: ${{ secrets.SYNC_KEY }}
+          FORCE_WD: ${{ inputs.wd }}
+      - name: Save state
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898208+github-actions[bot]@users.noreply.github.com"
+          [ -f clips_db.json.gz ] || exit 0
+          git add clips_db.json.gz
+          git diff --cached --quiet && exit 0
+          git commit -m "clips"
+          for i in 1 2 3 4 5; do git pull --rebase -X theirs -q && git push -q && exit 0; sleep 5; done
+          exit 1
