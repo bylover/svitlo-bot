@@ -1,43 +1,6 @@
 {
  "runs": [
   {
-   "t": "13.12 20:50",
-   "run": "49148294331",
-   "ev": "workflow_dispatch",
-   "sec": 357,
-   "ok": true,
-   "heavy": [],
-   "hot": {
-    "http_json": 318,
-    "gemini": 304,
-    "sizes_build": 294,
-    "net_status": 32,
-    "gtr_build": 14
-   },
-   "self": {
-    "http_json": 318,
-    "net_status": 30
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     354
-    ],
-    [
-     "tail",
-     354
-    ],
-    [
-     "save",
-     354
-    ]
-   ]
-  },
-  {
    "t": "13.12 21:00",
    "run": "49149871266",
    "ev": "workflow_dispatch",
@@ -2098,6 +2061,47 @@
     [
      "save",
      136
+    ]
+   ]
+  },
+  {
+   "t": "14.12 01:03",
+   "run": "49175964370",
+   "ev": "workflow_dispatch",
+   "sec": 181,
+   "ok": true,
+   "heavy": [],
+   "hot": {
+    "pl_build": 98,
+    "http_json": 76,
+    "toys_news": 68,
+    "gemini": 50,
+    "http_text": 14,
+    "_dz": 14,
+    "_gnews_days": 10
+   },
+   "self": {
+    "pl_build": 82,
+    "http_json": 76,
+    "http_text": 14,
+    "_dz": 6
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     178
+    ],
+    [
+     "tail",
+     178
+    ],
+    [
+     "save",
+     178
     ]
    ]
   }
