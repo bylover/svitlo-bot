@@ -1,52 +1,6 @@
 {
  "runs": [
   {
-   "t": "13.12 21:22",
-   "run": "49152030795",
-   "ev": "workflow_dispatch",
-   "sec": 269,
-   "ok": true,
-   "heavy": [
-    [
-     "вікторина",
-     222
-    ]
-   ],
-   "hot": {
-    "http_json": 226,
-    "gemini": 222,
-    "quiz_refresh": 222,
-    "net_status": 30
-   },
-   "self": {
-    "http_json": 226,
-    "net_status": 30,
-    "gemini": 8
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     44
-    ],
-    [
-     "heavy:вікторина",
-     44
-    ],
-    [
-     "tail",
-     266
-    ],
-    [
-     "save",
-     266
-    ]
-   ]
-  },
-  {
    "t": "13.12 21:40",
    "run": "49153636349",
    "ev": "workflow_dispatch",
@@ -2018,6 +1972,42 @@
     [
      "save",
      121
+    ]
+   ]
+  },
+  {
+   "t": "14.12 01:23",
+   "run": "49178103539",
+   "ev": "workflow_dispatch",
+   "sec": 136,
+   "ok": true,
+   "heavy": [],
+   "hot": {
+    "pl_build": 120,
+    "http_json": 24,
+    "_dz": 12,
+    "push_to_worker": 6
+   },
+   "self": {
+    "pl_build": 104,
+    "http_json": 24
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     131
+    ],
+    [
+     "tail",
+     131
+    ],
+    [
+     "save",
+     131
     ]
    ]
   }
