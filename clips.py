@@ -189,8 +189,10 @@ def wikidata(db: dict) -> dict:
 NEG = re.compile(r"lyric|lyrics|\baudio\b|visuali[sz]er|karaoke|instrumental|\b8d\b|slowed|sped ?up|nightcore|reaction|\bcover\b|"
                  r"live at|live from|\(live|\[live|\blive session|acoustic session|концерт|кавер|текст пісні|текст песни|караоке|"
                  r"#shorts|\bshorts\b|teaser|тизер|trailer|трейлер|behind the scenes|making of|backstage|bts\)|full album|повний альбом|"
-                 r"полный альбом|\bmix\b.*\d{2,}|megamix|mashup|tutorial|урок|туторіал|\bcompilation|збірка|сборник|1 hour|10 hours|"
-                 r"ремікс|remix|remake|parody|пародія|пародия|fan ?made|fanmade|ai cover|nightcore", re.I)
+                 r"полный альбом|\bmix\b.*\d{2,}|megamix|mash-?up|tutorial|урок|туторіал|\bcompilation|збірка|сборник|1 hour|10 hours|"
+                 r"ремікс|remix|remake|parody|пародія|пародия|fan ?made|fanmade|ai cover|nightcore|voice of|голос країни|голос\.|"
+                 r"x[- ]?factor|х[- ]?фактор|one take|vocal performance|playthrough|drum cam|guitar cam|mood video|"
+                 r"rehearsal|репетиц|semi[- ]final|grand final|national selection|нацвідбір|нацотбор", re.I)
 POS = re.compile(r"official\s*(music\s*)?video|music\s*video|official\s*clip|\bm/?v\b|кліп|клип|official\s*4k|офіційн|официальн|vevo", re.I)
 GENRES = {"pop": r"/Pop_music", "rap": r"/Hip_hop_music", "rock": r"/Rock_music|/Heavy_metal", "edm": r"/Electronic_music",
           "rnb": r"/Rhythm_and_blues|/Soul_music", "latin": r"/Music_of_Latin_America|/Reggaeton", "asia": r"/Music_of_Asia|/K-pop", "indie": r"/Independent_music"}
@@ -200,7 +202,7 @@ def genres_of(tops: str) -> list:
 
 
 UA_L = re.compile(r"[іїєґІЇЄҐ]")
-RU_L = re.compile(r"[ыэъёЫЭЪЁ]")
+RU_L = re.compile(r"[ыэъёЫЭЪЁ]|[чшжщЧШЖЩ][ьЬ]|сч|Сч|СЧ|\w{2,}(?:ая|яя|ое|ые|ие|АЯ|ОЕ|ЫЕ|ИЕ)(?![\w])")
 CYR = re.compile(r"[а-яА-Я]")
 
 
@@ -212,31 +214,64 @@ def dur_s(iso: str) -> int:
     return d * 86400 + h * 3600 + mi * 60 + s
 
 
-def lang_of(title: str, dal: str, hint: str, ch_country: str) -> str:
+RU_W = re.compile(r"(?<![\w])(и|что|это|меня|тебя|любовь|любви|когда|где|как|нет|если|он|мы|вы|ещё|еще|только|сердце|мама|мамочка|навсегда|"
+                  r"мой|твой|свой|такой|другой|без тебя|для тебя|премьера|клипа|клип|песня|официальн\w*)(?![\w])", re.I)
+UA_W = re.compile(r"(?<![\w])(і|й|та|що|це|мене|тебе|кохання|коли|де|як|ні|якщо|він|ми|ви|лише|серце|назавжди|мій|твій|свій|"
+                  r"без тебе|для тебе|прем[ʼ'’]?єра|кліпу|кліп|пісня|офіційн\w*)(?![\w])", re.I)
+OTHER_CYR = re.compile(r"[әғқңөұүһўӘҒҚҢӨҰҮҺЎ]")         # казахська, киргизька, білоруська тощо
+
+
+def lang_of(title: str, dal: str, hint: str, ch_country: str, pub: str = "") -> str:
+    """ua / ru / en / x; «ua?»/«ru?» — непевно, уточнюється мовою інших кліпів цього каналу (resolve_langs)."""
     dal = (dal or "").lower()
-    cyr = bool(CYR.search(title))
-    if (dal.startswith("uk") and (cyr or hint in ("ua", "uaa"))) or (UA_L.search(title) and not RU_L.search(title)):
-        return "ua"
-    if (dal.startswith("ru") and (cyr or hint in ("ru", "rua"))) or RU_L.search(title):
-        return "ru"
-    if dal.startswith(("uk", "ru")):
-        return "x"                                    # латиниця з тегом ru/uk — зазвичай узбецька, казахська тощо
-    if CYR.search(title):                             # кирилиця без «видаючих» літер — за підказкою Вікіданих / країною каналу
-        if hint in ("ua", "uaa") or ch_country == "UA":
+    if re.search(r"[\u0590-\u07ff\u0900-\u0dff\u0e00-\u0eff\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]", title) or OTHER_CYR.search(title):
+        return "x"                                    # корейська, японська, гінді, арабська, казахська тощо
+    uah = hint in ("ua", "uaa") or ch_country == "UA"
+    if CYR.search(title):                             # спершу — літери й слова назви, потім тег YouTube, потім канал/Вікідані
+        song = re.split(r"\s[-–—]\s|\s/\s", title, maxsplit=1)
+        t2 = song[1] if len(song) > 1 and CYR.search(song[1]) else title   # дивимось на назву пісні, не на ім'я артиста
+        ru = bool(RU_L.search(t2)) or bool(RU_W.search(t2))
+        ua = bool(UA_L.search(t2)) or bool(UA_W.search(t2))
+        if ua != ru:
+            return "ua" if ua else "ru"
+        if dal.startswith("uk"):
             return "ua"
-        return "ru"
+        if dal.startswith("ru"):
+            return "ru?" if uah else "ru"
+        return "ua?" if uah else "ru?"
+    if dal.startswith("uk"):                          # латиниця з тегом uk (Go_A, TVORCHI) — укр. артист
+        return "ua" if uah else "x"
+    if dal.startswith("ru"):                          # латиниця з тегом ru (MORGENSHTERN, IC3PEAK) — так, але узбецьке/казахське — ні
+        return "ru" if hint in ("ru", "rua") else ("ru?" if uah or ch_country in ("RU", "BY") else "x")
     if dal.startswith("en"):
         return "en"
-    if re.search(r"[\u0590-\u07ff\u0900-\u0dff\u0e00-\u0eff\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]", title):
-        return "x"                                    # корейська, японська, китайська, арабська, гінді тощо
-    if dal and not dal.startswith("en"):
-        return "x"                                    # іспанська, корейська тощо — лише в «🌍 Усі»
+    if dal:
+        return "x"
     if hint == "ua":
         return "ua"
     if hint == "ru":
         return "ru"
     letters = re.sub(r"[^A-Za-zÀ-ÿ]", "", title)
     return "en" if letters and not re.search(r"[À-ÿ]", letters) and len(letters) >= 4 else "x"
+
+
+def resolve_langs(db: dict) -> None:
+    """Непевні «ua?»/«ru?» — за мовою, якою канал співає в кліпах з явними ознаками; інакше — за датою (до 2022 укр. артисти частіше рос.)."""
+    cnt = {}
+    for x in db["v"].values():
+        if x.get("ok") and x.get("l") in ("ua", "ru") and x.get("ch"):
+            c = cnt.setdefault(x["ch"], [0, 0]); c[0 if x["l"] == "ua" else 1] += 1
+    for x in db["v"].values():
+        l = x.get("l") or ""
+        if not l.endswith("?"):
+            continue
+        ua_n, ru_n = cnt.get(x.get("ch"), [0, 0])
+        if ua_n + ru_n >= 2 and max(ua_n, ru_n) >= 2 * min(ua_n, ru_n):
+            x["l"] = "ua" if ua_n > ru_n else "ru"
+        elif l == "ua?":
+            x["l"] = "ua" if (x.get("p") or "9999") >= "2022-03" else "ru"
+        else:
+            x["l"] = "ru"
 
 
 def clean_title(t: str, ch: str) -> str:
@@ -278,14 +313,14 @@ def apply_details(db: dict, items: list, src: str, today: date) -> int:
         bad = (sn.get("categoryId") != "10" and "w" not in x["src"]) or not (90 <= d <= 660) or NEG.search(title) or \
             ch.endswith(" - Topic") or stt.get("madeForKids") or sn.get("liveBroadcastContent") in ("live", "upcoming")
         good = POS.search(title) or "vevo" in ch.lower() or "w" in x["src"]
-        if not good and C.get(sn.get("channelId", ""), {}).get("ua") and sn.get("categoryId") == "10":
+        if not good and C.get(sn.get("channelId", ""), {}).get("ua") and sn.get("categoryId") == "10" and re.search(r"\s[-–—|]\s|[«\"“]", title):
             good = True                               # офіційний канал українського артиста (Вікідані)
         if "p" in x["src"] and not good:              # популярне без ознак офіційного кліпу — лише якщо канал уже давав кліпи
             good = C.get(sn.get("channelId", ""), {}).get("ok", 0) >= 2
         x["tp"] = tops; x["dl"] = sn.get("defaultAudioLanguage") or sn.get("defaultLanguage") or ""; x["rt"] = title
         x.update({"t": clean_title(title, ch), "c": ch, "ch": sn.get("channelId", ""), "p": (sn.get("publishedAt") or "")[:10], "d": d,
                   "l": lang_of(title, sn.get("defaultAudioLanguage") or sn.get("defaultLanguage") or "", x.get("wl", ""),
-                               C.get(sn.get("channelId", ""), {}).get("co", "")),
+                               C.get(sn.get("channelId", ""), {}).get("co", ""), (sn.get("publishedAt") or "")[:10]),
                   "ok": 0 if bad else (1 if good else 0), "g": genres_of(tops)})
         snap(x, st_, today)
         if x["ok"]:
@@ -549,6 +584,14 @@ def main() -> None:
         new = channels_new(db, today)
         log(f"Нове з каналів → кліпів {details(db, new, 'u', today)}")
         stats_all(db, today)
+        if db.get("lang_v") != 5:                     # нові правила мови/фільтра — перераховуємо збережене без витрати квоти
+            for x in db["v"].values():
+                if x.get("rt"):
+                    x["l"] = lang_of(x["rt"], x.get("dl", ""), x.get("wl", ""), db["ch"].get(x.get("ch", ""), {}).get("co", ""), x.get("p", ""))
+                    if x.get("ok") and (NEG.search(x["rt"]) or ("a" in x.get("src", "") and "w" not in x.get("src", "") and not POS.search(x["rt"])
+                                                                   and not re.search(r"\s[-–—|]\s|[«\"“]", x["rt"]))):
+                        x["ok"] = 0
+            db["lang_v"] = 5
         old = [v for v, x in db["v"].items() if x.get("ok") and "tp" not in x][:6000]   # перерахунок мови/жанру за новими правилами (~120 од., один раз)
         if old:
             details(db, old, "", today)
@@ -558,6 +601,7 @@ def main() -> None:
                 del db["v"][v]
             elif x.get("ok") and "w" not in x.get("src", "") and a and a > 180 and x.get("vw", 0) < 3_000_000 and (delta(x, 7, today)[0] or 0) < 20_000:
                 del db["v"][v]
+        resolve_langs(db)
         lists, V = rank(db, today)
         prev = db.get("prev") if db.get("prev_day") != dix(today) else db.get("prev0", {})
         if db.get("prev_day") != dix(today):
