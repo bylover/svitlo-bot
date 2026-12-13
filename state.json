@@ -779,7 +779,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-13T23:20:51.368176+02:00",
+ "gh_beat": "2026-12-13T23:25:49.290814+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -790,11 +790,11 @@
   "groups": [
    "GPV3.1"
   ],
-  "updated": "23:03 13.12.2026",
+  "updated": "23:19 13.12.2026",
   "emergency": false,
   "city_emergency": false,
   "city_text": "Повідомити про аварійні ситуації",
-  "checked": "2026-12-13T23:12:59.798868+02:00",
+  "checked": "2026-12-13T23:22:56.975707+02:00",
   "street_vi": 0,
   "planned": false
  },
@@ -3024,14 +3024,14 @@
    "note": ""
   },
   "🥗 ПП-страви": {
-   "at": "13.12 23:22",
-   "ts": 1797196975,
+   "at": "13.12 23:27",
+   "ts": 1797197264,
    "ok": true,
    "note": ""
   },
   "пп-страви": {
-   "at": "13.12 23:22",
-   "ts": 1797196975,
+   "at": "13.12 23:27",
+   "ts": 1797197264,
    "ok": true,
    "note": ""
   },
@@ -3078,8 +3078,8 @@
    "note": ""
   },
   "аудіокниги": {
-   "at": "13.12 23:15",
-   "ts": 1797196558,
+   "at": "13.12 23:25",
+   "ts": 1797197154,
    "ok": true,
    "note": ""
   },
@@ -3108,8 +3108,8 @@
    "note": ""
   },
   "кіномэтч": {
-   "at": "13.12 23:15",
-   "ts": 1797196558,
+   "at": "13.12 23:25",
+   "ts": 1797197154,
    "ok": true,
    "note": ""
   },
@@ -30936,7 +30936,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "ec486a8b092c",
+  "gs": "b6c9a29118f2",
   "quiz_pool.json": "a935fd18c6f8",
   "fact.png": "3d41f00830fd",
   "sexed.json": "76139b70a744",
@@ -53507,7 +53507,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-12",
  "silpo_week": "2026-50",
- "sbm_at": 1797196854.474594,
+ "sbm_at": 1797197152.7580242,
  "sbm_hist": [
   [
    "12:30",
@@ -54095,7 +54095,7 @@
   }
  },
  "sbm_grp": {},
- "net_at": 1797196257.07854,
+ "net_at": 1797197152.7580354,
  "net_asn": {
   "triolan": [
    "13188",
@@ -57215,13 +57215,13 @@
    ]
   },
   "🥗 ПП-страви": {
-   "t": "13.12 23:22",
-   "ts": 1797196975,
+   "t": "13.12 23:27",
+   "ts": 1797197264,
    "ok": true,
-   "d": 117.8,
+   "d": 110.3,
    "l": [
     "Gemini gemma-4-31b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n ",
-    "ПП-страви: прибрано з неправдоподібним КБЖВ — 1: ['Куркума-лате']",
+    "ПП-страви: прибрано з неправдоподібним КБЖВ — 1: ['Куркумова лате']",
     "ПП-страви: усього 258 (🌍 108, 🇺🇦 150, 🇷🇺 0), нових за запуск 1"
    ]
   },
@@ -57990,7 +57990,7 @@
    "ideas_build": 6,
    "gtr_build": 3,
    "sizes_build": 5,
-   "recipes_refresh": 38,
+   "recipes_refresh": 41,
    "sexed_refresh": 5,
    "quiz_refresh": 7,
    "kino_pool_refresh": 16,
@@ -57998,7 +57998,7 @@
   },
   "ok": {
    "gtr_build|gemma-4-26b-a4b-it": 1,
-   "recipes_refresh|gemma-4-26b-a4b-it": 8,
+   "recipes_refresh|gemma-4-26b-a4b-it": 9,
    "kino_pool_refresh|gemma-4-26b-a4b-it": 5,
    "recipes_refresh|gemma-4-31b-it": 8
   }
