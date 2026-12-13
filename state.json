@@ -779,7 +779,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-13T21:01:17.303306+02:00",
+ "gh_beat": "2026-12-13T21:05:51.845675+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -794,7 +794,7 @@
   "emergency": false,
   "city_emergency": false,
   "city_text": "Повідомити про аварійні ситуації",
-  "checked": "2026-12-13T20:52:54.854714+02:00",
+  "checked": "2026-12-13T21:02:59.710365+02:00",
   "street_vi": 0,
   "planned": false
  },
@@ -808,7 +808,7 @@
   "сайт ДТЕК": false
  },
  "fact": {
-  "last": 3098,
+  "last": 3099,
   "events": []
  },
  "fact_png": "2026-12-06 18|1|2026-12-04T18:26:28+02:00",
@@ -3114,8 +3114,8 @@
    "note": ""
   },
   "🔥 Фільми 18+": {
-   "at": "13.12 07:11",
-   "ts": 1797138690,
+   "at": "13.12 21:06",
+   "ts": 1797188781,
    "ok": true,
    "note": ""
   },
@@ -3220,6 +3220,12 @@
    "ts": 1797187844,
    "ok": true,
    "note": "Calvin Klein"
+  },
+  "секс-освіта": {
+   "at": "13.12 21:11",
+   "ts": 1797189081,
+   "ok": false,
+   "note": "зависло понад 300 с — перервано, пауза 6 год"
   }
  },
  "kino_ver": 2,
@@ -30876,7 +30882,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "9cdfc98bfcde",
+  "gs": "65e9d8fb89ae",
   "quiz_pool.json": "a935fd18c6f8",
   "fact.png": "3d41f00830fd",
   "sexed.json": "76139b70a744",
@@ -53097,8 +53103,8 @@
   "women": "2026-12-13T04:10:51.673674+02:00",
   "rom": "2026-12-13T07:09:56.237750+02:00",
   "cpl": "2026-12-13T07:09:56.237750+02:00",
-  "mas": "2026-12-12T23:57:22.402511+02:00",
-  "lin": "2026-12-12T23:57:22.402511+02:00",
+  "mas": "2026-12-13T21:05:51.991844+02:00",
+  "lin": "2026-12-13T21:05:51.991844+02:00",
   "wet": "2026-12-13T00:07:49.971142+02:00",
   "out": "2026-12-13T00:07:49.971142+02:00",
   "les": "2026-12-13T00:30:49.352888+02:00",
@@ -53209,7 +53215,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-12",
  "silpo_week": "2026-50",
- "sbm_at": 1797188483.6696563,
+ "sbm_at": 1797188759.7035344,
  "sbm_hist": [
   [
    "12:30",
@@ -56999,14 +57005,14 @@
    ]
   },
   "🔥 Фільми 18+": {
-   "t": "13.12 07:11",
-   "ts": 1797138690,
+   "t": "13.12 21:06",
+   "ts": 1797188781,
    "ok": true,
-   "d": 8.0,
+   "d": 20.0,
    "l": [
-    "StashDB приклад полів: ['id', 'title', 'release_date', 'details', 'duration', 'urls', 'images', 'studio', 'performers', 'tags', '_date']",
-    "Фільми 18+: розділ rom — 1 кандидатів",
-    "Фільми 18+: розділ cpl — 4 кандидатів"
+    "ThePornDB: 429 {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-10",
+    "ThePornDB: 429 {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-10",
+    "Фільми 18+: розділ lin — 40 кандидатів"
    ]
   },
   "▶️ YouTube тижня": {
@@ -57095,14 +57101,14 @@
    ]
   },
   "🎓 Секс-освіта": {
-   "t": "10.12 19:29",
-   "ts": 1796923770,
+   "t": "13.12 21:11",
+   "ts": 1797189081,
    "ok": true,
-   "d": 27.9,
+   "d": 300.0,
    "l": [
-    "Галерея «Erection»: схем 0, фото 7",
-    "Галерея «Masturbation»: + категорія Commons «Masturbation» — 8",
-    "Галерея «Masturbation»: схем 3, фото 22"
+    "Gemini gemma-4-31b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n ",
+    "Gemini gemma-4-26b-a4b-it: The read operation timed out",
+    "Gemini gemma-4-31b-it: The read operation timed out"
    ]
   },
   "🔥 Фантазія тижня": {
@@ -57693,7 +57699,8 @@
    "ideas_build": 6,
    "gtr_build": 3,
    "sizes_build": 5,
-   "recipes_refresh": 6
+   "recipes_refresh": 6,
+   "sexed_refresh": 5
   },
   "ok": {
    "gtr_build|gemma-4-26b-a4b-it": 1,
@@ -57710,6 +57717,13 @@
   ]
  },
  "sbm_off_pushed": 1,
- "heavy_to": {},
- "net_pause": 1797189334.295784
+ "heavy_to": {
+  "секс-освіта": 1797210681.1839852
+ },
+ "net_pause": 1797189334.295784,
+ "heavy_to_last": {
+  "n": "секс-освіта",
+  "t": "13.12 21:05",
+  "s": 300
+ }
 }
