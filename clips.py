@@ -93,6 +93,69 @@ WD_Q = {
 }
 
 
+WD_ART = {"ua": """SELECT DISTINCT ?ch WHERE { ?p wdt:P2397 ?ch .
+  { ?p wdt:P27 wd:Q212 ; wdt:P106 ?o . VALUES ?o { wd:Q177220 wd:Q639669 wd:Q488205 wd:Q2252262 wd:Q36834 wd:Q753110 wd:Q855091 } }
+  UNION { ?p wdt:P31 ?b ; wdt:P495 wd:Q212 . VALUES ?b { wd:Q215380 wd:Q2088357 wd:Q5741069 } } } LIMIT 4000"""}
+
+
+def wikidata_artists(db: dict) -> None:
+    """Офіційні YouTube-канали українських артистів і гуртів (Вікідані P2397) → черга на повний обхід завантажень."""
+    try:
+        r = http_json("https://query.wikidata.org/sparql?" + urllib.parse.urlencode({"query": WD_ART["ua"], "format": "json"}),
+                      headers={"Accept": "application/sparql-results+json"}, timeout=90)
+        chs = [b["ch"]["value"] for b in r.get("results", {}).get("bindings", []) if re.fullmatch(r"UC[\w-]{22}", b.get("ch", {}).get("value", ""))]
+    except Exception as e:
+        log(f"Вікідані (артисти UA): {str(e)[:120]}"); return
+    q = db.setdefault("art_q", [])
+    for c in chs:
+        x = db["ch"].setdefault(c, {})
+        x["ua"] = 1
+        if c not in q and not x.get("art_done"):
+            q.append(c)
+    log(f"Вікідані (артисти UA): {len(chs)} каналів, у черзі {len(q)}")
+
+
+def artists_crawl(db: dict, today: date, n_ch: int = 250) -> list:
+    """Повний обхід (до 150 останніх відео) каналів українських артистів — порціями по n_ch на добу."""
+    q, C = db.get("art_q") or [], db["ch"]
+    pick, db["art_q"] = q[:n_ch], q[n_ch:]
+    miss = [c for c in pick if not C[c].get("up")]
+    for i in range(0, len(miss), 50):
+        try:
+            r = yt("channels", part="contentDetails,snippet", id=",".join(miss[i:i + 50]), maxResults=50)
+            for it in r.get("items", []):
+                C[it["id"]]["up"] = ((it.get("contentDetails") or {}).get("relatedPlaylists") or {}).get("uploads", "")
+                C[it["id"]]["co"] = (it.get("snippet") or {}).get("country", "")
+                C[it["id"]]["t"] = (it.get("snippet") or {}).get("title", "")
+        except Exception as e:
+            log(f"Канали артистів: {str(e)[:80]}")
+
+    def one(c):
+        up, out, tok = C.get(c, {}).get("up"), [], ""
+        if not up:
+            return []
+        for _ in range(3):
+            try:
+                r = yt("playlistItems", part="contentDetails", playlistId=up, maxResults=50, **({"pageToken": tok} if tok else {}))
+            except Exception:
+                break
+            out += [it["contentDetails"]["videoId"] for it in r.get("items", [])]
+            tok = r.get("nextPageToken")
+            if not tok:
+                break
+        return out
+    ids = []
+    with ThreadPoolExecutor(6) as ex:
+        for c, lst in zip(pick, ex.map(one, pick)):
+            C[c]["art_done"] = dix(today)
+            for v in lst:
+                if v not in db["v"]:
+                    db["v"][v] = {"wl": "uaa", "src": ""}
+                    ids.append(v)
+    log(f"Артисти UA: обійдено {len(pick)} каналів, нових відео {len(ids)}, у черзі {len(db['art_q'])}")
+    return ids
+
+
 def wikidata(db: dict) -> dict:
     """{video_id: {"src": "w", "wl": мова-підказка, "wy": рік}}"""
     out = {}
@@ -215,6 +278,8 @@ def apply_details(db: dict, items: list, src: str, today: date) -> int:
         bad = (sn.get("categoryId") != "10" and "w" not in x["src"]) or not (90 <= d <= 660) or NEG.search(title) or \
             ch.endswith(" - Topic") or stt.get("madeForKids") or sn.get("liveBroadcastContent") in ("live", "upcoming")
         good = POS.search(title) or "vevo" in ch.lower() or "w" in x["src"]
+        if not good and C.get(sn.get("channelId", ""), {}).get("ua") and sn.get("categoryId") == "10":
+            good = True                               # офіційний канал українського артиста (Вікідані)
         if "p" in x["src"] and not good:              # популярне без ознак офіційного кліпу — лише якщо канал уже давав кліпи
             good = C.get(sn.get("channelId", ""), {}).get("ok", 0) >= 2
         x["tp"] = tops; x["dl"] = sn.get("defaultAudioLanguage") or sn.get("defaultLanguage") or ""; x["rt"] = title
@@ -471,6 +536,11 @@ def main() -> None:
             if wd:
                 db["wd"] = dix(today)
             log(f"Канон: нових для перевірки {len(todo)} → кліпів {details(db, todo, 'w', today)}")
+            wikidata_artists(db)
+        if not db.get("art_init"):                    # перший раз — без очікування 30 днів
+            wikidata_artists(db); db["art_init"] = 1
+        if db.get("art_q"):
+            log(f"Артисти UA → кліпів {details(db, artists_crawl(db, today), 'a', today)}")
         pop = popular(db, today)
         log(f"Популярне → кліпів {details(db, [v for v in pop if v not in db['v'] or not db['v'][v].get('t')], 'p', today)}")
         for v in pop:
