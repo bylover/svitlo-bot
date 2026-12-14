@@ -1,43 +1,6 @@
 {
  "runs": [
   {
-   "t": "14.12 00:27",
-   "run": "49172314468",
-   "ev": "workflow_dispatch",
-   "sec": 114,
-   "ok": true,
-   "heavy": [],
-   "hot": {
-    "pl_build": 94,
-    "http_json": 22,
-    "yt_fit_build": 10,
-    "_dz": 8,
-    "_ytapi": 8
-   },
-   "self": {
-    "pl_build": 84,
-    "http_json": 22
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     111
-    ],
-    [
-     "tail",
-     111
-    ],
-    [
-     "save",
-     111
-    ]
-   ]
-  },
-  {
    "t": "14.12 00:33",
    "run": "49172837194",
    "ev": "workflow_dispatch",
@@ -1512,6 +1475,55 @@
     [
      "save",
      218
+    ]
+   ]
+  },
+  {
+   "t": "14.12 03:53",
+   "run": "49194361727",
+   "ev": "workflow_dispatch",
+   "sec": 140,
+   "ok": true,
+   "heavy": [
+    [
+     "фільми 18+",
+     12
+    ]
+   ],
+   "hot": {
+    "collect_content": 114,
+    "_fetch_deadline": 70,
+    "http_text": 44,
+    "http_json": 26,
+    "x18_refresh": 12,
+    "stash_scenes": 6,
+    "stash_gql": 6,
+    "tpdb_enrich": 6
+   },
+   "self": {
+    "_fetch_deadline": 70,
+    "collect_content": 68
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     126
+    ],
+    [
+     "heavy:фільми 18+",
+     126
+    ],
+    [
+     "tail",
+     137
+    ],
+    [
+     "save",
+     137
     ]
    ]
   }
