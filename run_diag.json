@@ -6823,26 +6823,26 @@
    ]
   },
   {
-   "t": "14.12 22:01",
-   "run": "49378459319",
+   "t": "14.12 22:03",
+   "run": "49379458796",
    "ev": "workflow_dispatch",
-   "sec": 350,
+   "sec": 96,
    "ok": true,
-   "heavy": [],
+   "heavy": [
+    [
+     "prom.ua",
+     0
+    ]
+   ],
    "hot": {
-    "_fetch_deadline": 310,
-    "http_text": 284,
-    "collect_content": 208,
-    "toys_build": 128,
-    "toy_web_hint": 124,
-    "web_hits": 124,
-    "http_json": 34,
-    "channel_posts": 6
+    "collect_content": 80,
+    "_fetch_deadline": 62,
+    "http_json": 32,
+    "http_text": 30
    },
    "self": {
-    "_fetch_deadline": 310,
-    "collect_content": 32,
-    "http_text": 8
+    "_fetch_deadline": 62,
+    "collect_content": 34
    },
    "ph": [
     [
@@ -6851,15 +6851,19 @@
     ],
     [
      "pre-heavy",
-     347
+     94
+    ],
+    [
+     "heavy:prom.ua",
+     94
     ],
     [
      "tail",
-     347
+     94
     ],
     [
      "save",
-     347
+     94
     ]
    ]
   }
