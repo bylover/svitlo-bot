@@ -1,64 +1,6 @@
 {
  "runs": [
   {
-   "t": "13.12 23:53",
-   "run": "49168578108",
-   "ev": "workflow_dispatch",
-   "sec": 150,
-   "ok": true,
-   "heavy": [
-    [
-     "пп-страви",
-     118
-    ],
-    [
-     "фільми 18+",
-     17
-    ]
-   ],
-   "hot": {
-    "recipes_refresh": 118,
-    "http_json": 90,
-    "gemini": 62,
-    "http_text": 58,
-    "rc_ru": 36,
-    "rc_bbc": 18,
-    "x18_refresh": 16,
-    "stash_scenes": 10,
-    "stash_gql": 10
-   },
-   "self": {
-    "http_json": 90,
-    "http_text": 58
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     12
-    ],
-    [
-     "heavy:пп-страви",
-     12
-    ],
-    [
-     "heavy:фільми 18+",
-     130
-    ],
-    [
-     "tail",
-     147
-    ],
-    [
-     "save",
-     147
-    ]
-   ]
-  },
-  {
    "t": "13.12 23:57",
    "run": "49169093029",
    "ev": "workflow_dispatch",
@@ -1552,6 +1494,42 @@
     [
      "save",
      130
+    ]
+   ]
+  },
+  {
+   "t": "14.12 03:13",
+   "run": "49189910474",
+   "ev": "workflow_dispatch",
+   "sec": 136,
+   "ok": true,
+   "heavy": [],
+   "hot": {
+    "pl_build": 126,
+    "_fetch_deadline": 22,
+    "http_json": 20,
+    "_dz": 10
+   },
+   "self": {
+    "pl_build": 114,
+    "_fetch_deadline": 22
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     134
+    ],
+    [
+     "tail",
+     134
+    ],
+    [
+     "save",
+     134
     ]
    ]
   }
