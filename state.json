@@ -779,7 +779,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-14T05:46:00.054949+02:00",
+ "gh_beat": "2026-12-14T05:50:52.170035+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3099,8 +3099,8 @@
    "note": ""
   },
   "🔥 Фільми 18+": {
-   "at": "14.12 05:41",
-   "ts": 1797219660,
+   "at": "14.12 05:53",
+   "ts": 1797220382,
    "ok": true,
    "note": ""
   },
@@ -3189,8 +3189,8 @@
    "note": "208 постів"
   },
   "🔥 Тренди Google": {
-   "at": "14.12 02:48",
-   "ts": 1797209290,
+   "at": "14.12 05:52",
+   "ts": 1797220374,
    "ok": true,
    "note": "10 у RSS"
   },
@@ -30869,7 +30869,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "53cdbf6b2cdf",
+  "gs": "eda99dc56add",
   "quiz_pool.json": "af3a7f714817",
   "fact.png": "3d41f00830fd",
   "sexed.json": "4af9632e7f21",
@@ -53473,8 +53473,8 @@
   "lin": "2026-12-14T04:10:49.086210+02:00",
   "wet": "2026-12-14T05:30:53.484798+02:00",
   "out": "2026-12-14T05:30:53.484798+02:00",
-  "les": "2026-12-13T23:40:52.198313+02:00",
-  "ero": "2026-12-13T23:40:52.198313+02:00",
+  "les": "2026-12-14T05:50:52.239210+02:00",
+  "ero": "2026-12-14T05:50:52.239210+02:00",
   "pov": "2026-12-13T23:55:59.767750+02:00",
   "lat": "2026-12-13T23:55:59.767750+02:00",
   "asi": "2026-12-13T23:50:51.082225+02:00",
@@ -53581,7 +53581,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-12",
  "silpo_week": "2026-50",
- "sbm_at": 1797219965.133414,
+ "sbm_at": 1797220255.2973032,
  "sbm_hist": [
   [
    "12:30",
@@ -57240,7 +57240,7 @@
   "UCL7Vqph7xNpidbgjmfxpNyg": "2026-12-07"
  },
  "fest_fail": 1797192239.7436805,
- "gtr_at": 1797209251.6174734,
+ "gtr_at": 1797220255.2973497,
  "gq_at": 1797091606.291989,
  "ideas_at": {
   "wife": 1796578038.513703,
@@ -57371,14 +57371,14 @@
    ]
   },
   "🔥 Фільми 18+": {
-   "t": "14.12 05:31",
-   "ts": 1797219071,
+   "t": "14.12 05:53",
+   "ts": 1797220382,
    "ok": true,
-   "d": 11.3,
+   "d": 8.0,
    "l": [
-    "StashDB приклад полів: ['id', 'title', 'release_date', 'details', 'duration', 'urls', 'images', 'studio', 'performers', 'tags', '_date']",
-    "Фільми 18+: розділ wet — 6 кандидатів",
-    "Фільми 18+: розділ out — 6 кандидатів"
+    "ThePornDB: 429 {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-10",
+    "ThePornDB: 429 {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-10",
+    "Фільми 18+: розділ ero — 25 кандидатів"
    ]
   },
   "▶️ YouTube тижня": {
@@ -57556,12 +57556,14 @@
    ]
   },
   "🔎 Тренди Google": {
-   "t": "14.12 02:48",
-   "ts": 1797209290,
+   "t": "14.12 05:52",
+   "ts": 1797220374,
    "ok": true,
-   "d": 39.1,
+   "d": 118.9,
    "l": [
-    "🔥 Тренди Google: у RSS 10, нових 4 · за тиждень 421 · в архіві 624 · сфера від ШІ 624, за словами 0"
+    "Gemini gemma-4-31b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n ",
+    "Gemini gemma-4-31b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n ",
+    "🔥 Тренди Google: у RSS 10, нових 6 · за тиждень 418 · в архіві 630 · сфера від ШІ 630, за словами 0"
    ]
   },
   "🧵 Threads UA": {
@@ -57974,7 +57976,7 @@
   },
   "req": {
    "ideas_build": 6,
-   "gtr_build": 5,
+   "gtr_build": 12,
    "sizes_build": 5,
    "recipes_refresh": 48,
    "sexed_refresh": 7,
@@ -57986,7 +57988,7 @@
    "impulse_refresh": 3
   },
   "ok": {
-   "gtr_build|gemma-4-26b-a4b-it": 1,
+   "gtr_build|gemma-4-26b-a4b-it": 2,
    "recipes_refresh|gemma-4-26b-a4b-it": 9,
    "kino_pool_refresh|gemma-4-26b-a4b-it": 6,
    "recipes_refresh|gemma-4-31b-it": 12,
