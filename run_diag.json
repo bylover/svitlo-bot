@@ -1,50 +1,6 @@
 {
  "runs": [
   {
-   "t": "14.12 07:19",
-   "run": "49218033025",
-   "ev": "workflow_dispatch",
-   "sec": 224,
-   "ok": true,
-   "heavy": [
-    [
-     "вікторина",
-     212
-    ]
-   ],
-   "hot": {
-    "_fetch_deadline": 222,
-    "http_json": 220,
-    "quiz_refresh": 212,
-    "gemini": 212
-   },
-   "self": {
-    "_fetch_deadline": 222
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     9
-    ],
-    [
-     "heavy:вікторина",
-     9
-    ],
-    [
-     "tail",
-     221
-    ],
-    [
-     "save",
-     221
-    ]
-   ]
-  },
-  {
    "t": "14.12 07:24",
    "run": "49218666366",
    "ev": "workflow_dispatch",
@@ -3296,6 +3252,51 @@
     [
      "save",
      181
+    ]
+   ]
+  },
+  {
+   "t": "14.12 10:48",
+   "run": "49247208942",
+   "ev": "workflow_dispatch",
+   "sec": 186,
+   "ok": true,
+   "heavy": [
+    [
+     "вікторина",
+     175
+    ]
+   ],
+   "hot": {
+    "_fetch_deadline": 180,
+    "http_json": 178,
+    "gemini": 174,
+    "quiz_refresh": 174,
+    "_gemini_core": 174
+   },
+   "self": {
+    "_fetch_deadline": 180
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     9
+    ],
+    [
+     "heavy:вікторина",
+     9
+    ],
+    [
+     "tail",
+     183
+    ],
+    [
+     "save",
+     183
     ]
    ]
   }
