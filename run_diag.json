@@ -6545,16 +6545,12 @@
    ]
   },
   {
-   "t": "14.12 16:06",
-   "run": "49303519478",
+   "t": "14.12 16:09",
+   "run": "49304534959",
    "ev": "workflow_dispatch",
-   "sec": 316,
+   "sec": 162,
    "ok": true,
    "heavy": [
-    [
-     "вікторина",
-     0
-    ],
     [
      "ранковий імпульс",
      0
@@ -6578,20 +6574,24 @@
     [
      "кіномэтч",
      0
+    ],
+    [
+     "пп-страви",
+     143
     ]
    ],
    "hot": {
-    "_fetch_deadline": 316,
-    "recipes_refresh": 300,
-    "http_text": 284,
-    "rc_ru": 204,
-    "rc_bbc": 76,
-    "http_json": 32,
-    "gemini": 20,
-    "_gemini_core": 20
+    "_fetch_deadline": 160,
+    "recipes_refresh": 144,
+    "http_text": 108,
+    "rc_ru": 88,
+    "http_json": 52,
+    "gemini": 38,
+    "_gemini_core": 38,
+    "rc_bbc": 16
    },
    "self": {
-    "_fetch_deadline": 316
+    "_fetch_deadline": 160
    },
    "ph": [
     [
@@ -6600,66 +6600,45 @@
     ],
     [
      "pre-heavy",
-     11
-    ],
-    [
-     "heavy:вікторина",
-     11
+     14
     ],
     [
      "heavy:ранковий імпульс",
-     11
+     14
     ],
     [
      "heavy:музика",
-     11
+     14
     ],
     [
      "heavy:здоров'я",
-     13
+     16
     ],
     [
      "heavy:ігри PS5",
-     13
+     16
     ],
     [
      "heavy:аудіокниги",
-     13
+     16
     ],
     [
      "heavy:кіномэтч",
-     13
+     16
     ],
     [
      "heavy:пп-страви",
-     13
+     16
     ],
     [
      "tail",
-     313
+     159
     ],
     [
      "save",
-     313
+     159
     ]
-   ],
-   "hang": {
-    "t": "14.12 16:00",
-    "task": "пп-страви",
-    "sec": 300,
-    "stack": [
-     "check.py:12958 <module> | main()",
-     "check.py:12444 main | fn_()",
-     "check.py:12415 <lambda> | (\"кіномэтч\", lambda: match_refresh(st, now)), (\"пп-страви\", lambda: recipes_refresh(st, now)), (\"фантазія тижн",
-     "check.py:12892 run | return fn(*a, **k)",
-     "check.py:7034 recipes_refresh | raw = gemini(\"Ти дієтолог-кулінар. Переклади рецепти українською й адаптуй до продуктів, що є в українських су",
-     "check.py:1516 gemini | return _gemini_core(*a, **k)",
-     "check.py:1567 _gemini_core | r = http_json(f\"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent\"",
-     "check.py:465 http_json | body = _fetch_deadline(req, timeout)",
-     "check.py:435 _fetch_deadline | t.join(timeout + 15)",
-     "threading.py:1133 join | self._os_thread_handle.join(timeout)"
-    ]
-   }
+   ]
   }
  ],
  "hangs": [
