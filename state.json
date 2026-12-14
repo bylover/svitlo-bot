@@ -779,7 +779,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-14T12:15:50.491215+02:00",
+ "gh_beat": "2026-12-14T12:20:51.246024+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3096,14 +3096,14 @@
    "note": ""
   },
   "🎓 Секс-освіта": {
-   "at": "14.12 12:16",
-   "ts": 1797243367,
+   "at": "14.12 12:21",
+   "ts": 1797243671,
    "ok": true,
    "note": ""
   },
   "🎯 Вікторини": {
-   "at": "14.12 12:19",
-   "ts": 1797243542,
+   "at": "14.12 12:24",
+   "ts": 1797243849,
    "ok": true,
    "note": ""
   },
@@ -3126,8 +3126,8 @@
    "note": ""
   },
   "🔥 Фільми 18+": {
-   "at": "14.12 12:16",
-   "ts": 1797243367,
+   "at": "14.12 12:21",
+   "ts": 1797243671,
    "ok": true,
    "note": ""
   },
@@ -30837,8 +30837,8 @@
   ]
  },
  "pushed_h": {
-  "gs": "5245069b81e5",
-  "quiz_pool.json": "a35a6c0979a8",
+  "gs": "e120db7c3a86",
+  "quiz_pool.json": "de35ed083086",
   "fact.png": "3d41f00830fd",
   "sexed.json": "4af9632e7f21",
   "health.json": "f5a0682627fd",
@@ -53460,8 +53460,8 @@
   "ero": "2026-12-14T12:15:50.582306+02:00",
   "pov": "2026-12-14T06:05:54.045344+02:00",
   "lat": "2026-12-14T06:05:54.045344+02:00",
-  "asi": "2026-12-14T06:01:25.970840+02:00",
-  "blo": "2026-12-14T06:01:25.970840+02:00",
+  "asi": "2026-12-14T12:20:51.374095+02:00",
+  "blo": "2026-12-14T12:20:51.374095+02:00",
   "rpl": "2026-12-14T09:50:55.991208+02:00",
   "bds": "2026-12-14T09:55:51.132638+02:00"
  },
@@ -53564,7 +53564,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-12",
  "silpo_week": "2026-50",
- "sbm_at": 1797243353.6847456,
+ "sbm_at": 1797243654.5226305,
  "sbm_hist": [
   [
    "12:30",
@@ -57090,7 +57090,7 @@
  "aro_sub_s": 5,
  "aro_sub_k": 4,
  "jobs_last": 1797240954.445769,
- "nmt_last": 1797241913.490005,
+ "nmt_last": 1797243655.006699,
  "kino_v": 2,
  "yt_v": 4,
  "toycat_last": 1797242835.4172623,
@@ -57362,14 +57362,14 @@
    ]
   },
   "🔥 Фільми 18+": {
-   "t": "14.12 12:16",
-   "ts": 1797243367,
+   "t": "14.12 12:21",
+   "ts": 1797243671,
    "ok": true,
-   "d": 10.7,
+   "d": 13.4,
    "l": [
     "ThePornDB: 429 {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-10",
     "ThePornDB: 429 {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-10",
-    "Фільми 18+: розділ ero — 24 кандидатів"
+    "Фільми 18+: розділ blo — 17 кандидатів"
    ]
   },
   "▶️ YouTube тижня": {
@@ -57487,14 +57487,14 @@
    ]
   },
   "🎯 Вікторини": {
-   "t": "14.12 12:19",
-   "ts": 1797243542,
+   "t": "14.12 12:24",
+   "ts": 1797243849,
    "ok": true,
-   "d": 175.0,
+   "d": 177.8,
    "l": [
-    "Gemini gemma-4-26b-a4b-it: The read operation timed out",
+    "Gemini gemma-4-26b-a4b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL",
     "Запасна модель: The read operation timed out",
-    "Вікторина: тема «🔞 Секс 18+» — замало питань (0), спробую пізніше"
+    "Вікторина: тема «🔞 Секс 18+» — замало питань (0), наступна спроба через 12 год"
    ]
   },
   "🌅 Імпульс / 🕯 класика": {
@@ -57961,10 +57961,11 @@
   "day": "2026-12-14",
   "n": {
    "toys_build": 6,
-   "ideas_build": 5
+   "ideas_build": 5,
+   "quiz_refresh": 1
   },
   "req": {
-   "quiz_refresh": 89,
+   "quiz_refresh": 95,
    "toys_build": 13,
    "ideas_build": 32,
    "kino_pool_refresh": 25,
