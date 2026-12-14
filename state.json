@@ -779,7 +779,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-14T04:25:54.015896+02:00",
+ "gh_beat": "2026-12-14T04:30:56.358097+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3069,14 +3069,14 @@
    "note": ""
   },
   "🎓 Секс-освіта": {
-   "at": "14.12 04:20",
-   "ts": 1797214857,
+   "at": "14.12 04:31",
+   "ts": 1797215465,
    "ok": true,
    "note": ""
   },
   "🎯 Вікторини": {
-   "at": "14.12 04:23",
-   "ts": 1797215037,
+   "at": "14.12 04:34",
+   "ts": 1797215644,
    "ok": true,
    "note": ""
   },
@@ -3099,8 +3099,8 @@
    "note": ""
   },
   "🔥 Фільми 18+": {
-   "at": "14.12 04:20",
-   "ts": 1797214857,
+   "at": "14.12 04:31",
+   "ts": 1797215465,
    "ok": true,
    "note": ""
   },
@@ -30845,8 +30845,8 @@
   ]
  },
  "pushed_h": {
-  "gs": "e8d490263c16",
-  "quiz_pool.json": "7b2169ac2928",
+  "gs": "aa9f0a1bc29b",
+  "quiz_pool.json": "5d37c9801b6d",
   "fact.png": "3d41f00830fd",
   "sexed.json": "4af9632e7f21",
   "health.json": "f5a0682627fd",
@@ -53416,7 +53416,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-12",
  "silpo_week": "2026-50",
- "sbm_at": 1797215159.0091484,
+ "sbm_at": 1797215461.1078908,
  "sbm_hist": [
   [
    "12:30",
@@ -56935,7 +56935,7 @@
  "warned": "2026-11-13",
  "toyn_week": "202651",
  "toys_v": 3,
- "toys_last": 1797214552.9755483,
+ "toys_last": 1797215463.0236504,
  "toy_ban": [],
  "aro_v": 2,
  "arob_v": 2,
@@ -56968,7 +56968,7 @@
   "lubes": 1796889848.7737277,
   "vib": 1796964053.3790784,
   "new": 1797214552.9755492,
-  "puls": 1797213359.1289904,
+  "puls": 1797215463.0236514,
   "prost": 1796421361.3853776,
   "strap": 1796858208.466241,
   "couple": 1796826438.2631843,
@@ -57330,14 +57330,14 @@
    ]
   },
   "🎯 Вікторини": {
-   "t": "14.12 04:23",
-   "ts": 1797215037,
+   "t": "14.12 04:34",
+   "ts": 1797215644,
    "ok": true,
-   "d": 180.3,
+   "d": 179.3,
    "l": [
-    "Gemini gemma-4-31b-it: The read operation timed out",
     "Gemini gemma-4-26b-a4b-it: The read operation timed out",
-    "Вікторина: тема «🏛 Історія» — 50 питань"
+    "Gemini gemma-4-31b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n ",
+    "Вікторина: тема «🌍 Географія» — 50 питань"
    ]
   },
   "🌅 Імпульс / 🕯 класика": {
@@ -57815,7 +57815,7 @@
    "sizes_build": 5,
    "recipes_refresh": 48,
    "sexed_refresh": 7,
-   "quiz_refresh": 22,
+   "quiz_refresh": 26,
    "kino_pool_refresh": 16,
    "en_live_fill": 5,
    "?": 3,
