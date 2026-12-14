@@ -1,152 +1,6 @@
 {
  "runs": [
   {
-   "t": "14.12 09:50",
-   "run": "49237946707",
-   "ev": "workflow_dispatch",
-   "sec": 246,
-   "ok": true,
-   "heavy": [
-    [
-     "prom.ua",
-     0
-    ],
-    [
-     "youtube канали",
-     0
-    ],
-    [
-     "кіно-категорії",
-     0
-    ],
-    [
-     "youtube для вас",
-     0
-    ],
-    [
-     "режисери",
-     0
-    ],
-    [
-     "smm-інструменти",
-     0
-    ],
-    [
-     "аромати",
-     0
-    ],
-    [
-     "найкращі аромати й догляд",
-     1
-    ],
-    [
-     "фільми 18+",
-     9
-    ],
-    [
-     "секс-освіта",
-     0
-    ],
-    [
-     "вікторина",
-     188
-    ]
-   ],
-   "hot": {
-    "_fetch_deadline": 208,
-    "http_json": 204,
-    "quiz_refresh": 188,
-    "gemini": 188,
-    "net_status": 32,
-    "x18_refresh": 10,
-    "stash_scenes": 6,
-    "stash_gql": 6
-   },
-   "self": {
-    "_fetch_deadline": 208,
-    "net_status": 30,
-    "gemini": 6
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     45
-    ],
-    [
-     "heavy:prom.ua",
-     45
-    ],
-    [
-     "heavy:youtube канали",
-     45
-    ],
-    [
-     "heavy:кіно-категорії",
-     45
-    ],
-    [
-     "heavy:youtube для вас",
-     45
-    ],
-    [
-     "heavy:режисери",
-     45
-    ],
-    [
-     "heavy:smm-інструменти",
-     45
-    ],
-    [
-     "heavy:аромати",
-     45
-    ],
-    [
-     "heavy:найкращі аромати й догляд",
-     45
-    ],
-    [
-     "heavy:фільми 18+",
-     45
-    ],
-    [
-     "heavy:секс-освіта",
-     55
-    ],
-    [
-     "heavy:вікторина",
-     55
-    ],
-    [
-     "tail",
-     243
-    ],
-    [
-     "save",
-     243
-    ]
-   ],
-   "hang": {
-    "t": "14.12 09:40",
-    "task": "пп-страви",
-    "sec": 300,
-    "stack": [
-     "check.py:12935 <module> | main()",
-     "check.py:12421 main | fn_()",
-     "check.py:12392 <lambda> | (\"кіномэтч\", lambda: match_refresh(st, now)), (\"пп-страви\", lambda: recipes_refresh(st, now)), (\"фантазія тижн",
-     "check.py:12869 run | return fn(*a, **k)",
-     "check.py:7011 recipes_refresh | raw = gemini(\"Ти дієтолог-кулінар. Переклади рецепти українською й адаптуй до продуктів, що є в українських су",
-     "check.py:1552 gemini | r = http_json(f\"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent\"",
-     "check.py:465 http_json | body = _fetch_deadline(req, timeout)",
-     "check.py:435 _fetch_deadline | t.join(timeout + 15)",
-     "threading.py:1133 join | self._os_thread_handle.join(timeout)"
-    ]
-   }
-  },
-  {
    "t": "14.12 09:53",
    "run": "49238669223",
    "ev": "workflow_dispatch",
@@ -3892,6 +3746,194 @@
     [
      "save",
      48
+    ]
+   ]
+  },
+  {
+   "t": "14.12 13:16",
+   "run": "49273553459",
+   "ev": "workflow_dispatch",
+   "sec": 21,
+   "ok": true,
+   "heavy": [
+    [
+     "prom.ua",
+     0
+    ],
+    [
+     "youtube канали",
+     0
+    ],
+    [
+     "живий english",
+     0
+    ],
+    [
+     "кіно-категорії",
+     0
+    ],
+    [
+     "youtube для вас",
+     0
+    ],
+    [
+     "режисери",
+     0
+    ],
+    [
+     "smm-інструменти",
+     0
+    ],
+    [
+     "аромати",
+     0
+    ],
+    [
+     "найкращі аромати й догляд",
+     1
+    ],
+    [
+     "фільми 18+",
+     0
+    ],
+    [
+     "секс-освіта",
+     0
+    ],
+    [
+     "вікторина",
+     0
+    ],
+    [
+     "ранковий імпульс",
+     0
+    ],
+    [
+     "музика",
+     2
+    ],
+    [
+     "здоров'я",
+     0
+    ],
+    [
+     "ігри PS5",
+     0
+    ],
+    [
+     "аудіокниги",
+     0
+    ],
+    [
+     "кіномэтч",
+     0
+    ],
+    [
+     "фантазія тижня",
+     0
+    ]
+   ],
+   "hot": {
+    "_fetch_deadline": 20,
+    "http_json": 14,
+    "channel_posts": 6,
+    "http_text": 6
+   },
+   "self": {
+    "_fetch_deadline": 20
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     14
+    ],
+    [
+     "heavy:prom.ua",
+     14
+    ],
+    [
+     "heavy:youtube канали",
+     14
+    ],
+    [
+     "heavy:живий english",
+     14
+    ],
+    [
+     "heavy:кіно-категорії",
+     14
+    ],
+    [
+     "heavy:youtube для вас",
+     14
+    ],
+    [
+     "heavy:режисери",
+     14
+    ],
+    [
+     "heavy:smm-інструменти",
+     14
+    ],
+    [
+     "heavy:аромати",
+     14
+    ],
+    [
+     "heavy:найкращі аромати й догляд",
+     14
+    ],
+    [
+     "heavy:фільми 18+",
+     15
+    ],
+    [
+     "heavy:секс-освіта",
+     15
+    ],
+    [
+     "heavy:вікторина",
+     15
+    ],
+    [
+     "heavy:ранковий імпульс",
+     15
+    ],
+    [
+     "heavy:музика",
+     15
+    ],
+    [
+     "heavy:здоров'я",
+     17
+    ],
+    [
+     "heavy:ігри PS5",
+     17
+    ],
+    [
+     "heavy:аудіокниги",
+     17
+    ],
+    [
+     "heavy:кіномэтч",
+     17
+    ],
+    [
+     "heavy:фантазія тижня",
+     17
+    ],
+    [
+     "tail",
+     17
+    ],
+    [
+     "save",
+     17
     ]
    ]
   }
