@@ -1,42 +1,6 @@
 {
  "runs": [
   {
-   "t": "14.12 01:52",
-   "run": "49181159562",
-   "ev": "workflow_dispatch",
-   "sec": 132,
-   "ok": true,
-   "heavy": [],
-   "hot": {
-    "pl_build": 122,
-    "_fetch_deadline": 18,
-    "http_json": 16,
-    "_dz": 6
-   },
-   "self": {
-    "pl_build": 112,
-    "_fetch_deadline": 18
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     129
-    ],
-    [
-     "tail",
-     129
-    ],
-    [
-     "save",
-     129
-    ]
-   ]
-  },
-  {
    "t": "14.12 01:57",
    "run": "49181658855",
    "ev": "workflow_dispatch",
@@ -1945,6 +1909,68 @@
      265
     ]
    ]
+  },
+  {
+   "t": "14.12 05:21",
+   "run": "49204064491",
+   "ev": "workflow_dispatch",
+   "sec": 316,
+   "ok": true,
+   "heavy": [],
+   "hot": {
+    "kino_pool_refresh": 300,
+    "kino_page": 204,
+    "telegraph_page": 204,
+    "_fetch_deadline": 128,
+    "http_json": 122,
+    "review_summaries": 90,
+    "gemini": 90,
+    "http_text": 6,
+    "channel_posts": 6,
+    "pick_titles": 6,
+    "fill": 6,
+    "kino_candidates": 6
+   },
+   "self": {
+    "telegraph_page": 184,
+    "_fetch_deadline": 128
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     13
+    ],
+    [
+     "heavy:кіно, пули",
+     13
+    ],
+    [
+     "tail",
+     313
+    ],
+    [
+     "save",
+     313
+    ]
+   ],
+   "hang": {
+    "t": "14.12 05:15",
+    "task": "кіно, пули",
+    "sec": 300,
+    "stack": [
+     "check.py:12908 <module> | main()",
+     "check.py:12395 main | fn_()",
+     "check.py:12361 <lambda> | heavy = [(\"кіно, пули\", lambda: kino_pool_refresh(st, now)), (\"фільми 18+\", lambda: x18_refresh(st, now)),",
+     "check.py:12842 run | return fn(*a, **k)",
+     "check.py:1388 kino_pool_refresh | it[\"page\"] = kino_page(st, it)",
+     "check.py:1118 kino_page | return telegraph_page(st, f\"{title} ({year})\", nodes)",
+     "check.py:1041 telegraph_page | _time.sleep(min(int(m_.group(1)) + 1, 5) if m_ else 1)"
+    ]
+   }
   }
  ],
  "hangs": [
@@ -2084,6 +2110,20 @@
     "check.py:449 http_json | body = _fetch_deadline(req, timeout)",
     "check.py:435 _fetch_deadline | t.join(timeout * 2 + 5)",
     "threading.py:1133 join | self._os_thread_handle.join(timeout)"
+   ]
+  },
+  {
+   "t": "14.12 05:15",
+   "task": "кіно, пули",
+   "sec": 300,
+   "stack": [
+    "check.py:12908 <module> | main()",
+    "check.py:12395 main | fn_()",
+    "check.py:12361 <lambda> | heavy = [(\"кіно, пули\", lambda: kino_pool_refresh(st, now)), (\"фільми 18+\", lambda: x18_refresh(st, now)),",
+    "check.py:12842 run | return fn(*a, **k)",
+    "check.py:1388 kino_pool_refresh | it[\"page\"] = kino_page(st, it)",
+    "check.py:1118 kino_page | return telegraph_page(st, f\"{title} ({year})\", nodes)",
+    "check.py:1041 telegraph_page | _time.sleep(min(int(m_.group(1)) + 1, 5) if m_ else 1)"
    ]
   }
  ],

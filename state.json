@@ -779,7 +779,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-14T05:10:51.483459+02:00",
+ "gh_beat": "2026-12-14T05:15:55.356907+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -790,11 +790,11 @@
   "groups": [
    "GPV3.1"
   ],
-  "updated": "04:47 14.12.2026",
+  "updated": "05:03 14.12.2026",
   "emergency": false,
   "city_emergency": false,
   "city_text": "Повідомити про аварійні ситуації",
-  "checked": "2026-12-14T05:02:56.265024+02:00",
+  "checked": "2026-12-14T05:12:58.631977+02:00",
   "street_vi": 0,
   "planned": false
  },
@@ -3213,8 +3213,8 @@
    "note": "зависло понад 300 с — перервано, пауза 6 год"
   },
   "кіно, пули": {
-   "at": "13.12 22:54",
-   "ts": 1797195241,
+   "at": "14.12 05:21",
+   "ts": 1797218462,
    "ok": false,
    "note": "зависло понад 300 с — перервано, пауза 6 год"
   }
@@ -30869,7 +30869,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "18505cff298e",
+  "gs": "ff5bd85ddb57",
   "quiz_pool.json": "af3a7f714817",
   "fact.png": "3d41f00830fd",
   "sexed.json": "4af9632e7f21",
@@ -53581,7 +53581,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-12",
  "silpo_week": "2026-50",
- "sbm_at": 1797217854.4660156,
+ "sbm_at": 1797218160.4252439,
  "sbm_hist": [
   [
    "12:30",
@@ -57333,14 +57333,14 @@
    ]
   },
   "🍿 Кіно: пули": {
-   "t": "14.12 05:15",
-   "ts": 1797218112,
+   "t": "14.12 05:21",
+   "ts": 1797218462,
    "ok": true,
-   "d": 220.7,
+   "d": 300.0,
    "l": [
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
-    "Кіно: пул «series» — 25 кандидатів"
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_2325'}",
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_2314'}",
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_2303'}"
    ]
   },
   "🍿 Кіно: категорії": {
@@ -57980,7 +57980,7 @@
    "recipes_refresh": 48,
    "sexed_refresh": 7,
    "quiz_refresh": 32,
-   "kino_pool_refresh": 36,
+   "kino_pool_refresh": 39,
    "en_live_fill": 5,
    "?": 3,
    "fantasy_refresh": 1
@@ -57988,7 +57988,7 @@
   "ok": {
    "gtr_build|gemma-4-26b-a4b-it": 1,
    "recipes_refresh|gemma-4-26b-a4b-it": 9,
-   "kino_pool_refresh|gemma-4-26b-a4b-it": 5,
+   "kino_pool_refresh|gemma-4-26b-a4b-it": 6,
    "recipes_refresh|gemma-4-31b-it": 12,
    "gtr_build|gemma-4-31b-it": 2,
    "?|gemma-4-26b-a4b-it": 1,
@@ -58006,12 +58006,13 @@
  },
  "sbm_off_pushed": 1,
  "heavy_to": {
-  "пп-страви": 1797233839.347419
+  "пп-страви": 1797233839.347419,
+  "кіно, пули": 1797240062.7473452
  },
  "net_pause": 1797219685.2704675,
  "heavy_to_last": {
-  "n": "пп-страви",
-  "t": "14.12 03:30",
+  "n": "кіно, пули",
+  "t": "14.12 05:15",
   "s": 300
  }
 }
