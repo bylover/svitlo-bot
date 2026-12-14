@@ -779,7 +779,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-14T10:05:54.328793+02:00",
+ "gh_beat": "2026-12-14T10:10:51.594421+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -30819,7 +30819,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "626ba5779bbd",
+  "gs": "a9b9b104a736",
   "quiz_pool.json": "a35a6c0979a8",
   "fact.png": "3d41f00830fd",
   "sexed.json": "4af9632e7f21",
@@ -53531,7 +53531,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-12",
  "silpo_week": "2026-50",
- "sbm_at": 1797235559.2068532,
+ "sbm_at": 1797235854.6799953,
  "sbm_hist": [
   [
    "12:30",
@@ -57050,7 +57050,7 @@
  "warned": "2026-11-13",
  "toyn_week": "202651",
  "toys_v": 3,
- "toys_last": 1797234662.9660025,
+ "toys_last": 1797235856.2074268,
  "toy_ban": [],
  "aro_v": 2,
  "arob_v": 2,
@@ -57082,7 +57082,7 @@
   "anal": 1797065201.4791868,
   "lubes": 1796889848.7737277,
   "vib": 1796964053.3790784,
-  "new": 1797233454.730958,
+  "new": 1797235856.207428,
   "puls": 1797234662.9660034,
   "prost": 1796421361.3853776,
   "strap": 1796858208.466241,
@@ -57445,12 +57445,14 @@
    ]
   },
   "🧸 Іграшки 18+": {
-   "t": "13.12 16:14",
-   "ts": 1797171248,
+   "t": "14.12 10:14",
+   "ts": 1797236083,
    "ok": true,
-   "d": 2.4,
+   "d": 228.1,
    "l": [
-    "🧮 Gemini: бюджет «toys_build» на добу (5) вичерпано — решта ліміту для 18+, освіти й інших"
+    "Gemini gemini-4-hydrogen: The read operation timed out",
+    "Gemini gemini-flash-latest: The read operation timed out",
+    "🧸 «new» 🆕 Новинки року: ШІ (Gemini (фоновий ключ)) 15 → у топі 9 · ✗ 7 (вид 7) · готово розділів 36/36"
    ]
   },
   "🎯 Вікторини": {
@@ -57926,12 +57928,18 @@
  "rad_note": "2026-12",
  "gem_used": {
   "day": "2026-12-14",
-  "n": {},
+  "n": {
+   "toys_build": 3
+  },
   "req": {
-   "quiz_refresh": 3
+   "quiz_refresh": 3,
+   "toys_build": 8
   },
   "ok": {
-   "quiz_refresh|gemini-4-hydrogen": 1
+   "quiz_refresh|gemini-4-hydrogen": 1,
+   "toys_build|gemini-4-hydrogen": 1,
+   "toys_build|gemini-3.8-flash": 1,
+   "toys_build|gemini-flash-lite-latest": 1
   }
  },
  "thr_note": "2026-12",
