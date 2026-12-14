@@ -1,101 +1,6 @@
 {
  "runs": [
   {
-   "t": "13.12 23:57",
-   "run": "49169093029",
-   "ev": "workflow_dispatch",
-   "sec": 73,
-   "ok": true,
-   "heavy": [
-    [
-     "кіно-категорії",
-     0
-    ],
-    [
-     "youtube для вас",
-     0
-    ],
-    [
-     "режисери",
-     0
-    ],
-    [
-     "smm-інструменти",
-     0
-    ],
-    [
-     "аромати",
-     0
-    ],
-    [
-     "найкращі аромати й догляд",
-     1
-    ],
-    [
-     "фільми 18+",
-     21
-    ]
-   ],
-   "hot": {
-    "http_json": 36,
-    "net_status": 32,
-    "x18_refresh": 20,
-    "stash_gql": 12,
-    "stash_scenes": 12,
-    "tpdb_enrich": 6
-   },
-   "self": {
-    "http_json": 36,
-    "net_status": 32
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     47
-    ],
-    [
-     "heavy:кіно-категорії",
-     47
-    ],
-    [
-     "heavy:youtube для вас",
-     47
-    ],
-    [
-     "heavy:режисери",
-     47
-    ],
-    [
-     "heavy:smm-інструменти",
-     47
-    ],
-    [
-     "heavy:аромати",
-     47
-    ],
-    [
-     "heavy:найкращі аромати й догляд",
-     47
-    ],
-    [
-     "heavy:фільми 18+",
-     48
-    ],
-    [
-     "tail",
-     70
-    ],
-    [
-     "save",
-     70
-    ]
-   ]
-  },
-  {
    "t": "14.12 00:03",
    "run": "49169602441",
    "ev": "workflow_dispatch",
@@ -1530,6 +1435,44 @@
     [
      "save",
      134
+    ]
+   ]
+  },
+  {
+   "t": "14.12 03:18",
+   "run": "49190490355",
+   "ev": "workflow_dispatch",
+   "sec": 141,
+   "ok": true,
+   "heavy": [],
+   "hot": {
+    "pl_build": 126,
+    "_fetch_deadline": 26,
+    "http_json": 20,
+    "_dz": 10,
+    "http_text": 6,
+    "channel_posts": 6
+   },
+   "self": {
+    "pl_build": 112,
+    "_fetch_deadline": 26
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     136
+    ],
+    [
+     "tail",
+     136
+    ],
+    [
+     "save",
+     136
     ]
    ]
   }
