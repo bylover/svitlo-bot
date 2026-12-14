@@ -1,101 +1,6 @@
 {
  "runs": [
   {
-   "t": "14.12 08:29",
-   "run": "49226884463",
-   "ev": "workflow_dispatch",
-   "sec": 249,
-   "ok": true,
-   "heavy": [
-    [
-     "режисери",
-     0
-    ],
-    [
-     "smm-інструменти",
-     0
-    ],
-    [
-     "аромати",
-     0
-    ],
-    [
-     "найкращі аромати й догляд",
-     1
-    ],
-    [
-     "фільми 18+",
-     0
-    ],
-    [
-     "секс-освіта",
-     0
-    ],
-    [
-     "вікторина",
-     203
-    ]
-   ],
-   "hot": {
-    "_fetch_deadline": 210,
-    "http_json": 206,
-    "gemini": 204,
-    "quiz_refresh": 204,
-    "net_status": 32
-   },
-   "self": {
-    "_fetch_deadline": 210,
-    "net_status": 30,
-    "gemini": 8
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     42
-    ],
-    [
-     "heavy:режисери",
-     42
-    ],
-    [
-     "heavy:smm-інструменти",
-     42
-    ],
-    [
-     "heavy:аромати",
-     42
-    ],
-    [
-     "heavy:найкращі аромати й догляд",
-     42
-    ],
-    [
-     "heavy:фільми 18+",
-     43
-    ],
-    [
-     "heavy:секс-освіта",
-     43
-    ],
-    [
-     "heavy:вікторина",
-     43
-    ],
-    [
-     "tail",
-     246
-    ],
-    [
-     "save",
-     246
-    ]
-   ]
-  },
-  {
    "t": "14.12 08:34",
    "run": "49227553363",
    "ev": "workflow_dispatch",
@@ -3136,6 +3041,59 @@
     [
      "save",
      218
+    ]
+   ]
+  },
+  {
+   "t": "14.12 11:55",
+   "run": "49258483987",
+   "ev": "workflow_dispatch",
+   "sec": 259,
+   "ok": true,
+   "heavy": [
+    [
+     "кіно, пули",
+     186
+    ]
+   ],
+   "hot": {
+    "_fetch_deadline": 198,
+    "http_json": 196,
+    "kino_pool_refresh": 186,
+    "gemini": 178,
+    "_gemini_core": 178,
+    "review_summaries": 152,
+    "net_status": 32,
+    "gtr_build": 26,
+    "telegraph_page": 26,
+    "kino_page": 26
+   },
+   "self": {
+    "_fetch_deadline": 198,
+    "net_status": 30,
+    "telegraph_page": 16,
+    "_gemini_core": 10
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     71
+    ],
+    [
+     "heavy:кіно, пули",
+     71
+    ],
+    [
+     "tail",
+     257
+    ],
+    [
+     "save",
+     257
     ]
    ]
   }
