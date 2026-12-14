@@ -1,91 +1,6 @@
 {
  "runs": [
   {
-   "t": "14.12 04:59",
-   "run": "49201729709",
-   "ev": "workflow_dispatch",
-   "sec": 246,
-   "ok": true,
-   "heavy": [
-    [
-     "режисери",
-     1
-    ],
-    [
-     "smm-інструменти",
-     5
-    ],
-    [
-     "аромати",
-     0
-    ],
-    [
-     "найкращі аромати й догляд",
-     1
-    ],
-    [
-     "кіно, пули",
-     226
-    ]
-   ],
-   "hot": {
-    "kino_pool_refresh": 226,
-    "_fetch_deadline": 216,
-    "http_json": 208,
-    "gemini": 184,
-    "review_summaries": 184,
-    "telegraph_page": 28,
-    "kino_page": 28,
-    "http_text": 8,
-    "kino_candidates": 8,
-    "fill": 8,
-    "pick_titles": 8
-   },
-   "self": {
-    "_fetch_deadline": 216,
-    "telegraph_page": 18,
-    "pick_titles": 8
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     10
-    ],
-    [
-     "heavy:режисери",
-     10
-    ],
-    [
-     "heavy:smm-інструменти",
-     11
-    ],
-    [
-     "heavy:аромати",
-     16
-    ],
-    [
-     "heavy:найкращі аромати й догляд",
-     16
-    ],
-    [
-     "heavy:кіно, пули",
-     17
-    ],
-    [
-     "tail",
-     243
-    ],
-    [
-     "save",
-     243
-    ]
-   ]
-  },
-  {
    "t": "14.12 05:04",
    "run": "49202287894",
    "ev": "workflow_dispatch",
@@ -3210,6 +3125,67 @@
     [
      "save",
      176
+    ]
+   ]
+  },
+  {
+   "t": "14.12 08:48",
+   "run": "49229571410",
+   "ev": "workflow_dispatch",
+   "sec": 141,
+   "ok": true,
+   "heavy": [
+    [
+     "фільми 18+",
+     0
+    ],
+    [
+     "секс-освіта",
+     0
+    ],
+    [
+     "вікторина",
+     130
+    ]
+   ],
+   "hot": {
+    "_fetch_deadline": 132,
+    "gemini": 132,
+    "quiz_refresh": 132,
+    "http_json": 128
+   },
+   "self": {
+    "_fetch_deadline": 132,
+    "gemini": 8
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     8
+    ],
+    [
+     "heavy:фільми 18+",
+     8
+    ],
+    [
+     "heavy:секс-освіта",
+     8
+    ],
+    [
+     "heavy:вікторина",
+     8
+    ],
+    [
+     "tail",
+     138
+    ],
+    [
+     "save",
+     138
     ]
    ]
   }
