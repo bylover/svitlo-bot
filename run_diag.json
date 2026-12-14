@@ -1911,29 +1911,28 @@
    ]
   },
   {
-   "t": "14.12 05:21",
-   "run": "49204064491",
+   "t": "14.12 05:26",
+   "run": "49204649298",
    "ev": "workflow_dispatch",
-   "sec": 316,
+   "sec": 318,
    "ok": true,
    "heavy": [],
    "hot": {
     "kino_pool_refresh": 300,
-    "kino_page": 204,
-    "telegraph_page": 204,
-    "_fetch_deadline": 128,
-    "http_json": 122,
-    "review_summaries": 90,
-    "gemini": 90,
-    "http_text": 6,
-    "channel_posts": 6,
-    "pick_titles": 6,
-    "fill": 6,
-    "kino_candidates": 6
+    "kino_page": 190,
+    "telegraph_page": 190,
+    "_fetch_deadline": 136,
+    "http_json": 132,
+    "review_summaries": 100,
+    "gemini": 100,
+    "fill": 10,
+    "pick_titles": 10,
+    "kino_candidates": 10,
+    "tmdb": 6
    },
    "self": {
-    "telegraph_page": 184,
-    "_fetch_deadline": 128
+    "telegraph_page": 174,
+    "_fetch_deadline": 136
    },
    "ph": [
     [
@@ -1942,23 +1941,23 @@
     ],
     [
      "pre-heavy",
-     13
+     14
     ],
     [
      "heavy:кіно, пули",
-     13
+     14
     ],
     [
      "tail",
-     313
+     314
     ],
     [
      "save",
-     313
+     314
     ]
    ],
    "hang": {
-    "t": "14.12 05:15",
+    "t": "14.12 05:21",
     "task": "кіно, пули",
     "sec": 300,
     "stack": [
@@ -2113,7 +2112,7 @@
    ]
   },
   {
-   "t": "14.12 05:15",
+   "t": "14.12 05:21",
    "task": "кіно, пули",
    "sec": 300,
    "stack": [
