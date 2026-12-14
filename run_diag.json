@@ -1,60 +1,6 @@
 {
  "runs": [
   {
-   "t": "14.12 05:15",
-   "run": "49203468586",
-   "ev": "workflow_dispatch",
-   "sec": 268,
-   "ok": true,
-   "heavy": [
-    [
-     "кіно, пули",
-     221
-    ]
-   ],
-   "hot": {
-    "kino_pool_refresh": 222,
-    "_fetch_deadline": 208,
-    "http_json": 204,
-    "gemini": 184,
-    "review_summaries": 184,
-    "net_status": 32,
-    "telegraph_page": 26,
-    "kino_page": 26,
-    "fill": 8,
-    "kino_candidates": 8,
-    "pick_titles": 8
-   },
-   "self": {
-    "_fetch_deadline": 208,
-    "net_status": 30,
-    "telegraph_page": 18,
-    "pick_titles": 6
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     44
-    ],
-    [
-     "heavy:кіно, пули",
-     44
-    ],
-    [
-     "tail",
-     265
-    ],
-    [
-     "save",
-     265
-    ]
-   ]
-  },
-  {
    "t": "14.12 05:26",
    "run": "49204649298",
    "ev": "workflow_dispatch",
@@ -3159,6 +3105,69 @@
     [
      "save",
      173
+    ]
+   ]
+  },
+  {
+   "t": "14.12 09:03",
+   "run": "49231593965",
+   "ev": "workflow_dispatch",
+   "sec": 169,
+   "ok": true,
+   "heavy": [
+    [
+     "фільми 18+",
+     0
+    ],
+    [
+     "секс-освіта",
+     0
+    ],
+    [
+     "вікторина",
+     151
+    ]
+   ],
+   "hot": {
+    "_fetch_deadline": 162,
+    "http_json": 156,
+    "quiz_refresh": 150,
+    "gemini": 150,
+    "http_text": 6,
+    "channel_posts": 6
+   },
+   "self": {
+    "_fetch_deadline": 162,
+    "gemini": 6
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     15
+    ],
+    [
+     "heavy:фільми 18+",
+     15
+    ],
+    [
+     "heavy:секс-освіта",
+     15
+    ],
+    [
+     "heavy:вікторина",
+     15
+    ],
+    [
+     "tail",
+     165
+    ],
+    [
+     "save",
+     165
     ]
    ]
   }
