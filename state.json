@@ -779,7 +779,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-14T10:35:49.483331+02:00",
+ "gh_beat": "2026-12-14T10:40:56.062093+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -30828,7 +30828,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "7205ef1bc7f8",
+  "gs": "0c7c2615ef27",
   "quiz_pool.json": "a35a6c0979a8",
   "fact.png": "3d41f00830fd",
   "sexed.json": "4af9632e7f21",
@@ -53540,7 +53540,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-12",
  "silpo_week": "2026-50",
- "sbm_at": 1797237353.2695138,
+ "sbm_at": 1797237660.8472116,
  "sbm_hist": [
   [
    "12:30",
@@ -57218,7 +57218,7 @@
   "k47": 1796639157.69533,
   "k812": 1796640661.5611908,
   "teen": 1796642348.0504043,
-  "gf": 1796604998.1795456,
+  "gf": 1796643830.8523693,
   "fr": 1796608055.990002,
   "col": 1796612255.6384284,
   "any": 1796613753.5095966,
@@ -57233,7 +57233,7 @@
   "souv": 1796629857.5999115,
   "blk": 1796631134.7579277
  },
- "ideas_t": 1797236167.9444582,
+ "ideas_t": 1797237660.8474257,
  "rz_off": 1796742086.7442734,
  "content_at": 1797234664.9282415,
  "ideas_lim_note": "2026-12-09",
@@ -57553,14 +57553,14 @@
    ]
   },
   "✨ Подарунки й покупки": {
-   "t": "14.12 10:19",
-   "ts": 1797236348,
+   "t": "14.12 10:43",
+   "ts": 1797237830,
    "ok": true,
-   "d": 180.1,
+   "d": 170.0,
    "l": [
-    "Gemini gemma-4-26b-a4b-it: The read operation timed out",
+    "Gemini gemma-4-26b-a4b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL",
     "Запасна модель: The read operation timed out",
-    "✨ Ідеї «🧑 Підлітку 13–17»: ШІ дав 0 ідей (денний ліміт Gemini) — лишаю минулий список"
+    "✨ Ідеї «👭 Подрузі»: ШІ дав 0 ідей (денний ліміт Gemini) — лишаю минулий список"
    ]
   },
   "📏 Розміри брендів": {
@@ -57941,12 +57941,12 @@
   "day": "2026-12-14",
   "n": {
    "toys_build": 5,
-   "ideas_build": 1
+   "ideas_build": 2
   },
   "req": {
    "quiz_refresh": 23,
    "toys_build": 13,
-   "ideas_build": 14
+   "ideas_build": 20
   },
   "ok": {
    "quiz_refresh|gemini-4-hydrogen": 1,

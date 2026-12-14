@@ -1,69 +1,6 @@
 {
  "runs": [
   {
-   "t": "14.12 07:14",
-   "run": "49217412063",
-   "ev": "workflow_dispatch",
-   "sec": 205,
-   "ok": true,
-   "heavy": [
-    [
-     "фільми 18+",
-     0
-    ],
-    [
-     "секс-освіта",
-     0
-    ],
-    [
-     "вікторина",
-     155
-    ]
-   ],
-   "hot": {
-    "_fetch_deadline": 164,
-    "http_json": 160,
-    "gemini": 154,
-    "quiz_refresh": 154,
-    "net_status": 32
-   },
-   "self": {
-    "_fetch_deadline": 164,
-    "net_status": 32,
-    "gemini": 8
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     47
-    ],
-    [
-     "heavy:фільми 18+",
-     47
-    ],
-    [
-     "heavy:секс-освіта",
-     47
-    ],
-    [
-     "heavy:вікторина",
-     47
-    ],
-    [
-     "tail",
-     202
-    ],
-    [
-     "save",
-     202
-    ]
-   ]
-  },
-  {
    "t": "14.12 07:19",
    "run": "49218033025",
    "ev": "workflow_dispatch",
@@ -3322,6 +3259,43 @@
     [
      "save",
      194
+    ]
+   ]
+  },
+  {
+   "t": "14.12 10:43",
+   "run": "49246383471",
+   "ev": "workflow_dispatch",
+   "sec": 184,
+   "ok": true,
+   "heavy": [],
+   "hot": {
+    "_fetch_deadline": 178,
+    "http_json": 174,
+    "ideas_build": 170,
+    "_gemini_core": 168,
+    "gemini": 168
+   },
+   "self": {
+    "_fetch_deadline": 178,
+    "_gemini_core": 6
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     181
+    ],
+    [
+     "tail",
+     181
+    ],
+    [
+     "save",
+     181
     ]
    ]
   }
