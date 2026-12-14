@@ -1438,28 +1438,31 @@
    ]
   },
   {
-   "t": "14.12 03:37",
-   "run": "49192156804",
+   "t": "14.12 03:39",
+   "run": "49192720248",
    "ev": "workflow_dispatch",
-   "sec": 396,
+   "sec": 104,
    "ok": true,
-   "heavy": [],
+   "heavy": [
+    [
+     "фільми 18+",
+     13
+    ]
+   ],
    "hot": {
-    "_fetch_deadline": 366,
-    "http_text": 314,
-    "recipes_refresh": 300,
-    "rc_ru": 156,
-    "rc_bbc": 126,
-    "http_json": 56,
-    "jobs_build": 44,
-    "pl_build": 30,
-    "_job_rss": 28,
-    "jobs_dirs_build": 26,
-    "gemini": 18
+    "_fetch_deadline": 76,
+    "http_json": 48,
+    "jobs_build": 40,
+    "pl_build": 32,
+    "http_text": 28,
+    "jobs_dirs_build": 24,
+    "_job_rss": 22,
+    "x18_refresh": 12,
+    "tpdb_enrich": 8
    },
    "self": {
-    "_fetch_deadline": 366,
-    "pl_build": 24
+    "_fetch_deadline": 76,
+    "pl_build": 26
    },
    "ph": [
     [
@@ -1468,37 +1471,21 @@
     ],
     [
      "pre-heavy",
-     93
+     86
     ],
     [
-     "heavy:пп-страви",
-     93
+     "heavy:фільми 18+",
+     86
     ],
     [
      "tail",
-     393
+     100
     ],
     [
      "save",
-     393
+     100
     ]
-   ],
-   "hang": {
-    "t": "14.12 03:30",
-    "task": "пп-страви",
-    "sec": 300,
-    "stack": [
-     "check.py:12908 <module> | main()",
-     "check.py:12395 main | fn_()",
-     "check.py:12366 <lambda> | (\"кіномэтч\", lambda: match_refresh(st, now)), (\"пп-страви\", lambda: recipes_refresh(st, now)), (\"фантазія тижн",
-     "check.py:12842 run | return fn(*a, **k)",
-     "check.py:6986 recipes_refresh | raw = gemini(\"Ти дієтолог-кулінар. Переклади рецепти українською й адаптуй до продуктів, що є в українських су",
-     "check.py:1528 gemini | r = http_json(f\"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent\"",
-     "check.py:449 http_json | body = _fetch_deadline(req, timeout)",
-     "check.py:435 _fetch_deadline | t.join(timeout * 2 + 5)",
-     "threading.py:1133 join | self._os_thread_handle.join(timeout)"
-    ]
-   }
+   ]
   }
  ],
  "hangs": [
