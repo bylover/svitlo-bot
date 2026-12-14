@@ -1,93 +1,6 @@
 {
  "runs": [
   {
-   "t": "14.12 06:49",
-   "run": "49214525476",
-   "ev": "workflow_dispatch",
-   "sec": 250,
-   "ok": true,
-   "heavy": [
-    [
-     "smm-інструменти",
-     0
-    ],
-    [
-     "аромати",
-     0
-    ],
-    [
-     "найкращі аромати й догляд",
-     1
-    ],
-    [
-     "фільми 18+",
-     0
-    ],
-    [
-     "секс-освіта",
-     0
-    ],
-    [
-     "вікторина",
-     231
-    ]
-   ],
-   "hot": {
-    "_fetch_deadline": 242,
-    "http_json": 236,
-    "gemini": 232,
-    "quiz_refresh": 232,
-    "http_text": 6,
-    "channel_posts": 6
-   },
-   "self": {
-    "_fetch_deadline": 242,
-    "gemini": 8
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     15
-    ],
-    [
-     "heavy:smm-інструменти",
-     15
-    ],
-    [
-     "heavy:аромати",
-     15
-    ],
-    [
-     "heavy:найкращі аромати й догляд",
-     15
-    ],
-    [
-     "heavy:фільми 18+",
-     15
-    ],
-    [
-     "heavy:секс-освіта",
-     15
-    ],
-    [
-     "heavy:вікторина",
-     15
-    ],
-    [
-     "tail",
-     247
-    ],
-    [
-     "save",
-     247
-    ]
-   ]
-  },
-  {
    "t": "14.12 06:53",
    "run": "49215089098",
    "ev": "workflow_dispatch",
@@ -3369,6 +3282,74 @@
     [
      "save",
      195
+    ]
+   ]
+  },
+  {
+   "t": "14.12 10:24",
+   "run": "49243203914",
+   "ev": "workflow_dispatch",
+   "sec": 216,
+   "ok": true,
+   "heavy": [
+    [
+     "фільми 18+",
+     14
+    ],
+    [
+     "секс-освіта",
+     0
+    ],
+    [
+     "вікторина",
+     155
+    ]
+   ],
+   "hot": {
+    "_fetch_deadline": 172,
+    "http_json": 168,
+    "gemini": 156,
+    "quiz_refresh": 156,
+    "_gemini_core": 156,
+    "net_status": 30,
+    "x18_refresh": 14,
+    "tpdb_enrich": 8,
+    "stash_scenes": 6,
+    "stash_gql": 6
+   },
+   "self": {
+    "_fetch_deadline": 172,
+    "net_status": 30,
+    "_gemini_core": 12
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     44
+    ],
+    [
+     "heavy:фільми 18+",
+     44
+    ],
+    [
+     "heavy:секс-освіта",
+     57
+    ],
+    [
+     "heavy:вікторина",
+     57
+    ],
+    [
+     "tail",
+     212
+    ],
+    [
+     "save",
+     212
     ]
    ]
   }
