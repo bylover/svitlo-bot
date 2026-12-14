@@ -1,42 +1,6 @@
 {
  "runs": [
   {
-   "t": "14.12 02:22",
-   "run": "49184360511",
-   "ev": "workflow_dispatch",
-   "sec": 113,
-   "ok": true,
-   "heavy": [],
-   "hot": {
-    "pl_build": 100,
-    "_fetch_deadline": 20,
-    "http_json": 18,
-    "_dz": 6
-   },
-   "self": {
-    "pl_build": 90,
-    "_fetch_deadline": 20
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     110
-    ],
-    [
-     "tail",
-     110
-    ],
-    [
-     "save",
-     110
-    ]
-   ]
-  },
-  {
    "t": "14.12 02:27",
    "run": "49184912241",
    "ev": "workflow_dispatch",
@@ -2092,6 +2056,104 @@
      134
     ]
    ]
+  },
+  {
+   "t": "14.12 06:01",
+   "run": "49208668372",
+   "ev": "workflow_dispatch",
+   "sec": 316,
+   "ok": true,
+   "heavy": [
+    [
+     "аудіокниги",
+     0
+    ],
+    [
+     "кіномэтч",
+     0
+    ],
+    [
+     "фантазія тижня",
+     0
+    ],
+    [
+     "prom.ua",
+     0
+    ],
+    [
+     "youtube канали",
+     0
+    ]
+   ],
+   "hot": {
+    "_fetch_deadline": 312,
+    "http_json": 306,
+    "en_live_fill": 300,
+    "gemini": 300,
+    "http_text": 6,
+    "channel_posts": 6
+   },
+   "self": {
+    "_fetch_deadline": 312
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     13
+    ],
+    [
+     "heavy:аудіокниги",
+     13
+    ],
+    [
+     "heavy:кіномэтч",
+     13
+    ],
+    [
+     "heavy:фантазія тижня",
+     13
+    ],
+    [
+     "heavy:prom.ua",
+     13
+    ],
+    [
+     "heavy:youtube канали",
+     13
+    ],
+    [
+     "heavy:живий english",
+     13
+    ],
+    [
+     "tail",
+     313
+    ],
+    [
+     "save",
+     313
+    ]
+   ],
+   "hang": {
+    "t": "14.12 05:55",
+    "task": "живий english",
+    "sec": 300,
+    "stack": [
+     "check.py:12908 <module> | main()",
+     "check.py:12395 main | fn_()",
+     "check.py:12366 <lambda> | (\"кіномэтч\", lambda: match_refresh(st, now)), (\"пп-страви\", lambda: recipes_refresh(st, now)), (\"фантазія тижн",
+     "check.py:12842 run | return fn(*a, **k)",
+     "check.py:6940 en_live_fill | raw = gemini(f\"Give 20 {desc}. Exclude these: {'; '.join(x[0] for x in have[-150:])}. For each: the phrase, it",
+     "check.py:1528 gemini | r = http_json(f\"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent\"",
+     "check.py:449 http_json | body = _fetch_deadline(req, timeout)",
+     "check.py:435 _fetch_deadline | t.join(timeout * 2 + 5)",
+     "threading.py:1133 join | self._os_thread_handle.join(timeout)"
+    ]
+   }
   }
  ],
  "hangs": [
@@ -2245,6 +2307,22 @@
     "check.py:1388 kino_pool_refresh | it[\"page\"] = kino_page(st, it)",
     "check.py:1118 kino_page | return telegraph_page(st, f\"{title} ({year})\", nodes)",
     "check.py:1041 telegraph_page | _time.sleep(min(int(m_.group(1)) + 1, 5) if m_ else 1)"
+   ]
+  },
+  {
+   "t": "14.12 05:55",
+   "task": "живий english",
+   "sec": 300,
+   "stack": [
+    "check.py:12908 <module> | main()",
+    "check.py:12395 main | fn_()",
+    "check.py:12366 <lambda> | (\"кіномэтч\", lambda: match_refresh(st, now)), (\"пп-страви\", lambda: recipes_refresh(st, now)), (\"фантазія тижн",
+    "check.py:12842 run | return fn(*a, **k)",
+    "check.py:6940 en_live_fill | raw = gemini(f\"Give 20 {desc}. Exclude these: {'; '.join(x[0] for x in have[-150:])}. For each: the phrase, it",
+    "check.py:1528 gemini | r = http_json(f\"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent\"",
+    "check.py:449 http_json | body = _fetch_deadline(req, timeout)",
+    "check.py:435 _fetch_deadline | t.join(timeout * 2 + 5)",
+    "threading.py:1133 join | self._os_thread_handle.join(timeout)"
    ]
   }
  ],
