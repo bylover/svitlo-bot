@@ -5769,7 +5769,7 @@ RC_BBC = [("breakfast", "https://www.bbcgoodfood.com/recipes/collection/healthy-
           ("lunch", "https://www.bbcgoodfood.com/recipes/collection/healthy-vegetarian-recipes"), ("dinner", "https://www.bbcgoodfood.com/recipes/collection/healthy-fish-recipes"),
           ("breakfast", "https://www.bbcgoodfood.com/recipes/collection/healthy-egg-recipes")]   # кілька збірок «Healthy» — щоб база росла до 300
 RC_MEALS = {"breakfast": "сніданок", "lunch": "обід", "dinner": "вечеря", "snack": "перекус"}
-RC_TARGET = 300                                             # цільовий обсяг бази страв
+RC_TARGET = 250                                             # цільовий обсяг бази страв (14.12: 258 є — далі лише щомісячне поповнення)
 RC_RARE = re.compile(r"mirin|miso|fish sauce|lemongrass|galangal|kaffir|gochujang|harissa|za.?atar|sriracha|pak choi|bok choy|edamame|tempeh|wasabi|"
                      r"samphire|kohlrabi|pomegranate molasses|ras el hanout|sumac|chipotle|jalape|tamarind|yuzu|shiitake|enoki|nori|dashi|kimchi|"
                      r"cavolo nero|chorizo|pancetta|prosciutto|halloumi|paneer|ricotta salata|mascarpone|creme fraiche|crème fraîche|buttermilk", re.I)
@@ -12406,7 +12406,7 @@ def main() -> None:
              ("кіномэтч", lambda: match_refresh(st, now)), ("пп-страви", lambda: recipes_refresh(st, now)), ("фантазія тижня", lambda: fantasy_refresh(st, now)), ("prom.ua", lambda: prom_top(st, now)), ("youtube канали", lambda: yt_channels(st, now)), ("живий english", lambda: en_live_fill(st, now)),
              ("кіно-категорії", lambda: kino_cats(st, now)), ("youtube для вас", lambda: yt_foryou(st, now)), ("режисери", lambda: directors_build(st, now)), ("smm-інструменти", lambda: smm_tools(st, now)), ("аромати", lambda: aroma_monthly(st, now)), ("найкращі аромати й догляд", lambda: aroma_best(st, now))]
     slot = (now.hour * 12 + now.minute // 5) % len(heavy)
-    rc_turn = st.get("rc_need", True) and (now.minute // 5) % 2 == 0   # через запуск, щоб інші задачі не чекали
+    rc_turn = False                                   # 14.12: ПП-страви — низький пріоритет, лише звичайна черга (без примусу через запуск)
     forced = (st.get("force_heavy") or []) + (["пп-страви"] if rc_turn and "пп-страви" not in (st.get("force_heavy") or []) else [])
     if st.get("sx_img_runs"):                         # 🖼 адмін «Оновити зображення 18+» — секс-освіта першою кілька запусків поспіль
         forced = ["секс-освіта"] + [f_ for f_ in forced if f_ != "секс-освіта"]
