@@ -779,7 +779,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-14T15:51:03.606782+02:00",
+ "gh_beat": "2026-12-14T15:55:55.543403+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -790,11 +790,11 @@
   "groups": [
    "GPV3.1"
   ],
-  "updated": "15:34 14.12.2026",
+  "updated": "15:46 14.12.2026",
   "emergency": false,
   "city_emergency": false,
   "city_text": "Повідомити про аварійні ситуації",
-  "checked": "2026-12-14T15:42:57.236927+02:00",
+  "checked": "2026-12-14T15:53:04.035159+02:00",
   "street_vi": 0,
   "planned": false
  },
@@ -30913,7 +30913,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "f4828328598a",
+  "gs": "384ca2069b79",
   "quiz_pool.json": "de35ed083086",
   "fact.png": "3d41f00830fd",
   "sexed.json": "4af9632e7f21",
@@ -53640,7 +53640,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-14",
  "silpo_week": "2026-50",
- "sbm_at": 1797256268.9533942,
+ "sbm_at": 1797256560.4364793,
  "sbm_hist": [
   [
    "12:30",
@@ -54228,7 +54228,7 @@
   }
  },
  "sbm_grp": {},
- "net_at": 1797255654.8454046,
+ "net_at": 1797256560.4364927,
  "net_asn": {
   "triolan": [
    "13188",
@@ -57662,14 +57662,14 @@
    ]
   },
   "📏 Розміри брендів": {
-   "t": "14.12 12:59",
-   "ts": 1797245941,
+   "t": "14.12 15:59",
+   "ts": 1797256744,
    "ok": true,
-   "d": 187.7,
+   "d": 183.7,
    "l": [
+    "Gemini gemma-4-31b-it: The read operation timed out",
     "Gemini gemma-4-26b-a4b-it: The read operation timed out",
-    "Запасна модель: The read operation timed out",
-    "📏 Розміри «Converse»: офіційну таблицю не зчитано (денний ліміт Gemini) — повтор за 3 дні"
+    "📏 Розміри «Vans»: офіційну таблицю не зчитано (денний ліміт Gemini) — повтор за 3 дні"
    ]
   },
   "🧴 Аромати: розділи": {
@@ -57796,11 +57796,11 @@
   "Ecco": 1794901860.3515084,
   "Skechers": 1796926042.1049824,
   "Converse": 1794913141.3289065,
-  "Vans": 1794616342.1997273,
+  "Vans": 1794923944.152358,
   "Timberland": 1794627728.916122,
   "Dr. Martens": 1794639202.7604392
  },
- "szb_t": 1797245753.6614463,
+ "szb_t": 1797256560.4366424,
  "sbm_off": 1797119082.8444033,
  "net_good": {
   "Triolan": {
@@ -58043,7 +58043,7 @@
    "toys_build": 6,
    "ideas_build": 5,
    "quiz_refresh": 1,
-   "sizes_build": 1
+   "sizes_build": 2
   },
   "req": {
    "quiz_refresh": 95,
@@ -58052,7 +58052,7 @@
    "kino_pool_refresh": 25,
    "gtr_build": 7,
    "en_live_fill": 6,
-   "sizes_build": 6
+   "sizes_build": 11
   },
   "ok": {
    "quiz_refresh|gemini-4-hydrogen": 1,
