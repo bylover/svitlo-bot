@@ -779,7 +779,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-14T07:45:51.386375+02:00",
+ "gh_beat": "2026-12-14T07:50:51.616130+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3069,14 +3069,14 @@
    "note": ""
   },
   "🎓 Секс-освіта": {
-   "at": "14.12 07:46",
-   "ts": 1797227192,
+   "at": "14.12 07:50",
+   "ts": 1797227457,
    "ok": true,
    "note": ""
   },
   "🎯 Вікторини": {
-   "at": "14.12 07:49",
-   "ts": 1797227376,
+   "at": "14.12 07:54",
+   "ts": 1797227642,
    "ok": true,
    "note": ""
   },
@@ -3099,8 +3099,8 @@
    "note": ""
   },
   "🔥 Фільми 18+": {
-   "at": "14.12 07:46",
-   "ts": 1797227192,
+   "at": "14.12 07:50",
+   "ts": 1797227457,
    "ok": true,
    "note": ""
   },
@@ -30754,7 +30754,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "6022824df678",
+  "gs": "01130c2f3209",
   "quiz_pool.json": "af3a7f714817",
   "fact.png": "3d41f00830fd",
   "sexed.json": "4af9632e7f21",
@@ -53466,7 +53466,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-12",
  "silpo_week": "2026-50",
- "sbm_at": 1797227155.6570954,
+ "sbm_at": 1797227455.9103534,
  "sbm_hist": [
   [
    "12:30",
@@ -57380,13 +57380,13 @@
    ]
   },
   "🎯 Вікторини": {
-   "t": "14.12 07:49",
-   "ts": 1797227376,
+   "t": "14.12 07:54",
+   "ts": 1797227642,
    "ok": true,
-   "d": 183.6,
+   "d": 185.3,
    "l": [
-    "Gemini gemma-4-26b-a4b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL",
-    "Gemini gemma-4-31b-it: The read operation timed out",
+    "Gemini gemma-4-26b-a4b-it: The read operation timed out",
+    "Gemini gemma-4-31b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n ",
     "Вікторина: тема «🇺🇦 Україна» — замало питань (0), спробую пізніше"
    ]
   },
@@ -57865,7 +57865,7 @@
    "sizes_build": 5,
    "recipes_refresh": 48,
    "sexed_refresh": 7,
-   "quiz_refresh": 118,
+   "quiz_refresh": 122,
    "kino_pool_refresh": 38,
    "en_live_fill": 10,
    "?": 3,
