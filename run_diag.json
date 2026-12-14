@@ -1,43 +1,6 @@
 {
  "runs": [
   {
-   "t": "14.12 21:02",
-   "run": "49367149984",
-   "ev": "workflow_dispatch",
-   "sec": 97,
-   "ok": true,
-   "heavy": [],
-   "hot": {
-    "_fetch_deadline": 94,
-    "http_json": 88,
-    "gtr_build": 76,
-    "gemini": 72,
-    "_gemini_core": 72,
-    "http_text": 6
-   },
-   "self": {
-    "_fetch_deadline": 94
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     93
-    ],
-    [
-     "tail",
-     93
-    ],
-    [
-     "save",
-     94
-    ]
-   ]
-  },
-  {
    "t": "14.12 21:06",
    "run": "49368199153",
    "ev": "workflow_dispatch",
@@ -6555,6 +6518,111 @@
     [
      "save",
      135
+    ]
+   ]
+  },
+  {
+   "t": "15.12 00:28",
+   "run": "49408400735",
+   "ev": "workflow_dispatch",
+   "sec": 134,
+   "ok": true,
+   "heavy": [
+    [
+     "музика",
+     3
+    ],
+    [
+     "здоров'я",
+     0
+    ],
+    [
+     "ігри PS5",
+     0
+    ],
+    [
+     "аудіокниги",
+     0
+    ],
+    [
+     "кіномэтч",
+     0
+    ],
+    [
+     "пп-страви",
+     0
+    ],
+    [
+     "фантазія тижня",
+     0
+    ],
+    [
+     "prom.ua",
+     93
+    ]
+   ],
+   "hot": {
+    "prom_top": 92,
+    "prom_offers": 90,
+    "prom_page": 76,
+    "_fetch_deadline": 42,
+    "http_json": 38,
+    "yt_fit_build": 18,
+    "_ytapi": 14
+   },
+   "self": {
+    "prom_page": 76,
+    "_fetch_deadline": 42,
+    "prom_offers": 14
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     35
+    ],
+    [
+     "heavy:музика",
+     35
+    ],
+    [
+     "heavy:здоров'я",
+     38
+    ],
+    [
+     "heavy:ігри PS5",
+     38
+    ],
+    [
+     "heavy:аудіокниги",
+     38
+    ],
+    [
+     "heavy:кіномэтч",
+     38
+    ],
+    [
+     "heavy:пп-страви",
+     38
+    ],
+    [
+     "heavy:фантазія тижня",
+     38
+    ],
+    [
+     "heavy:prom.ua",
+     38
+    ],
+    [
+     "tail",
+     131
+    ],
+    [
+     "save",
+     131
     ]
    ]
   }
