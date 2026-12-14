@@ -779,7 +779,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-14T10:45:51.905107+02:00",
+ "gh_beat": "2026-12-14T10:50:50.069889+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3095,14 +3095,14 @@
    "note": ""
   },
   "🎓 Секс-освіта": {
-   "at": "14.12 10:35",
-   "ts": 1797237354,
+   "at": "14.12 10:50",
+   "ts": 1797238259,
    "ok": true,
    "note": ""
   },
   "🎯 Вікторини": {
-   "at": "14.12 10:48",
-   "ts": 1797238131,
+   "at": "14.12 10:53",
+   "ts": 1797238410,
    "ok": true,
    "note": ""
   },
@@ -3125,8 +3125,8 @@
    "note": ""
   },
   "🔥 Фільми 18+": {
-   "at": "14.12 10:35",
-   "ts": 1797237354,
+   "at": "14.12 10:50",
+   "ts": 1797238259,
    "ok": true,
    "note": ""
   },
@@ -30828,7 +30828,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "44febe9c3d19",
+  "gs": "0abfdfb4df2c",
   "quiz_pool.json": "a35a6c0979a8",
   "fact.png": "3d41f00830fd",
   "sexed.json": "4af9632e7f21",
@@ -53540,7 +53540,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-12",
  "silpo_week": "2026-50",
- "sbm_at": 1797237954.9492295,
+ "sbm_at": 1797238253.5492578,
  "sbm_hist": [
   [
    "12:30",
@@ -54128,7 +54128,7 @@
   }
  },
  "sbm_grp": {},
- "net_at": 1797237353.2695243,
+ "net_at": 1797238253.549267,
  "net_asn": {
   "triolan": [
    "13188",
@@ -57059,14 +57059,14 @@
  "warned": "2026-11-13",
  "toyn_week": "202651",
  "toys_v": 3,
- "toys_last": 1797237057.2060518,
+ "toys_last": 1797238257.5700943,
  "toy_ban": [],
  "aro_v": 2,
  "arob_v": 2,
  "aro_sub_s": 5,
  "aro_sub_k": 4,
  "jobs_last": 1797233765.9441593,
- "nmt_last": 1797236487.73594,
+ "nmt_last": 1797238254.2720287,
  "kino_v": 2,
  "yt_v": 4,
  "toycat_last": 1797237955.5458221,
@@ -57091,7 +57091,7 @@
   "anal": 1797065201.4791868,
   "lubes": 1796889848.7737277,
   "vib": 1796964053.3790784,
-  "new": 1797235856.207428,
+  "new": 1797238257.5700953,
   "puls": 1797237057.2060523,
   "prost": 1796421361.3853776,
   "strap": 1796858208.466241,
@@ -57454,24 +57454,22 @@
    ]
   },
   "🧸 Іграшки 18+": {
-   "t": "14.12 10:34",
-   "ts": 1797237240,
+   "t": "14.12 10:50",
+   "ts": 1797238258,
    "ok": true,
-   "d": 184.3,
+   "d": 2.2,
    "l": [
-    "Gemini gemma-4-31b-it: The read operation timed out",
-    "Gemini gemma-4-26b-a4b-it: The read operation timed out",
-    "🧸 «puls» 🔁 Пульсатори (thrusting): ШІ (запасна модель) 15 → у топі 15 · ✗ 3 (вид 3) · готово розділів 36/36"
+    "🧮 Gemini: бюджет «toys_build» на добу (5) вичерпано — решта ліміту для 18+, освіти й інших"
    ]
   },
   "🎯 Вікторини": {
-   "t": "14.12 10:48",
-   "ts": 1797238131,
+   "t": "14.12 10:53",
+   "ts": 1797238410,
    "ok": true,
-   "d": 174.9,
+   "d": 150.9,
    "l": [
-    "Gemini gemma-4-26b-a4b-it: The read operation timed out",
-    "Запасна модель: The read operation timed out",
+    "Gemini gemma-4-31b-it: The read operation timed out",
+    "Gemini gemma-4-26b-a4b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL",
     "Вікторина: тема «🔞 Секс 18+» — замало питань (0), спробую пізніше"
    ]
   },
@@ -57940,11 +57938,11 @@
  "gem_used": {
   "day": "2026-12-14",
   "n": {
-   "toys_build": 5,
+   "toys_build": 6,
    "ideas_build": 2
   },
   "req": {
-   "quiz_refresh": 29,
+   "quiz_refresh": 35,
    "toys_build": 13,
    "ideas_build": 20
   },
