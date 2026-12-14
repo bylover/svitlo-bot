@@ -1497,7 +1497,7 @@ PARA_FALLBACK = [
 GEMINI_BLOCK: dict = {}                               # {модель: до якого часу не використовувати}
 # 🧮 Бюджет Gemini на добу для «ненажерливих» збірок: щоб іграшки й подібне не з'їдали денний ліміт до того,
 #    як свої матеріали зберуть 18+ (статті, каталог поз), Секс-освіта, English тощо. Доба — від скидання ліміту (~10:00 Київ).
-GEM_CAP = {"toys_build": 5, "toys_news": 3, "toy_catalog_build": 3, "toys_verify": 2, "aroma_monthly": 5, "sizes_build": 3, "ideas_build": 4}   # 12.12: безкоштовний ліміт малий — лишаємо запас освіті 18+ і перекладам
+GEM_CAP = {"toys_build": 5, "toys_news": 3, "toy_catalog_build": 3, "toys_verify": 2, "aroma_monthly": 5, "sizes_build": 3, "ideas_build": 4, "quiz_refresh": 3}   # 12.12: безкоштовний ліміт малий — лишаємо запас освіті 18+ і перекладам
 GEM_TIME: dict = {}                                   # задача → секунд очікування Gemini в цьому запуску
 GEM_USED: dict = {}                                   # {"day": "YYYY-MM-DD", "n": {збірка: викликів}}
 CUR_JOB: list = []                                    # стек поточних збірок (_bj_wrap)
@@ -1549,6 +1549,7 @@ def _gemini_core(prompt: str, json_mode: bool = False, relaxed: bool = False, ma
     if GEM_TIME.get(job or "?", 0) > 150:       # ⏱ 14.12: ПП-страви робили кілька викликів по ~2 хв → разом 5+ хв і сторож.
         print(f"⏱ Gemini: задача «{job or '?'}» вже чекала ШІ {GEM_TIME[job or '?']:.0f} с за запуск — решту відкладено")
         return None                              #    Тепер на задачу — не більше ~150 с очікування ШІ за запуск.
+    g_empty = 0
     g_t0 = _time.time()                          # ⏱ 13.12: один виклик (Gemma × 2 ключі × 3 спроби по 90 с) з'їв 384 с запуску
     g_dl = min(150, max(30, 560 - (g_t0 - RUN_T0) - 120))   #    → загальний дедлайн на виклик, з запасом на збереження запуску
     for gkey, model in [(k_, m_) for k_ in keys for m_ in GEMINI_MODELS]:   # фоновий ключ → основний; у кожного — свої моделі й ліміти
@@ -1581,6 +1582,10 @@ def _gemini_core(prompt: str, json_mode: bool = False, relaxed: bool = False, ma
                     GEM_STATE["src"] = ("Gemma" if model.startswith("gemma") else "Gemini") + (" (фоновий ключ)" if gkey == GEMINI_KEY_BG and GEMINI_KEY_BG != GEMINI_KEY else "")
                     return text
                 print(f"Gemini {model}: порожня відповідь ({(r.get('candidates') or [{}])[0].get('finishReason')})")
+                g_empty += 1
+                if g_empty >= 2:                      # 14.12: «Вікторина» обрізалась на кожній моделі й за 2 год спалила денну квоту всіх 8
+                    print("⏱ Gemini: 2 порожні/обрізані відповіді поспіль — не перебираю решту моделей")
+                    return None
                 break
             except urllib.error.HTTPError as e:
                 msg = err_text(e, 3000)                   # повністю: тип ліміту (PerMinute / PerDay) — у кінці відповіді Google
@@ -2806,6 +2811,8 @@ def quiz_refresh(now: datetime) -> None:
         pool = json.loads(QUIZ_FILE.read_text("utf-8"))
     except Exception:
         pool = {"themes": {}}
+    if pool.get("pause", 0) > _time.time():          # 14.12: після невдачі не смикаємо ШІ щозапуску — пауза 12 год
+        return
     wk = f"{now:%G-%V}"
     todo = ([k for k in QUIZ_THEMES if k not in pool["themes"]]                       # спершу — теми, яких ще немає
             + [k for k in QUIZ_THEMES if k in pool["themes"] and pool["themes"][k].get("week") != wk])
@@ -2817,7 +2824,7 @@ def quiz_refresh(now: datetime) -> None:
     en_ = False
     try:
         if cat:
-            r = http_json(f"https://opentdb.com/api.php?amount=50&category={cat}&type=multiple")
+            r = http_json(f"https://opentdb.com/api.php?amount=30&category={cat}&type=multiple")
             src = [{"q": html.unescape(x["question"]), "a": html.unescape(x["correct_answer"]),
                     "w": [html.unescape(w) for w in x["incorrect_answers"]]} for x in r.get("results", [])]
             raw = gemini("Переклади українською питання вікторини, природно й точно. Власні назви (фільми, гурти, міста) — "
@@ -2829,7 +2836,7 @@ def quiz_refresh(now: datetime) -> None:
                 raw = json.dumps([{**x, "e": ""} for x in src], ensure_ascii=False)
                 en_ = True
         else:
-            raw = gemini(f"Склади 40 різних цікавих питань для вікторини українською на тему: {QUIZ_GEN[code]}. "
+            raw = gemini(f"Склади 25 різних цікавих питань для вікторини українською на тему: {QUIZ_GEN[code]}. "
                          "Лише перевірені факти, без двозначностей; 4 варіанти відповіді, одна правильна. До кожного — коротке "
                          "пояснення (до 150 символів). Поверни лише JSON-масив: [{\"q\": \"питання\", \"a\": \"правильна\", "
                          "\"w\": [\"3 неправильні\"], \"e\": \"пояснення\"}].", json_mode=True, relaxed=(code in ("sex", "tech", "oral", "anal", "toys")), max_tokens=12000)
@@ -2846,7 +2853,9 @@ def quiz_refresh(now: datetime) -> None:
         QUIZ_FILE.write_text(json.dumps(pool, ensure_ascii=False, separators=(",", ":")), "utf-8")
         print(f"Вікторина: тема «{name}» — {len(qs)} питань")
     else:
-        print(f"Вікторина: тема «{name}» — замало питань ({len(qs)}), спробую пізніше")
+        pool["pause"] = _time.time() + 12 * 3600
+        QUIZ_FILE.write_text(json.dumps(pool, ensure_ascii=False, separators=(",", ":")), "utf-8")
+        print(f"Вікторина: тема «{name}» — замало питань ({len(qs)}), наступна спроба через 12 год")
 
 
 # ---------- Акції Сільпо (магазин, обраний у ⚙️) ----------
