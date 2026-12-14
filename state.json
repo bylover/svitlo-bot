@@ -779,7 +779,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-14T07:35:53.313820+02:00",
+ "gh_beat": "2026-12-14T07:41:00.171563+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3069,14 +3069,14 @@
    "note": ""
   },
   "🎓 Секс-освіта": {
-   "at": "14.12 07:36",
-   "ts": 1797226592,
+   "at": "14.12 07:41",
+   "ts": 1797226870,
    "ok": true,
    "note": ""
   },
   "🎯 Вікторини": {
-   "at": "14.12 07:39",
-   "ts": 1797226776,
+   "at": "14.12 07:44",
+   "ts": 1797227053,
    "ok": true,
    "note": ""
   },
@@ -3099,8 +3099,8 @@
    "note": ""
   },
   "🔥 Фільми 18+": {
-   "at": "14.12 07:36",
-   "ts": 1797226592,
+   "at": "14.12 07:41",
+   "ts": 1797226870,
    "ok": true,
    "note": ""
   },
@@ -30754,7 +30754,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "1d7aa8679809",
+  "gs": "af05bbab338a",
   "quiz_pool.json": "af3a7f714817",
   "fact.png": "3d41f00830fd",
   "sexed.json": "4af9632e7f21",
@@ -53466,7 +53466,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-12",
  "silpo_week": "2026-50",
- "sbm_at": 1797226555.9978328,
+ "sbm_at": 1797226865.2311192,
  "sbm_hist": [
   [
    "12:30",
@@ -56992,7 +56992,7 @@
  "aro_sub_s": 5,
  "aro_sub_k": 4,
  "jobs_last": 1797226558.0342135,
- "nmt_last": 1797225135.2495728,
+ "nmt_last": 1797226865.8786657,
  "kino_v": 2,
  "yt_v": 4,
  "toycat_last": 1797226590.7146957,
@@ -57380,12 +57380,12 @@
    ]
   },
   "🎯 Вікторини": {
-   "t": "14.12 07:39",
-   "ts": 1797226776,
+   "t": "14.12 07:44",
+   "ts": 1797227053,
    "ok": true,
-   "d": 183.5,
+   "d": 183.4,
    "l": [
-    "Gemini gemma-4-31b-it: The read operation timed out",
+    "Gemini gemma-4-26b-a4b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL",
     "Gemini gemma-4-26b-a4b-it: The read operation timed out",
     "Вікторина: тема «🇺🇦 Україна» — замало питань (0), спробую пізніше"
    ]
@@ -57865,7 +57865,7 @@
    "sizes_build": 5,
    "recipes_refresh": 48,
    "sexed_refresh": 7,
-   "quiz_refresh": 111,
+   "quiz_refresh": 114,
    "kino_pool_refresh": 38,
    "en_live_fill": 10,
    "?": 3,
