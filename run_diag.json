@@ -1,68 +1,6 @@
 {
  "runs": [
   {
-   "t": "14.12 08:22",
-   "run": "49226220324",
-   "ev": "workflow_dispatch",
-   "sec": 86,
-   "ok": true,
-   "heavy": [
-    [
-     "фільми 18+",
-     0
-    ],
-    [
-     "секс-освіта",
-     0
-    ],
-    [
-     "вікторина",
-     68
-    ]
-   ],
-   "hot": {
-    "_fetch_deadline": 72,
-    "http_json": 68,
-    "gemini": 68,
-    "quiz_refresh": 68,
-    "push_to_worker": 6
-   },
-   "self": {
-    "_fetch_deadline": 72,
-    "gemini": 12
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     13
-    ],
-    [
-     "heavy:фільми 18+",
-     13
-    ],
-    [
-     "heavy:секс-освіта",
-     13
-    ],
-    [
-     "heavy:вікторина",
-     13
-    ],
-    [
-     "tail",
-     82
-    ],
-    [
-     "save",
-     82
-    ]
-   ]
-  },
-  {
    "t": "14.12 08:29",
    "run": "49226884463",
    "ev": "workflow_dispatch",
@@ -3098,6 +3036,106 @@
     [
      "save",
      168
+    ]
+   ]
+  },
+  {
+   "t": "14.12 11:49",
+   "run": "49257590216",
+   "ev": "workflow_dispatch",
+   "sec": 222,
+   "ok": true,
+   "heavy": [
+    [
+     "кіно-категорії",
+     0
+    ],
+    [
+     "youtube для вас",
+     0
+    ],
+    [
+     "режисери",
+     0
+    ],
+    [
+     "smm-інструменти",
+     0
+    ],
+    [
+     "аромати",
+     0
+    ],
+    [
+     "найкращі аромати й догляд",
+     1
+    ],
+    [
+     "кіно, пули",
+     206
+    ]
+   ],
+   "hot": {
+    "kino_pool_refresh": 206,
+    "_fetch_deadline": 194,
+    "http_json": 190,
+    "review_summaries": 166,
+    "_gemini_core": 166,
+    "gemini": 166,
+    "kino_page": 30,
+    "telegraph_page": 30,
+    "kino_candidates": 6,
+    "pick_titles": 6,
+    "fill": 6
+   },
+   "self": {
+    "_fetch_deadline": 194,
+    "telegraph_page": 20
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     11
+    ],
+    [
+     "heavy:кіно-категорії",
+     11
+    ],
+    [
+     "heavy:youtube для вас",
+     11
+    ],
+    [
+     "heavy:режисери",
+     11
+    ],
+    [
+     "heavy:smm-інструменти",
+     11
+    ],
+    [
+     "heavy:аромати",
+     11
+    ],
+    [
+     "heavy:найкращі аромати й догляд",
+     11
+    ],
+    [
+     "heavy:кіно, пули",
+     12
+    ],
+    [
+     "tail",
+     218
+    ],
+    [
+     "save",
+     218
     ]
    ]
   }
