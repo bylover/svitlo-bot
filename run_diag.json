@@ -1,52 +1,6 @@
 {
  "runs": [
   {
-   "t": "14.12 17:36",
-   "run": "49323640761",
-   "ev": "workflow_dispatch",
-   "sec": 64,
-   "ok": true,
-   "heavy": [
-    [
-     "фільми 18+",
-     0
-    ]
-   ],
-   "hot": {
-    "_fetch_deadline": 62,
-    "jobs_build": 48,
-    "http_text": 34,
-    "_job_rss": 30,
-    "jobs_dirs_build": 30,
-    "http_json": 28
-   },
-   "self": {
-    "_fetch_deadline": 62
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     60
-    ],
-    [
-     "heavy:фільми 18+",
-     60
-    ],
-    [
-     "tail",
-     60
-    ],
-    [
-     "save",
-     60
-    ]
-   ]
-  },
-  {
    "t": "14.12 17:41",
    "run": "49324729158",
    "ev": "workflow_dispatch",
@@ -6605,6 +6559,43 @@
     [
      "save",
      13
+    ]
+   ]
+  },
+  {
+   "t": "14.12 21:02",
+   "run": "49367149984",
+   "ev": "workflow_dispatch",
+   "sec": 97,
+   "ok": true,
+   "heavy": [],
+   "hot": {
+    "_fetch_deadline": 94,
+    "http_json": 88,
+    "gtr_build": 76,
+    "gemini": 72,
+    "_gemini_core": 72,
+    "http_text": 6
+   },
+   "self": {
+    "_fetch_deadline": 94
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     93
+    ],
+    [
+     "tail",
+     93
+    ],
+    [
+     "save",
+     94
     ]
    ]
   }
