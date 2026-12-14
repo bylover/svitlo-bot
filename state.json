@@ -779,7 +779,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-15T00:50:57.905427+02:00",
+ "gh_beat": "2026-12-15T00:55:51.398419+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -790,11 +790,11 @@
   "groups": [
    "GPV3.1"
   ],
-  "updated": "00:33 15.12.2026",
+  "updated": "00:47 15.12.2026",
   "emergency": false,
   "city_emergency": false,
   "city_text": "Повідомити про аварійні ситуації",
-  "checked": "2026-12-15T00:42:59.971821+02:00",
+  "checked": "2026-12-15T00:53:00.464888+02:00",
   "street_vi": 0,
   "planned": false
  },
@@ -3141,14 +3141,14 @@
    "note": ""
   },
   "prom.ua": {
-   "at": "15.12 00:52",
-   "ts": 1797288755,
+   "at": "15.12 00:55",
+   "ts": 1797288957,
    "ok": true,
    "note": ""
   },
   "фантазія тижня": {
-   "at": "15.12 00:51",
-   "ts": 1797288669,
+   "at": "15.12 00:55",
+   "ts": 1797288957,
    "ok": true,
    "note": ""
   },
@@ -3165,14 +3165,14 @@
    "note": ""
   },
   "youtube канали": {
-   "at": "14.12 23:56",
-   "ts": 1797285362,
+   "at": "15.12 00:55",
+   "ts": 1797288957,
    "ok": true,
    "note": ""
   },
   "живий english": {
-   "at": "14.12 23:55",
-   "ts": 1797285359,
+   "at": "15.12 00:58",
+   "ts": 1797289133,
    "ok": true,
    "note": ""
   },
@@ -30764,7 +30764,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "c3b586a22257",
+  "gs": "3a54aa360952",
   "quiz_pool.json": "de35ed083086",
   "fact.png": "3d41f00830fd",
   "sexed.json": "4af9632e7f21",
@@ -53535,9 +53535,9 @@
   "src": "Cosmopolitan"
  },
  "silpo_snap": "2026-12-09",
- "live_day": "2026-12-14",
+ "live_day": "2026-12-15",
  "silpo_week": "2026-50",
- "sbm_at": 1797288660.5025024,
+ "sbm_at": 1797288955.563519,
  "sbm_hist": [
   [
    "12:30",
@@ -57613,12 +57613,12 @@
    "never": 1
   },
   "🇬🇧 English": {
-   "t": "14.12 12:29",
-   "ts": 1797244175,
+   "t": "15.12 00:58",
+   "ts": 1797289133,
    "ok": true,
-   "d": 184.7,
+   "d": 175.3,
    "l": [
-    "Gemini gemma-4-26b-a4b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL",
+    "Gemini gemma-4-31b-it: The read operation timed out",
     "Gemini gemma-4-26b-a4b-it: The read operation timed out",
     "Живий English: +0 фраз · idiom 69, phr 179, slang 116, prov 140"
    ]
@@ -57979,7 +57979,7 @@
    "ideas_build": 32,
    "kino_pool_refresh": 55,
    "gtr_build": 15,
-   "en_live_fill": 6,
+   "en_live_fill": 12,
    "sizes_build": 18,
    "recipes_refresh": 1
   },
