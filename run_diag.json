@@ -1,42 +1,6 @@
 {
  "runs": [
   {
-   "t": "14.12 01:57",
-   "run": "49181658855",
-   "ev": "workflow_dispatch",
-   "sec": 115,
-   "ok": true,
-   "heavy": [],
-   "hot": {
-    "pl_build": 100,
-    "_fetch_deadline": 22,
-    "http_json": 18,
-    "_dz": 6
-   },
-   "self": {
-    "pl_build": 90,
-    "_fetch_deadline": 22
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     112
-    ],
-    [
-     "tail",
-     112
-    ],
-    [
-     "save",
-     112
-    ]
-   ]
-  },
-  {
    "t": "14.12 02:03",
    "run": "49182153398",
    "ev": "workflow_dispatch",
@@ -1970,6 +1934,60 @@
      "check.py:1041 telegraph_page | _time.sleep(min(int(m_.group(1)) + 1, 5) if m_ else 1)"
     ]
    }
+  },
+  {
+   "t": "14.12 05:30",
+   "run": "49205241081",
+   "ev": "workflow_dispatch",
+   "sec": 199,
+   "ok": true,
+   "heavy": [
+    [
+     "секс-освіта",
+     0
+    ],
+    [
+     "вікторина",
+     180
+    ]
+   ],
+   "hot": {
+    "_fetch_deadline": 198,
+    "http_json": 192,
+    "quiz_refresh": 180,
+    "gemini": 180,
+    "channel_posts": 6,
+    "http_text": 6
+   },
+   "self": {
+    "_fetch_deadline": 198
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     15
+    ],
+    [
+     "heavy:секс-освіта",
+     15
+    ],
+    [
+     "heavy:вікторина",
+     15
+    ],
+    [
+     "tail",
+     195
+    ],
+    [
+     "save",
+     195
+    ]
+   ]
   }
  ],
  "hangs": [
