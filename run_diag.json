@@ -1,75 +1,6 @@
 {
  "runs": [
   {
-   "t": "14.12 06:58",
-   "run": "49215662318",
-   "ev": "workflow_dispatch",
-   "sec": 188,
-   "ok": true,
-   "heavy": [
-    [
-     "найкращі аромати й догляд",
-     1
-    ],
-    [
-     "фільми 18+",
-     0
-    ],
-    [
-     "секс-освіта",
-     0
-    ],
-    [
-     "вікторина",
-     174
-    ]
-   ],
-   "hot": {
-    "_fetch_deadline": 178,
-    "http_json": 174,
-    "gemini": 174,
-    "quiz_refresh": 174
-   },
-   "self": {
-    "_fetch_deadline": 178,
-    "gemini": 10
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     10
-    ],
-    [
-     "heavy:найкращі аромати й догляд",
-     10
-    ],
-    [
-     "heavy:фільми 18+",
-     11
-    ],
-    [
-     "heavy:секс-освіта",
-     11
-    ],
-    [
-     "heavy:вікторина",
-     11
-    ],
-    [
-     "tail",
-     185
-    ],
-    [
-     "save",
-     185
-    ]
-   ]
-  },
-  {
    "t": "14.12 07:11",
    "run": "49216822625",
    "ev": "workflow_dispatch",
@@ -3359,6 +3290,43 @@
     [
      "save",
      187
+    ]
+   ]
+  },
+  {
+   "t": "14.12 10:34",
+   "run": "49244783979",
+   "ev": "workflow_dispatch",
+   "sec": 197,
+   "ok": true,
+   "heavy": [],
+   "hot": {
+    "_fetch_deadline": 192,
+    "http_json": 186,
+    "toys_build": 184,
+    "_gemini_core": 180,
+    "gemini": 180,
+    "http_text": 6
+   },
+   "self": {
+    "_fetch_deadline": 192
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     194
+    ],
+    [
+     "tail",
+     194
+    ],
+    [
+     "save",
+     194
     ]
    ]
   }
