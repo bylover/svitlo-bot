@@ -2569,10 +2569,10 @@
    ]
   },
   {
-   "t": "14.12 07:05",
-   "run": "49216229131",
+   "t": "14.12 07:11",
+   "run": "49216822625",
    "ev": "workflow_dispatch",
-   "sec": 310,
+   "sec": 294,
    "ok": true,
    "heavy": [
     [
@@ -2585,22 +2585,23 @@
     ],
     [
      "вікторина",
-     215
+     187
     ]
    ],
    "hot": {
-    "_fetch_deadline": 222,
-    "http_json": 220,
-    "gemini": 216,
-    "quiz_refresh": 216,
-    "build_silpo": 80,
-    "silpo_products": 76,
-    "silpo_get": 76
+    "_fetch_deadline": 204,
+    "http_json": 200,
+    "gemini": 188,
+    "quiz_refresh": 188,
+    "build_silpo": 84,
+    "silpo_get": 76,
+    "silpo_products": 74,
+    "push_to_worker": 6
    },
    "self": {
-    "_fetch_deadline": 222,
+    "_fetch_deadline": 204,
     "silpo_get": 76,
-    "gemini": 8
+    "gemini": 6
    },
    "ph": [
     [
@@ -2609,27 +2610,27 @@
     ],
     [
      "pre-heavy",
-     9
+     16
     ],
     [
      "heavy:фільми 18+",
-     9
+     16
     ],
     [
      "heavy:секс-освіта",
-     9
+     16
     ],
     [
      "heavy:вікторина",
-     9
+     16
     ],
     [
      "tail",
-     225
+     203
     ],
     [
      "save",
-     306
+     287
     ]
    ]
   }
