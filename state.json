@@ -779,7 +779,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-14T04:45:51.731185+02:00",
+ "gh_beat": "2026-12-14T04:50:49.051106+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3069,14 +3069,14 @@
    "note": ""
   },
   "🎓 Секс-освіта": {
-   "at": "14.12 04:41",
-   "ts": 1797216069,
+   "at": "14.12 04:50",
+   "ts": 1797216655,
    "ok": true,
    "note": ""
   },
   "🎯 Вікторини": {
-   "at": "14.12 04:44",
-   "ts": 1797216249,
+   "at": "14.12 04:53",
+   "ts": 1797216839,
    "ok": true,
    "note": ""
   },
@@ -3099,8 +3099,8 @@
    "note": ""
   },
   "🔥 Фільми 18+": {
-   "at": "14.12 04:41",
-   "ts": 1797216068,
+   "at": "14.12 04:50",
+   "ts": 1797216655,
    "ok": true,
    "note": ""
   },
@@ -30845,8 +30845,8 @@
   ]
  },
  "pushed_h": {
-  "gs": "971fb04302b2",
-  "quiz_pool.json": "9ac51f60b1b9",
+  "gs": "86b60036dcc2",
+  "quiz_pool.json": "af3a7f714817",
   "fact.png": "3d41f00830fd",
   "sexed.json": "4af9632e7f21",
   "health.json": "f5a0682627fd",
@@ -53416,7 +53416,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-12",
  "silpo_week": "2026-50",
- "sbm_at": 1797216354.7738228,
+ "sbm_at": 1797216651.883488,
  "sbm_hist": [
   [
    "12:30",
@@ -56935,7 +56935,7 @@
  "warned": "2026-11-13",
  "toyn_week": "202651",
  "toys_v": 3,
- "toys_last": 1797215463.0236504,
+ "toys_last": 1797216653.2296116,
  "toy_ban": [],
  "aro_v": 2,
  "arob_v": 2,
@@ -56967,7 +56967,7 @@
   "anal": 1797065201.4791868,
   "lubes": 1796889848.7737277,
   "vib": 1796964053.3790784,
-  "new": 1797214552.9755492,
+  "new": 1797216653.2296124,
   "puls": 1797215463.0236514,
   "prost": 1796421361.3853776,
   "strap": 1796858208.466241,
@@ -57330,14 +57330,14 @@
    ]
   },
   "🎯 Вікторини": {
-   "t": "14.12 04:44",
-   "ts": 1797216249,
+   "t": "14.12 04:53",
+   "ts": 1797216839,
    "ok": true,
-   "d": 180.4,
+   "d": 183.8,
    "l": [
+    "Gemini gemma-4-26b-a4b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL",
     "Gemini gemma-4-31b-it: The read operation timed out",
-    "Gemini gemma-4-26b-a4b-it: The read operation timed out",
-    "Вікторина: тема «🔬 Наука» — 50 питань"
+    "Вікторина: тема «🧠 Ерудиція» — 50 питань"
    ]
   },
   "🌅 Імпульс / 🕯 класика": {
@@ -57815,7 +57815,7 @@
    "sizes_build": 5,
    "recipes_refresh": 48,
    "sexed_refresh": 7,
-   "quiz_refresh": 28,
+   "quiz_refresh": 32,
    "kino_pool_refresh": 16,
    "en_live_fill": 5,
    "?": 3,
