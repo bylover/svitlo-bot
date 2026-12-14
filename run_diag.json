@@ -1,69 +1,6 @@
 {
  "runs": [
   {
-   "t": "14.12 04:17",
-   "run": "49197174462",
-   "ev": "workflow_dispatch",
-   "sec": 97,
-   "ok": true,
-   "heavy": [
-    [
-     "кіномэтч",
-     0
-    ],
-    [
-     "фантазія тижня",
-     0
-    ],
-    [
-     "prom.ua",
-     82
-    ]
-   ],
-   "hot": {
-    "prom_offers": 82,
-    "prom_top": 82,
-    "prom_page": 70,
-    "_fetch_deadline": 14,
-    "http_json": 12
-   },
-   "self": {
-    "prom_page": 70,
-    "_fetch_deadline": 14,
-    "prom_offers": 12
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     11
-    ],
-    [
-     "heavy:кіномэтч",
-     11
-    ],
-    [
-     "heavy:фантазія тижня",
-     11
-    ],
-    [
-     "heavy:prom.ua",
-     11
-    ],
-    [
-     "tail",
-     93
-    ],
-    [
-     "save",
-     93
-    ]
-   ]
-  },
-  {
    "t": "14.12 04:24",
    "run": "49197749739",
    "ev": "workflow_dispatch",
@@ -3025,6 +2962,73 @@
     [
      "save",
      241
+    ]
+   ]
+  },
+  {
+   "t": "14.12 08:07",
+   "run": "49223670843",
+   "ev": "workflow_dispatch",
+   "sec": 399,
+   "ok": true,
+   "heavy": [
+    [
+     "фільми 18+",
+     0
+    ],
+    [
+     "секс-освіта",
+     0
+    ],
+    [
+     "вікторина",
+     163
+    ]
+   ],
+   "hot": {
+    "_fetch_deadline": 378,
+    "http_json": 364,
+    "gemini": 358,
+    "build_smm": 206,
+    "quiz_refresh": 162,
+    "build_smm_practice": 78,
+    "gemini_safe": 74,
+    "http_text": 14,
+    "build_youtube": 14,
+    "feed_items": 6
+   },
+   "self": {
+    "_fetch_deadline": 378,
+    "gemini": 16
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     25
+    ],
+    [
+     "heavy:фільми 18+",
+     25
+    ],
+    [
+     "heavy:секс-освіта",
+     25
+    ],
+    [
+     "heavy:вікторина",
+     25
+    ],
+    [
+     "tail",
+     188
+    ],
+    [
+     "save",
+     396
     ]
    ]
   }
