@@ -1,61 +1,6 @@
 {
  "runs": [
   {
-   "t": "14.12 05:04",
-   "run": "49202287894",
-   "ev": "workflow_dispatch",
-   "sec": 186,
-   "ok": true,
-   "heavy": [
-    [
-     "кіно, пули",
-     169
-    ]
-   ],
-   "hot": {
-    "kino_pool_refresh": 170,
-    "_fetch_deadline": 160,
-    "http_json": 154,
-    "review_summaries": 130,
-    "gemini": 130,
-    "telegraph_page": 24,
-    "kino_page": 24,
-    "kino_candidates": 10,
-    "pick_titles": 10,
-    "fill": 10,
-    "channel_posts": 6,
-    "http_text": 6
-   },
-   "self": {
-    "_fetch_deadline": 160,
-    "pick_titles": 10,
-    "telegraph_page": 8,
-    "gemini": 6
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     13
-    ],
-    [
-     "heavy:кіно, пули",
-     13
-    ],
-    [
-     "tail",
-     183
-    ],
-    [
-     "save",
-     183
-    ]
-   ]
-  },
-  {
    "t": "14.12 05:09",
    "run": "49202870018",
    "ev": "workflow_dispatch",
@@ -3186,6 +3131,50 @@
     [
      "save",
      138
+    ]
+   ]
+  },
+  {
+   "t": "14.12 08:52",
+   "run": "49230248842",
+   "ev": "workflow_dispatch",
+   "sec": 87,
+   "ok": true,
+   "heavy": [
+    [
+     "фільми 18+",
+     0
+    ]
+   ],
+   "hot": {
+    "_fetch_deadline": 86,
+    "http_json": 82,
+    "gtr_build": 70,
+    "gemini": 66
+   },
+   "self": {
+    "_fetch_deadline": 86
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     83
+    ],
+    [
+     "heavy:фільми 18+",
+     83
+    ],
+    [
+     "tail",
+     83
+    ],
+    [
+     "save",
+     83
     ]
    ]
   }
