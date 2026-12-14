@@ -3025,23 +3025,15 @@
    }
   },
   {
-   "t": "14.12 12:10",
-   "run": "49261183515",
+   "t": "14.12 12:14",
+   "run": "49262100298",
    "ev": "workflow_dispatch",
-   "sec": 212,
+   "sec": 206,
    "ok": true,
    "heavy": [
     [
-     "аромати",
-     0
-    ],
-    [
-     "найкращі аромати й догляд",
-     1
-    ],
-    [
      "фільми 18+",
-     14
+     12
     ],
     [
      "секс-освіта",
@@ -3053,19 +3045,20 @@
     ]
    ],
    "hot": {
-    "_fetch_deadline": 204,
-    "http_json": 198,
+    "_fetch_deadline": 194,
+    "http_json": 188,
     "gemini": 178,
-    "_gemini_core": 178,
     "quiz_refresh": 178,
-    "x18_refresh": 14,
-    "stash_scenes": 10,
-    "stash_gql": 10,
+    "_gemini_core": 178,
+    "x18_refresh": 12,
+    "stash_scenes": 8,
+    "stash_gql": 8,
+    "channel_posts": 6,
     "http_text": 6
    },
    "self": {
-    "_fetch_deadline": 204,
-    "_gemini_core": 6
+    "_fetch_deadline": 194,
+    "_gemini_core": 10
    },
    "ph": [
     [
@@ -3074,35 +3067,27 @@
     ],
     [
      "pre-heavy",
-     14
-    ],
-    [
-     "heavy:аромати",
-     14
-    ],
-    [
-     "heavy:найкращі аромати й догляд",
-     14
+     13
     ],
     [
      "heavy:фільми 18+",
-     15
+     13
     ],
     [
      "heavy:секс-освіта",
-     30
+     24
     ],
     [
      "heavy:вікторина",
-     30
+     24
     ],
     [
      "tail",
-     208
+     202
     ],
     [
      "save",
-     209
+     202
     ]
    ]
   }
