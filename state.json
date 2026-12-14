@@ -779,7 +779,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-14T14:50:58.385700+02:00",
+ "gh_beat": "2026-12-14T14:55:51.706133+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -790,11 +790,11 @@
   "groups": [
    "GPV3.1"
   ],
-  "updated": "14:33 14.12.2026",
+  "updated": "14:48 14.12.2026",
   "emergency": false,
   "city_emergency": false,
-  "city_text": "Повідомити про аварійні ситуації",
-  "checked": "2026-12-14T14:43:02.082490+02:00",
+  "city_text": "",
+  "checked": "2026-12-14T14:53:01.347911+02:00",
   "street_vi": 0,
   "planned": false
  },
@@ -3216,8 +3216,8 @@
    "note": "208 постів"
   },
   "🔥 Тренди Google": {
-   "at": "14.12 11:51",
-   "ts": 1797241911,
+   "at": "14.12 14:58",
+   "ts": 1797253093,
    "ok": true,
    "note": "10 у RSS"
   },
@@ -30841,7 +30841,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "5e3bbd3ffc41",
+  "gs": "0b2314534161",
   "quiz_pool.json": "de35ed083086",
   "fact.png": "3d41f00830fd",
   "sexed.json": "4af9632e7f21",
@@ -53568,7 +53568,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-14",
  "silpo_week": "2026-50",
- "sbm_at": 1797252664.4941442,
+ "sbm_at": 1797252955.713401,
  "sbm_hist": [
   [
    "12:30",
@@ -54156,7 +54156,7 @@
   }
  },
  "sbm_grp": {},
- "net_at": 1797252059.9856753,
+ "net_at": 1797252955.7134113,
  "net_asn": {
   "triolan": [
    "13188",
@@ -57235,7 +57235,7 @@
   "UCb5z8rkQv3jTo14UTC4__dA": "2026-12-14"
  },
  "fest_fail": 1797192239.7436805,
- "gtr_at": 1797241884.2655106,
+ "gtr_at": 1797252955.713459,
  "gq_at": 1797091606.291989,
  "ideas_at": {
   "wife": 1796632557.427277,
@@ -57551,12 +57551,14 @@
    ]
   },
   "🔎 Тренди Google": {
-   "t": "14.12 11:51",
-   "ts": 1797241911,
+   "t": "14.12 14:58",
+   "ts": 1797253093,
    "ok": true,
-   "d": 27.5,
+   "d": 137.9,
    "l": [
-    "🔥 Тренди Google: у RSS 10, нових 7 · за тиждень 417 · в архіві 645 · сфера від ШІ 645, за словами 0"
+    "Gemini gemma-4-31b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n ",
+    "Gemini gemma-4-26b-a4b-it: The read operation timed out",
+    "🔥 Тренди Google: у RSS 10, нових 8 · за тиждень 416 · в архіві 653 · сфера від ШІ 653, за словами 0"
    ]
   },
   "🧵 Threads UA": {
@@ -57975,7 +57977,7 @@
    "toys_build": 13,
    "ideas_build": 32,
    "kino_pool_refresh": 25,
-   "gtr_build": 1,
+   "gtr_build": 7,
    "en_live_fill": 6,
    "sizes_build": 6
   },
