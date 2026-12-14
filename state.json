@@ -779,7 +779,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-14T07:11:37.536270+02:00",
+ "gh_beat": "2026-12-14T07:15:49.581620+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -790,11 +790,11 @@
   "groups": [
    "GPV3.1"
   ],
-  "updated": "06:46 14.12.2026",
+  "updated": "07:03 14.12.2026",
   "emergency": false,
   "city_emergency": false,
   "city_text": "Повідомити про аварійні ситуації",
-  "checked": "2026-12-14T07:02:58.912395+02:00",
+  "checked": "2026-12-14T07:13:08.907005+02:00",
   "street_vi": 0,
   "planned": false
  },
@@ -3075,8 +3075,8 @@
    "note": ""
   },
   "🎯 Вікторини": {
-   "at": "14.12 07:14",
-   "ts": 1797225294,
+   "at": "14.12 07:19",
+   "ts": 1797225566,
    "ok": true,
    "note": ""
   },
@@ -30754,7 +30754,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "5d6b68924711",
+  "gs": "f79bf7cde16d",
   "quiz_pool.json": "af3a7f714817",
   "fact.png": "3d41f00830fd",
   "sexed.json": "4af9632e7f21",
@@ -57380,13 +57380,13 @@
    ]
   },
   "🎯 Вікторини": {
-   "t": "14.12 07:14",
-   "ts": 1797225294,
+   "t": "14.12 07:19",
+   "ts": 1797225566,
    "ok": true,
-   "d": 154.7,
+   "d": 212.4,
    "l": [
-    "Gemini gemma-4-26b-a4b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL",
-    "Запасна модель: The read operation timed out",
+    "Gemini gemma-4-31b-it: The read operation timed out",
+    "Gemini gemma-4-26b-a4b-it: The read operation timed out",
     "Вікторина: тема «🇺🇦 Україна» — замало питань (0), спробую пізніше"
    ]
   },
@@ -57865,7 +57865,7 @@
    "sizes_build": 5,
    "recipes_refresh": 48,
    "sexed_refresh": 7,
-   "quiz_refresh": 95,
+   "quiz_refresh": 98,
    "kino_pool_refresh": 38,
    "en_live_fill": 10,
    "?": 3,
