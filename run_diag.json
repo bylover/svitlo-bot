@@ -2058,43 +2058,37 @@
    ]
   },
   {
-   "t": "14.12 06:01",
-   "run": "49208668372",
+   "t": "14.12 06:05",
+   "run": "49209230865",
    "ev": "workflow_dispatch",
-   "sec": 316,
+   "sec": 228,
    "ok": true,
    "heavy": [
     [
-     "аудіокниги",
+     "фільми 18+",
+     9
+    ],
+    [
+     "секс-освіта",
      0
     ],
     [
-     "кіномэтч",
-     0
-    ],
-    [
-     "фантазія тижня",
-     0
-    ],
-    [
-     "prom.ua",
-     0
-    ],
-    [
-     "youtube канали",
-     0
+     "вікторина",
+     206
     ]
    ],
    "hot": {
-    "_fetch_deadline": 312,
-    "http_json": 306,
-    "en_live_fill": 300,
-    "gemini": 300,
-    "http_text": 6,
-    "channel_posts": 6
+    "_fetch_deadline": 220,
+    "http_json": 218,
+    "quiz_refresh": 206,
+    "gemini": 206,
+    "x18_refresh": 10,
+    "stash_scenes": 6,
+    "stash_gql": 6
    },
    "self": {
-    "_fetch_deadline": 312
+    "_fetch_deadline": 220,
+    "gemini": 8
    },
    "ph": [
     [
@@ -2103,57 +2097,29 @@
     ],
     [
      "pre-heavy",
-     13
+     10
     ],
     [
-     "heavy:аудіокниги",
-     13
+     "heavy:фільми 18+",
+     10
     ],
     [
-     "heavy:кіномэтч",
-     13
+     "heavy:секс-освіта",
+     19
     ],
     [
-     "heavy:фантазія тижня",
-     13
-    ],
-    [
-     "heavy:prom.ua",
-     13
-    ],
-    [
-     "heavy:youtube канали",
-     13
-    ],
-    [
-     "heavy:живий english",
-     13
+     "heavy:вікторина",
+     19
     ],
     [
      "tail",
-     313
+     225
     ],
     [
      "save",
-     313
+     225
     ]
-   ],
-   "hang": {
-    "t": "14.12 05:55",
-    "task": "живий english",
-    "sec": 300,
-    "stack": [
-     "check.py:12908 <module> | main()",
-     "check.py:12395 main | fn_()",
-     "check.py:12366 <lambda> | (\"кіномэтч\", lambda: match_refresh(st, now)), (\"пп-страви\", lambda: recipes_refresh(st, now)), (\"фантазія тижн",
-     "check.py:12842 run | return fn(*a, **k)",
-     "check.py:6940 en_live_fill | raw = gemini(f\"Give 20 {desc}. Exclude these: {'; '.join(x[0] for x in have[-150:])}. For each: the phrase, it",
-     "check.py:1528 gemini | r = http_json(f\"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent\"",
-     "check.py:449 http_json | body = _fetch_deadline(req, timeout)",
-     "check.py:435 _fetch_deadline | t.join(timeout * 2 + 5)",
-     "threading.py:1133 join | self._os_thread_handle.join(timeout)"
-    ]
-   }
+   ]
   }
  ],
  "hangs": [
