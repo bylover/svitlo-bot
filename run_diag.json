@@ -1,68 +1,6 @@
 {
  "runs": [
   {
-   "t": "14.12 11:23",
-   "run": "49253115534",
-   "ev": "workflow_dispatch",
-   "sec": 191,
-   "ok": true,
-   "heavy": [
-    [
-     "фільми 18+",
-     0
-    ],
-    [
-     "секс-освіта",
-     0
-    ],
-    [
-     "вікторина",
-     178
-    ]
-   ],
-   "hot": {
-    "_fetch_deadline": 182,
-    "http_json": 180,
-    "quiz_refresh": 178,
-    "gemini": 178,
-    "_gemini_core": 178
-   },
-   "self": {
-    "_fetch_deadline": 182,
-    "_gemini_core": 8
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     11
-    ],
-    [
-     "heavy:фільми 18+",
-     11
-    ],
-    [
-     "heavy:секс-освіта",
-     11
-    ],
-    [
-     "heavy:вікторина",
-     11
-    ],
-    [
-     "tail",
-     189
-    ],
-    [
-     "save",
-     189
-    ]
-   ]
-  },
-  {
    "t": "14.12 11:28",
    "run": "49254008502",
    "ev": "workflow_dispatch",
@@ -6028,6 +5966,44 @@
     [
      "save",
      13
+    ]
+   ]
+  },
+  {
+   "t": "14.12 14:53",
+   "run": "49290208378",
+   "ev": "workflow_dispatch",
+   "sec": 147,
+   "ok": true,
+   "heavy": [],
+   "hot": {
+    "_fetch_deadline": 142,
+    "http_text": 128,
+    "toys_build": 128,
+    "toy_web_hint": 124,
+    "web_hits": 124,
+    "http_json": 18,
+    "emergency_yasno": 6
+   },
+   "self": {
+    "_fetch_deadline": 142
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     144
+    ],
+    [
+     "tail",
+     144
+    ],
+    [
+     "save",
+     144
     ]
    ]
   }
