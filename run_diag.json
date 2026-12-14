@@ -1,42 +1,6 @@
 {
  "runs": [
   {
-   "t": "14.12 02:03",
-   "run": "49182153398",
-   "ev": "workflow_dispatch",
-   "sec": 135,
-   "ok": true,
-   "heavy": [],
-   "hot": {
-    "pl_build": 120,
-    "_fetch_deadline": 24,
-    "http_json": 20,
-    "_dz": 6
-   },
-   "self": {
-    "pl_build": 108,
-    "_fetch_deadline": 24
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     131
-    ],
-    [
-     "tail",
-     131
-    ],
-    [
-     "save",
-     131
-    ]
-   ]
-  },
-  {
    "t": "14.12 02:07",
    "run": "49182681637",
    "ev": "workflow_dispatch",
@@ -1995,6 +1959,55 @@
     [
      "save",
      202
+    ]
+   ]
+  },
+  {
+   "t": "14.12 05:38",
+   "run": "49206384834",
+   "ev": "workflow_dispatch",
+   "sec": 144,
+   "ok": true,
+   "heavy": [
+    [
+     "ранковий імпульс",
+     84
+    ]
+   ],
+   "hot": {
+    "_fetch_deadline": 140,
+    "http_json": 106,
+    "impulse_refresh": 84,
+    "gemini": 82,
+    "jobs_build": 44,
+    "http_text": 34,
+    "_job_rss": 28,
+    "jobs_dirs_build": 26,
+    "channel_posts": 6
+   },
+   "self": {
+    "_fetch_deadline": 140
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     56
+    ],
+    [
+     "heavy:ранковий імпульс",
+     56
+    ],
+    [
+     "tail",
+     140
+    ],
+    [
+     "save",
+     140
     ]
    ]
   }
