@@ -1,123 +1,6 @@
 {
  "runs": [
   {
-   "t": "14.12 06:06",
-   "run": "49209810865",
-   "ev": "workflow_dispatch",
-   "sec": 36,
-   "ok": true,
-   "heavy": [
-    [
-     "фантазія тижня",
-     0
-    ],
-    [
-     "prom.ua",
-     0
-    ],
-    [
-     "youtube канали",
-     0
-    ],
-    [
-     "кіно-категорії",
-     0
-    ],
-    [
-     "youtube для вас",
-     0
-    ],
-    [
-     "режисери",
-     0
-    ],
-    [
-     "smm-інструменти",
-     0
-    ],
-    [
-     "аромати",
-     0
-    ],
-    [
-     "найкращі аромати й догляд",
-     1
-    ],
-    [
-     "фільми 18+",
-     21
-    ]
-   ],
-   "hot": {
-    "_fetch_deadline": 36,
-    "http_json": 34,
-    "x18_refresh": 20,
-    "stash_scenes": 16,
-    "stash_gql": 16
-   },
-   "self": {
-    "_fetch_deadline": 36
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     11
-    ],
-    [
-     "heavy:фантазія тижня",
-     11
-    ],
-    [
-     "heavy:prom.ua",
-     11
-    ],
-    [
-     "heavy:youtube канали",
-     11
-    ],
-    [
-     "heavy:кіно-категорії",
-     11
-    ],
-    [
-     "heavy:youtube для вас",
-     11
-    ],
-    [
-     "heavy:режисери",
-     11
-    ],
-    [
-     "heavy:smm-інструменти",
-     11
-    ],
-    [
-     "heavy:аромати",
-     11
-    ],
-    [
-     "heavy:найкращі аромати й догляд",
-     11
-    ],
-    [
-     "heavy:фільми 18+",
-     12
-    ],
-    [
-     "tail",
-     33
-    ],
-    [
-     "save",
-     33
-    ]
-   ]
-  },
-  {
    "t": "14.12 06:14",
    "run": "49210393447",
    "ev": "workflow_dispatch",
@@ -3454,6 +3337,64 @@
      66
     ]
    ]
+  },
+  {
+   "t": "14.12 09:46",
+   "run": "49237226388",
+   "ev": "workflow_dispatch",
+   "sec": 318,
+   "ok": true,
+   "heavy": [],
+   "hot": {
+    "_fetch_deadline": 310,
+    "recipes_refresh": 300,
+    "http_text": 210,
+    "rc_bbc": 116,
+    "http_json": 100,
+    "rc_ru": 92,
+    "gemini": 92
+   },
+   "self": {
+    "_fetch_deadline": 310
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     14
+    ],
+    [
+     "heavy:пп-страви",
+     14
+    ],
+    [
+     "tail",
+     314
+    ],
+    [
+     "save",
+     314
+    ]
+   ],
+   "hang": {
+    "t": "14.12 09:40",
+    "task": "пп-страви",
+    "sec": 300,
+    "stack": [
+     "check.py:12935 <module> | main()",
+     "check.py:12421 main | fn_()",
+     "check.py:12392 <lambda> | (\"кіномэтч\", lambda: match_refresh(st, now)), (\"пп-страви\", lambda: recipes_refresh(st, now)), (\"фантазія тижн",
+     "check.py:12869 run | return fn(*a, **k)",
+     "check.py:7011 recipes_refresh | raw = gemini(\"Ти дієтолог-кулінар. Переклади рецепти українською й адаптуй до продуктів, що є в українських су",
+     "check.py:1552 gemini | r = http_json(f\"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent\"",
+     "check.py:465 http_json | body = _fetch_deadline(req, timeout)",
+     "check.py:435 _fetch_deadline | t.join(timeout + 15)",
+     "threading.py:1133 join | self._os_thread_handle.join(timeout)"
+    ]
+   }
   }
  ],
  "hangs": [
@@ -3622,6 +3563,22 @@
     "check.py:1528 gemini | r = http_json(f\"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent\"",
     "check.py:449 http_json | body = _fetch_deadline(req, timeout)",
     "check.py:435 _fetch_deadline | t.join(timeout * 2 + 5)",
+    "threading.py:1133 join | self._os_thread_handle.join(timeout)"
+   ]
+  },
+  {
+   "t": "14.12 09:40",
+   "task": "пп-страви",
+   "sec": 300,
+   "stack": [
+    "check.py:12935 <module> | main()",
+    "check.py:12421 main | fn_()",
+    "check.py:12392 <lambda> | (\"кіномэтч\", lambda: match_refresh(st, now)), (\"пп-страви\", lambda: recipes_refresh(st, now)), (\"фантазія тижн",
+    "check.py:12869 run | return fn(*a, **k)",
+    "check.py:7011 recipes_refresh | raw = gemini(\"Ти дієтолог-кулінар. Переклади рецепти українською й адаптуй до продуктів, що є в українських су",
+    "check.py:1552 gemini | r = http_json(f\"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent\"",
+    "check.py:465 http_json | body = _fetch_deadline(req, timeout)",
+    "check.py:435 _fetch_deadline | t.join(timeout + 15)",
     "threading.py:1133 join | self._os_thread_handle.join(timeout)"
    ]
   }

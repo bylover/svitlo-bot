@@ -779,7 +779,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-14T09:35:59.758203+02:00",
+ "gh_beat": "2026-12-14T09:40:53.650825+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3035,8 +3035,8 @@
    "note": ""
   },
   "пп-страви": {
-   "at": "14.12 03:37",
-   "ts": 1797212239,
+   "at": "14.12 09:46",
+   "ts": 1797234362,
    "ok": false,
    "note": "зависло понад 300 с — перервано, пауза 6 год"
   },
@@ -30822,7 +30822,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "b23f0b242f13",
+  "gs": "3202d32c2a43",
   "quiz_pool.json": "af3a7f714817",
   "fact.png": "3d41f00830fd",
   "sexed.json": "4af9632e7f21",
@@ -53534,7 +53534,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-12",
  "silpo_week": "2026-50",
- "sbm_at": 1797233764.8776307,
+ "sbm_at": 1797234057.7274354,
  "sbm_hist": [
   [
    "12:30",
@@ -54122,7 +54122,7 @@
   }
  },
  "sbm_grp": {},
- "net_at": 1797233155.9161377,
+ "net_at": 1797234057.7274609,
  "net_asn": {
   "triolan": [
    "13188",
@@ -57060,7 +57060,7 @@
  "aro_sub_s": 5,
  "aro_sub_k": 4,
  "jobs_last": 1797233765.9441593,
- "nmt_last": 1797232285.0574942,
+ "nmt_last": 1797234058.495073,
  "kino_v": 2,
  "yt_v": 4,
  "toycat_last": 1797233818.8653119,
@@ -57250,14 +57250,14 @@
    ]
   },
   "🥗 ПП-страви": {
-   "t": "14.12 03:37",
-   "ts": 1797212239,
+   "t": "14.12 09:46",
+   "ts": 1797234362,
    "ok": true,
    "d": 300.0,
    "l": [
-    "ПП-страви (BBC dinner): 404 <!DOCTYPE html><html lang=\"en\" prefix=\"og: https://ogp.m",
     "ПП-страви (РФ, список): 404 <!doctype html>\n<html lang=\"ru\">\n<head>\n\t<meta charset=\"",
-    "ПП-страви (РФ): посилань 29, нових рецептів 0"
+    "ПП-страви (РФ): посилань 29, нових рецептів 0",
+    "Gemini gemma-4-31b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n "
    ]
   },
   "🌐 Мережі провайдерів": {
@@ -57939,7 +57939,7 @@
    "ideas_build": 6,
    "gtr_build": 13,
    "sizes_build": 5,
-   "recipes_refresh": 48,
+   "recipes_refresh": 50,
    "sexed_refresh": 7,
    "quiz_refresh": 230,
    "kino_pool_refresh": 38,
@@ -57975,14 +57975,14 @@
  },
  "sbm_off_pushed": 1,
  "heavy_to": {
-  "пп-страви": 1797233839.347419,
   "кіно, пули": 1797240402.2844,
-  "живий english": 1797242458.0059679
+  "живий english": 1797242458.0059679,
+  "пп-страви": 1797255962.6214037
  },
  "net_pause": 1797234083.9337893,
  "heavy_to_last": {
-  "n": "живий english",
-  "t": "14.12 05:55",
+  "n": "пп-страви",
+  "t": "14.12 09:40",
   "s": 300
  },
  "yt_sq": {}
