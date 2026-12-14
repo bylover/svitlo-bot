@@ -1,41 +1,6 @@
 {
  "runs": [
   {
-   "t": "14.12 01:13",
-   "run": "49177047511",
-   "ev": "workflow_dispatch",
-   "sec": 135,
-   "ok": true,
-   "heavy": [],
-   "hot": {
-    "pl_build": 124,
-    "http_json": 22,
-    "_dz": 12
-   },
-   "self": {
-    "pl_build": 110,
-    "http_json": 22
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     132
-    ],
-    [
-     "tail",
-     132
-    ],
-    [
-     "save",
-     132
-    ]
-   ]
-  },
-  {
    "t": "14.12 01:17",
    "run": "49177580613",
    "ev": "workflow_dispatch",
@@ -1755,6 +1720,49 @@
     [
      "save",
      194
+    ]
+   ]
+  },
+  {
+   "t": "14.12 04:36",
+   "run": "49199468689",
+   "ev": "workflow_dispatch",
+   "sec": 64,
+   "ok": true,
+   "heavy": [
+    [
+     "youtube канали",
+     51
+    ]
+   ],
+   "hot": {
+    "_fetch_deadline": 64,
+    "http_json": 60,
+    "yt_channels": 50
+   },
+   "self": {
+    "_fetch_deadline": 64
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     10
+    ],
+    [
+     "heavy:youtube канали",
+     10
+    ],
+    [
+     "tail",
+     61
+    ],
+    [
+     "save",
+     61
     ]
    ]
   }
