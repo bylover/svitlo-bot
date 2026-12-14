@@ -1,70 +1,6 @@
 {
  "runs": [
   {
-   "t": "14.12 06:05",
-   "run": "49209230865",
-   "ev": "workflow_dispatch",
-   "sec": 228,
-   "ok": true,
-   "heavy": [
-    [
-     "фільми 18+",
-     9
-    ],
-    [
-     "секс-освіта",
-     0
-    ],
-    [
-     "вікторина",
-     206
-    ]
-   ],
-   "hot": {
-    "_fetch_deadline": 220,
-    "http_json": 218,
-    "quiz_refresh": 206,
-    "gemini": 206,
-    "x18_refresh": 10,
-    "stash_scenes": 6,
-    "stash_gql": 6
-   },
-   "self": {
-    "_fetch_deadline": 220,
-    "gemini": 8
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     10
-    ],
-    [
-     "heavy:фільми 18+",
-     10
-    ],
-    [
-     "heavy:секс-освіта",
-     19
-    ],
-    [
-     "heavy:вікторина",
-     19
-    ],
-    [
-     "tail",
-     225
-    ],
-    [
-     "save",
-     225
-    ]
-   ]
-  },
-  {
    "t": "14.12 06:06",
    "run": "49209810865",
    "ev": "workflow_dispatch",
@@ -3479,6 +3415,43 @@
     [
      "save",
      183
+    ]
+   ]
+  },
+  {
+   "t": "14.12 09:37",
+   "run": "49236511448",
+   "ev": "workflow_dispatch",
+   "sec": 70,
+   "ok": true,
+   "heavy": [],
+   "hot": {
+    "_fetch_deadline": 68,
+    "jobs_build": 54,
+    "http_text": 40,
+    "_job_rss": 36,
+    "jobs_dirs_build": 32,
+    "http_json": 28
+   },
+   "self": {
+    "_fetch_deadline": 68
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     66
+    ],
+    [
+     "tail",
+     66
+    ],
+    [
+     "save",
+     66
     ]
    ]
   }
