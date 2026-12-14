@@ -1,43 +1,6 @@
 {
  "runs": [
   {
-   "t": "14.12 00:12",
-   "run": "49170705458",
-   "ev": "workflow_dispatch",
-   "sec": 133,
-   "ok": true,
-   "heavy": [],
-   "hot": {
-    "pl_build": 110,
-    "http_json": 26,
-    "_ytapi": 14,
-    "yt_fit_build": 14,
-    "_dz": 6
-   },
-   "self": {
-    "pl_build": 100,
-    "http_json": 26
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     131
-    ],
-    [
-     "tail",
-     131
-    ],
-    [
-     "save",
-     131
-    ]
-   ]
-  },
-  {
    "t": "14.12 00:18",
    "run": "49171248531",
    "ev": "workflow_dispatch",
@@ -1473,6 +1436,69 @@
      126
     ]
    ]
+  },
+  {
+   "t": "14.12 03:37",
+   "run": "49192156804",
+   "ev": "workflow_dispatch",
+   "sec": 396,
+   "ok": true,
+   "heavy": [],
+   "hot": {
+    "_fetch_deadline": 366,
+    "http_text": 314,
+    "recipes_refresh": 300,
+    "rc_ru": 156,
+    "rc_bbc": 126,
+    "http_json": 56,
+    "jobs_build": 44,
+    "pl_build": 30,
+    "_job_rss": 28,
+    "jobs_dirs_build": 26,
+    "gemini": 18
+   },
+   "self": {
+    "_fetch_deadline": 366,
+    "pl_build": 24
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     93
+    ],
+    [
+     "heavy:пп-страви",
+     93
+    ],
+    [
+     "tail",
+     393
+    ],
+    [
+     "save",
+     393
+    ]
+   ],
+   "hang": {
+    "t": "14.12 03:30",
+    "task": "пп-страви",
+    "sec": 300,
+    "stack": [
+     "check.py:12908 <module> | main()",
+     "check.py:12395 main | fn_()",
+     "check.py:12366 <lambda> | (\"кіномэтч\", lambda: match_refresh(st, now)), (\"пп-страви\", lambda: recipes_refresh(st, now)), (\"фантазія тижн",
+     "check.py:12842 run | return fn(*a, **k)",
+     "check.py:6986 recipes_refresh | raw = gemini(\"Ти дієтолог-кулінар. Переклади рецепти українською й адаптуй до продуктів, що є в українських су",
+     "check.py:1528 gemini | r = http_json(f\"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent\"",
+     "check.py:449 http_json | body = _fetch_deadline(req, timeout)",
+     "check.py:435 _fetch_deadline | t.join(timeout * 2 + 5)",
+     "threading.py:1133 join | self._os_thread_handle.join(timeout)"
+    ]
+   }
   }
  ],
  "hangs": [
@@ -1596,6 +1622,22 @@
     "check.py:1367 kino_pool_refresh | it[\"page\"] = kino_page(st, it)",
     "check.py:1097 kino_page | return telegraph_page(st, f\"{title} ({year})\", nodes)",
     "check.py:1020 telegraph_page | _time.sleep(min(int(m_.group(1)) + 1, 5) if m_ else 1)"
+   ]
+  },
+  {
+   "t": "14.12 03:30",
+   "task": "пп-страви",
+   "sec": 300,
+   "stack": [
+    "check.py:12908 <module> | main()",
+    "check.py:12395 main | fn_()",
+    "check.py:12366 <lambda> | (\"кіномэтч\", lambda: match_refresh(st, now)), (\"пп-страви\", lambda: recipes_refresh(st, now)), (\"фантазія тижн",
+    "check.py:12842 run | return fn(*a, **k)",
+    "check.py:6986 recipes_refresh | raw = gemini(\"Ти дієтолог-кулінар. Переклади рецепти українською й адаптуй до продуктів, що є в українських су",
+    "check.py:1528 gemini | r = http_json(f\"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent\"",
+    "check.py:449 http_json | body = _fetch_deadline(req, timeout)",
+    "check.py:435 _fetch_deadline | t.join(timeout * 2 + 5)",
+    "threading.py:1133 join | self._os_thread_handle.join(timeout)"
    ]
   }
  ],
