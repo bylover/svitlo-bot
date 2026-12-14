@@ -779,7 +779,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-14T11:35:50.456594+02:00",
+ "gh_beat": "2026-12-14T11:41:03.754495+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3066,8 +3066,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "14.12 11:38",
-   "ts": 1797241086,
+   "at": "14.12 11:43",
+   "ts": 1797241426,
    "ok": true,
    "note": ""
   },
@@ -30835,7 +30835,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "e4a5f2209843",
+  "gs": "654fe9fbfd33",
   "quiz_pool.json": "a35a6c0979a8",
   "fact.png": "3d41f00830fd",
   "sexed.json": "4af9632e7f21",
@@ -42179,7 +42179,7 @@
   "m1437511": {
    "title": "Як пограбувати банк",
    "year": "2026",
-   "rating": 6.5,
+   "rating": 6.6,
    "genres": [
     "Бойовик",
     "Кримінал",
@@ -49183,7 +49183,7 @@
   "m1391239": {
    "title": "Дебют",
    "year": "2026",
-   "rating": 6.1,
+   "rating": 6.0,
    "genres": [
     "Музика",
     "Комедія",
@@ -53547,7 +53547,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-12",
  "silpo_week": "2026-50",
- "sbm_at": 1797240953.645963,
+ "sbm_at": 1797241269.2887151,
  "sbm_hist": [
   [
    "12:30",
@@ -57066,7 +57066,7 @@
  "warned": "2026-11-13",
  "toyn_week": "202651",
  "toys_v": 3,
- "toys_last": 1797240361.7735186,
+ "toys_last": 1797241271.072572,
  "toy_ban": [],
  "aro_v": 2,
  "arob_v": 2,
@@ -57098,7 +57098,7 @@
   "anal": 1797065201.4791868,
   "lubes": 1796889848.7737277,
   "vib": 1796964053.3790784,
-  "new": 1797240361.7735198,
+  "new": 1797241271.0725732,
   "puls": 1797237057.2060523,
   "prost": 1796421361.3853776,
   "strap": 1796858208.466241,
@@ -57307,14 +57307,14 @@
    ]
   },
   "🍿 Кіно: пули": {
-   "t": "14.12 11:38",
-   "ts": 1797241086,
+   "t": "14.12 11:43",
+   "ts": 1797241426,
    "ok": true,
-   "d": 99.6,
+   "d": 152.8,
    "l": [
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
-    "Кіно: пул «ua» — 25 кандидатів"
+    "Gemini gemma-4-31b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n ",
+    "Gemini gemma-4-31b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n ",
+    "Кіно: пул «now» — 20 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
@@ -57926,7 +57926,7 @@
   "romance": "2026-12-14T05:05:49.393135+02:00",
   "series": "2026-12-14T05:10:51.512605+02:00",
   "ua": "2026-12-14T11:35:50.493395+02:00",
-  "now": "2026-12-13T06:10:55.799650+02:00",
+  "now": "2026-12-14T11:41:03.883615+02:00",
   "gems": "2026-12-13T06:47:26.397191+02:00",
   "ser_best": "2026-12-13T06:56:59.989964+02:00",
   "ser_gems": "2026-12-13T07:13:29.290982+02:00",
@@ -57952,14 +57952,15 @@
    "quiz_refresh": 76,
    "toys_build": 13,
    "ideas_build": 32,
-   "kino_pool_refresh": 5
+   "kino_pool_refresh": 8
   },
   "ok": {
    "quiz_refresh|gemini-4-hydrogen": 1,
    "toys_build|gemini-4-hydrogen": 1,
    "toys_build|gemini-3.8-flash": 1,
    "toys_build|gemini-flash-lite-latest": 1,
-   "kino_pool_refresh|gemma-4-31b-it": 1
+   "kino_pool_refresh|gemma-4-31b-it": 1,
+   "kino_pool_refresh|gemma-4-26b-a4b-it": 1
   }
  },
  "thr_note": "2026-12",

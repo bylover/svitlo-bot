@@ -1,115 +1,6 @@
 {
  "runs": [
   {
-   "t": "14.12 08:19",
-   "run": "49225578300",
-   "ev": "workflow_dispatch",
-   "sec": 192,
-   "ok": true,
-   "heavy": [
-    [
-     "кіно-категорії",
-     0
-    ],
-    [
-     "youtube для вас",
-     0
-    ],
-    [
-     "режисери",
-     0
-    ],
-    [
-     "smm-інструменти",
-     0
-    ],
-    [
-     "аромати",
-     0
-    ],
-    [
-     "найкращі аромати й догляд",
-     1
-    ],
-    [
-     "фільми 18+",
-     0
-    ],
-    [
-     "секс-освіта",
-     0
-    ],
-    [
-     "вікторина",
-     173
-    ]
-   ],
-   "hot": {
-    "_fetch_deadline": 184,
-    "http_json": 180,
-    "quiz_refresh": 172,
-    "gemini": 172
-   },
-   "self": {
-    "_fetch_deadline": 184,
-    "gemini": 6
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     14
-    ],
-    [
-     "heavy:кіно-категорії",
-     14
-    ],
-    [
-     "heavy:youtube для вас",
-     14
-    ],
-    [
-     "heavy:режисери",
-     14
-    ],
-    [
-     "heavy:smm-інструменти",
-     14
-    ],
-    [
-     "heavy:аромати",
-     14
-    ],
-    [
-     "heavy:найкращі аромати й догляд",
-     14
-    ],
-    [
-     "heavy:фільми 18+",
-     15
-    ],
-    [
-     "heavy:секс-освіта",
-     15
-    ],
-    [
-     "heavy:вікторина",
-     15
-    ],
-    [
-     "tail",
-     188
-    ],
-    [
-     "save",
-     188
-    ]
-   ]
-  },
-  {
    "t": "14.12 08:22",
    "run": "49226220324",
    "ev": "workflow_dispatch",
@@ -3154,6 +3045,59 @@
     [
      "save",
      140
+    ]
+   ]
+  },
+  {
+   "t": "14.12 11:43",
+   "run": "49256688862",
+   "ev": "workflow_dispatch",
+   "sec": 171,
+   "ok": true,
+   "heavy": [
+    [
+     "кіно, пули",
+     153
+    ]
+   ],
+   "hot": {
+    "_fetch_deadline": 160,
+    "http_json": 156,
+    "kino_pool_refresh": 154,
+    "review_summaries": 126,
+    "_gemini_core": 126,
+    "gemini": 126,
+    "telegraph_page": 16,
+    "kino_page": 16,
+    "emergency_yasno": 6,
+    "kino_details": 6,
+    "tmdb": 6,
+    "kino_candidates": 6
+   },
+   "self": {
+    "_fetch_deadline": 160,
+    "telegraph_page": 6
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     15
+    ],
+    [
+     "heavy:кіно, пули",
+     15
+    ],
+    [
+     "tail",
+     168
+    ],
+    [
+     "save",
+     168
     ]
    ]
   }
