@@ -1,44 +1,6 @@
 {
  "runs": [
   {
-   "t": "14.12 01:38",
-   "run": "49179647216",
-   "ev": "workflow_dispatch",
-   "sec": 139,
-   "ok": true,
-   "heavy": [],
-   "hot": {
-    "pl_build": 124,
-    "http_json": 16,
-    "channel_posts": 6,
-    "http_text": 6,
-    "_dz": 6
-   },
-   "self": {
-    "pl_build": 116,
-    "http_json": 16,
-    "http_text": 6
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     136
-    ],
-    [
-     "tail",
-     136
-    ],
-    [
-     "save",
-     136
-    ]
-   ]
-  },
-  {
    "t": "14.12 01:42",
    "run": "49180153172",
    "ev": "workflow_dispatch",
@@ -1874,6 +1836,61 @@
     [
      "save",
      243
+    ]
+   ]
+  },
+  {
+   "t": "14.12 05:04",
+   "run": "49202287894",
+   "ev": "workflow_dispatch",
+   "sec": 186,
+   "ok": true,
+   "heavy": [
+    [
+     "кіно, пули",
+     169
+    ]
+   ],
+   "hot": {
+    "kino_pool_refresh": 170,
+    "_fetch_deadline": 160,
+    "http_json": 154,
+    "review_summaries": 130,
+    "gemini": 130,
+    "telegraph_page": 24,
+    "kino_page": 24,
+    "kino_candidates": 10,
+    "pick_titles": 10,
+    "fill": 10,
+    "channel_posts": 6,
+    "http_text": 6
+   },
+   "self": {
+    "_fetch_deadline": 160,
+    "pick_titles": 10,
+    "telegraph_page": 8,
+    "gemini": 6
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     13
+    ],
+    [
+     "heavy:кіно, пули",
+     13
+    ],
+    [
+     "tail",
+     183
+    ],
+    [
+     "save",
+     183
     ]
    ]
   }
