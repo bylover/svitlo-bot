@@ -1,55 +1,6 @@
 {
  "runs": [
   {
-   "t": "13.12 23:13",
-   "run": "49164297083",
-   "ev": "workflow_dispatch",
-   "sec": 158,
-   "ok": true,
-   "heavy": [
-    [
-     "пп-страви",
-     112
-    ]
-   ],
-   "hot": {
-    "recipes_refresh": 112,
-    "http_json": 70,
-    "gemini": 60,
-    "http_text": 54,
-    "rc_ru": 38,
-    "net_status": 32,
-    "rc_bbc": 12
-   },
-   "self": {
-    "http_json": 70,
-    "http_text": 54,
-    "net_status": 30
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     43
-    ],
-    [
-     "heavy:пп-страви",
-     43
-    ],
-    [
-     "tail",
-     155
-    ],
-    [
-     "save",
-     155
-    ]
-   ]
-  },
-  {
    "t": "13.12 23:17",
    "run": "49164847058",
    "ev": "workflow_dispatch",
@@ -1693,6 +1644,42 @@
     [
      "save",
      127
+    ]
+   ]
+  },
+  {
+   "t": "14.12 02:33",
+   "run": "49185462250",
+   "ev": "workflow_dispatch",
+   "sec": 142,
+   "ok": true,
+   "heavy": [],
+   "hot": {
+    "pl_build": 130,
+    "_fetch_deadline": 26,
+    "http_json": 22,
+    "_dz": 12
+   },
+   "self": {
+    "pl_build": 114,
+    "_fetch_deadline": 26
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     139
+    ],
+    [
+     "tail",
+     139
+    ],
+    [
+     "save",
+     139
     ]
    ]
   }
