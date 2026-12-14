@@ -1,47 +1,6 @@
 {
  "runs": [
   {
-   "t": "14.12 01:03",
-   "run": "49175964370",
-   "ev": "workflow_dispatch",
-   "sec": 181,
-   "ok": true,
-   "heavy": [],
-   "hot": {
-    "pl_build": 98,
-    "http_json": 76,
-    "toys_news": 68,
-    "gemini": 50,
-    "http_text": 14,
-    "_dz": 14,
-    "_gnews_days": 10
-   },
-   "self": {
-    "pl_build": 82,
-    "http_json": 76,
-    "http_text": 14,
-    "_dz": 6
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     178
-    ],
-    [
-     "tail",
-     178
-    ],
-    [
-     "save",
-     178
-    ]
-   ]
-  },
-  {
    "t": "14.12 01:07",
    "run": "49176520558",
    "ev": "workflow_dispatch",
@@ -1711,6 +1670,63 @@
     [
      "save",
      190
+    ]
+   ]
+  },
+  {
+   "t": "14.12 04:28",
+   "run": "49198325331",
+   "ev": "workflow_dispatch",
+   "sec": 135,
+   "ok": true,
+   "heavy": [
+    [
+     "фантазія тижня",
+     0
+    ],
+    [
+     "prom.ua",
+     88
+    ]
+   ],
+   "hot": {
+    "prom_offers": 86,
+    "prom_top": 86,
+    "prom_page": 72,
+    "net_status": 32,
+    "_fetch_deadline": 18,
+    "http_json": 14
+   },
+   "self": {
+    "prom_page": 72,
+    "net_status": 30,
+    "_fetch_deadline": 18,
+    "prom_offers": 14
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     44
+    ],
+    [
+     "heavy:фантазія тижня",
+     44
+    ],
+    [
+     "heavy:prom.ua",
+     44
+    ],
+    [
+     "tail",
+     132
+    ],
+    [
+     "save",
+     132
     ]
    ]
   }
