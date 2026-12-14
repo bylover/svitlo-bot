@@ -1,44 +1,6 @@
 {
  "runs": [
   {
-   "t": "14.12 03:18",
-   "run": "49190490355",
-   "ev": "workflow_dispatch",
-   "sec": 141,
-   "ok": true,
-   "heavy": [],
-   "hot": {
-    "pl_build": 126,
-    "_fetch_deadline": 26,
-    "http_json": 20,
-    "_dz": 10,
-    "http_text": 6,
-    "channel_posts": 6
-   },
-   "self": {
-    "pl_build": 112,
-    "_fetch_deadline": 26
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     136
-    ],
-    [
-     "tail",
-     136
-    ],
-    [
-     "save",
-     136
-    ]
-   ]
-  },
-  {
    "t": "14.12 03:23",
    "run": "49191059370",
    "ev": "workflow_dispatch",
@@ -2603,6 +2565,71 @@
     [
      "save",
      185
+    ]
+   ]
+  },
+  {
+   "t": "14.12 07:05",
+   "run": "49216229131",
+   "ev": "workflow_dispatch",
+   "sec": 310,
+   "ok": true,
+   "heavy": [
+    [
+     "фільми 18+",
+     0
+    ],
+    [
+     "секс-освіта",
+     0
+    ],
+    [
+     "вікторина",
+     215
+    ]
+   ],
+   "hot": {
+    "_fetch_deadline": 222,
+    "http_json": 220,
+    "gemini": 216,
+    "quiz_refresh": 216,
+    "build_silpo": 80,
+    "silpo_products": 76,
+    "silpo_get": 76
+   },
+   "self": {
+    "_fetch_deadline": 222,
+    "silpo_get": 76,
+    "gemini": 8
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     9
+    ],
+    [
+     "heavy:фільми 18+",
+     9
+    ],
+    [
+     "heavy:секс-освіта",
+     9
+    ],
+    [
+     "heavy:вікторина",
+     9
+    ],
+    [
+     "tail",
+     225
+    ],
+    [
+     "save",
+     306
     ]
    ]
   }
