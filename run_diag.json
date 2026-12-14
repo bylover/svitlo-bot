@@ -1,51 +1,6 @@
 {
  "runs": [
   {
-   "t": "14.12 03:49",
-   "run": "49193810507",
-   "ev": "workflow_dispatch",
-   "sec": 223,
-   "ok": true,
-   "heavy": [
-    [
-     "вікторина",
-     208
-    ]
-   ],
-   "hot": {
-    "_fetch_deadline": 216,
-    "http_json": 212,
-    "quiz_refresh": 210,
-    "gemini": 208
-   },
-   "self": {
-    "_fetch_deadline": 216,
-    "gemini": 6
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     10
-    ],
-    [
-     "heavy:вікторина",
-     10
-    ],
-    [
-     "tail",
-     218
-    ],
-    [
-     "save",
-     218
-    ]
-   ]
-  },
-  {
    "t": "14.12 03:53",
    "run": "49194361727",
    "ev": "workflow_dispatch",
@@ -2792,6 +2747,67 @@
     [
      "save",
      224
+    ]
+   ]
+  },
+  {
+   "t": "14.12 07:34",
+   "run": "49219918863",
+   "ev": "workflow_dispatch",
+   "sec": 195,
+   "ok": true,
+   "heavy": [
+    [
+     "фільми 18+",
+     0
+    ],
+    [
+     "секс-освіта",
+     0
+    ],
+    [
+     "вікторина",
+     182
+    ]
+   ],
+   "hot": {
+    "_fetch_deadline": 186,
+    "http_json": 184,
+    "quiz_refresh": 182,
+    "gemini": 182
+   },
+   "self": {
+    "_fetch_deadline": 186,
+    "gemini": 8
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     11
+    ],
+    [
+     "heavy:фільми 18+",
+     11
+    ],
+    [
+     "heavy:секс-освіта",
+     11
+    ],
+    [
+     "heavy:вікторина",
+     11
+    ],
+    [
+     "tail",
+     193
+    ],
+    [
+     "save",
+     193
     ]
    ]
   }

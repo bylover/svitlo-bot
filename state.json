@@ -779,7 +779,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-14T07:25:53.009780+02:00",
+ "gh_beat": "2026-12-14T07:30:50.133426+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3069,14 +3069,14 @@
    "note": ""
   },
   "🎓 Секс-освіта": {
-   "at": "14.12 07:26",
-   "ts": 1797225963,
+   "at": "14.12 07:30",
+   "ts": 1797226256,
    "ok": true,
    "note": ""
   },
   "🎯 Вікторини": {
-   "at": "14.12 07:29",
-   "ts": 1797226171,
+   "at": "14.12 07:33",
+   "ts": 1797226438,
    "ok": true,
    "note": ""
   },
@@ -3099,8 +3099,8 @@
    "note": ""
   },
   "🔥 Фільми 18+": {
-   "at": "14.12 07:26",
-   "ts": 1797225963,
+   "at": "14.12 07:30",
+   "ts": 1797226256,
    "ok": true,
    "note": ""
   },
@@ -30754,7 +30754,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "eb64fe90f9bd",
+  "gs": "84de5fd5de7e",
   "quiz_pool.json": "af3a7f714817",
   "fact.png": "3d41f00830fd",
   "sexed.json": "4af9632e7f21",
@@ -53466,7 +53466,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-12",
  "silpo_week": "2026-50",
- "sbm_at": 1797225957.0684812,
+ "sbm_at": 1797226253.1404727,
  "sbm_hist": [
   [
    "12:30",
@@ -54054,7 +54054,7 @@
   }
  },
  "sbm_grp": {},
- "net_at": 1797225102.8945005,
+ "net_at": 1797226253.140481,
  "net_asn": {
   "triolan": [
    "13188",
@@ -56985,7 +56985,7 @@
  "warned": "2026-11-13",
  "toyn_week": "202651",
  "toys_v": 3,
- "toys_last": 1797225138.4754114,
+ "toys_last": 1797226255.058505,
  "toy_ban": [],
  "aro_v": 2,
  "arob_v": 2,
@@ -57017,7 +57017,7 @@
   "anal": 1797065201.4791868,
   "lubes": 1796889848.7737277,
   "vib": 1796964053.3790784,
-  "new": 1797223561.0117366,
+  "new": 1797226255.058506,
   "puls": 1797225138.4754124,
   "prost": 1796421361.3853776,
   "strap": 1796858208.466241,
@@ -57380,13 +57380,13 @@
    ]
   },
   "🎯 Вікторини": {
-   "t": "14.12 07:29",
-   "ts": 1797226171,
+   "t": "14.12 07:33",
+   "ts": 1797226438,
    "ok": true,
-   "d": 208.0,
+   "d": 181.7,
    "l": [
-    "Gemini gemma-4-31b-it: The read operation timed out",
     "Gemini gemma-4-26b-a4b-it: The read operation timed out",
+    "Gemini gemma-4-31b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n ",
     "Вікторина: тема «🇺🇦 Україна» — замало питань (0), спробую пізніше"
    ]
   },
@@ -57865,7 +57865,7 @@
    "sizes_build": 5,
    "recipes_refresh": 48,
    "sexed_refresh": 7,
-   "quiz_refresh": 104,
+   "quiz_refresh": 108,
    "kino_pool_refresh": 38,
    "en_live_fill": 10,
    "?": 3,
