@@ -1,75 +1,6 @@
 {
  "runs": [
   {
-   "t": "14.12 05:09",
-   "run": "49202870018",
-   "ev": "workflow_dispatch",
-   "sec": 241,
-   "ok": true,
-   "heavy": [
-    [
-     "аромати",
-     0
-    ],
-    [
-     "найкращі аромати й догляд",
-     1
-    ],
-    [
-     "кіно, пули",
-     229
-    ]
-   ],
-   "hot": {
-    "kino_pool_refresh": 230,
-    "_fetch_deadline": 206,
-    "http_json": 204,
-    "review_summaries": 190,
-    "gemini": 190,
-    "kino_page": 28,
-    "telegraph_page": 28,
-    "pick_titles": 8,
-    "fill": 8,
-    "kino_candidates": 8
-   },
-   "self": {
-    "_fetch_deadline": 206,
-    "telegraph_page": 18,
-    "pick_titles": 8,
-    "gemini": 8
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     9
-    ],
-    [
-     "heavy:аромати",
-     9
-    ],
-    [
-     "heavy:найкращі аромати й догляд",
-     9
-    ],
-    [
-     "heavy:кіно, пули",
-     10
-    ],
-    [
-     "tail",
-     238
-    ],
-    [
-     "save",
-     238
-    ]
-   ]
-  },
-  {
    "t": "14.12 05:15",
    "run": "49203468586",
    "ev": "workflow_dispatch",
@@ -3175,6 +3106,59 @@
     [
      "save",
      83
+    ]
+   ]
+  },
+  {
+   "t": "14.12 08:58",
+   "run": "49230918253",
+   "ev": "workflow_dispatch",
+   "sec": 175,
+   "ok": true,
+   "heavy": [
+    [
+     "секс-освіта",
+     0
+    ],
+    [
+     "вікторина",
+     165
+    ]
+   ],
+   "hot": {
+    "quiz_refresh": 164,
+    "gemini": 164,
+    "_fetch_deadline": 162,
+    "http_json": 160
+   },
+   "self": {
+    "_fetch_deadline": 162,
+    "gemini": 12
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     8
+    ],
+    [
+     "heavy:секс-освіта",
+     8
+    ],
+    [
+     "heavy:вікторина",
+     8
+    ],
+    [
+     "tail",
+     173
+    ],
+    [
+     "save",
+     173
     ]
    ]
   }
