@@ -779,7 +779,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-14T17:55:50.612491+02:00",
+ "gh_beat": "2026-12-14T18:00:54.503888+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3216,8 +3216,8 @@
    "note": "208 постів"
   },
   "🔥 Тренди Google": {
-   "at": "14.12 14:58",
-   "ts": 1797253093,
+   "at": "14.12 18:02",
+   "ts": 1797264150,
    "ok": true,
    "note": "10 у RSS"
   },
@@ -30913,7 +30913,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "f5bfe2bf70b7",
+  "gs": "93ba1331c40d",
   "quiz_pool.json": "de35ed083086",
   "fact.png": "3d41f00830fd",
   "sexed.json": "4af9632e7f21",
@@ -53640,7 +53640,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-14",
  "silpo_week": "2026-50",
- "sbm_at": 1797263754.9594834,
+ "sbm_at": 1797264058.2564807,
  "sbm_hist": [
   [
    "12:30",
@@ -57169,7 +57169,7 @@
  "nmt_last": 1797263460.6810758,
  "kino_v": 2,
  "yt_v": 4,
- "toycat_last": 1797262888.5507126,
+ "toycat_last": 1797264152.9164977,
  "toy_la": {
   "dildo": 1796981966.4757893,
   "kegel": 1796880357.7562332,
@@ -57307,7 +57307,7 @@
   "UCb5z8rkQv3jTo14UTC4__dA": "2026-12-14"
  },
  "fest_fail": 1797192239.7436805,
- "gtr_at": 1797252955.713459,
+ "gtr_at": 1797264058.2565293,
  "gq_at": 1797091606.291989,
  "ideas_at": {
   "wife": 1796662270.2861915,
@@ -57316,7 +57316,7 @@
   "dad": 1796666187.3533096,
   "k03": 1796667669.252389,
   "k47": 1796668887.9202583,
-  "k812": 1796640661.5611908,
+  "k812": 1796670152.0620887,
   "teen": 1796642348.0504043,
   "gf": 1796643830.8523693,
   "fr": 1796645356.302605,
@@ -57333,7 +57333,7 @@
   "souv": 1796659856.4773135,
   "blk": 1796661059.254674
  },
- "ideas_t": 1797262886.2030501,
+ "ideas_t": 1797264150.457098,
  "rz_off": 1796742086.7442734,
  "content_at": 1797256275.7835598,
  "ideas_lim_note": "2026-12-09",
@@ -57624,14 +57624,14 @@
    ]
   },
   "🔎 Тренди Google": {
-   "t": "14.12 14:58",
-   "ts": 1797253093,
+   "t": "14.12 18:02",
+   "ts": 1797264150,
    "ok": true,
-   "d": 137.9,
+   "d": 92.2,
    "l": [
-    "Gemini gemma-4-31b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n ",
-    "Gemini gemma-4-26b-a4b-it: The read operation timed out",
-    "🔥 Тренди Google: у RSS 10, нових 8 · за тиждень 416 · в архіві 653 · сфера від ШІ 653, за словами 0"
+    "Gemini gemma-4-26b-a4b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL",
+    "Gemini gemma-4-26b-a4b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL",
+    "🔥 Тренди Google: у RSS 10, нових 8 · за тиждень 414 · в архіві 661 · сфера від ШІ 661, за словами 0"
    ]
   },
   "🧵 Threads UA": {
@@ -57653,12 +57653,12 @@
    ]
   },
   "✨ Подарунки й покупки": {
-   "t": "14.12 17:41",
-   "ts": 1797262887,
+   "t": "14.12 18:02",
+   "ts": 1797264152,
    "ok": true,
-   "d": 1.7,
+   "d": 1.6,
    "l": [
-    "✨ Ідеї «🧸 Дитині 4–7»: ШІ дав 0 ідей (порожня/некоректна відповідь) — лишаю минулий список"
+    "✨ Ідеї «🧒 Дитині 8–12»: ШІ дав 0 ідей (порожня/некоректна відповідь) — лишаю минулий список"
    ]
   },
   "📏 Розміри брендів": {
@@ -58050,7 +58050,7 @@
    "toys_build": 13,
    "ideas_build": 32,
    "kino_pool_refresh": 25,
-   "gtr_build": 7,
+   "gtr_build": 12,
    "en_live_fill": 6,
    "sizes_build": 11,
    "recipes_refresh": 1
@@ -58062,7 +58062,7 @@
    "toys_build|gemini-flash-lite-latest": 1,
    "kino_pool_refresh|gemma-4-31b-it": 1,
    "kino_pool_refresh|gemma-4-26b-a4b-it": 1,
-   "gtr_build|gemma-4-31b-it": 1,
+   "gtr_build|gemma-4-31b-it": 2,
    "recipes_refresh|gemma-4-31b-it": 1
   }
  },
