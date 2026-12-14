@@ -779,7 +779,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-14T10:10:51.594421+02:00",
+ "gh_beat": "2026-12-14T10:15:59.095888+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -790,11 +790,11 @@
   "groups": [
    "GPV3.1"
   ],
-  "updated": "09:48 14.12.2026",
+  "updated": "10:06 14.12.2026",
   "emergency": false,
   "city_emergency": false,
   "city_text": "Повідомити про аварійні ситуації",
-  "checked": "2026-12-14T10:03:01.609896+02:00",
+  "checked": "2026-12-14T10:12:58.008290+02:00",
   "street_vi": 0,
   "planned": false
  },
@@ -15941,7 +15941,16 @@
   "smm": {}
  },
  "subs": "iIja4nHufWu7m7s8iWBH5/nde81WrjQxl3xI+4YkXgowwmdQTz4ecF5Asb6X+ZmTwjjnsktRoz/OP53BRxHgFuAyp9aJs9ZVpHlVPZ4v3sdfCeOLPcUY6Ff6R4wwAWY7Em+ILVlvIP9aBLnWQZRuUhJPk7ngU7huCRT2FvztPo4a5MWkOzK8xe+P6oEwrxIu601ChyFX84K7O8hRcnKgpYE1GxSo3JUYpwQl1tU=",
- "gem_block": {},
+ "gem_block": {
+  "Nz9lkQ:gemini-3.8-flash": "2026-12-15T10:05:00+02:00",
+  "Nz9lkQ:gemini-4-hydrogen": "2026-12-15T10:05:00+02:00",
+  "Nz9lkQ:gemini-flash-latest": "2026-12-15T10:05:00+02:00",
+  "Nz9lkQ:gemini-flash-lite-latest": "2026-12-15T10:05:00+02:00",
+  "iDpywg:gemini-3.8-flash": "2026-12-15T10:05:00+02:00",
+  "iDpywg:gemini-4-hydrogen": "2026-12-15T10:05:00+02:00",
+  "iDpywg:gemini-flash-latest": "2026-12-15T10:05:00+02:00",
+  "iDpywg:gemini-flash-lite-latest": "2026-12-15T10:05:00+02:00"
+ },
  "omdb_cache": {
   "tt38515310": [
    null,
@@ -30819,7 +30828,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "a9b9b104a736",
+  "gs": "bd2f5ea16e65",
   "quiz_pool.json": "a35a6c0979a8",
   "fact.png": "3d41f00830fd",
   "sexed.json": "4af9632e7f21",
@@ -53531,7 +53540,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-12",
  "silpo_week": "2026-50",
- "sbm_at": 1797235854.6799953,
+ "sbm_at": 1797236167.9443283,
  "sbm_hist": [
   [
    "12:30",
@@ -57208,7 +57217,7 @@
   "k03": 1796637660.0994105,
   "k47": 1796639157.69533,
   "k812": 1796640661.5611908,
-  "teen": 1796603458.4361024,
+  "teen": 1796642348.0504043,
   "gf": 1796604998.1795456,
   "fr": 1796608055.990002,
   "col": 1796612255.6384284,
@@ -57224,7 +57233,7 @@
   "souv": 1796629857.5999115,
   "blk": 1796631134.7579277
  },
- "ideas_t": 1797234660.3515568,
+ "ideas_t": 1797236167.9444582,
  "rz_off": 1796742086.7442734,
  "content_at": 1797234664.9282415,
  "ideas_lim_note": "2026-12-09",
@@ -57544,12 +57553,14 @@
    ]
   },
   "✨ Подарунки й покупки": {
-   "t": "14.12 09:51",
-   "ts": 1797234661,
+   "t": "14.12 10:19",
+   "ts": 1797236348,
    "ok": true,
-   "d": 1.2,
+   "d": 180.1,
    "l": [
-    "✨ Ідеї «🧒 Дитині 8–12»: ШІ дав 0 ідей (порожня/некоректна відповідь) — лишаю минулий список"
+    "Gemini gemma-4-26b-a4b-it: The read operation timed out",
+    "Запасна модель: The read operation timed out",
+    "✨ Ідеї «🧑 Підлітку 13–17»: ШІ дав 0 ідей (денний ліміт Gemini) — лишаю минулий список"
    ]
   },
   "📏 Розміри брендів": {
@@ -57929,11 +57940,13 @@
  "gem_used": {
   "day": "2026-12-14",
   "n": {
-   "toys_build": 3
+   "toys_build": 3,
+   "ideas_build": 1
   },
   "req": {
    "quiz_refresh": 3,
-   "toys_build": 8
+   "toys_build": 8,
+   "ideas_build": 14
   },
   "ok": {
    "quiz_refresh|gemini-4-hydrogen": 1,
