@@ -1,54 +1,6 @@
 {
  "runs": [
   {
-   "t": "13.12 23:03",
-   "run": "49162683125",
-   "ev": "workflow_dispatch",
-   "sec": 203,
-   "ok": true,
-   "heavy": [
-    [
-     "вікторина",
-     151
-    ]
-   ],
-   "hot": {
-    "http_json": 172,
-    "gemini": 150,
-    "quiz_refresh": 150,
-    "jobs_build": 40,
-    "http_text": 28,
-    "_job_rss": 24,
-    "jobs_dirs_build": 22
-   },
-   "self": {
-    "http_json": 172,
-    "http_text": 28
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     49
-    ],
-    [
-     "heavy:вікторина",
-     49
-    ],
-    [
-     "tail",
-     200
-    ],
-    [
-     "save",
-     200
-    ]
-   ]
-  },
-  {
    "t": "13.12 23:08",
    "run": "49163753635",
    "ev": "workflow_dispatch",
@@ -1764,6 +1716,42 @@
     [
      "save",
      111
+    ]
+   ]
+  },
+  {
+   "t": "14.12 02:22",
+   "run": "49184360511",
+   "ev": "workflow_dispatch",
+   "sec": 113,
+   "ok": true,
+   "heavy": [],
+   "hot": {
+    "pl_build": 100,
+    "_fetch_deadline": 20,
+    "http_json": 18,
+    "_dz": 6
+   },
+   "self": {
+    "pl_build": 90,
+    "_fetch_deadline": 20
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     110
+    ],
+    [
+     "tail",
+     110
+    ],
+    [
+     "save",
+     110
     ]
    ]
   }
