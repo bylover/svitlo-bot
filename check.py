@@ -419,7 +419,7 @@ def _transient(e) -> bool:
 
 
 def _fetch_deadline(req, timeout: int) -> bytes:
-    """urlopen + read із ЗАГАЛЬНИМ лімітом часу. Звичайний timeout — лише на паузу між байтами: сервер, що віддає
+    """urlopen + read із ЗАГАЛЬНИМ лімітом часу (timeout + 15 с). Звичайний timeout — лише на паузу між байтами: сервер, що віддає
     відповідь «по краплі», тримав запит 5+ хв (13.12: Gemini у «Секс-освіті», Telegraph у «Кіно»). Тепер — максимум timeout×2+5 с."""
     import threading
     box: dict = {}
@@ -432,15 +432,31 @@ def _fetch_deadline(req, timeout: int) -> bytes:
             box["e"] = e_
     t = threading.Thread(target=run, daemon=True)
     t.start()
-    t.join(timeout * 2 + 5)
+    t.join(timeout + 15)
     if t.is_alive():
-        raise TimeoutError(f"timed out: загальний ліміт {timeout * 2 + 5} с")
+        raise TimeoutError(f"timed out: загальний ліміт {timeout + 15} с")
     if "e" in box:
         raise box["e"]
     return box["b"]
 
 
+YT_SQ: dict = {}                                      # 🧮 YouTube search: {"day", "n": {задача: запитів}, "dead": ts} — квота «Search Queries per day»
+
+
+def _yt_search_guard(url: str) -> None:
+    if "googleapis.com/youtube/v3/search" not in url:
+        return
+    day = datetime.now(ZoneInfo("America/Los_Angeles")).strftime("%Y-%m-%d")   # квота YouTube скидається опівночі за Тихоокеанським часом
+    if YT_SQ.get("day") != day:
+        YT_SQ.clear(); YT_SQ.update({"day": day, "n": {}, "dead": 0})
+    if YT_SQ.get("dead"):
+        raise RuntimeError("YouTube search: денну квоту пошуку вичерпано — пауза до її скидання (10:00 Київ)")
+    job = (CUR_JOB[-1] if CUR_JOB else "") or "?"
+    YT_SQ["n"][job] = YT_SQ["n"].get(job, 0) + 1
+
+
 def http_json(url: str, payload: dict | None = None, headers: dict | None = None, timeout: int = 30):
+    _yt_search_guard(url)
     data = json.dumps(payload).encode() if payload is not None else None
     for attempt in range(2):                          # 🔁 один повтор через 2 с при обриві мережі / 502–504 (для безпечних запитів)
         req = urllib.request.Request(url, data=data, headers={
@@ -451,6 +467,8 @@ def http_json(url: str, payload: dict | None = None, headers: dict | None = None
                 NET_STATS["ok"] += 1
             break
         except Exception as e:
+            if "youtube/v3/search" in url and "Search Queries" in err_text(e):
+                YT_SQ["dead"] = 1                     # далі сьогодні пошук не смикаємо — інакше кожна задача ловить 429
             if attempt == 0 and _transient(e) and _retry_ok(url, payload):
                 NET_STATS["retry"] += 1; _time.sleep(2); continue
             raise
@@ -1026,8 +1044,13 @@ def fill(kind: str, need: int, seen: set, recent: str, extra: dict | None = None
     return items[:need]
 
 
+TGPH_FAIL = {"n": 0}
+
+
 def telegraph_page(st: dict, title: str, nodes: list) -> str | None:
     """Сторінка Telegraph (відкривається в Telegram як Instant View)."""
+    if TGPH_FAIL["n"] >= 2:                           # Telegraph двічі не відповів у цьому запуску — без сторінок до наступного
+        return None
     try:
         if not st.get("tgph"):
             st["tgph"] = http_json("https://api.telegra.ph/createAccount",
@@ -1042,7 +1065,8 @@ def telegraph_page(st: dict, title: str, nodes: list) -> str | None:
         print(f"Telegraph: {str(r)[:120]}")
         return None
     except Exception as e:
-        print(f"Telegraph: {err_text(e)[:120]}")
+        TGPH_FAIL["n"] += 1
+        print(f"Telegraph: {err_text(e)[:120]}{' — далі в цьому запуску без сторінок' if TGPH_FAIL['n'] >= 2 else ''}")
         return None
 
 
@@ -1526,7 +1550,8 @@ def gemini(prompt: str, json_mode: bool = False, relaxed: bool = False, max_toke
             try:
                 rq_ = GEM_USED.setdefault("req", {}); rq_[job or "?"] = rq_.get(job or "?", 0) + 1   # 🧪 хто скільки запитів шле (для монітора)
                 r = http_json(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
-                              f"?key={urllib.parse.quote(gkey)}", body, timeout=90 if model.startswith("gemma") else 45)   # Gemma 31B відповідає повільно — 30 с замало (09.12: «read operation timed out»)
+                              f"?key={urllib.parse.quote(gkey)}", body,
+                              timeout=int(max(10, min(90 if model.startswith("gemma") else 45, g_dl - (_time.time() - g_t0) - 15))))   # Gemma 31B відповідає повільно — 30 с замало (09.12: «read operation timed out»)
                 cand = (r.get("candidates") or [{}])[0]
                 parts = (cand.get("content") or {}).get("parts") or []
                 text = "".join(p_.get("text", "") for p_ in parts if not p_.get("thought")).strip()
@@ -11696,6 +11721,7 @@ def main() -> None:
     OMDB_CACHE.update({k: v for k, v in (st.get("omdb_cache") or {}).items() if len(v) > 3 and v[3] >= cut_})
     GEMINI_BLOCK.update(st.get("gem_block") or {})
     GEM_USED.update(st.get("gem_used") or {})
+    YT_SQ.update(st.get("yt_sq") or {})
     raw_subs = dec(st.get("subs"))               # {chat_id: [теми]}; старий формат — список id
     subs: dict[str, list[str]] = ({str(x): list(DEFAULT_TOPICS) for x in raw_subs} if isinstance(raw_subs, list)
                                   else {str(k): list(v) for k, v in raw_subs.items()})
@@ -12783,6 +12809,7 @@ def main() -> None:
 
     st["gem_block"] = {m: t for m, t in GEMINI_BLOCK.items() if t > now.isoformat()}
     st["gem_used"] = GEM_USED
+    st["yt_sq"] = YT_SQ
     st["omdb_cache"] = dict(list({k: v for k, v in OMDB_CACHE.items() if isinstance(v, list)}.items())[-4000:])
     keep_from = (now.date() - timedelta(days=1)).isoformat()
     st["fp"] = {k: v for k, v in fp.items() if k >= keep_from}
