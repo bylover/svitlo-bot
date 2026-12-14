@@ -3037,47 +3037,32 @@
    ]
   },
   {
-   "t": "14.12 12:01",
-   "run": "49259372760",
+   "t": "14.12 12:06",
+   "run": "49260262473",
    "ev": "workflow_dispatch",
-   "sec": 313,
+   "sec": 321,
    "ok": true,
-   "heavy": [
-    [
-     "режисери",
-     0
-    ],
-    [
-     "smm-інструменти",
-     0
-    ],
-    [
-     "аромати",
-     0
-    ],
-    [
-     "найкращі аромати й догляд",
-     1
-    ]
-   ],
+   "heavy": [],
    "hot": {
     "kino_pool_refresh": 300,
-    "_fetch_deadline": 158,
-    "http_json": 156,
-    "kino_page": 152,
-    "telegraph_page": 152,
-    "_gemini_core": 138,
-    "review_summaries": 138,
-    "gemini": 138,
-    "series_candidates": 6,
+    "_fetch_deadline": 200,
+    "http_json": 194,
+    "gemini": 172,
+    "review_summaries": 172,
+    "_gemini_core": 172,
+    "telegraph_page": 122,
+    "kino_page": 122,
+    "channel_posts": 6,
+    "http_text": 6,
+    "pick_titles": 6,
     "kino_candidates": 6,
-    "fill": 6,
-    "pick_titles": 6
+    "series_candidates": 6,
+    "fill": 6
    },
    "self": {
-    "_fetch_deadline": 158,
-    "telegraph_page": 140,
-    "_gemini_core": 10
+    "_fetch_deadline": 200,
+    "telegraph_page": 110,
+    "pick_titles": 6
    },
    "ph": [
     [
@@ -3086,39 +3071,23 @@
     ],
     [
      "pre-heavy",
-     9
-    ],
-    [
-     "heavy:режисери",
-     9
-    ],
-    [
-     "heavy:smm-інструменти",
-     9
-    ],
-    [
-     "heavy:аромати",
-     9
-    ],
-    [
-     "heavy:найкращі аромати й догляд",
-     9
+     15
     ],
     [
      "heavy:кіно, пули",
-     10
+     15
     ],
     [
      "tail",
-     310
+     315
     ],
     [
      "save",
-     310
+     318
     ]
    ],
    "hang": {
-    "t": "14.12 11:55",
+    "t": "14.12 12:01",
     "task": "кіно, пули",
     "sec": 300,
     "stack": [
@@ -3126,10 +3095,9 @@
      "check.py:12435 main | fn_()",
      "check.py:12401 <lambda> | heavy = [(\"кіно, пули\", lambda: kino_pool_refresh(st, now)), (\"фільми 18+\", lambda: x18_refresh(st, now)),",
      "check.py:12883 run | return fn(*a, **k)",
-     "check.py:1427 kino_pool_refresh | http_json(f\"{SYNC_URL}/kpush?key={urllib.parse.quote(SYNC_KEY)}\", {\"sec\": sec, \"title\": title, \"items\": out})",
-     "check.py:465 http_json | body = _fetch_deadline(req, timeout)",
-     "check.py:435 _fetch_deadline | t.join(timeout + 15)",
-     "threading.py:1133 join | self._os_thread_handle.join(timeout)"
+     "check.py:1412 kino_pool_refresh | it[\"page\"] = kino_page(st, it)",
+     "check.py:1142 kino_page | return telegraph_page(st, f\"{title} ({year})\", nodes)",
+     "check.py:1064 telegraph_page | _time.sleep(min(int(m_.group(1)) + 1, 5) if m_ else 1)"
     ]
    }
   }
@@ -3320,7 +3288,7 @@
    ]
   },
   {
-   "t": "14.12 11:55",
+   "t": "14.12 12:01",
    "task": "кіно, пули",
    "sec": 300,
    "stack": [
@@ -3328,10 +3296,9 @@
     "check.py:12435 main | fn_()",
     "check.py:12401 <lambda> | heavy = [(\"кіно, пули\", lambda: kino_pool_refresh(st, now)), (\"фільми 18+\", lambda: x18_refresh(st, now)),",
     "check.py:12883 run | return fn(*a, **k)",
-    "check.py:1427 kino_pool_refresh | http_json(f\"{SYNC_URL}/kpush?key={urllib.parse.quote(SYNC_KEY)}\", {\"sec\": sec, \"title\": title, \"items\": out})",
-    "check.py:465 http_json | body = _fetch_deadline(req, timeout)",
-    "check.py:435 _fetch_deadline | t.join(timeout + 15)",
-    "threading.py:1133 join | self._os_thread_handle.join(timeout)"
+    "check.py:1412 kino_pool_refresh | it[\"page\"] = kino_page(st, it)",
+    "check.py:1142 kino_page | return telegraph_page(st, f\"{title} ({year})\", nodes)",
+    "check.py:1064 telegraph_page | _time.sleep(min(int(m_.group(1)) + 1, 5) if m_ else 1)"
    ]
   }
  ],
