@@ -779,7 +779,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-14T03:37:50.695384+02:00",
+ "gh_beat": "2026-12-14T03:40:51.218805+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3069,8 +3069,8 @@
    "note": ""
   },
   "🎓 Секс-освіта": {
-   "at": "13.12 08:56",
-   "ts": 1797145011,
+   "at": "14.12 03:44",
+   "ts": 1797212676,
    "ok": true,
    "note": ""
   },
@@ -3099,8 +3099,8 @@
    "note": ""
   },
   "🔥 Фільми 18+": {
-   "at": "14.12 03:39",
-   "ts": 1797212365,
+   "at": "14.12 03:41",
+   "ts": 1797212496,
    "ok": true,
    "note": ""
   },
@@ -30845,10 +30845,10 @@
   ]
  },
  "pushed_h": {
-  "gs": "02ce3d64047d",
+  "gs": "20e5b777e600",
   "quiz_pool.json": "a935fd18c6f8",
   "fact.png": "3d41f00830fd",
-  "sexed.json": "76139b70a744",
+  "sexed.json": "4af9632e7f21",
   "health.json": "f5a0682627fd",
   "silpo/1ed43e73-051b-6842-a111-a5ad042eb496@dl.json": "36054c4df575",
   "silpo/1edb6b29-bf5c-6046-b60c-c3cf7b8c82cf.json": "b99a8f257f4c",
@@ -53299,7 +53299,7 @@
  "match_month": "2026-12",
  "x18_at": {
   "mix": "2026-12-14T03:37:50.803122+02:00",
-  "new": "2026-12-13T04:01:04.634399+02:00",
+  "new": "2026-12-14T03:40:51.285461+02:00",
   "best": "2026-12-13T04:10:51.673674+02:00",
   "women": "2026-12-13T04:10:51.673674+02:00",
   "rom": "2026-12-13T07:09:56.237750+02:00",
@@ -53315,7 +53315,7 @@
   "asi": "2026-12-13T23:50:51.082225+02:00",
   "blo": "2026-12-13T23:50:51.082225+02:00",
   "rpl": "2026-12-14T03:37:50.803122+02:00",
-  "bds": "2026-12-13T04:01:04.634399+02:00"
+  "bds": "2026-12-14T03:40:51.285461+02:00"
  },
  "ero_seen": {
   "160603556": [
@@ -54004,7 +54004,7 @@
   }
  },
  "sbm_grp": {},
- "net_at": 1797211565.442599,
+ "net_at": 1797212454.185353,
  "net_asn": {
   "triolan": [
    "13188",
@@ -57135,10 +57135,10 @@
    ]
   },
   "🌐 Мережі провайдерів": {
-   "t": "14.12 02:56",
-   "ts": 1797209790,
+   "t": "14.12 03:41",
+   "ts": 1797212485,
    "ok": true,
-   "d": 31.4,
+   "d": 31.2,
    "l": [
     "Мережі: IODA не встигла за 30 с (9 з 9) — наступна спроба через 30 хв",
     "Мережі: IODA: IODA не відповіла за 30 с — показано останній успішний стан; повтор через ~30 хв",
@@ -57206,14 +57206,14 @@
    ]
   },
   "🔥 Фільми 18+": {
-   "t": "14.12 03:39",
-   "ts": 1797212365,
+   "t": "14.12 03:41",
+   "ts": 1797212496,
    "ok": true,
-   "d": 13.4,
+   "d": 9.5,
    "l": [
     "ThePornDB: 429 {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-10",
     "ThePornDB: 429 {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-10",
-    "Фільми 18+: розділ rpl — 19 кандидатів"
+    "Фільми 18+: розділ bds — 10 кандидатів"
    ]
   },
   "▶️ YouTube тижня": {
@@ -57302,14 +57302,13 @@
    ]
   },
   "🎓 Секс-освіта": {
-   "t": "13.12 21:11",
-   "ts": 1797189081,
+   "t": "14.12 03:44",
+   "ts": 1797212676,
    "ok": true,
-   "d": 300.0,
+   "d": 180.2,
    "l": [
-    "Gemini gemma-4-31b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n ",
-    "Gemini gemma-4-26b-a4b-it: The read operation timed out",
-    "Gemini gemma-4-31b-it: The read operation timed out"
+    "Gemini gemma-4-31b-it: The read operation timed out",
+    "Gemini gemma-4-26b-a4b-it: The read operation timed out"
    ]
   },
   "🔥 Фантазія тижня": {
@@ -57816,7 +57815,7 @@
    "gtr_build": 5,
    "sizes_build": 5,
    "recipes_refresh": 48,
-   "sexed_refresh": 5,
+   "sexed_refresh": 7,
    "quiz_refresh": 7,
    "kino_pool_refresh": 16,
    "en_live_fill": 5,
@@ -57846,7 +57845,7 @@
   "кіно, пули": 1797216841.5356927,
   "пп-страви": 1797233839.347419
  },
- "net_pause": 1797211589.4399364,
+ "net_pause": 1797214284.9905818,
  "heavy_to_last": {
   "n": "пп-страви",
   "t": "14.12 03:30",

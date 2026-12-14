@@ -1,43 +1,6 @@
 {
  "runs": [
   {
-   "t": "14.12 00:18",
-   "run": "49171248531",
-   "ev": "workflow_dispatch",
-   "sec": 132,
-   "ok": true,
-   "heavy": [],
-   "hot": {
-    "pl_build": 108,
-    "http_json": 28,
-    "yt_fit_build": 14,
-    "_ytapi": 12,
-    "_dz": 6
-   },
-   "self": {
-    "pl_build": 100,
-    "http_json": 28
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     129
-    ],
-    [
-     "tail",
-     129
-    ],
-    [
-     "save",
-     129
-    ]
-   ]
-  },
-  {
    "t": "14.12 00:22",
    "run": "49171777225",
    "ev": "workflow_dispatch",
@@ -1484,6 +1447,62 @@
     [
      "save",
      100
+    ]
+   ]
+  },
+  {
+   "t": "14.12 03:44",
+   "run": "49193265953",
+   "ev": "workflow_dispatch",
+   "sec": 233,
+   "ok": true,
+   "heavy": [
+    [
+     "фільми 18+",
+     9
+    ],
+    [
+     "секс-освіта",
+     180
+    ]
+   ],
+   "hot": {
+    "_fetch_deadline": 200,
+    "http_json": 198,
+    "gemini": 180,
+    "sx_positions_catalog": 180,
+    "sexed_refresh": 180,
+    "net_status": 32,
+    "x18_refresh": 8
+   },
+   "self": {
+    "_fetch_deadline": 200,
+    "net_status": 32
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     40
+    ],
+    [
+     "heavy:фільми 18+",
+     40
+    ],
+    [
+     "heavy:секс-освіта",
+     50
+    ],
+    [
+     "tail",
+     230
+    ],
+    [
+     "save",
+     230
     ]
    ]
   }
