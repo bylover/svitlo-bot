@@ -6346,47 +6346,27 @@
    ]
   },
   {
-   "t": "15.12 15:40",
-   "run": "49552560124",
+   "t": "15.12 15:42",
+   "run": "49553529613",
    "ev": "workflow_dispatch",
-   "sec": 294,
+   "sec": 106,
    "ok": true,
-   "heavy": [
-    [
-     "аромати",
-     0
-    ],
-    [
-     "найкращі аромати й догляд",
-     1
-    ],
-    [
-     "кіно, пули",
-     236
-    ]
-   ],
+   "heavy": [],
    "hot": {
-    "kino_pool_refresh": 238,
-    "_fetch_deadline": 158,
-    "http_json": 126,
-    "gemini": 96,
-    "review_summaries": 96,
-    "_gemini_core": 96,
-    "kino_candidates": 70,
-    "_telegraph_core": 66,
-    "kino_page": 66,
-    "telegraph_page": 66,
-    "wd_festivals": 62,
-    "jobs_build": 40,
-    "http_text": 32,
+    "_fetch_deadline": 72,
+    "jobs_build": 48,
+    "http_text": 38,
+    "http_json": 34,
+    "net_status": 32,
     "_job_rss": 28,
-    "jobs_dirs_build": 22
+    "jobs_dirs_build": 28,
+    "channel_posts": 10,
+    "emergency_yasno": 10,
+    "emergency_channels": 10
    },
    "self": {
-    "_fetch_deadline": 158,
-    "wd_festivals": 62,
-    "_telegraph_core": 60,
-    "pick_titles": 8
+    "_fetch_deadline": 72,
+    "net_status": 32
    },
    "ph": [
     [
@@ -6395,27 +6375,15 @@
     ],
     [
      "pre-heavy",
-     53
-    ],
-    [
-     "heavy:аромати",
-     53
-    ],
-    [
-     "heavy:найкращі аромати й догляд",
-     53
-    ],
-    [
-     "heavy:кіно, пули",
-     54
+     102
     ],
     [
      "tail",
-     290
+     102
     ],
     [
      "save",
-     290
+     102
     ]
    ]
   }
