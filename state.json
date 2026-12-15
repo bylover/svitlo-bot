@@ -781,7 +781,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-16T00:05:54.906278+02:00",
+ "gh_beat": "2026-12-16T00:10:55.366319+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -15273,7 +15273,9 @@
   "Nz9lkQ:gemini-4-hydrogen": "2026-12-16T10:05:00+02:00",
   "iDpywg:gemini-3.8-flash": "2026-12-16T10:05:00+02:00",
   "iDpywg:gemini-4-hydrogen": "2026-12-16T10:05:00+02:00",
-  "iDpywg:gemini-flash-latest": "2026-12-16T10:05:00+02:00"
+  "iDpywg:gemini-flash-latest": "2026-12-16T10:05:00+02:00",
+  "Nz9lkQ:gemma-4-31b-it": "2026-12-16T00:14:19.497702+02:00",
+  "Nz9lkQ:gemma-4-26b-a4b-it": "2026-12-16T00:14:39.932981+02:00"
  },
  "omdb_cache": {
   "tt1226837": [
@@ -30008,7 +30010,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "efcd723a1b6c",
+  "gs": "ba3e1a82de6f",
   "quiz_pool.json": "ab9db95a77b3",
   "fact.png": "3d41f00830fd",
   "sexed.json": "2bb653b4745e",
@@ -53303,7 +53305,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-15",
  "silpo_week": "2026-50",
- "sbm_at": 1797372359.6972444,
+ "sbm_at": 1797372659.2664118,
  "sbm_hist": [
   [
    "12:30",
@@ -53891,7 +53893,7 @@
   }
  },
  "sbm_grp": {},
- "net_at": 1797371763.3393047,
+ "net_at": 1797372659.266422,
  "net_asn": {
   "triolan": [
    "13188",
@@ -56829,7 +56831,7 @@
  "aro_sub_s": 5,
  "aro_sub_k": 4,
  "jobs_last": 1797370862.811172,
- "nmt_last": 1797370895.0971656,
+ "nmt_last": 1797372686.160866,
  "kino_v": 2,
  "yt_v": 4,
  "toycat_last": 1797371770.508298,
@@ -57030,10 +57032,10 @@
    ]
   },
   "🌐 Мережі провайдерів": {
-   "t": "15.12 23:56",
-   "ts": 1797371767,
+   "t": "16.12 00:11",
+   "ts": 1797372667,
    "ok": true,
-   "d": 4.4,
+   "d": 7.8,
    "l": [
     "Мережі: Triolan ok (AS13188), SunNet ok (AS47889), Київстар ok (AS15895), Воля ok (AS25229), Ланет ok (AS39608), Датагруп ok (AS3326), Укртелеком ok (AS6849), Vodafone ok (AS21497), lifecell ok (AS34058)"
    ]
@@ -57378,7 +57380,15 @@
    ]
   },
   "🎓 НМТ": {
-   "never": 1
+   "t": "16.12 00:12",
+   "ts": 1797372770,
+   "ok": true,
+   "d": 83.9,
+   "l": [
+    "Gemini gemma-4-26b-a4b-it: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.go",
+    "Gemini gemma-4-26b-a4b-it: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.go",
+    "🎓 українська мова · тест 948: +16 завдань (ШІ дав 26, відповідей на сторінці 0)"
+   ]
   },
   "🇬🇧 English": {
    "t": "15.12 00:58",
@@ -57427,14 +57437,14 @@
    ]
   },
   "🧩 yt_fit_build": {
-   "t": "16.12 00:06",
-   "ts": 1797372378,
+   "t": "16.12 00:11",
+   "ts": 1797372685,
    "ok": true,
-   "d": 19.2,
+   "d": 18.6,
    "l": [
-    "🔴 YouTube-плейлисти «🎸 Рок»: кандидатів 38, перевірено 20, у топі 10",
-    "🔴 YouTube-плейлисти «⚡ Електроніка»: кандидатів 50, перевірено 20, у топі 10",
-    "🔴 YouTube-плейлисти «🎻 Класика»: кандидатів 41, перевірено 20, у топі 10"
+    "🔴 YouTube-плейлисти «🎺 Джаз і блюз»: кандидатів 50, перевірено 20, у топі 10",
+    "🔴 YouTube-плейлисти «🤘 Метал»: кандидатів 38, перевірено 20, у топі 10",
+    "🔴 YouTube-плейлисти «🏠 Хаус і техно»: кандидатів 49, перевірено 20, у топі 10"
    ]
   }
  },
@@ -57474,39 +57484,39 @@
  "net_good": {
   "Triolan": {
    "st": "ok",
-   "at": "15.12 23:55"
+   "at": "16.12 00:10"
   },
   "SunNet": {
    "st": "ok",
-   "at": "15.12 23:55"
+   "at": "16.12 00:10"
   },
   "Київстар": {
    "st": "ok",
-   "at": "15.12 23:55"
+   "at": "16.12 00:10"
   },
   "Воля": {
    "st": "ok",
-   "at": "15.12 23:55"
+   "at": "16.12 00:10"
   },
   "Ланет": {
    "st": "ok",
-   "at": "15.12 23:55"
+   "at": "16.12 00:10"
   },
   "Датагруп": {
    "st": "ok",
-   "at": "15.12 23:55"
+   "at": "16.12 00:10"
   },
   "Укртелеком": {
    "st": "ok",
-   "at": "15.12 23:55"
+   "at": "16.12 00:10"
   },
   "Vodafone": {
    "st": "ok",
-   "at": "15.12 23:55"
+   "at": "16.12 00:10"
   },
   "lifecell": {
    "st": "ok",
-   "at": "15.12 23:55"
+   "at": "16.12 00:10"
   }
  },
  "gq_tr_off": 1797091640.4635541,
@@ -57572,11 +57582,14 @@
   "pop": 1,
   "rock": 1,
   "edm": 1,
-  "classic": 1
+  "classic": 1,
+  "jazz": 1,
+  "metal": 1,
+  "house": 1
  },
  "ytpl_units": {
   "d": "2026-12-16",
-  "n": 1356
+  "n": 2034
  },
  "fam_group": "3.1",
  "kino_q": [
@@ -57751,14 +57764,16 @@
    "ideas_build": 25,
    "gtr_build": 10,
    "quiz_refresh": 5,
-   "kino_pool_refresh": 88
+   "kino_pool_refresh": 88,
+   "nmt_build": 8
   },
   "ok": {
    "gtr_build|gemma-4-31b-it": 1,
    "kino_pool_refresh|gemini-4-hydrogen": 3,
    "kino_pool_refresh|gemini-flash-lite-latest": 15,
    "gtr_build|gemini-flash-lite-latest": 3,
-   "kino_pool_refresh|gemma-4-26b-a4b-it": 1
+   "kino_pool_refresh|gemma-4-26b-a4b-it": 1,
+   "nmt_build|gemini-flash-lite-latest": 2
   },
   "e429": [
    "gemini-3.8-flash: equests\", \"quotaId\": \"GenerateRequestsPerDayPerProjectPerModel-FreeTier\", \"quotaDimensions\": { \"location\": \"global\", \"model\": \"gemini-3.8-flash\" }, \"quotaValue\": \"20\" } ] }, { \"@type\": \"type.googleapis.com/google.rpc.RetryInfo\", \"retryDelay\": \"67388s\" } ] } } ",
@@ -57788,7 +57803,7 @@
  "yt_sq": {
   "day": "2026-12-15",
   "n": {
-   "yt_fit_build": 12
+   "yt_fit_build": 18
   },
   "dead": 0
  },
