@@ -1,87 +1,6 @@
 {
  "runs": [
   {
-   "t": "15.12 00:42",
-   "run": "49411185775",
-   "ev": "workflow_dispatch",
-   "sec": 108,
-   "ok": true,
-   "heavy": [
-    [
-     "аудіокниги",
-     0
-    ],
-    [
-     "кіномэтч",
-     0
-    ],
-    [
-     "пп-страви",
-     0
-    ],
-    [
-     "фантазія тижня",
-     0
-    ],
-    [
-     "prom.ua",
-     78
-    ]
-   ],
-   "hot": {
-    "prom_top": 78,
-    "prom_offers": 76,
-    "prom_page": 62,
-    "_fetch_deadline": 30,
-    "http_json": 28,
-    "yt_fit_build": 20,
-    "_ytapi": 16
-   },
-   "self": {
-    "prom_page": 62,
-    "_fetch_deadline": 30,
-    "prom_offers": 12
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     28
-    ],
-    [
-     "heavy:аудіокниги",
-     28
-    ],
-    [
-     "heavy:кіномэтч",
-     28
-    ],
-    [
-     "heavy:пп-страви",
-     28
-    ],
-    [
-     "heavy:фантазія тижня",
-     28
-    ],
-    [
-     "heavy:prom.ua",
-     28
-    ],
-    [
-     "tail",
-     106
-    ],
-    [
-     "save",
-     106
-    ]
-   ]
-  },
-  {
    "t": "15.12 00:47",
    "run": "49412095418",
    "ev": "workflow_dispatch",
@@ -6318,6 +6237,42 @@
     [
      "save",
      14
+    ]
+   ]
+  },
+  {
+   "t": "15.12 04:08",
+   "run": "49443814753",
+   "ev": "workflow_dispatch",
+   "sec": 170,
+   "ok": true,
+   "heavy": [],
+   "hot": {
+    "collect_content": 158,
+    "_fetch_deadline": 100,
+    "http_json": 70,
+    "http_text": 32
+   },
+   "self": {
+    "_fetch_deadline": 100,
+    "collect_content": 66
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     167
+    ],
+    [
+     "tail",
+     167
+    ],
+    [
+     "save",
+     167
     ]
    ]
   }
