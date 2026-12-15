@@ -1507,6 +1507,11 @@ GEMINI_BLOCK: dict = {}                               # {модель: до як
 # 🧮 Бюджет Gemini на добу для «ненажерливих» збірок: щоб іграшки й подібне не з'їдали денний ліміт до того,
 #    як свої матеріали зберуть 18+ (статті, каталог поз), Секс-освіта, English тощо. Доба — від скидання ліміту (~10:00 Київ).
 GEM_CAP = {"toys_build": 5, "toys_news": 3, "toy_catalog_build": 3, "toys_verify": 2, "aroma_monthly": 5, "sizes_build": 3, "ideas_build": 4, "quiz_refresh": 3}   # 12.12: безкоштовний ліміт малий — лишаємо запас освіті 18+ і перекладам
+GEM_LITE = {"gemini-flash-lite-latest"}               # легкі моделі: більша квота, ніж 20 запитів/добу в основних
+GEM_LOW = {"kino_pool_refresh", "ideas_build", "sizes_build", "quiz_refresh", "toys_build", "toys_news", "toy_catalog_build",
+           "toys_verify", "aroma_monthly", "recipes_refresh", "review_summaries"}   # 15.12: основні моделі мають лише 20 запитів/добу
+                                                      # на ключ (e429: RequestsPerDayPerProjectPerModel-FreeTier, quotaValue 20) —
+                                                      # бережемо їх для Секс-освіти, перекладів, статей; другорядне — на flash-lite/Gemma
 GEM_TIME: dict = {}                                   # задача → секунд очікування Gemini в цьому запуску
 GEM_USED: dict = {}                                   # {"day": "YYYY-MM-DD", "n": {збірка: викликів}}
 CUR_JOB: list = []                                    # стек поточних збірок (_bj_wrap)
@@ -1561,7 +1566,10 @@ def _gemini_core(prompt: str, json_mode: bool = False, relaxed: bool = False, ma
     g_empty = 0
     g_t0 = _time.time()                          # ⏱ 13.12: один виклик (Gemma × 2 ключі × 3 спроби по 90 с) з'їв 384 с запуску
     g_dl = min(150, max(30, 560 - (g_t0 - RUN_T0) - 120), max(20, 170 - GEM_TIME.get(job or "?", 0)))   #    → загальний дедлайн на виклик, з запасом на збереження запуску
-    for gkey, model in [(k_, m_) for k_ in keys for m_ in GEMINI_MODELS]:   # фоновий ключ → основний; у кожного — свої моделі й ліміти
+    models = GEMINI_MODELS
+    if job in GEM_LOW and any(m_ in GEM_LITE or m_.startswith("gemma") for m_ in GEMINI_MODELS):
+        models = [m_ for m_ in GEMINI_MODELS if m_ in GEM_LITE or m_.startswith("gemma")]   # 💡 другорядне — лише легкі моделі
+    for gkey, model in [(k_, m_) for k_ in keys for m_ in models]:   # фоновий ключ → основний; у кожного — свої моделі й ліміти
         bk = f"{gkey[-6:]}:{model}"
         if blocked.get(bk, "") > datetime.now(TZ).isoformat():
             continue                                 # денний ліміт моделі на цьому ключі вичерпано
