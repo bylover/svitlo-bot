@@ -779,7 +779,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-15T09:05:53.920147+02:00",
+ "gh_beat": "2026-12-15T09:10:58.567167+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3065,8 +3065,8 @@
    "note": ""
   },
   "🎵 Музика": {
-   "at": "15.12 09:06",
-   "ts": 1797318363,
+   "at": "15.12 09:12",
+   "ts": 1797318726,
    "ok": true,
    "note": ""
   },
@@ -3209,8 +3209,8 @@
    "note": "208 постів"
   },
   "🔥 Тренди Google": {
-   "at": "15.12 06:07",
-   "ts": 1797307631,
+   "at": "15.12 09:11",
+   "ts": 1797318719,
    "ok": true,
    "note": "10 у RSS"
   },
@@ -29732,7 +29732,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "905b1ef58665",
+  "gs": "05cb7c1f273e",
   "quiz_pool.json": "9f3f1f1e161d",
   "fact.png": "3d41f00830fd",
   "sexed.json": "2bb653b4745e",
@@ -52770,7 +52770,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-15",
  "silpo_week": "2026-50",
- "sbm_at": 1797318359.1192915,
+ "sbm_at": 1797318664.2736259,
  "sbm_hist": [
   [
    "12:30",
@@ -56289,7 +56289,7 @@
  "warned": "2026-11-13",
  "toyn_week": "202651",
  "toys_v": 3,
- "toys_last": 1797317472.7784965,
+ "toys_last": 1797318721.4313831,
  "toy_ban": [],
  "aro_v": 2,
  "arob_v": 2,
@@ -56321,7 +56321,7 @@
   "anal": 1797065201.4791868,
   "lubes": 1796889848.7737277,
   "vib": 1796964053.3790784,
-  "new": 1797317472.7784975,
+  "new": 1797318721.4313838,
   "puls": 1797237057.2060523,
   "prost": 1796421361.3853776,
   "strap": 1796858208.466241,
@@ -56437,7 +56437,7 @@
   "UCb5z8rkQv3jTo14UTC4__dA": "2026-12-14"
  },
  "fest_fail": 1797290466.3578024,
- "gtr_at": 1797307566.9550793,
+ "gtr_at": 1797318664.2736747,
  "gq_at": 1797264657.8630853,
  "ideas_at": {
   "wife": 1796722291.482855,
@@ -56608,10 +56608,10 @@
    ]
   },
   "🎵 Музика": {
-   "t": "15.12 09:06",
-   "ts": 1797318363,
+   "t": "15.12 09:12",
+   "ts": 1797318726,
    "ok": true,
-   "d": 2.5,
+   "d": 2.6,
    "l": [
     "Музика: жанрів зі знімком сьогодні 31, треків 5578"
    ]
@@ -56755,14 +56755,12 @@
    ]
   },
   "🔎 Тренди Google": {
-   "t": "15.12 06:07",
-   "ts": 1797307631,
+   "t": "15.12 09:11",
+   "ts": 1797318719,
    "ok": true,
-   "d": 64.5,
+   "d": 55.3,
    "l": [
-    "Gemini gemma-4-31b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n ",
-    "Gemini gemma-4-31b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n ",
-    "🔥 Тренди Google: у RSS 10, нових 6 · за тиждень 433 · в архіві 688 · сфера від ШІ 688, за словами 0"
+    "🔥 Тренди Google: у RSS 10, нових 7 · за тиждень 433 · в архіві 695 · сфера від ШІ 695, за словами 0"
    ]
   },
   "🧵 Threads UA": {
@@ -57214,7 +57212,7 @@
    "toys_build": 13,
    "ideas_build": 32,
    "kino_pool_refresh": 116,
-   "gtr_build": 23,
+   "gtr_build": 24,
    "en_live_fill": 12,
    "sizes_build": 18,
    "recipes_refresh": 1,
@@ -57227,7 +57225,7 @@
    "toys_build|gemini-flash-lite-latest": 1,
    "kino_pool_refresh|gemma-4-31b-it": 4,
    "kino_pool_refresh|gemma-4-26b-a4b-it": 2,
-   "gtr_build|gemma-4-31b-it": 5,
+   "gtr_build|gemma-4-31b-it": 6,
    "recipes_refresh|gemma-4-31b-it": 1,
    "gtr_build|gemma-4-26b-a4b-it": 1
   }
