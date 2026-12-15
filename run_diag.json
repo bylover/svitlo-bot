@@ -7219,27 +7219,25 @@
    ]
   },
   {
-   "t": "15.12 10:12",
-   "run": "49493966154",
+   "t": "15.12 10:17",
+   "run": "49494769811",
    "ev": "workflow_dispatch",
-   "sec": 390,
+   "sec": 296,
    "ok": true,
    "heavy": [],
    "hot": {
-    "_fetch_deadline": 310,
-    "http_json": 274,
-    "toys_build": 214,
-    "_gemini_core": 208,
-    "gemini": 208,
-    "collect_content": 162,
-    "ai_selfcheck": 104,
-    "http_text": 38,
-    "channel_posts": 6
+    "_fetch_deadline": 230,
+    "http_json": 198,
+    "sizes_build": 168,
+    "_gemini_core": 168,
+    "gemini": 168,
+    "collect_content": 118,
+    "http_text": 32
    },
    "self": {
-    "_fetch_deadline": 310,
-    "collect_content": 66,
-    "_gemini_core": 12
+    "_fetch_deadline": 230,
+    "collect_content": 60,
+    "_gemini_core": 6
    },
    "ph": [
     [
@@ -7248,15 +7246,15 @@
     ],
     [
      "pre-heavy",
-     387
+     294
     ],
     [
      "tail",
-     387
+     294
     ],
     [
      "save",
-     387
+     294
     ]
    ]
   }
