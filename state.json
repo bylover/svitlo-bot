@@ -779,7 +779,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-15T10:40:54.164043+02:00",
+ "gh_beat": "2026-12-15T10:45:53.242943+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -794,7 +794,7 @@
   "emergency": false,
   "city_emergency": false,
   "city_text": "Повідомити про аварійні ситуації",
-  "checked": "2026-12-15T10:32:58.202832+02:00",
+  "checked": "2026-12-15T10:43:02.346475+02:00",
   "street_vi": 0,
   "planned": false
  },
@@ -29708,7 +29708,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "05816e7b3364",
+  "gs": "19f96d9fbf88",
   "quiz_pool.json": "9f3f1f1e161d",
   "fact.png": "3d41f00830fd",
   "sexed.json": "2bb653b4745e",
@@ -52746,7 +52746,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-15",
  "silpo_week": "2026-50",
- "sbm_at": 1797324058.3623207,
+ "sbm_at": 1797324358.3163931,
  "sbm_hist": [
   [
    "12:30",
@@ -56422,7 +56422,7 @@
   "dad": 1796726458.9949214,
   "k03": 1796727674.7284834,
   "k47": 1796729117.2737195,
-  "k812": 1796700064.2306163,
+  "k812": 1796730535.0925004,
   "teen": 1796701555.7457452,
   "gf": 1796702801.190142,
   "fr": 1796704259.0582821,
@@ -56439,7 +56439,7 @@
   "souv": 1796718963.669263,
   "blk": 1796720797.189265
  },
- "ideas_t": 1797322937.9789488,
+ "ideas_t": 1797324358.3165348,
  "rz_off": 1796742086.7442734,
  "content_at": 1797322534.8090973,
  "ideas_lim_note": "2026-12-09",
@@ -56758,14 +56758,14 @@
    ]
   },
   "✨ Подарунки й покупки": {
-   "t": "15.12 10:25",
-   "ts": 1797323117,
+   "t": "15.12 10:48",
+   "ts": 1797324535,
    "ok": true,
-   "d": 179.3,
+   "d": 176.8,
    "l": [
-    "Gemini gemma-4-26b-a4b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL",
+    "Gemini gemma-4-26b-a4b-it: The read operation timed out",
     "Запасна модель: The read operation timed out",
-    "✨ Ідеї «🧸 Дитині 4–7»: ШІ дав 0 ідей (денний ліміт Gemini) — лишаю минулий список"
+    "✨ Ідеї «🧒 Дитині 8–12»: ШІ дав 0 ідей (денний ліміт Gemini) — лишаю минулий список"
    ]
   },
   "📏 Розміри брендів": {
@@ -57183,11 +57183,11 @@
   "day": "2026-12-15",
   "n": {
    "sizes_build": 1,
-   "ideas_build": 1
+   "ideas_build": 2
   },
   "req": {
    "sizes_build": 14,
-   "ideas_build": 5
+   "ideas_build": 13
   },
   "ok": {}
  },
