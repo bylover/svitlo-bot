@@ -11756,6 +11756,8 @@ def main() -> None:
     cleanup_expired(st)
     cut_ = (datetime.now(TZ).date() - timedelta(days=30)).isoformat()
     OMDB_CACHE.update({k: v for k, v in (st.get("omdb_cache") or {}).items() if len(v) > 3 and v[3] >= cut_})
+    if st.get("gem_block_v") != 2:                    # 15.12: старі «добові» блоки могли стати через випадковий 429 — знімаємо один раз;
+        st["gem_block"], st["gem_block_v"] = {}, 2      #   справжній денний ліміт (PerDay) поставить блок знову
     GEMINI_BLOCK.update(st.get("gem_block") or {})
     GEM_USED.update(st.get("gem_used") or {})
     YT_SQ.update(st.get("yt_sq") or {})
