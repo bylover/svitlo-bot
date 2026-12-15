@@ -7256,16 +7256,12 @@
    ]
   },
   {
-   "t": "15.12 08:06",
-   "run": "49475600781",
+   "t": "15.12 08:11",
+   "run": "49476306862",
    "ev": "workflow_dispatch",
-   "sec": 317,
+   "sec": 320,
    "ok": true,
    "heavy": [
-    [
-     "prom.ua",
-     0
-    ],
     [
      "youtube канали",
      0
@@ -7296,24 +7292,24 @@
     ],
     [
      "найкращі аромати й догляд",
-     2
+     1
     ]
    ],
    "hot": {
     "kino_pool_refresh": 300,
-    "_fetch_deadline": 184,
-    "http_json": 180,
-    "gemini": 162,
-    "review_summaries": 162,
-    "_gemini_core": 162,
-    "kino_page": 130,
-    "telegraph_page": 130,
-    "pick_titles": 8,
+    "_fetch_deadline": 188,
+    "http_json": 184,
+    "review_summaries": 164,
+    "gemini": 164,
+    "_gemini_core": 164,
+    "kino_page": 128,
+    "telegraph_page": 128,
     "kino_candidates": 8,
-    "fill": 8
+    "fill": 8,
+    "pick_titles": 8
    },
    "self": {
-    "_fetch_deadline": 184,
+    "_fetch_deadline": 188,
     "telegraph_page": 118,
     "pick_titles": 8,
     "_gemini_core": 6
@@ -7325,59 +7321,55 @@
     ],
     [
      "pre-heavy",
-     12
-    ],
-    [
-     "heavy:prom.ua",
-     12
+     15
     ],
     [
      "heavy:youtube канали",
-     12
+     15
     ],
     [
      "heavy:живий english",
-     12
+     15
     ],
     [
      "heavy:кіно-категорії",
-     12
+     15
     ],
     [
      "heavy:youtube для вас",
-     12
+     15
     ],
     [
      "heavy:режисери",
-     12
+     15
     ],
     [
      "heavy:smm-інструменти",
-     12
+     15
     ],
     [
      "heavy:аромати",
-     12
+     15
     ],
     [
      "heavy:найкращі аромати й догляд",
-     12
+     15
     ],
     [
      "heavy:кіно, пули",
-     14
+     16
     ],
     [
      "tail",
-     314
+     316
     ],
     [
      "save",
-     314
+     316
     ]
    ],
    "hang": {
-    "t": "15.12 08:00",
+    "t": "15.12 08:06",
     "task": "кіно, пули",
     "sec": 300,
     "stack": [
@@ -7637,7 +7629,7 @@
    ]
   },
   {
-   "t": "15.12 08:00",
+   "t": "15.12 08:06",
    "task": "кіно, пули",
    "sec": 300,
    "stack": [
