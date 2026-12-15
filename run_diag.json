@@ -1,42 +1,6 @@
 {
  "runs": [
   {
-   "t": "15.12 22:23",
-   "run": "49638259606",
-   "ev": "workflow_dispatch",
-   "sec": 134,
-   "ok": true,
-   "heavy": [],
-   "hot": {
-    "collect_content": 122,
-    "_fetch_deadline": 66,
-    "http_text": 38,
-    "http_json": 28
-   },
-   "self": {
-    "_fetch_deadline": 66,
-    "collect_content": 66
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     131
-    ],
-    [
-     "tail",
-     131
-    ],
-    [
-     "save",
-     131
-    ]
-   ]
-  },
-  {
    "t": "15.12 22:26",
    "run": "49639273248",
    "ev": "workflow_dispatch",
@@ -6508,6 +6472,48 @@
     [
      "save",
      17
+    ]
+   ]
+  },
+  {
+   "t": "16.12 01:42",
+   "run": "49676067469",
+   "ev": "workflow_dispatch",
+   "sec": 107,
+   "ok": true,
+   "heavy": [],
+   "hot": {
+    "_fetch_deadline": 96,
+    "http_json": 58,
+    "jobs_build": 46,
+    "http_text": 38,
+    "nmt_build": 38,
+    "_gemini_core": 34,
+    "gemini": 34,
+    "_job_rss": 32,
+    "jobs_dirs_build": 28,
+    "channel_posts": 6
+   },
+   "self": {
+    "_fetch_deadline": 96,
+    "_gemini_core": 8
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     104
+    ],
+    [
+     "tail",
+     104
+    ],
+    [
+     "save",
+     104
     ]
    ]
   }
