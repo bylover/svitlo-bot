@@ -1,205 +1,6 @@
 {
  "runs": [
   {
-   "t": "15.12 04:41",
-   "run": "49448716487",
-   "ev": "workflow_dispatch",
-   "sec": 35,
-   "ok": true,
-   "heavy": [
-    [
-     "живий english",
-     0
-    ],
-    [
-     "кіно-категорії",
-     0
-    ],
-    [
-     "youtube для вас",
-     0
-    ],
-    [
-     "режисери",
-     0
-    ],
-    [
-     "smm-інструменти",
-     0
-    ],
-    [
-     "аромати",
-     0
-    ],
-    [
-     "найкращі аромати й догляд",
-     1
-    ],
-    [
-     "фільми 18+",
-     11
-    ],
-    [
-     "секс-освіта",
-     0
-    ],
-    [
-     "вікторина",
-     0
-    ],
-    [
-     "ранковий імпульс",
-     0
-    ],
-    [
-     "музика",
-     2
-    ],
-    [
-     "здоров'я",
-     0
-    ],
-    [
-     "ігри PS5",
-     0
-    ],
-    [
-     "аудіокниги",
-     0
-    ],
-    [
-     "кіномэтч",
-     0
-    ],
-    [
-     "пп-страви",
-     0
-    ],
-    [
-     "фантазія тижня",
-     0
-    ],
-    [
-     "prom.ua",
-     0
-    ],
-    [
-     "youtube канали",
-     0
-    ]
-   ],
-   "hot": {
-    "_fetch_deadline": 24,
-    "http_json": 22,
-    "x18_refresh": 12,
-    "net_status": 10,
-    "stash_gql": 10,
-    "stash_scenes": 10
-   },
-   "self": {
-    "_fetch_deadline": 24,
-    "net_status": 8
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     18
-    ],
-    [
-     "heavy:живий english",
-     18
-    ],
-    [
-     "heavy:кіно-категорії",
-     18
-    ],
-    [
-     "heavy:youtube для вас",
-     18
-    ],
-    [
-     "heavy:режисери",
-     18
-    ],
-    [
-     "heavy:smm-інструменти",
-     18
-    ],
-    [
-     "heavy:аромати",
-     18
-    ],
-    [
-     "heavy:найкращі аромати й догляд",
-     18
-    ],
-    [
-     "heavy:фільми 18+",
-     19
-    ],
-    [
-     "heavy:секс-освіта",
-     30
-    ],
-    [
-     "heavy:вікторина",
-     30
-    ],
-    [
-     "heavy:ранковий імпульс",
-     30
-    ],
-    [
-     "heavy:музика",
-     30
-    ],
-    [
-     "heavy:здоров'я",
-     32
-    ],
-    [
-     "heavy:ігри PS5",
-     32
-    ],
-    [
-     "heavy:аудіокниги",
-     32
-    ],
-    [
-     "heavy:кіномэтч",
-     32
-    ],
-    [
-     "heavy:пп-страви",
-     32
-    ],
-    [
-     "heavy:фантазія тижня",
-     32
-    ],
-    [
-     "heavy:prom.ua",
-     32
-    ],
-    [
-     "heavy:youtube канали",
-     32
-    ],
-    [
-     "tail",
-     32
-    ],
-    [
-     "save",
-     32
-    ]
-   ]
-  },
-  {
    "t": "15.12 04:46",
    "run": "49449416440",
    "ev": "workflow_dispatch",
@@ -7453,6 +7254,142 @@
      190
     ]
    ]
+  },
+  {
+   "t": "15.12 08:06",
+   "run": "49475600781",
+   "ev": "workflow_dispatch",
+   "sec": 317,
+   "ok": true,
+   "heavy": [
+    [
+     "prom.ua",
+     0
+    ],
+    [
+     "youtube канали",
+     0
+    ],
+    [
+     "живий english",
+     0
+    ],
+    [
+     "кіно-категорії",
+     0
+    ],
+    [
+     "youtube для вас",
+     0
+    ],
+    [
+     "режисери",
+     0
+    ],
+    [
+     "smm-інструменти",
+     0
+    ],
+    [
+     "аромати",
+     0
+    ],
+    [
+     "найкращі аромати й догляд",
+     2
+    ]
+   ],
+   "hot": {
+    "kino_pool_refresh": 300,
+    "_fetch_deadline": 184,
+    "http_json": 180,
+    "gemini": 162,
+    "review_summaries": 162,
+    "_gemini_core": 162,
+    "kino_page": 130,
+    "telegraph_page": 130,
+    "pick_titles": 8,
+    "kino_candidates": 8,
+    "fill": 8
+   },
+   "self": {
+    "_fetch_deadline": 184,
+    "telegraph_page": 118,
+    "pick_titles": 8,
+    "_gemini_core": 6
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     12
+    ],
+    [
+     "heavy:prom.ua",
+     12
+    ],
+    [
+     "heavy:youtube канали",
+     12
+    ],
+    [
+     "heavy:живий english",
+     12
+    ],
+    [
+     "heavy:кіно-категорії",
+     12
+    ],
+    [
+     "heavy:youtube для вас",
+     12
+    ],
+    [
+     "heavy:режисери",
+     12
+    ],
+    [
+     "heavy:smm-інструменти",
+     12
+    ],
+    [
+     "heavy:аромати",
+     12
+    ],
+    [
+     "heavy:найкращі аромати й догляд",
+     12
+    ],
+    [
+     "heavy:кіно, пули",
+     14
+    ],
+    [
+     "tail",
+     314
+    ],
+    [
+     "save",
+     314
+    ]
+   ],
+   "hang": {
+    "t": "15.12 08:00",
+    "task": "кіно, пули",
+    "sec": 300,
+    "stack": [
+     "check.py:12958 <module> | main()",
+     "check.py:12444 main | fn_()",
+     "check.py:12410 <lambda> | heavy = [(\"кіно, пули\", lambda: kino_pool_refresh(st, now)), (\"фільми 18+\", lambda: x18_refresh(st, now)),",
+     "check.py:12892 run | return fn(*a, **k)",
+     "check.py:1412 kino_pool_refresh | it[\"page\"] = kino_page(st, it)",
+     "check.py:1142 kino_page | return telegraph_page(st, f\"{title} ({year})\", nodes)",
+     "check.py:1064 telegraph_page | _time.sleep(min(int(m_.group(1)) + 1, 5) if m_ else 1)"
+    ]
+   }
   }
  ],
  "hangs": [
@@ -7687,6 +7624,20 @@
   },
   {
    "t": "15.12 01:31",
+   "task": "кіно, пули",
+   "sec": 300,
+   "stack": [
+    "check.py:12958 <module> | main()",
+    "check.py:12444 main | fn_()",
+    "check.py:12410 <lambda> | heavy = [(\"кіно, пули\", lambda: kino_pool_refresh(st, now)), (\"фільми 18+\", lambda: x18_refresh(st, now)),",
+    "check.py:12892 run | return fn(*a, **k)",
+    "check.py:1412 kino_pool_refresh | it[\"page\"] = kino_page(st, it)",
+    "check.py:1142 kino_page | return telegraph_page(st, f\"{title} ({year})\", nodes)",
+    "check.py:1064 telegraph_page | _time.sleep(min(int(m_.group(1)) + 1, 5) if m_ else 1)"
+   ]
+  },
+  {
+   "t": "15.12 08:00",
    "task": "кіно, пули",
    "sec": 300,
    "stack": [
