@@ -1048,8 +1048,17 @@ TGPH_FAIL = {"n": 0}
 
 
 def telegraph_page(st: dict, title: str, nodes: list) -> str | None:
+    """Обгортка: рахує час на Telegraph за запуск (бюджет 60 с — див. _telegraph_core)."""
+    t0 = _time.time()
+    try:
+        return _telegraph_core(st, title, nodes)
+    finally:
+        TGPH_FAIL["sec"] = TGPH_FAIL.get("sec", 0) + (_time.time() - t0)
+
+
+def _telegraph_core(st: dict, title: str, nodes: list) -> str | None:
     """Сторінка Telegraph (відкривається в Telegram як Instant View)."""
-    if TGPH_FAIL["n"] >= 2:                           # Telegraph двічі не відповів у цьому запуску — без сторінок до наступного
+    if TGPH_FAIL["n"] >= 2 or TGPH_FAIL.get("sec", 0) > 60:   # 2 збої або >60 с на Telegraph за запуск — без сторінок до наступного
         return None
     try:
         if not st.get("tgph"):
@@ -1546,12 +1555,12 @@ def _gemini_core(prompt: str, json_mode: bool = False, relaxed: bool = False, ma
             "HARM_CATEGORY_SEXUALLY_EXPLICIT", "HARM_CATEGORY_HARASSMENT",
             "HARM_CATEGORY_HATE_SPEECH", "HARM_CATEGORY_DANGEROUS_CONTENT")]
     blocked = GEMINI_BLOCK
-    if GEM_TIME.get(job or "?", 0) > 150:       # ⏱ 14.12: ПП-страви робили кілька викликів по ~2 хв → разом 5+ хв і сторож.
+    if GEM_TIME.get(job or "?", 0) > 140:       # ⏱ 14.12: ПП-страви робили кілька викликів по ~2 хв → разом 5+ хв і сторож.
         print(f"⏱ Gemini: задача «{job or '?'}» вже чекала ШІ {GEM_TIME[job or '?']:.0f} с за запуск — решту відкладено")
         return None                              #    Тепер на задачу — не більше ~150 с очікування ШІ за запуск.
     g_empty = 0
     g_t0 = _time.time()                          # ⏱ 13.12: один виклик (Gemma × 2 ключі × 3 спроби по 90 с) з'їв 384 с запуску
-    g_dl = min(150, max(30, 560 - (g_t0 - RUN_T0) - 120))   #    → загальний дедлайн на виклик, з запасом на збереження запуску
+    g_dl = min(150, max(30, 560 - (g_t0 - RUN_T0) - 120), max(20, 170 - GEM_TIME.get(job or "?", 0)))   #    → загальний дедлайн на виклик, з запасом на збереження запуску
     for gkey, model in [(k_, m_) for k_ in keys for m_ in GEMINI_MODELS]:   # фоновий ключ → основний; у кожного — свої моделі й ліміти
         bk = f"{gkey[-6:]}:{model}"
         if blocked.get(bk, "") > datetime.now(TZ).isoformat():
@@ -1606,6 +1615,11 @@ def _gemini_core(prompt: str, json_mode: bool = False, relaxed: bool = False, ma
                         continue
                     blocked[bk] = (datetime.now(TZ) + timedelta(minutes=2)).isoformat()   # пауза 2 хв, а не до ранку
                     break
+                if e.code == 429:                         # 🧪 текст 429 — для діагностики (останні 5)
+                    GEM_USED["e429"] = ((GEM_USED.get("e429") or []) + [f"{model}: {re.sub(r'\s+', ' ', msg)[-260:]}"])[-5:]
+                if e.code == 429 and not re.search(r"per_?day|perday|daily", msg, re.I):
+                    blocked[bk] = (datetime.now(TZ) + timedelta(minutes=30)).isoformat()   # 15.12: 429 без «PerDay» (перевантаження/
+                    break                                 #   загальне «resource exhausted») блокував модель до ранку → увесь Gemini падав до обіду
                 if e.code == 429 and "quota" in msg.lower():  # ліміт на добу — не чіпаємо до ~10:00 (Київ)
                     nxt = datetime.now(TZ).replace(hour=10, minute=5, second=0, microsecond=0)
                     if nxt <= datetime.now(TZ):
