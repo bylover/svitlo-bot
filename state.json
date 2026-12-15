@@ -781,7 +781,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-15T15:07:09.324570+02:00",
+ "gh_beat": "2026-12-15T15:11:09.061776+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3038,8 +3038,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "15.12 15:09",
-   "ts": 1797340169,
+   "at": "15.12 15:12",
+   "ts": 1797340355,
    "ok": true,
    "note": ""
   },
@@ -3140,44 +3140,44 @@
    "note": ""
   },
   "живий english": {
-   "at": "15.12 15:07",
-   "ts": 1797340072,
+   "at": "15.12 15:11",
+   "ts": 1797340275,
    "ok": true,
    "note": ""
   },
   "кіно-категорії": {
-   "at": "15.12 15:07",
-   "ts": 1797340072,
+   "at": "15.12 15:11",
+   "ts": 1797340275,
    "ok": true,
    "note": ""
   },
   "youtube для вас": {
-   "at": "15.12 15:07",
-   "ts": 1797340072,
+   "at": "15.12 15:11",
+   "ts": 1797340275,
    "ok": true,
    "note": ""
   },
   "режисери": {
-   "at": "15.12 15:07",
-   "ts": 1797340072,
+   "at": "15.12 15:11",
+   "ts": 1797340275,
    "ok": true,
    "note": ""
   },
   "smm-інструменти": {
-   "at": "15.12 15:07",
-   "ts": 1797340072,
+   "at": "15.12 15:11",
+   "ts": 1797340275,
    "ok": true,
    "note": ""
   },
   "найкращі аромати й догляд": {
-   "at": "15.12 15:07",
-   "ts": 1797340072,
+   "at": "15.12 15:11",
+   "ts": 1797340276,
    "ok": true,
    "note": ""
   },
   "аромати": {
-   "at": "15.12 15:07",
-   "ts": 1797340072,
+   "at": "15.12 15:11",
+   "ts": 1797340275,
    "ok": true,
    "note": ""
   },
@@ -15016,7 +15016,8 @@
  "subs": "iIja4nHufWu7m7s8iWBH5/nde81WrjQxl3xI+4YkXgowwmdQTz4ecF5Asb6X+ZmTwjjnsktRoz/OP53BRxHgFuAyp9aJs9ZVpHlVPZ4v3sdfCeOLPcUY6Ff6R4wwAWY7Em+ILVlvIP9aBLnWQZRuUhJPk7ngU7huCRT2FvztPo4a5MWkOzK8xe+P6oEwrxIu601ChyFX84K7O8hRcnKgpYE1GxSo3JUYpwQl1tU=",
  "gem_block": {
   "Nz9lkQ:gemini-flash-latest": "2026-12-16T10:05:00+02:00",
-  "Nz9lkQ:gemini-3.8-flash": "2026-12-16T10:05:00+02:00"
+  "Nz9lkQ:gemini-3.8-flash": "2026-12-16T10:05:00+02:00",
+  "Nz9lkQ:gemini-4-hydrogen": "2026-12-16T10:05:00+02:00"
  },
  "omdb_cache": {
   "tt38589433": [
@@ -29820,10 +29821,28 @@
    79,
    null,
    "2026-12-15"
+  ],
+  "tt14466018": [
+   8.2,
+   null,
+   null,
+   "2026-12-15"
+  ],
+  "tt6340304": [
+   6.2,
+   null,
+   null,
+   "2026-12-15"
+  ],
+  "tt6809396": [
+   7.8,
+   null,
+   null,
+   "2026-12-15"
   ]
  },
  "pushed_h": {
-  "gs": "f6de717926de",
+  "gs": "e4c0e14ee82b",
   "quiz_pool.json": "ab9db95a77b3",
   "fact.png": "3d41f00830fd",
   "sexed.json": "2bb653b4745e",
@@ -52818,6 +52837,36 @@
    ],
    "ov": "Моніка та Квінсі знають один одного з дитинства. Ще коли їм було по 11, Квінсі був вражений тим, що якесь дівчисько може грати в баскетбол краще, ніж більшість хлопців. Але час минав, вони ставали старшими. І на зміну др",
    "poster": "https://image.tmdb.org/t/p/w500/zNZWNX19FZ5QyedprVM0ldsXFiP.jpg"
+  },
+  "t218344": {
+   "title": "Blue Lights",
+   "year": "2023",
+   "rating": 8.2,
+   "genres": [
+    "Кримінал",
+    "Драма"
+   ],
+   "g": [
+    80,
+    18
+   ],
+   "ov": "Follows rookie police officers working in Belfast, a city in which being a frontline response cop comes with unique pressures and dangers.",
+   "poster": "https://image.tmdb.org/t/p/w500/e0dGmNA9Wory3p526RX6oTpMVbF.jpg"
+  },
+  "t113988": {
+   "title": "Дамер - Чудовисько: Історія Джеффрі Дамера",
+   "year": "2022",
+   "rating": 8.0,
+   "genres": [
+    "Кримінал",
+    "Драма"
+   ],
+   "g": [
+    80,
+    18
+   ],
+   "ov": "Протягом більш ніж десяти років Джеффрі Дамер убивав людей. Його жертвами стали 17 підлітків і молодих чоловіків. Як йому вдавалося так довго уникати арешту?",
+   "poster": "https://image.tmdb.org/t/p/w500/Y7jcqlMRg41GtwA3vzjYJlLMK4.jpg"
   }
  },
  "cofid_pushed": "07.12.2026",
@@ -52944,7 +52993,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-15",
  "silpo_week": "2026-50",
- "sbm_at": 1797340035.616168,
+ "sbm_at": 1797340273.397957,
  "sbm_hist": [
   [
    "12:30",
@@ -56473,7 +56522,7 @@
  "nmt_last": 1797340067.7360404,
  "kino_v": 2,
  "yt_v": 4,
- "toycat_last": 1797339054.665805,
+ "toycat_last": 1797340274.9334261,
  "toy_la": {
   "dildo": 1796981966.4757893,
   "kegel": 1796880357.7562332,
@@ -56704,14 +56753,14 @@
    ]
   },
   "🍿 Кіно: пули": {
-   "t": "15.12 15:09",
-   "ts": 1797340169,
+   "t": "15.12 15:12",
+   "ts": 1797340355,
    "ok": true,
-   "d": 96.2,
+   "d": 79.2,
    "l": [
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_508'}",
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_498'}",
-    "Кіно: пул «ser_new» — 25 кандидатів"
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_321'}",
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_311'}",
+    "Кіно: пул «ser_crime» — 25 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
@@ -57368,8 +57417,8 @@
   "ser_best": "2026-12-15T14:45:48.625569+02:00",
   "ser_gems": "2026-12-15T14:50:50.209461+02:00",
   "ser_hot": "2026-12-15T14:55:52.112614+02:00",
-  "ser_new": "2026-12-15T15:07:09.392696+02:00",
-  "ser_crime": "2026-12-14T18:25:55.361041+02:00",
+  "ser_new": "2026-12-15T15:00:56.579484+02:00",
+  "ser_crime": "2026-12-15T15:11:09.115572+02:00",
   "ser_comedy": "2026-12-14T18:30:54.112315+02:00",
   "ser_drama": "2026-12-15T01:00:51.174271+02:00",
   "ser_scifi": "2026-12-15T01:10:52.616628+02:00",
@@ -57391,16 +57440,17 @@
    "ideas_build": 25,
    "gtr_build": 6,
    "quiz_refresh": 5,
-   "kino_pool_refresh": 38
+   "kino_pool_refresh": 48
   },
   "ok": {
    "gtr_build|gemma-4-31b-it": 1,
-   "kino_pool_refresh|gemini-4-hydrogen": 4,
-   "kino_pool_refresh|gemini-flash-lite-latest": 6
+   "kino_pool_refresh|gemini-4-hydrogen": 3,
+   "kino_pool_refresh|gemini-flash-lite-latest": 7
   },
   "e429": [
    "gemini-flash-latest: equests\", \"quotaId\": \"GenerateRequestsPerDayPerProjectPerModel-FreeTier\", \"quotaDimensions\": { \"location\": \"global\", \"model\": \"gemini-3.8-flash\" }, \"quotaValue\": \"20\" } ] }, { \"@type\": \"type.googleapis.com/google.rpc.RetryInfo\", \"retryDelay\": \"69175s\" } ] } } ",
-   "gemini-3.8-flash: equests\", \"quotaId\": \"GenerateRequestsPerDayPerProjectPerModel-FreeTier\", \"quotaDimensions\": { \"location\": \"global\", \"model\": \"gemini-3.8-flash\" }, \"quotaValue\": \"20\" } ] }, { \"@type\": \"type.googleapis.com/google.rpc.RetryInfo\", \"retryDelay\": \"68939s\" } ] } } "
+   "gemini-3.8-flash: equests\", \"quotaId\": \"GenerateRequestsPerDayPerProjectPerModel-FreeTier\", \"quotaDimensions\": { \"location\": \"global\", \"model\": \"gemini-3.8-flash\" }, \"quotaValue\": \"20\" } ] }, { \"@type\": \"type.googleapis.com/google.rpc.RetryInfo\", \"retryDelay\": \"68939s\" } ] } } ",
+   "gemini-4-hydrogen: quests\", \"quotaId\": \"GenerateRequestsPerDayPerProjectPerModel-FreeTier\", \"quotaDimensions\": { \"model\": \"gemini-4-hydrogen\", \"location\": \"global\" }, \"quotaValue\": \"20\" } ] }, { \"@type\": \"type.googleapis.com/google.rpc.RetryInfo\", \"retryDelay\": \"67719s\" } ] } } "
   ]
  },
  "thr_note": "2026-12",
