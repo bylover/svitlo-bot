@@ -1,94 +1,6 @@
 {
  "runs": [
   {
-   "t": "15.12 01:36",
-   "run": "49420023238",
-   "ev": "workflow_dispatch",
-   "sec": 321,
-   "ok": true,
-   "heavy": [
-    [
-     "smm-інструменти",
-     0
-    ],
-    [
-     "аромати",
-     0
-    ],
-    [
-     "найкращі аромати й догляд",
-     1
-    ]
-   ],
-   "hot": {
-    "kino_pool_refresh": 300,
-    "_fetch_deadline": 186,
-    "http_json": 182,
-    "_gemini_core": 162,
-    "review_summaries": 162,
-    "gemini": 162,
-    "telegraph_page": 130,
-    "kino_page": 130,
-    "pick_titles": 8,
-    "kino_candidates": 8,
-    "fill": 8
-   },
-   "self": {
-    "_fetch_deadline": 186,
-    "telegraph_page": 118,
-    "_gemini_core": 10,
-    "pick_titles": 6
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     15
-    ],
-    [
-     "heavy:smm-інструменти",
-     15
-    ],
-    [
-     "heavy:аромати",
-     15
-    ],
-    [
-     "heavy:найкращі аромати й догляд",
-     15
-    ],
-    [
-     "heavy:кіно, пули",
-     16
-    ],
-    [
-     "tail",
-     316
-    ],
-    [
-     "save",
-     317
-    ]
-   ],
-   "hang": {
-    "t": "15.12 01:31",
-    "task": "кіно, пули",
-    "sec": 300,
-    "stack": [
-     "check.py:12958 <module> | main()",
-     "check.py:12444 main | fn_()",
-     "check.py:12410 <lambda> | heavy = [(\"кіно, пули\", lambda: kino_pool_refresh(st, now)), (\"фільми 18+\", lambda: x18_refresh(st, now)),",
-     "check.py:12892 run | return fn(*a, **k)",
-     "check.py:1412 kino_pool_refresh | it[\"page\"] = kino_page(st, it)",
-     "check.py:1142 kino_page | return telegraph_page(st, f\"{title} ({year})\", nodes)",
-     "check.py:1064 telegraph_page | _time.sleep(min(int(m_.group(1)) + 1, 5) if m_ else 1)"
-    ]
-   }
-  },
-  {
    "t": "15.12 01:38",
    "run": "49420863133",
    "ev": "workflow_dispatch",
@@ -7176,6 +7088,200 @@
     [
      "save",
      24
+    ]
+   ]
+  },
+  {
+   "t": "15.12 04:51",
+   "run": "49450107308",
+   "ev": "workflow_dispatch",
+   "sec": 16,
+   "ok": true,
+   "heavy": [
+    [
+     "youtube для вас",
+     0
+    ],
+    [
+     "режисери",
+     0
+    ],
+    [
+     "smm-інструменти",
+     0
+    ],
+    [
+     "аромати",
+     0
+    ],
+    [
+     "найкращі аромати й догляд",
+     1
+    ],
+    [
+     "фільми 18+",
+     0
+    ],
+    [
+     "секс-освіта",
+     0
+    ],
+    [
+     "вікторина",
+     0
+    ],
+    [
+     "ранковий імпульс",
+     0
+    ],
+    [
+     "музика",
+     1
+    ],
+    [
+     "здоров'я",
+     0
+    ],
+    [
+     "ігри PS5",
+     0
+    ],
+    [
+     "аудіокниги",
+     0
+    ],
+    [
+     "кіномэтч",
+     0
+    ],
+    [
+     "пп-страви",
+     0
+    ],
+    [
+     "фантазія тижня",
+     0
+    ],
+    [
+     "prom.ua",
+     0
+    ],
+    [
+     "youtube канали",
+     0
+    ],
+    [
+     "живий english",
+     0
+    ],
+    [
+     "кіно-категорії",
+     0
+    ]
+   ],
+   "hot": {
+    "_fetch_deadline": 12,
+    "http_json": 10
+   },
+   "self": {
+    "_fetch_deadline": 12
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     10
+    ],
+    [
+     "heavy:youtube для вас",
+     10
+    ],
+    [
+     "heavy:режисери",
+     10
+    ],
+    [
+     "heavy:smm-інструменти",
+     10
+    ],
+    [
+     "heavy:аромати",
+     10
+    ],
+    [
+     "heavy:найкращі аромати й догляд",
+     10
+    ],
+    [
+     "heavy:фільми 18+",
+     11
+    ],
+    [
+     "heavy:секс-освіта",
+     11
+    ],
+    [
+     "heavy:вікторина",
+     11
+    ],
+    [
+     "heavy:ранковий імпульс",
+     11
+    ],
+    [
+     "heavy:музика",
+     11
+    ],
+    [
+     "heavy:здоров'я",
+     13
+    ],
+    [
+     "heavy:ігри PS5",
+     13
+    ],
+    [
+     "heavy:аудіокниги",
+     13
+    ],
+    [
+     "heavy:кіномэтч",
+     13
+    ],
+    [
+     "heavy:пп-страви",
+     13
+    ],
+    [
+     "heavy:фантазія тижня",
+     13
+    ],
+    [
+     "heavy:prom.ua",
+     13
+    ],
+    [
+     "heavy:youtube канали",
+     13
+    ],
+    [
+     "heavy:живий english",
+     13
+    ],
+    [
+     "heavy:кіно-категорії",
+     13
+    ],
+    [
+     "tail",
+     13
+    ],
+    [
+     "save",
+     13
     ]
    ]
   }
