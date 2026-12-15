@@ -781,7 +781,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-16T01:05:57.619902+02:00",
+ "gh_beat": "2026-12-16T01:10:59.033715+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3163,8 +3163,8 @@
    "note": ""
   },
   "живий english": {
-   "at": "16.12 01:06",
-   "ts": 1797375963,
+   "at": "16.12 01:12",
+   "ts": 1797376344,
    "ok": true,
    "note": ""
   },
@@ -30008,7 +30008,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "babf146f6b42",
+  "gs": "1ca750a98962",
   "quiz_pool.json": "ab9db95a77b3",
   "fact.png": "3d41f00830fd",
   "sexed.json": "2bb653b4745e",
@@ -53303,7 +53303,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-16",
  "silpo_week": "2026-50",
- "sbm_at": 1797375960.2544453,
+ "sbm_at": 1797376264.0182476,
  "sbm_hist": [
   [
    "12:30",
@@ -53891,7 +53891,7 @@
   }
  },
  "sbm_grp": {},
- "net_at": 1797375355.4817128,
+ "net_at": 1797376264.0182571,
  "net_asn": {
   "triolan": [
    "13188",
@@ -56829,7 +56829,7 @@
  "aro_sub_s": 5,
  "aro_sub_k": 4,
  "jobs_last": 1797370862.811172,
- "nmt_last": 1797374475.3024151,
+ "nmt_last": 1797376296.65666,
  "kino_v": 2,
  "yt_v": 4,
  "toycat_last": 1797375660.1538622,
@@ -57030,11 +57030,13 @@
    ]
   },
   "🌐 Мережі провайдерів": {
-   "t": "16.12 00:55",
-   "ts": 1797375359,
+   "t": "16.12 01:11",
+   "ts": 1797376295,
    "ok": true,
-   "d": 4.3,
+   "d": 31.7,
    "l": [
+    "Мережі: IODA не встигла за 30 с (8 з 9) — наступна спроба через 30 хв",
+    "Мережі: IODA: IODA не відповіла за 30 с — показано останній успішний стан; повтор через ~30 хв",
     "Мережі: Triolan ok (AS13188), SunNet ok (AS47889), Київстар ok (AS15895), Воля ok (AS25229), Ланет ok (AS39608), Датагруп ok (AS3326), Укртелеком ok (AS6849), Vodafone ok (AS21497), lifecell ok (AS34058)"
    ]
   },
@@ -57378,14 +57380,14 @@
    ]
   },
   "🎓 НМТ": {
-   "t": "16.12 00:41",
-   "ts": 1797374495,
+   "t": "16.12 01:12",
+   "ts": 1797376341,
    "ok": true,
-   "d": 20.6,
+   "d": 44.9,
    "l": [
     "Gemini gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAV",
-    "🎓 українська мова · тест 947: +19 завдань (ШІ дав 25, відповідей на сторінці 0)",
-    "🎓 українська мова · тест 946: +0 завдань (ШІ дав 0, відповідей на сторінці 0)"
+    "🎓 українська мова · тест 945: +24 завдань (ШІ дав 27, відповідей на сторінці 5)",
+    "🎓 українська мова · тест 943: +0 завдань (ШІ дав 0, відповідей на сторінці 0)"
    ]
   },
   "🇬🇧 English": {
@@ -57498,7 +57500,7 @@
   },
   "Ланет": {
    "st": "ok",
-   "at": "16.12 00:55"
+   "at": "16.12 01:10"
   },
   "Датагруп": {
    "st": "ok",
@@ -57781,7 +57783,7 @@
    "gtr_build": 11,
    "quiz_refresh": 5,
    "kino_pool_refresh": 88,
-   "nmt_build": 11,
+   "nmt_build": 14,
    "en_live_fill": 10
   },
   "ok": {
@@ -57790,7 +57792,7 @@
    "kino_pool_refresh|gemini-flash-lite-latest": 15,
    "gtr_build|gemini-flash-lite-latest": 4,
    "kino_pool_refresh|gemma-4-26b-a4b-it": 1,
-   "nmt_build|gemini-flash-lite-latest": 4,
+   "nmt_build|gemini-flash-lite-latest": 6,
    "en_live_fill|gemini-flash-lite-latest": 4
   },
   "e429": [
@@ -57812,7 +57814,7 @@
  },
  "sbm_off_pushed": 1,
  "heavy_to": {},
- "net_pause": 1797361001.0653841,
+ "net_pause": 1797378094.7235353,
  "heavy_to_last": {
   "n": "кіно, пули",
   "t": "15.12 08:06",
