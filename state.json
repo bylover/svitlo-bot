@@ -781,7 +781,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-15T15:11:09.061776+02:00",
+ "gh_beat": "2026-12-15T15:15:54.596357+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -792,11 +792,11 @@
   "groups": [
    "GPV3.1"
   ],
-  "updated": "14:50 15.12.2026",
+  "updated": "15:04 15.12.2026",
   "emergency": false,
   "city_emergency": false,
   "city_text": "Повідомити про аварійні ситуації",
-  "checked": "2026-12-15T15:03:15.580637+02:00",
+  "checked": "2026-12-15T15:13:03.844197+02:00",
   "street_vi": 0,
   "planned": false
  },
@@ -3038,8 +3038,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "15.12 15:12",
-   "ts": 1797340355,
+   "at": "15.12 15:18",
+   "ts": 1797340694,
    "ok": true,
    "note": ""
   },
@@ -3146,38 +3146,38 @@
    "note": ""
   },
   "кіно-категорії": {
-   "at": "15.12 15:11",
-   "ts": 1797340275,
+   "at": "15.12 15:16",
+   "ts": 1797340569,
    "ok": true,
    "note": ""
   },
   "youtube для вас": {
-   "at": "15.12 15:11",
-   "ts": 1797340275,
+   "at": "15.12 15:16",
+   "ts": 1797340569,
    "ok": true,
    "note": ""
   },
   "режисери": {
-   "at": "15.12 15:11",
-   "ts": 1797340275,
+   "at": "15.12 15:16",
+   "ts": 1797340569,
    "ok": true,
    "note": ""
   },
   "smm-інструменти": {
-   "at": "15.12 15:11",
-   "ts": 1797340275,
+   "at": "15.12 15:16",
+   "ts": 1797340569,
    "ok": true,
    "note": ""
   },
   "найкращі аромати й догляд": {
-   "at": "15.12 15:11",
-   "ts": 1797340276,
+   "at": "15.12 15:16",
+   "ts": 1797340570,
    "ok": true,
    "note": ""
   },
   "аромати": {
-   "at": "15.12 15:11",
-   "ts": 1797340275,
+   "at": "15.12 15:16",
+   "ts": 1797340569,
    "ok": true,
    "note": ""
   },
@@ -3188,8 +3188,8 @@
    "note": "208 постів"
   },
   "🔥 Тренди Google": {
-   "at": "15.12 12:17",
-   "ts": 1797329827,
+   "at": "15.12 15:16",
+   "ts": 1797340564,
    "ok": true,
    "note": "10 у RSS"
   },
@@ -15017,7 +15017,10 @@
  "gem_block": {
   "Nz9lkQ:gemini-flash-latest": "2026-12-16T10:05:00+02:00",
   "Nz9lkQ:gemini-3.8-flash": "2026-12-16T10:05:00+02:00",
-  "Nz9lkQ:gemini-4-hydrogen": "2026-12-16T10:05:00+02:00"
+  "Nz9lkQ:gemini-4-hydrogen": "2026-12-16T10:05:00+02:00",
+  "iDpywg:gemini-3.8-flash": "2026-12-16T10:05:00+02:00",
+  "iDpywg:gemini-4-hydrogen": "2026-12-16T10:05:00+02:00",
+  "iDpywg:gemini-flash-latest": "2026-12-16T10:05:00+02:00"
  },
  "omdb_cache": {
   "tt38589433": [
@@ -29839,10 +29842,16 @@
    null,
    null,
    "2026-12-15"
+  ],
+  "tt1600199": [
+   7.6,
+   null,
+   null,
+   "2026-12-15"
   ]
  },
  "pushed_h": {
-  "gs": "e4c0e14ee82b",
+  "gs": "07cc098089f8",
   "quiz_pool.json": "ab9db95a77b3",
   "fact.png": "3d41f00830fd",
   "sexed.json": "2bb653b4745e",
@@ -52993,7 +53002,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-15",
  "silpo_week": "2026-50",
- "sbm_at": 1797340273.397957,
+ "sbm_at": 1797340559.2284887,
  "sbm_hist": [
   [
    "12:30",
@@ -56660,7 +56669,7 @@
   "UCb5z8rkQv3jTo14UTC4__dA": "2026-12-14"
  },
  "fest_fail": 1797290466.3578024,
- "gtr_at": 1797329753.4980047,
+ "gtr_at": 1797340559.2285395,
  "gq_at": 1797264657.8630853,
  "ideas_at": {
   "wife": 1796722291.482855,
@@ -56681,12 +56690,12 @@
   "chem": 1796742656.6207368,
   "care": 1796743892.4049182,
   "kids": 1796745357.3448374,
-  "sport": 1796716558.461162,
+  "sport": 1796746565.41127,
   "car": 1796717758.5147443,
   "souv": 1796718963.669263,
   "blk": 1796720797.189265
  },
- "ideas_t": 1797339356.6463027,
+ "ideas_t": 1797340564.460288,
  "rz_off": 1796742086.7442734,
  "content_at": 1797322534.8090973,
  "ideas_lim_note": "2026-12-09",
@@ -56753,14 +56762,14 @@
    ]
   },
   "🍿 Кіно: пули": {
-   "t": "15.12 15:12",
-   "ts": 1797340355,
+   "t": "15.12 15:18",
+   "ts": 1797340694,
    "ok": true,
-   "d": 79.2,
+   "d": 123.9,
    "l": [
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_321'}",
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_311'}",
-    "Кіно: пул «ser_crime» — 25 кандидатів"
+    "Gemini gemini-flash-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILAB",
+    "Gemini gemini-flash-latest: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+    "Кіно: пул «ser_comedy» — 25 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
@@ -56980,14 +56989,12 @@
    ]
   },
   "🔎 Тренди Google": {
-   "t": "15.12 12:17",
-   "ts": 1797329827,
+   "t": "15.12 15:16",
+   "ts": 1797340564,
    "ok": true,
-   "d": 74.1,
+   "d": 5.2,
    "l": [
-    "Gemini gemma-4-26b-a4b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL",
-    "Gemini gemma-4-31b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n ",
-    "🔥 Тренди Google: у RSS 10, нових 7 · за тиждень 441 · в архіві 702 · сфера від ШІ 702, за словами 0"
+    "🔥 Тренди Google: у RSS 10, нових 7 · за тиждень 449 · в архіві 709 · сфера від ШІ 702, за словами 7"
    ]
   },
   "🧵 Threads UA": {
@@ -57009,12 +57016,12 @@
    ]
   },
   "✨ Подарунки й покупки": {
-   "t": "15.12 14:55",
-   "ts": 1797339357,
+   "t": "15.12 15:16",
+   "ts": 1797340565,
    "ok": true,
-   "d": 0.7,
+   "d": 1.0,
    "l": [
-    "✨ Ідеї «🧸 Для дітей»: ШІ дав 0 ідей (порожня/некоректна відповідь) — лишаю минулий список"
+    "✨ Ідеї «⚽ Спорт і відпочинок»: ШІ дав 0 ідей (порожня/некоректна відповідь) — лишаю минулий список"
    ]
   },
   "📏 Розміри брендів": {
@@ -57419,7 +57426,7 @@
   "ser_hot": "2026-12-15T14:55:52.112614+02:00",
   "ser_new": "2026-12-15T15:00:56.579484+02:00",
   "ser_crime": "2026-12-15T15:11:09.115572+02:00",
-  "ser_comedy": "2026-12-14T18:30:54.112315+02:00",
+  "ser_comedy": "2026-12-15T15:15:54.743227+02:00",
   "ser_drama": "2026-12-15T01:00:51.174271+02:00",
   "ser_scifi": "2026-12-15T01:10:52.616628+02:00",
   "ser_mystery": "2026-12-15T01:15:55.332816+02:00"
@@ -57438,19 +57445,22 @@
   "req": {
    "sizes_build": 20,
    "ideas_build": 25,
-   "gtr_build": 6,
+   "gtr_build": 7,
    "quiz_refresh": 5,
-   "kino_pool_refresh": 48
+   "kino_pool_refresh": 61
   },
   "ok": {
    "gtr_build|gemma-4-31b-it": 1,
    "kino_pool_refresh|gemini-4-hydrogen": 3,
-   "kino_pool_refresh|gemini-flash-lite-latest": 7
+   "kino_pool_refresh|gemini-flash-lite-latest": 8,
+   "gtr_build|gemini-flash-lite-latest": 1
   },
   "e429": [
-   "gemini-flash-latest: equests\", \"quotaId\": \"GenerateRequestsPerDayPerProjectPerModel-FreeTier\", \"quotaDimensions\": { \"location\": \"global\", \"model\": \"gemini-3.8-flash\" }, \"quotaValue\": \"20\" } ] }, { \"@type\": \"type.googleapis.com/google.rpc.RetryInfo\", \"retryDelay\": \"69175s\" } ] } } ",
    "gemini-3.8-flash: equests\", \"quotaId\": \"GenerateRequestsPerDayPerProjectPerModel-FreeTier\", \"quotaDimensions\": { \"location\": \"global\", \"model\": \"gemini-3.8-flash\" }, \"quotaValue\": \"20\" } ] }, { \"@type\": \"type.googleapis.com/google.rpc.RetryInfo\", \"retryDelay\": \"68939s\" } ] } } ",
-   "gemini-4-hydrogen: quests\", \"quotaId\": \"GenerateRequestsPerDayPerProjectPerModel-FreeTier\", \"quotaDimensions\": { \"model\": \"gemini-4-hydrogen\", \"location\": \"global\" }, \"quotaValue\": \"20\" } ] }, { \"@type\": \"type.googleapis.com/google.rpc.RetryInfo\", \"retryDelay\": \"67719s\" } ] } } "
+   "gemini-4-hydrogen: quests\", \"quotaId\": \"GenerateRequestsPerDayPerProjectPerModel-FreeTier\", \"quotaDimensions\": { \"model\": \"gemini-4-hydrogen\", \"location\": \"global\" }, \"quotaValue\": \"20\" } ] }, { \"@type\": \"type.googleapis.com/google.rpc.RetryInfo\", \"retryDelay\": \"67719s\" } ] } } ",
+   "gemini-3.8-flash: equests\", \"quotaId\": \"GenerateRequestsPerDayPerProjectPerModel-FreeTier\", \"quotaDimensions\": { \"location\": \"global\", \"model\": \"gemini-3.8-flash\" }, \"quotaValue\": \"20\" } ] }, { \"@type\": \"type.googleapis.com/google.rpc.RetryInfo\", \"retryDelay\": \"67388s\" } ] } } ",
+   "gemini-4-hydrogen: quests\", \"quotaId\": \"GenerateRequestsPerDayPerProjectPerModel-FreeTier\", \"quotaDimensions\": { \"model\": \"gemini-4-hydrogen\", \"location\": \"global\" }, \"quotaValue\": \"20\" } ] }, { \"@type\": \"type.googleapis.com/google.rpc.RetryInfo\", \"retryDelay\": \"67363s\" } ] } } ",
+   "gemini-flash-latest: equests\", \"quotaId\": \"GenerateRequestsPerDayPerProjectPerModel-FreeTier\", \"quotaDimensions\": { \"model\": \"gemini-3.8-flash\", \"location\": \"global\" }, \"quotaValue\": \"20\" } ] }, { \"@type\": \"type.googleapis.com/google.rpc.RetryInfo\", \"retryDelay\": \"67337s\" } ] } } "
   ]
  },
  "thr_note": "2026-12",
