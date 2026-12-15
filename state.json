@@ -781,7 +781,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-15T15:15:54.596357+02:00",
+ "gh_beat": "2026-12-15T15:20:54.907206+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3038,8 +3038,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "15.12 15:18",
-   "ts": 1797340694,
+   "at": "15.12 15:21",
+   "ts": 1797340915,
    "ok": true,
    "note": ""
   },
@@ -3152,32 +3152,32 @@
    "note": ""
   },
   "youtube для вас": {
-   "at": "15.12 15:16",
-   "ts": 1797340569,
+   "at": "15.12 15:21",
+   "ts": 1797340863,
    "ok": true,
    "note": ""
   },
   "режисери": {
-   "at": "15.12 15:16",
-   "ts": 1797340569,
+   "at": "15.12 15:21",
+   "ts": 1797340863,
    "ok": true,
    "note": ""
   },
   "smm-інструменти": {
-   "at": "15.12 15:16",
-   "ts": 1797340569,
+   "at": "15.12 15:21",
+   "ts": 1797340863,
    "ok": true,
    "note": ""
   },
   "найкращі аромати й догляд": {
-   "at": "15.12 15:16",
-   "ts": 1797340570,
+   "at": "15.12 15:21",
+   "ts": 1797340864,
    "ok": true,
    "note": ""
   },
   "аромати": {
-   "at": "15.12 15:16",
-   "ts": 1797340569,
+   "at": "15.12 15:21",
+   "ts": 1797340863,
    "ok": true,
    "note": ""
   },
@@ -29851,7 +29851,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "07cc098089f8",
+  "gs": "968679a4363b",
   "quiz_pool.json": "ab9db95a77b3",
   "fact.png": "3d41f00830fd",
   "sexed.json": "2bb653b4745e",
@@ -53002,7 +53002,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-15",
  "silpo_week": "2026-50",
- "sbm_at": 1797340559.2284887,
+ "sbm_at": 1797340860.0453527,
  "sbm_hist": [
   [
    "12:30",
@@ -56762,14 +56762,13 @@
    ]
   },
   "🍿 Кіно: пули": {
-   "t": "15.12 15:18",
-   "ts": 1797340694,
+   "t": "15.12 15:21",
+   "ts": 1797340915,
    "ok": true,
-   "d": 123.9,
+   "d": 51.1,
    "l": [
-    "Gemini gemini-flash-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILAB",
-    "Gemini gemini-flash-latest: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
-    "Кіно: пул «ser_comedy» — 25 кандидатів"
+    "Gemini gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAV",
+    "Кіно: пул «ser_drama» — 25 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
@@ -57427,7 +57426,7 @@
   "ser_new": "2026-12-15T15:00:56.579484+02:00",
   "ser_crime": "2026-12-15T15:11:09.115572+02:00",
   "ser_comedy": "2026-12-15T15:15:54.743227+02:00",
-  "ser_drama": "2026-12-15T01:00:51.174271+02:00",
+  "ser_drama": "2026-12-15T15:20:55.049067+02:00",
   "ser_scifi": "2026-12-15T01:10:52.616628+02:00",
   "ser_mystery": "2026-12-15T01:15:55.332816+02:00"
  },
@@ -57447,12 +57446,12 @@
    "ideas_build": 25,
    "gtr_build": 7,
    "quiz_refresh": 5,
-   "kino_pool_refresh": 61
+   "kino_pool_refresh": 63
   },
   "ok": {
    "gtr_build|gemma-4-31b-it": 1,
    "kino_pool_refresh|gemini-4-hydrogen": 3,
-   "kino_pool_refresh|gemini-flash-lite-latest": 8,
+   "kino_pool_refresh|gemini-flash-lite-latest": 9,
    "gtr_build|gemini-flash-lite-latest": 1
   },
   "e429": [
