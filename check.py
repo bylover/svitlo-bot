@@ -7404,14 +7404,15 @@ def silpo_snapshot(st: dict, now: datetime) -> None:
 
 
 def silpo_stores(st: dict, now: datetime) -> dict:
-    """Магазини Сільпо з самовивозом у Києві й Вінниці (для вибору підписниками) — раз на тиждень."""
+    """Магазини Сільпо з самовивозом у Києві, Дніпрі й Вінниці (для вибору підписниками) — раз на тиждень."""
     wk = f"{now:%G-%V}"
-    if (st.get("silpo_stores") or {}).get("week") == wk and (st.get("silpo_stores") or {}).get("v") == 2:
+    if (st.get("silpo_stores") or {}).get("week") == wk and (st.get("silpo_stores") or {}).get("v") == 3:
         return st["silpo_stores"]
     try:
         data = silpo_get("/v1/uk/branches", deliveryType="SelfPickup")
         items = data.get("items") if isinstance(data, dict) else data
-        out = {"week": wk, "v": 2, "kyiv": [], "vin": [], "kyiv_dl": [], "vin_dl": []}
+        out = {"week": wk, "v": 3, "kyiv": [], "vin": [], "dnipro": [], "kyiv_dl": [], "vin_dl": [], "dnipro_dl": []}
+        cmap = {"Київ": "kyiv", "Вінниця": "vin", "Дніпро": "dnipro"}
         try:                                          # 🚚 окремий список — магазини (склади), що обслуговують доставку
             dd = silpo_get("/v1/uk/branches", deliveryType="DeliveryHome")
             for b in (dd.get("items") if isinstance(dd, dict) else dd) or []:
@@ -7420,8 +7421,8 @@ def silpo_stores(st: dict, now: datetime) -> dict:
                     ll = [round(float(b.get("latitude")), 5), round(float(b.get("longitude")), 5)]
                 except Exception:
                     ll = [0, 0]
-                if bid and addr and city.strip() in ("Київ", "Вінниця"):
-                    out["kyiv_dl" if city.strip() == "Київ" else "vin_dl"].append([bid, addr, *ll])
+                if bid and addr and city.strip() in cmap:
+                    out[cmap[city.strip()] + "_dl"].append([bid, addr, *ll])
         except Exception as e:
             print(f"Сільпо, магазини доставки: {err_text(e)[:80]}")
         for b in items or []:
@@ -7432,13 +7433,11 @@ def silpo_stores(st: dict, now: datetime) -> dict:
                 ll = [round(float(b.get("latitude")), 5), round(float(b.get("longitude")), 5)]
             except Exception:
                 ll = [0, 0]
-            if city.strip() == "Київ":
-                out["kyiv"].append([bid, addr, *ll])
-            elif city.strip() == "Вінниця":
-                out["vin"].append([bid, addr, *ll])
-        for k in ("kyiv", "vin", "kyiv_dl", "vin_dl"):
+            if city.strip() in cmap:
+                out[cmap[city.strip()]].append([bid, addr, *ll])
+        for k in ("kyiv", "vin", "dnipro", "kyiv_dl", "vin_dl", "dnipro_dl"):
             out[k].sort(key=lambda x: x[1])
-        print(f"Сільпо: магазинів (самовивіз) — Київ {len(out['kyiv'])}, Вінниця {len(out['vin'])}; доставки — Київ {len(out['kyiv_dl'])}, Вінниця {len(out['vin_dl'])}")
+        print(f"Сільпо: магазинів (самовивіз) — Київ {len(out['kyiv'])}, Дніпро {len(out['dnipro'])}, Вінниця {len(out['vin'])}; доставки — Київ {len(out['kyiv_dl'])}, Вінниця {len(out['vin_dl'])}")
         st["silpo_stores"] = out
     except Exception as e:
         print(f"Сільпо, список магазинів: {err_text(e)[:100]}")
@@ -11983,7 +11982,7 @@ def main() -> None:
                            else "💡 Графік за вашою адресою — у меню «💡 Світло».", primary, None))
         elif cmd in ("/pogoda", "/погода"):
             _pc = (PROF.get(cid) or {}).get("city")
-            direct.append((cid, (weather_for(now) if primary else weather_for(now, *((49.233, 28.468, "Вінниця") if _pc == "vin" else (50.4501, 30.5234, "Київ")))) or "Не вдалося отримати прогноз, спробуйте пізніше.",
+            direct.append((cid, (weather_for(now) if primary else weather_for(now, *((49.233, 28.468, "Вінниця") if _pc == "vin" else (48.465, 35.046, "Дніпро") if _pc == "dnipro" else (50.4501, 30.5234, "Київ")))) or "Не вдалося отримати прогноз, спробуйте пізніше.",
                            False, WX3_KB))
         elif cmd in ("/kino", "/кіно"):
             kino_req.append(cid)
@@ -12036,7 +12035,7 @@ def main() -> None:
     def wx_default(c: str, p_: dict):                 # без району: основним — їхня адреса (секрети), підписникам — центр їхнього міста (не чужа адреса)
         if c in family:
             return None
-        return ("loc", "Вінниця", 49.233, 28.468) if p_.get("city") == "vin" else ("loc", "Київ", 50.4501, 30.5234)
+        return ("loc", "Вінниця", 49.233, 28.468) if p_.get("city") == "vin" else ("loc", "Дніпро", 48.465, 35.046) if p_.get("city") == "dnipro" else ("loc", "Київ", 50.4501, 30.5234)
     def due_at(c: str, key: str, default: int) -> bool:
         p_ = PROF.get(c) or {}
         h = p_.get(key, default)
@@ -12643,7 +12642,7 @@ def main() -> None:
         direct_m.append((c, st.get("silpo_last") or "🛒 Не вдалося отримати акції Сільпо, спробуйте пізніше.", None))
     # етап 2b: магазини підписників — свій топ акцій (до 6 різних магазинів)
     stores = silpo_stores(st, now)
-    names = {x[0]: x[1] for city in ("kyiv", "vin", "kyiv_dl", "vin_dl") for x in stores.get(city, [])}
+    names = {x[0]: x[1] for city in ("kyiv", "vin", "dnipro", "kyiv_dl", "vin_dl", "dnipro_dl") for x in stores.get(city, [])}
     main_id = (st.get("silpo_branch") or {}).get("id")
     sub_store = {c: silpo_choice(PROF.get(c))[2] for c in subs if (PROF.get(c) or {}).get("silpo")}   # ключ = магазин + режим
     key_info = {silpo_choice(PROF.get(c))[2]: silpo_choice(PROF.get(c)) for c in subs if (PROF.get(c) or {}).get("silpo")}
