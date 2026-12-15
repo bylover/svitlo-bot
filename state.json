@@ -779,7 +779,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-15T07:45:51.643219+02:00",
+ "gh_beat": "2026-12-15T07:50:52.485785+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3035,8 +3035,8 @@
    "note": ""
   },
   "пп-страви": {
-   "at": "15.12 07:45",
-   "ts": 1797313559,
+   "at": "15.12 07:51",
+   "ts": 1797313860,
    "ok": true,
    "note": ""
   },
@@ -3059,8 +3059,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "15.12 07:49",
-   "ts": 1797313769,
+   "at": "15.12 07:54",
+   "ts": 1797314055,
    "ok": true,
    "note": ""
   },
@@ -3131,14 +3131,14 @@
    "note": ""
   },
   "prom.ua": {
-   "at": "15.12 07:45",
-   "ts": 1797313559,
+   "at": "15.12 07:51",
+   "ts": 1797313860,
    "ok": true,
    "note": ""
   },
   "фантазія тижня": {
-   "at": "15.12 07:45",
-   "ts": 1797313559,
+   "at": "15.12 07:51",
+   "ts": 1797313860,
    "ok": true,
    "note": ""
   },
@@ -3155,50 +3155,50 @@
    "note": ""
   },
   "youtube канали": {
-   "at": "15.12 07:45",
-   "ts": 1797313559,
+   "at": "15.12 07:51",
+   "ts": 1797313860,
    "ok": true,
    "note": ""
   },
   "живий english": {
-   "at": "15.12 07:45",
-   "ts": 1797313559,
+   "at": "15.12 07:51",
+   "ts": 1797313860,
    "ok": true,
    "note": ""
   },
   "кіно-категорії": {
-   "at": "15.12 07:45",
-   "ts": 1797313559,
+   "at": "15.12 07:51",
+   "ts": 1797313860,
    "ok": true,
    "note": ""
   },
   "youtube для вас": {
-   "at": "15.12 07:45",
-   "ts": 1797313559,
+   "at": "15.12 07:51",
+   "ts": 1797313860,
    "ok": true,
    "note": ""
   },
   "режисери": {
-   "at": "15.12 07:45",
-   "ts": 1797313559,
+   "at": "15.12 07:51",
+   "ts": 1797313860,
    "ok": true,
    "note": ""
   },
   "smm-інструменти": {
-   "at": "15.12 07:45",
-   "ts": 1797313559,
+   "at": "15.12 07:51",
+   "ts": 1797313860,
    "ok": true,
    "note": ""
   },
   "найкращі аромати й догляд": {
-   "at": "15.12 07:46",
-   "ts": 1797313560,
+   "at": "15.12 07:51",
+   "ts": 1797313861,
    "ok": true,
    "note": ""
   },
   "аромати": {
-   "at": "15.12 07:45",
-   "ts": 1797313559,
+   "at": "15.12 07:51",
+   "ts": 1797313860,
    "ok": true,
    "note": ""
   },
@@ -29723,10 +29723,16 @@
    null,
    null,
    "2026-12-15"
+  ],
+  "tt0468795": [
+   7.5,
+   88,
+   74,
+   "2026-12-15"
   ]
  },
  "pushed_h": {
-  "gs": "2b2418299245",
+  "gs": "5db405b07288",
   "quiz_pool.json": "9f3f1f1e161d",
   "fact.png": "3d41f00830fd",
   "sexed.json": "2bb653b4745e",
@@ -52536,6 +52542,91 @@
    ],
    "ov": "Шкільний викладач пропонує своїм учням поставити експеримент з метою відчути себе частиною тоталітарного суспільства. Але молоді люди надто буквально сприйняли свого вчителя. І диктатура захопила все місто.",
    "poster": "https://image.tmdb.org/t/p/w500/z7LPuRw9coPJWPELC69umy7tncd.jpg"
+  },
+  "m1016084": {
+   "title": "БлекБеррі",
+   "year": "2023",
+   "rating": 7.3,
+   "genres": [
+    "Комедія",
+    "Драма",
+    "Історичний"
+   ],
+   "g": [
+    35,
+    18,
+    36
+   ],
+   "ov": "Історія стрімкого злету та нищівного краху першого у світі смартфона BlackBerry.",
+   "poster": "https://image.tmdb.org/t/p/w500/cIC5JgTF9wpluzso98W6pvE94xD.jpg"
+  },
+  "m52629": {
+   "title": "El Infierno",
+   "year": "2010",
+   "rating": 7.7,
+   "genres": [
+    "Бойовик",
+    "Кримінал",
+    "Вестерн"
+   ],
+   "g": [
+    28,
+    80,
+    37,
+    35
+   ],
+   "ov": "After being deported back to Mexico, a man has no choice but to join the vicious drug cartel that has corrupted his hometown in order to survive.",
+   "poster": "https://image.tmdb.org/t/p/w500/ar8BpJ5xAzTIw9bqD9Sra6TjBvw.jpg"
+  },
+  "m7913": {
+   "title": "Колір повстання",
+   "year": "2006",
+   "rating": 8.1,
+   "genres": [
+    "Комедія",
+    "Драма",
+    "Історичний"
+   ],
+   "g": [
+    35,
+    18,
+    36,
+    10749
+   ],
+   "ov": "Молода англійська режисерка Сью приїздить в Індію, щоби відтворити та документально зафільмувати історію про індійських борців за свободу, про їхніх сучасників і події, що спонукають відродити визвольний рух. Через відсу",
+   "poster": "https://image.tmdb.org/t/p/w500/f1bF8CHzEu621bPSIg6XiUNAabh.jpg"
+  },
+  "m135718": {
+   "title": "ओएमजी - ओ माय गॉड!",
+   "year": "2012",
+   "rating": 8.1,
+   "genres": [
+    "Комедія",
+    "Драма"
+   ],
+   "g": [
+    35,
+    18
+   ],
+   "ov": "A shopkeeper takes God to court when his shop is destroyed by an earthquake.",
+   "poster": "https://image.tmdb.org/t/p/w500/oK0a8JhcGZnuKMc5FNkmtpfeMn9.jpg"
+  },
+  "m18438": {
+   "title": "김씨 표류기",
+   "year": "2009",
+   "rating": 7.9,
+   "genres": [
+    "Драма",
+    "Комедія",
+    "Мелодрама"
+   ],
+   "g": [
+    18,
+    35,
+    10749
+   ],
+   "ov": "Mr. Kim is jobless, lost in debt and has been dumped by his girlfriend. He decides to end it all by jumping into the Han River – only to find himself washed up on a small, mid-river island. He soon abandons thoughts of s",
+   "poster": "https://image.tmdb.org/t/p/w500/jRrdzFcJUTz9yb6A5quSQrvhJDB.jpg"
   }
  },
  "cofid_pushed": "07.12.2026",
@@ -52662,7 +52753,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-15",
  "silpo_week": "2026-50",
- "sbm_at": 1797313556.4362519,
+ "sbm_at": 1797313856.5496643,
  "sbm_hist": [
   [
    "12:30",
@@ -56188,7 +56279,7 @@
  "aro_sub_s": 5,
  "aro_sub_k": 4,
  "jobs_last": 1797312964.2888048,
- "nmt_last": 1797312054.8483744,
+ "nmt_last": 1797313857.0638077,
  "kino_v": 2,
  "yt_v": 4,
  "toycat_last": 1797313557.367811,
@@ -56422,14 +56513,14 @@
    ]
   },
   "🍿 Кіно: пули": {
-   "t": "15.12 07:49",
-   "ts": 1797313769,
+   "t": "15.12 07:54",
+   "ts": 1797314055,
    "ok": true,
-   "d": 208.9,
+   "d": 193.8,
    "l": [
-    "Gemini gemma-4-31b-it: The read operation timed out",
-    "Gemini gemma-4-26b-a4b-it: The read operation timed out",
-    "Кіно: пул «thriller» — 25 кандидатів"
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
+    "Кіно: пул «comedy» — 25 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
@@ -57071,7 +57162,7 @@
   "mix": "2026-12-15T01:20:51.012232+02:00",
   "drama": "2026-12-15T07:40:54.370294+02:00",
   "thriller": "2026-12-15T07:45:51.727872+02:00",
-  "comedy": "2026-12-13T22:35:50.700535+02:00",
+  "comedy": "2026-12-15T07:50:52.610129+02:00",
   "horror": "2026-12-14T04:55:52.243183+02:00",
   "scifi": "2026-12-14T05:00:59.988372+02:00",
   "romance": "2026-12-14T05:05:49.393135+02:00",
@@ -57105,7 +57196,7 @@
    "quiz_refresh": 100,
    "toys_build": 13,
    "ideas_build": 32,
-   "kino_pool_refresh": 97,
+   "kino_pool_refresh": 103,
    "gtr_build": 23,
    "en_live_fill": 12,
    "sizes_build": 18,
