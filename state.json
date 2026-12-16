@@ -781,7 +781,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-16T03:06:00.939140+02:00",
+ "gh_beat": "2026-12-16T03:10:52.558514+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3061,8 +3061,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "16.12 03:07",
-   "ts": 1797383239,
+   "at": "16.12 03:12",
+   "ts": 1797383572,
    "ok": true,
    "note": ""
   },
@@ -3181,26 +3181,26 @@
    "note": ""
   },
   "режисери": {
-   "at": "16.12 03:06",
-   "ts": 1797383167,
+   "at": "16.12 03:11",
+   "ts": 1797383489,
    "ok": true,
    "note": ""
   },
   "smm-інструменти": {
-   "at": "16.12 03:06",
-   "ts": 1797383167,
+   "at": "16.12 03:11",
+   "ts": 1797383489,
    "ok": true,
    "note": ""
   },
   "найкращі аромати й догляд": {
-   "at": "16.12 03:06",
-   "ts": 1797383168,
+   "at": "16.12 03:11",
+   "ts": 1797383490,
    "ok": true,
    "note": ""
   },
   "аромати": {
-   "at": "16.12 03:06",
-   "ts": 1797383167,
+   "at": "16.12 03:11",
+   "ts": 1797383489,
    "ok": true,
    "note": ""
   },
@@ -30011,10 +30011,16 @@
    50,
    null,
    "2026-12-16"
+  ],
+  "tt35316225": [
+   null,
+   null,
+   null,
+   "2026-12-16"
   ]
  },
  "pushed_h": {
-  "gs": "1f3773c76b1a",
+  "gs": "cc25e6000fdf",
   "quiz_pool.json": "edf01b0a7e48",
   "fact.png": "3d41f00830fd",
   "sexed.json": "cbaa8697e7ca",
@@ -30128,7 +30134,7 @@
   "sx/40163679.png": "22dd5f6fcf87",
   "sx/37611558.png": "74df087f0d4a",
   "sx/28494270.png": "96d675795316",
-  "sx/toy_catalog.json": "4d322549c17b",
+  "sx/toy_catalog.json": "7308f9444df0",
   "sx/41569978.png": "26e6bd2bc955",
   "sx/41604524.png": "b4233b3c7d2a",
   "sx/40691749.png": "29441f20decc",
@@ -53339,7 +53345,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-16",
  "silpo_week": "2026-50",
- "sbm_at": 1797383163.7962646,
+ "sbm_at": 1797383456.729183,
  "sbm_hist": [
   [
    "12:30",
@@ -53927,7 +53933,7 @@
   }
  },
  "sbm_grp": {},
- "net_at": 1797382552.463367,
+ "net_at": 1797383456.7291923,
  "net_asn": {
   "triolan": [
    "13188",
@@ -56865,10 +56871,10 @@
  "aro_sub_s": 5,
  "aro_sub_k": 4,
  "jobs_last": 1797378067.3873205,
- "nmt_last": 1797381686.629912,
+ "nmt_last": 1797383457.3060765,
  "kino_v": 2,
  "yt_v": 4,
- "toycat_last": 1797382263.509164,
+ "toycat_last": 1797383483.5244775,
  "toy_la": {
   "dildo": 1796981966.4757893,
   "kegel": 1796880357.7562332,
@@ -57099,14 +57105,14 @@
    ]
   },
   "🍿 Кіно: пули": {
-   "t": "16.12 03:07",
-   "ts": 1797383239,
+   "t": "16.12 03:12",
+   "ts": 1797383572,
    "ok": true,
-   "d": 71.5,
+   "d": 81.7,
    "l": [
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_564'}",
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_554'}",
-    "Кіно: пул «ser_hot» — 11 кандидатів"
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_235'}",
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_224'}",
+    "Кіно: пул «ser_new» — 25 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
@@ -57414,14 +57420,14 @@
    ]
   },
   "🎓 НМТ": {
-   "t": "16.12 02:42",
-   "ts": 1797381758,
+   "t": "16.12 03:11",
+   "ts": 1797383482,
    "ok": true,
-   "d": 72.3,
+   "d": 25.2,
    "l": [
-    "Gemini gemma-4-26b-a4b-it: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.go",
-    "Gemini gemma-4-26b-a4b-it: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.go",
-    "🎓 українська мова · тест 936: +19 завдань (ШІ дав 23, відповідей на сторінці 0)"
+    "Gemini gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAV",
+    "🎓 українська мова · тест 935: +25 завдань (ШІ дав 27, відповідей на сторінці 0)",
+    "🎓 українська мова · тест 934: +11 завдань (ШІ дав 13, відповідей на сторінці 0)"
    ]
   },
   "🇬🇧 English": {
@@ -57439,14 +57445,14 @@
    "never": 1
   },
   "🧸 Каталог іграшок": {
-   "t": "16.12 02:51",
-   "ts": 1797382274,
+   "t": "16.12 03:11",
+   "ts": 1797383488,
    "ok": true,
-   "d": 11.3,
+   "d": 4.8,
    "l": [
-    "📚 Каталог jejoue.com: 208 сторінок товарів",
-    "📚 Каталог joydivision.de: 530 сторінок товарів",
-    "📚 Каталог k-y.com: 267 сторінок товарів"
+    "📚 Каталог kiiroo.com: 557 сторінок товарів",
+    "📚 Каталог kisstoy.com: 18 сторінок товарів",
+    "📚 Каталог lelo.com: 242 сторінок товарів"
    ]
   },
   "🎬 Зараз у кіно": {
@@ -57793,7 +57799,7 @@
   "ser_best": "2026-12-16T02:55:49.673579+02:00",
   "ser_gems": "2026-12-16T03:00:57.528808+02:00",
   "ser_hot": "2026-12-16T03:06:01.029231+02:00",
-  "ser_new": "2026-12-15T15:00:56.579484+02:00",
+  "ser_new": "2026-12-16T03:10:52.696955+02:00",
   "ser_crime": "2026-12-15T15:11:09.115572+02:00",
   "ser_comedy": "2026-12-15T15:15:54.743227+02:00",
   "ser_drama": "2026-12-15T15:20:55.049067+02:00",
@@ -57816,18 +57822,18 @@
    "ideas_build": 25,
    "gtr_build": 11,
    "quiz_refresh": 6,
-   "kino_pool_refresh": 104,
-   "nmt_build": 29,
+   "kino_pool_refresh": 105,
+   "nmt_build": 32,
    "en_live_fill": 10,
    "sexed_refresh": 1
   },
   "ok": {
    "gtr_build|gemma-4-31b-it": 1,
    "kino_pool_refresh|gemini-4-hydrogen": 3,
-   "kino_pool_refresh|gemini-flash-lite-latest": 23,
+   "kino_pool_refresh|gemini-flash-lite-latest": 24,
    "gtr_build|gemini-flash-lite-latest": 4,
    "kino_pool_refresh|gemma-4-26b-a4b-it": 1,
-   "nmt_build|gemini-flash-lite-latest": 12,
+   "nmt_build|gemini-flash-lite-latest": 14,
    "en_live_fill|gemini-flash-lite-latest": 4,
    "quiz_refresh|gemini-flash-lite-latest": 1,
    "sexed_refresh|gemini-flash-lite-latest": 1
