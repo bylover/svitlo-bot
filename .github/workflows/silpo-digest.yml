@@ -1,0 +1,72 @@
+name: Silpo weekly digest
+# Окремий workflow, код бота svitlo його не використовує.
+# Claude раз на тиждень комітить зашифрований текст у .silpo-digest/digest.enc
+# (репозиторій публічний, тому відкритим текстом зведення не зберігаємо),
+# цей workflow розшифровує його ключем SILPO_DIGEST_KEY і надсилає в чат від імені бота.
+# Чат: secrets.SILPO_CHAT, якщо задано, інакше secrets.GROUP.
+on:
+  push:
+    paths:
+      - ".silpo-digest/digest.enc"
+  workflow_dispatch:
+    inputs:
+      find_chat:
+        description: "1 — показати в лозі ID чатів, де нещодавно писали боту (для SILPO_CHAT); 0 — надіслати останнє зведення"
+        default: "1"
+        required: false
+permissions:
+  contents: read
+concurrency:
+  group: silpo-digest
+  cancel-in-progress: false
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v5
+      - name: Send digest
+        env:
+          BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
+          TARGET: ${{ secrets.SILPO_CHAT || secrets.GROUP }}
+          KEY: ${{ secrets.SILPO_DIGEST_KEY }}
+          FIND_CHAT: ${{ github.event.inputs.find_chat || '0' }}
+        run: |
+          python3 - <<'PY'
+          import os, json, subprocess, urllib.request, urllib.parse
+          api = 'https://api.telegram.org/bot' + os.environ['BOT_TOKEN'] + '/'
+          if os.environ.get('FIND_CHAT') == '1':
+              # getUpdates не працює, якщо бот на webhook — тоді ID чату беремо з бота іншим способом
+              try:
+                  r = json.load(urllib.request.urlopen(api + 'getUpdates'))
+              except Exception as e:
+                  raise SystemExit(f'getUpdates недоступний (можливо, бот на webhook): {e}')
+              seen = {}
+              for u in r.get('result', []):
+                  m = u.get('message') or u.get('channel_post') or u.get('my_chat_member') or {}
+                  c = m.get('chat') or {}
+                  if c:
+                      seen[c['id']] = (c.get('type'), c.get('title') or c.get('first_name'))
+              for k, v in seen.items():
+                  print('CHAT', k, v)
+              if not seen:
+                  print('Оновлень немає: напишіть щось у потрібний чат (бот має бути учасником) і запустіть ще раз')
+              raise SystemExit(0)
+          key, chat = os.environ.get('KEY'), os.environ.get('TARGET')
+          if not key or not chat:
+              raise SystemExit('Не задано SILPO_DIGEST_KEY або чат (SILPO_CHAT / GROUP)')
+          enc = open('.silpo-digest/digest.enc').read().strip()
+          txt = subprocess.run(['openssl', 'enc', '-d', '-aes-256-cbc', '-pbkdf2', '-a', '-A', '-pass', 'env:KEY'],
+                               input=enc.encode(), capture_output=True, check=True).stdout.decode()
+          parts, cur = [], ''
+          for line in txt.splitlines(True):
+              if len(cur) + len(line) > 3900:
+                  parts.append(cur); cur = ''
+              cur += line
+          if cur.strip():
+              parts.append(cur)
+          for p in parts:
+              data = urllib.parse.urlencode({'chat_id': chat, 'text': p, 'disable_web_page_preview': 'true'}).encode()
+              urllib.request.urlopen(api + 'sendMessage', data)
+          print('Надіслано частин:', len(parts))
+          PY
