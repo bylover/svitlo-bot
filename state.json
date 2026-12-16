@@ -781,7 +781,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-16T10:45:54.126741+02:00",
+ "gh_beat": "2026-12-16T10:50:51.424022+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -15390,7 +15390,10 @@
   }
  },
  "subs": "iIja4nHufWu7m7s8iWBH5/nde81WrjQxl3xI+4YkXgowwmdQTz4ecF5Asb6X+ZmTwjjnsktRoz/OP53BRxHgFuAyp9aJs9ZVpHlVPZ4v3sdfCeOLPcUY6Ff6R4wwAWY7Em+ILVlvIP9aBLnWQZRuUhJPk7ngU7huCRT2FvztPo4a5MWkOzK8xe+P6oEwrxIu601ChyFX84K7O8hRcnKgpYE1GxSo3JUYpwQl1tU=",
- "gem_block": {},
+ "gem_block": {
+  "Nz9lkQ:gemini-flash-lite-latest": "2026-12-16T11:20:55.119521+02:00",
+  "iDpywg:gemini-flash-lite-latest": "2026-12-16T11:22:58.633626+02:00"
+ },
  "omdb_cache": {
   "tt1226837": [
    7.4,
@@ -30148,7 +30151,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "15b477899d34",
+  "gs": "411b35f1f3b7",
   "quiz_pool.json": "edf01b0a7e48",
   "fact.png": "3d41f00830fd",
   "sexed.json": "cbaa8697e7ca",
@@ -53697,7 +53700,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-16",
  "silpo_week": "2026-50",
- "sbm_at": 1797410757.422392,
+ "sbm_at": 1797411055.0005243,
  "sbm_hist": [
   [
    "12:30",
@@ -57226,7 +57229,7 @@
  "nmt_last": 1797410456.2368956,
  "kino_v": 2,
  "yt_v": 4,
- "toycat_last": 1797409772.9799886,
+ "toycat_last": 1797411233.8302774,
  "toy_la": {
   "dildo": 1796981966.4757893,
   "kegel": 1796880357.7562332,
@@ -57721,12 +57724,14 @@
    ]
   },
   "📏 Розміри брендів": {
-   "t": "16.12 07:46",
-   "ts": 1797399964,
+   "t": "16.12 10:53",
+   "ts": 1797411232,
    "ok": true,
-   "d": 0.0,
+   "d": 178.0,
    "l": [
-    "📏 Розміри «Under Armour»: офіційну таблицю не зчитано (немає даних) — повтор за 3 дні"
+    "Gemini gemma-4-26b-a4b-it: The read operation timed out",
+    "Запасна модель: The read operation timed out",
+    "📏 Розміри «Reebok»: офіційну таблицю не зчитано (денний ліміт Gemini) — повтор за 3 дні"
    ]
   },
   "🧴 Аромати: розділи": {
@@ -57856,7 +57861,7 @@
   "Puma": 1795044959.1234,
   "New Balance": 1795056055.7815375,
   "Under Armour": 1795067164.8034256,
-  "Reebok": 1794798608.2201018,
+  "Reebok": 1795078432.9755244,
   "Asics": 1794810267.4433975,
   "Levi's": 1794824069.6414387,
   "Tommy Hilfiger": 1794837886.112452,
@@ -57872,7 +57877,7 @@
   "Timberland": 1794934736.5435593,
   "Dr. Martens": 1794945737.8204691
  },
- "szb_t": 1797399964.8033965,
+ "szb_t": 1797411055.000653,
  "sbm_off": 1797119082.8444033,
  "net_good": {
   "Triolan": {
@@ -58166,13 +58171,17 @@
  "gem_used": {
   "day": "2026-12-16",
   "n": {
-   "ideas_build": 2
+   "ideas_build": 2,
+   "sizes_build": 1
   },
   "req": {
-   "ideas_build": 12
+   "ideas_build": 12,
+   "sizes_build": 8
   },
   "ok": {},
   "e429": [
+   "gemini-flash-lite-latest: studio.google.com/rate-limit. \", \"status\": \"RESOURCE_EXHAUSTED\", \"details\": [ { \"@type\": \"type.googleapis.com/google.rpc.Help\", \"links\": [ { \"description\": \"Learn more about Gemini API quotas\", \"url\": \"https://aistudio.google.com/docs/rate-limits\" } ] } ] } } ",
+   "gemini-flash-lite-latest: studio.google.com/rate-limit. \", \"status\": \"RESOURCE_EXHAUSTED\", \"details\": [ { \"@type\": \"type.googleapis.com/google.rpc.Help\", \"links\": [ { \"description\": \"Learn more about Gemini API quotas\", \"url\": \"https://aistudio.google.com/docs/rate-limits\" } ] } ] } } ",
    "gemini-flash-lite-latest: studio.google.com/rate-limit. \", \"status\": \"RESOURCE_EXHAUSTED\", \"details\": [ { \"@type\": \"type.googleapis.com/google.rpc.Help\", \"links\": [ { \"description\": \"Learn more about Gemini API quotas\", \"url\": \"https://aistudio.google.com/docs/rate-limits\" } ] } ] } } ",
    "gemini-flash-lite-latest: studio.google.com/rate-limit. \", \"status\": \"RESOURCE_EXHAUSTED\", \"details\": [ { \"@type\": \"type.googleapis.com/google.rpc.Help\", \"links\": [ { \"description\": \"Learn more about Gemini API quotas\", \"url\": \"https://aistudio.google.com/docs/rate-limits\" } ] } ] } } "
   ]
