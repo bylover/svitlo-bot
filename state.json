@@ -781,7 +781,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-16T03:15:50.869516+02:00",
+ "gh_beat": "2026-12-16T03:20:54.041472+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3061,8 +3061,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "16.12 03:16",
-   "ts": 1797383819,
+   "at": "16.12 03:21",
+   "ts": 1797384101,
    "ok": true,
    "note": ""
   },
@@ -3193,14 +3193,14 @@
    "note": ""
   },
   "найкращі аромати й догляд": {
-   "at": "16.12 03:15",
-   "ts": 1797383759,
+   "at": "16.12 03:21",
+   "ts": 1797384063,
    "ok": true,
    "note": ""
   },
   "аромати": {
-   "at": "16.12 03:15",
-   "ts": 1797383758,
+   "at": "16.12 03:21",
+   "ts": 1797384062,
    "ok": true,
    "note": ""
   },
@@ -30020,7 +30020,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "a6396d6784f3",
+  "gs": "025a6d96a8ed",
   "quiz_pool.json": "edf01b0a7e48",
   "fact.png": "3d41f00830fd",
   "sexed.json": "cbaa8697e7ca",
@@ -53233,6 +53233,19 @@
    ],
    "ov": "Жінка, яка багато років тому пережила жахливе насильство, втілює складний план помсти, щоб змусити своїх кривдників заплатити за їхні злочини.",
    "poster": "https://image.tmdb.org/t/p/w500/v2PhLwwWkeodAuF1ePtlIn5m2VI.jpg"
+  },
+  "t7217": {
+   "title": "Casados con Hijos",
+   "year": "2005",
+   "rating": 7.6,
+   "genres": [
+    "Комедія"
+   ],
+   "g": [
+    35
+   ],
+   "ov": "Argentine re-make of American television series Married... with Children. It follows the Argento family and their lives.",
+   "poster": "https://image.tmdb.org/t/p/w500/dtH2Rn6MqZ8pstFzvEC2XGROKpt.jpg"
   }
  },
  "cofid_pushed": "07.12.2026",
@@ -53360,7 +53373,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-16",
  "silpo_week": "2026-50",
- "sbm_at": 1797383754.2553356,
+ "sbm_at": 1797384059.0228615,
  "sbm_hist": [
   [
    "12:30",
@@ -57120,14 +57133,12 @@
    ]
   },
   "🍿 Кіно: пули": {
-   "t": "16.12 03:16",
-   "ts": 1797383819,
+   "t": "16.12 03:21",
+   "ts": 1797384101,
    "ok": true,
-   "d": 60.3,
+   "d": 37.1,
    "l": [
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
-    "Кіно: пул «ser_crime» — 25 кандидатів"
+    "Кіно: пул «ser_comedy» — 25 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
@@ -57816,7 +57827,7 @@
   "ser_hot": "2026-12-16T03:06:01.029231+02:00",
   "ser_new": "2026-12-16T03:10:52.696955+02:00",
   "ser_crime": "2026-12-16T03:15:50.937620+02:00",
-  "ser_comedy": "2026-12-15T15:15:54.743227+02:00",
+  "ser_comedy": "2026-12-16T03:20:54.252834+02:00",
   "ser_drama": "2026-12-15T15:20:55.049067+02:00",
   "ser_scifi": "2026-12-15T15:25:51.594134+02:00",
   "ser_mystery": "2026-12-15T15:30:52.673757+02:00"
@@ -57837,7 +57848,7 @@
    "ideas_build": 25,
    "gtr_build": 11,
    "quiz_refresh": 6,
-   "kino_pool_refresh": 106,
+   "kino_pool_refresh": 107,
    "nmt_build": 32,
    "en_live_fill": 10,
    "sexed_refresh": 1
@@ -57845,7 +57856,7 @@
   "ok": {
    "gtr_build|gemma-4-31b-it": 1,
    "kino_pool_refresh|gemini-4-hydrogen": 3,
-   "kino_pool_refresh|gemini-flash-lite-latest": 25,
+   "kino_pool_refresh|gemini-flash-lite-latest": 26,
    "gtr_build|gemini-flash-lite-latest": 4,
    "kino_pool_refresh|gemma-4-26b-a4b-it": 1,
    "nmt_build|gemini-flash-lite-latest": 14,
