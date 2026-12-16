@@ -1,45 +1,6 @@
 {
  "runs": [
   {
-   "t": "16.12 10:22",
-   "run": "49752275913",
-   "ev": "workflow_dispatch",
-   "sec": 107,
-   "ok": true,
-   "heavy": [],
-   "hot": {
-    "collect_content": 88,
-    "_fetch_deadline": 48,
-    "http_text": 36,
-    "http_json": 14,
-    "emergency_channels": 6,
-    "emergency_yasno": 6,
-    "channel_posts": 6
-   },
-   "self": {
-    "collect_content": 56,
-    "_fetch_deadline": 48
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     104
-    ],
-    [
-     "tail",
-     104
-    ],
-    [
-     "save",
-     104
-    ]
-   ]
-  },
-  {
    "t": "16.12 10:29",
    "run": "49753116513",
    "ev": "workflow_dispatch",
@@ -7325,6 +7286,57 @@
     [
      "save",
      14
+    ]
+   ]
+  },
+  {
+   "t": "16.12 13:42",
+   "run": "49788116990",
+   "ev": "workflow_dispatch",
+   "sec": 88,
+   "ok": true,
+   "heavy": [
+    [
+     "режисери",
+     0
+    ]
+   ],
+   "hot": {
+    "_fetch_deadline": 76,
+    "jobs_build": 54,
+    "http_text": 42,
+    "http_json": 34,
+    "_job_rss": 34,
+    "jobs_dirs_build": 32,
+    "net_status": 12,
+    "channel_posts": 8,
+    "emergency_yasno": 6,
+    "emergency_channels": 6
+   },
+   "self": {
+    "_fetch_deadline": 76,
+    "net_status": 10
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     84
+    ],
+    [
+     "heavy:режисери",
+     84
+    ],
+    [
+     "tail",
+     84
+    ],
+    [
+     "save",
+     84
     ]
    ]
   }
