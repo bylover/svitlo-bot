@@ -781,7 +781,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-16T15:25:52.721358+02:00",
+ "gh_beat": "2026-12-16T15:30:51.138518+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3068,8 +3068,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "16.12 15:26",
-   "ts": 1797427604,
+   "at": "16.12 15:31",
+   "ts": 1797427897,
    "ok": true,
    "note": ""
   },
@@ -3194,20 +3194,20 @@
    "note": ""
   },
   "smm-інструменти": {
-   "at": "16.12 15:26",
-   "ts": 1797427560,
+   "at": "16.12 15:30",
+   "ts": 1797427857,
    "ok": true,
    "note": ""
   },
   "найкращі аромати й догляд": {
-   "at": "16.12 15:26",
-   "ts": 1797427561,
+   "at": "16.12 15:30",
+   "ts": 1797427858,
    "ok": true,
    "note": ""
   },
   "аромати": {
-   "at": "16.12 15:26",
-   "ts": 1797427560,
+   "at": "16.12 15:30",
+   "ts": 1797427857,
    "ok": true,
    "note": ""
   },
@@ -30187,7 +30187,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "c47075a4061b",
+  "gs": "9c9704d44522",
   "quiz_pool.json": "4706a33d0432",
   "fact.png": "3d41f00830fd",
   "sexed.json": "cbaa8697e7ca",
@@ -53750,6 +53750,34 @@
    ],
    "ov": "As the Medellín Cartel crumbles, Pablo Escobar's No. 1 hit man struggles to stay alive and gain respect in the prison hierarchy.",
    "poster": "https://image.tmdb.org/t/p/w500/97xpke32aNz0XSl6OHLilu9GK63.jpg"
+  },
+  "t86893": {
+   "title": "Tacoma FD",
+   "year": "2019",
+   "rating": 8.1,
+   "genres": [
+    "Комедія"
+   ],
+   "g": [
+    35
+   ],
+   "ov": "There's not a lot of fires to fight in one of the rainiest cities in America, leaving the crew at the Tacoma Fire Department tackling the less glamorous elements of the job. Light on blazes that need extinguishing, this ",
+   "poster": "https://image.tmdb.org/t/p/w500/mH0d0dUdHYkmHLAkoTVXc1FUS9V.jpg"
+  },
+  "t61118": {
+   "title": "Ти - найгірший",
+   "year": "2014",
+   "rating": 8.1,
+   "genres": [
+    "Комедія",
+    "Драма"
+   ],
+   "g": [
+    35,
+    18
+   ],
+   "ov": "Сюжет обертається навколо егоцентричного письменника Джиммі і цинічної піар-менеджера Гретхен. Ці дві згубні особистості роблять спробу побудувати відносини. Та чи вдасться це їм?",
+   "poster": "https://image.tmdb.org/t/p/w500/whXfP89yXz4AwQ9dzWCTGcl9YvV.jpg"
   }
  },
  "cofid_pushed": "07.12.2026",
@@ -53877,7 +53905,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-16",
  "silpo_week": "2026-50",
- "sbm_at": 1797427558.3656654,
+ "sbm_at": 1797427854.8239057,
  "sbm_hist": [
   [
    "12:30",
@@ -57563,14 +57591,14 @@
   "tech": 1796829657.9673276,
   "kit": 1796830860.648428,
   "chem": 1796832411.0766656,
-  "care": 1796803562.5289202,
+  "care": 1796833855.4604871,
   "kids": 1796805055.9986196,
   "sport": 1796806257.0084498,
   "car": 1796807493.3927834,
   "souv": 1796808955.595705,
   "blk": 1796810190.0059438
  },
- "ideas_t": 1797426410.3618953,
+ "ideas_t": 1797427854.8240306,
  "rz_off": 1797347493.9201365,
  "content_at": 1797409261.253529,
  "ideas_lim_note": "2026-12-09",
@@ -57637,14 +57665,14 @@
    ]
   },
   "🍿 Кіно: пули": {
-   "t": "16.12 15:26",
-   "ts": 1797427604,
+   "t": "16.12 15:31",
+   "ts": 1797427897,
    "ok": true,
-   "d": 43.2,
+   "d": 38.8,
    "l": [
     "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
     "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
-    "Кіно: пул «ser_crime» — 25 кандидатів"
+    "Кіно: пул «ser_comedy» — 25 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
@@ -57893,12 +57921,12 @@
    ]
   },
   "✨ Подарунки й покупки": {
-   "t": "16.12 15:06",
-   "ts": 1797426411,
+   "t": "16.12 15:30",
+   "ts": 1797427855,
    "ok": true,
-   "d": 0.7,
+   "d": 0.6,
    "l": [
-    "✨ Ідеї «🧴 Побутова хімія й прибирання»: ШІ дав 0 ідей (порожня/некоректна відповідь) — лишаю минулий список"
+    "✨ Ідеї «💆 Догляд і здоровʼя»: ШІ дав 0 ідей (порожня/некоректна відповідь) — лишаю минулий список"
    ]
   },
   "📏 Розміри брендів": {
@@ -58337,7 +58365,7 @@
   "ser_hot": "2026-12-16T15:15:58.362972+02:00",
   "ser_new": "2026-12-16T15:20:54.364410+02:00",
   "ser_crime": "2026-12-16T15:25:52.758784+02:00",
-  "ser_comedy": "2026-12-16T03:20:54.252834+02:00",
+  "ser_comedy": "2026-12-16T15:30:51.198619+02:00",
   "ser_drama": "2026-12-16T03:25:49.983913+02:00",
   "ser_scifi": "2026-12-16T03:30:53.817083+02:00",
   "ser_mystery": "2026-12-16T03:35:52.487398+02:00"
@@ -58358,11 +58386,11 @@
    "sizes_build": 17,
    "gtr_build": 3,
    "quiz_refresh": 5,
-   "kino_pool_refresh": 28
+   "kino_pool_refresh": 29
   },
   "ok": {
    "gtr_build|gemini-4-hydrogen": 1,
-   "kino_pool_refresh|gemini-flash-lite-latest": 9,
+   "kino_pool_refresh|gemini-flash-lite-latest": 10,
    "kino_pool_refresh|gemma-4-26b-a4b-it": 1
   },
   "e429": [
