@@ -1,46 +1,6 @@
 {
  "runs": [
   {
-   "t": "16.12 21:42",
-   "run": "49887294638",
-   "ev": "workflow_dispatch",
-   "sec": 109,
-   "ok": true,
-   "heavy": [],
-   "hot": {
-    "_fetch_deadline": 106,
-    "http_json": 84,
-    "gtr_build": 58,
-    "_gemini_core": 56,
-    "gemini": 56,
-    "jobs_build": 34,
-    "http_text": 22,
-    "jobs_dirs_build": 22,
-    "_job_rss": 18
-   },
-   "self": {
-    "_fetch_deadline": 106
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     105
-    ],
-    [
-     "tail",
-     105
-    ],
-    [
-     "save",
-     105
-    ]
-   ]
-  },
-  {
    "t": "16.12 21:46",
    "run": "49888337481",
    "ev": "workflow_dispatch",
@@ -6313,6 +6273,68 @@
     [
      "save",
      99
+    ]
+   ]
+  },
+  {
+   "t": "17.12 01:04",
+   "run": "49926864986",
+   "ev": "workflow_dispatch",
+   "sec": 191,
+   "ok": true,
+   "heavy": [
+    [
+     "prom.ua",
+     0
+    ],
+    [
+     "youtube канали",
+     0
+    ],
+    [
+     "живий english",
+     168
+    ]
+   ],
+   "hot": {
+    "_fetch_deadline": 178,
+    "http_json": 174,
+    "en_live_fill": 170,
+    "_gemini_core": 168,
+    "gemini": 168
+   },
+   "self": {
+    "_fetch_deadline": 178,
+    "_gemini_core": 10
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     18
+    ],
+    [
+     "heavy:prom.ua",
+     18
+    ],
+    [
+     "heavy:youtube канали",
+     18
+    ],
+    [
+     "heavy:живий english",
+     18
+    ],
+    [
+     "tail",
+     186
+    ],
+    [
+     "save",
+     186
     ]
    ]
   }
