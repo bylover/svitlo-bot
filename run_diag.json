@@ -1,140 +1,6 @@
 {
  "runs": [
   {
-   "t": "16.12 07:56",
-   "run": "49730399949",
-   "ev": "workflow_dispatch",
-   "sec": 64,
-   "ok": true,
-   "heavy": [
-    [
-     "фантазія тижня",
-     0
-    ],
-    [
-     "prom.ua",
-     0
-    ],
-    [
-     "youtube канали",
-     0
-    ],
-    [
-     "живий english",
-     0
-    ],
-    [
-     "кіно-категорії",
-     0
-    ],
-    [
-     "youtube для вас",
-     0
-    ],
-    [
-     "режисери",
-     0
-    ],
-    [
-     "smm-інструменти",
-     0
-    ],
-    [
-     "аромати",
-     0
-    ],
-    [
-     "найкращі аромати й догляд",
-     1
-    ],
-    [
-     "кіно, пули",
-     47
-    ]
-   ],
-   "hot": {
-    "kino_pool_refresh": 46,
-    "_fetch_deadline": 38,
-    "http_json": 34,
-    "_telegraph_core": 30,
-    "kino_page": 30,
-    "telegraph_page": 30,
-    "fill": 6,
-    "pick_titles": 6,
-    "kino_candidates": 6,
-    "gemini": 6,
-    "review_summaries": 6,
-    "_gemini_core": 6
-   },
-   "self": {
-    "_fetch_deadline": 38,
-    "_telegraph_core": 16,
-    "pick_titles": 6
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     13
-    ],
-    [
-     "heavy:фантазія тижня",
-     13
-    ],
-    [
-     "heavy:prom.ua",
-     13
-    ],
-    [
-     "heavy:youtube канали",
-     13
-    ],
-    [
-     "heavy:живий english",
-     13
-    ],
-    [
-     "heavy:кіно-категорії",
-     13
-    ],
-    [
-     "heavy:youtube для вас",
-     13
-    ],
-    [
-     "heavy:режисери",
-     13
-    ],
-    [
-     "heavy:smm-інструменти",
-     13
-    ],
-    [
-     "heavy:аромати",
-     13
-    ],
-    [
-     "heavy:найкращі аромати й догляд",
-     13
-    ],
-    [
-     "heavy:кіно, пули",
-     14
-    ],
-    [
-     "tail",
-     61
-    ],
-    [
-     "save",
-     61
-    ]
-   ]
-  },
-  {
    "t": "16.12 08:01",
    "run": "49731070543",
    "ev": "workflow_dispatch",
@@ -6929,6 +6795,42 @@
     [
      "save",
      52
+    ]
+   ]
+  },
+  {
+   "t": "16.12 11:18",
+   "run": "49761821780",
+   "ev": "workflow_dispatch",
+   "sec": 188,
+   "ok": true,
+   "heavy": [],
+   "hot": {
+    "_fetch_deadline": 184,
+    "http_json": 182,
+    "ideas_build": 176,
+    "gemini": 174,
+    "_gemini_core": 174
+   },
+   "self": {
+    "_fetch_deadline": 184
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     186
+    ],
+    [
+     "tail",
+     186
+    ],
+    [
+     "save",
+     186
     ]
    ]
   }
