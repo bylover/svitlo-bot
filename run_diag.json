@@ -7356,16 +7356,12 @@
    ]
   },
   {
-   "t": "16.12 20:07",
-   "run": "49866253749",
+   "t": "16.12 20:13",
+   "run": "49867316740",
    "ev": "workflow_dispatch",
-   "sec": 379,
+   "sec": 325,
    "ok": true,
    "heavy": [
-    [
-     "кіномэтч",
-     0
-    ],
     [
      "пп-страви",
      0
@@ -7412,30 +7408,29 @@
     ],
     [
      "кіно, пули",
-     93
+     41
     ]
    ],
    "hot": {
-    "silpo_get": 248,
-    "silpo_snapshot": 248,
-    "silpo_products": 246,
-    "_fetch_deadline": 96,
-    "kino_pool_refresh": 92,
-    "http_json": 86,
-    "gemini": 58,
-    "review_summaries": 58,
-    "_gemini_core": 58,
-    "_telegraph_core": 24,
-    "kino_page": 24,
-    "telegraph_page": 24,
-    "channel_posts": 10,
-    "http_text": 10,
-    "emergency_yasno": 8
+    "silpo_snapshot": 250,
+    "silpo_get": 250,
+    "silpo_products": 248,
+    "_fetch_deadline": 56,
+    "http_json": 44,
+    "kino_pool_refresh": 40,
+    "_telegraph_core": 22,
+    "kino_page": 22,
+    "telegraph_page": 22,
+    "http_text": 12,
+    "channel_posts": 12,
+    "emergency_yasno": 10,
+    "emergency_channels": 10,
+    "fill": 6,
+    "kino_candidates": 6
    },
    "self": {
-    "silpo_get": 248,
-    "_fetch_deadline": 96,
-    "_gemini_core": 16,
+    "silpo_get": 250,
+    "_fetch_deadline": 56,
     "_telegraph_core": 12,
     "pick_titles": 6
    },
@@ -7446,67 +7441,63 @@
     ],
     [
      "pre-heavy",
-     25
-    ],
-    [
-     "heavy:кіномэтч",
-     25
+     29
     ],
     [
      "heavy:пп-страви",
-     25
+     29
     ],
     [
      "heavy:фантазія тижня",
-     25
+     29
     ],
     [
      "heavy:prom.ua",
-     25
+     29
     ],
     [
      "heavy:youtube канали",
-     25
+     29
     ],
     [
      "heavy:живий english",
-     25
+     29
     ],
     [
      "heavy:кіно-категорії",
-     25
+     29
     ],
     [
      "heavy:youtube для вас",
-     25
+     29
     ],
     [
      "heavy:режисери",
-     25
+     29
     ],
     [
      "heavy:smm-інструменти",
-     25
+     29
     ],
     [
      "heavy:аромати",
-     25
+     29
     ],
     [
      "heavy:найкращі аромати й догляд",
-     25
+     29
     ],
     [
      "heavy:кіно, пули",
-     26
+     30
     ],
     [
      "tail",
-     120
+     71
     ],
     [
      "save",
-     376
+     322
     ]
    ]
   }
