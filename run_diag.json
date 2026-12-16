@@ -1,172 +1,6 @@
 {
  "runs": [
   {
-   "t": "16.12 02:21",
-   "run": "49682435182",
-   "ev": "workflow_dispatch",
-   "sec": 63,
-   "ok": true,
-   "heavy": [
-    [
-     "ігри PS5",
-     0
-    ],
-    [
-     "аудіокниги",
-     0
-    ],
-    [
-     "кіномэтч",
-     0
-    ],
-    [
-     "пп-страви",
-     0
-    ],
-    [
-     "фантазія тижня",
-     0
-    ],
-    [
-     "prom.ua",
-     0
-    ],
-    [
-     "youtube канали",
-     0
-    ],
-    [
-     "живий english",
-     0
-    ],
-    [
-     "кіно-категорії",
-     0
-    ],
-    [
-     "youtube для вас",
-     0
-    ],
-    [
-     "режисери",
-     0
-    ],
-    [
-     "smm-інструменти",
-     0
-    ],
-    [
-     "аромати",
-     0
-    ],
-    [
-     "найкращі аромати й догляд",
-     2
-    ],
-    [
-     "кіно, пули",
-     42
-    ]
-   ],
-   "hot": {
-    "_fetch_deadline": 46,
-    "http_json": 42,
-    "kino_pool_refresh": 42,
-    "telegraph_page": 22,
-    "kino_page": 22,
-    "_telegraph_core": 22,
-    "fill": 8,
-    "pick_titles": 8,
-    "kino_candidates": 8,
-    "review_summaries": 6,
-    "gemini": 6,
-    "_gemini_core": 6
-   },
-   "self": {
-    "_fetch_deadline": 46,
-    "pick_titles": 8,
-    "_telegraph_core": 8
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     15
-    ],
-    [
-     "heavy:ігри PS5",
-     15
-    ],
-    [
-     "heavy:аудіокниги",
-     15
-    ],
-    [
-     "heavy:кіномэтч",
-     15
-    ],
-    [
-     "heavy:пп-страви",
-     15
-    ],
-    [
-     "heavy:фантазія тижня",
-     15
-    ],
-    [
-     "heavy:prom.ua",
-     15
-    ],
-    [
-     "heavy:youtube канали",
-     15
-    ],
-    [
-     "heavy:живий english",
-     15
-    ],
-    [
-     "heavy:кіно-категорії",
-     15
-    ],
-    [
-     "heavy:youtube для вас",
-     15
-    ],
-    [
-     "heavy:режисери",
-     15
-    ],
-    [
-     "heavy:smm-інструменти",
-     15
-    ],
-    [
-     "heavy:аромати",
-     15
-    ],
-    [
-     "heavy:найкращі аромати й догляд",
-     15
-    ],
-    [
-     "heavy:кіно, пули",
-     17
-    ],
-    [
-     "tail",
-     59
-    ],
-    [
-     "save",
-     59
-    ]
-   ]
-  },
-  {
    "t": "16.12 02:27",
    "run": "49683234331",
    "ev": "workflow_dispatch",
@@ -6431,6 +6265,54 @@
     [
      "save",
      31
+    ]
+   ]
+  },
+  {
+   "t": "16.12 05:41",
+   "run": "49711968216",
+   "ev": "workflow_dispatch",
+   "sec": 69,
+   "ok": true,
+   "heavy": [
+    [
+     "музика",
+     3
+    ]
+   ],
+   "hot": {
+    "_fetch_deadline": 62,
+    "jobs_build": 42,
+    "http_json": 32,
+    "http_text": 30,
+    "_job_rss": 26,
+    "jobs_dirs_build": 26,
+    "net_status": 6
+   },
+   "self": {
+    "_fetch_deadline": 62,
+    "net_status": 6
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     62
+    ],
+    [
+     "heavy:музика",
+     62
+    ],
+    [
+     "tail",
+     65
+    ],
+    [
+     "save",
+     65
     ]
    ]
   }
