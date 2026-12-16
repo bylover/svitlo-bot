@@ -43,7 +43,8 @@ jobs:
               try:
                   r = json.load(urllib.request.urlopen(api + 'getUpdates'))
               except Exception as e:
-                  raise SystemExit(f'getUpdates недоступний (можливо, бот на webhook): {e}')
+                  print(f'getUpdates недоступний ({e}): бот працює через webhook. ID групи візьміть з адреси в Telegram Web (web.telegram.org/a/#-100…) або через @RawDataBot.')
+                  raise SystemExit(0)
               seen = {}
               for u in r.get('result', []):
                   m = u.get('message') or u.get('channel_post') or u.get('my_chat_member') or {}
