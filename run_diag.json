@@ -7275,16 +7275,12 @@
    ]
   },
   {
-   "t": "16.12 15:06",
-   "run": "49802505803",
+   "t": "16.12 15:09",
+   "run": "49803460094",
    "ev": "workflow_dispatch",
-   "sec": 307,
+   "sec": 201,
    "ok": true,
    "heavy": [
-    [
-     "prom.ua",
-     0
-    ],
     [
      "youtube канали",
      0
@@ -7319,28 +7315,27 @@
     ],
     [
      "кіно, пули",
-     192
+     81
     ]
    ],
    "hot": {
-    "kino_pool_refresh": 192,
-    "_fetch_deadline": 144,
-    "http_json": 140,
-    "gemini": 118,
-    "_gemini_core": 118,
-    "review_summaries": 118,
-    "build_silpo": 94,
-    "silpo_get": 90,
-    "silpo_products": 88,
+    "build_silpo": 96,
+    "silpo_get": 94,
+    "silpo_products": 92,
+    "kino_pool_refresh": 80,
+    "_telegraph_core": 66,
     "telegraph_page": 66,
     "kino_page": 66,
-    "_telegraph_core": 66,
-    "push_to_worker": 6
+    "_fetch_deadline": 42,
+    "http_json": 34,
+    "channel_posts": 8,
+    "http_text": 8,
+    "emergency_yasno": 6
    },
    "self": {
-    "_fetch_deadline": 144,
-    "silpo_get": 90,
-    "_telegraph_core": 62
+    "silpo_get": 94,
+    "_telegraph_core": 60,
+    "_fetch_deadline": 42
    },
    "ph": [
     [
@@ -7349,55 +7344,51 @@
     ],
     [
      "pre-heavy",
-     14
-    ],
-    [
-     "heavy:prom.ua",
-     14
+     19
     ],
     [
      "heavy:youtube канали",
-     14
+     19
     ],
     [
      "heavy:живий english",
-     14
+     19
     ],
     [
      "heavy:кіно-категорії",
-     14
+     19
     ],
     [
      "heavy:youtube для вас",
-     14
+     19
     ],
     [
      "heavy:режисери",
-     14
+     19
     ],
     [
      "heavy:smm-інструменти",
-     14
+     19
     ],
     [
      "heavy:аромати",
-     14
+     19
     ],
     [
      "heavy:найкращі аромати й догляд",
-     14
+     19
     ],
     [
      "heavy:кіно, пули",
-     15
+     20
     ],
     [
      "tail",
-     208
+     101
     ],
     [
      "save",
-     301
+     197
     ]
    ]
   }
