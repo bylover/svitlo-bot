@@ -781,7 +781,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-16T02:35:51.426902+02:00",
+ "gh_beat": "2026-12-16T02:40:50.761516+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -15273,7 +15273,9 @@
   "Nz9lkQ:gemini-4-hydrogen": "2026-12-16T10:05:00+02:00",
   "iDpywg:gemini-3.8-flash": "2026-12-16T10:05:00+02:00",
   "iDpywg:gemini-4-hydrogen": "2026-12-16T10:05:00+02:00",
-  "iDpywg:gemini-flash-latest": "2026-12-16T10:05:00+02:00"
+  "iDpywg:gemini-flash-latest": "2026-12-16T10:05:00+02:00",
+  "Nz9lkQ:gemma-4-31b-it": "2026-12-16T02:44:08.475542+02:00",
+  "Nz9lkQ:gemma-4-26b-a4b-it": "2026-12-16T02:44:28.817547+02:00"
  },
  "omdb_cache": {
   "tt1226837": [
@@ -30014,7 +30016,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "24b787845b88",
+  "gs": "2ce4a32ff581",
   "quiz_pool.json": "edf01b0a7e48",
   "fact.png": "3d41f00830fd",
   "sexed.json": "cbaa8697e7ca",
@@ -53324,7 +53326,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-16",
  "silpo_week": "2026-50",
- "sbm_at": 1797381354.5371,
+ "sbm_at": 1797381655.0274355,
  "sbm_hist": [
   [
    "12:30",
@@ -53912,7 +53914,7 @@
   }
  },
  "sbm_grp": {},
- "net_at": 1797380768.9305956,
+ "net_at": 1797381655.0274448,
  "net_asn": {
   "triolan": [
    "13188",
@@ -56850,7 +56852,7 @@
  "aro_sub_s": 5,
  "aro_sub_k": 4,
  "jobs_last": 1797378067.3873205,
- "nmt_last": 1797379867.5248768,
+ "nmt_last": 1797381686.629912,
  "kino_v": 2,
  "yt_v": 4,
  "toycat_last": 1797380777.459752,
@@ -57051,11 +57053,13 @@
    ]
   },
   "🌐 Мережі провайдерів": {
-   "t": "16.12 02:26",
-   "ts": 1797380774,
+   "t": "16.12 02:41",
+   "ts": 1797381686,
    "ok": true,
-   "d": 5.8,
+   "d": 31.0,
    "l": [
+    "Мережі: IODA не встигла за 30 с (6 з 9) — наступна спроба через 30 хв",
+    "Мережі: IODA: IODA не відповіла за 30 с — показано останній успішний стан; повтор через ~30 хв",
     "Мережі: Triolan ok (AS13188), SunNet ok (AS47889), Київстар ok (AS15895), Воля ok (AS25229), Ланет ok (AS39608), Датагруп ok (AS3326), Укртелеком ok (AS6849), Vodafone ok (AS21497), lifecell ok (AS34058)"
    ]
   },
@@ -57395,13 +57399,14 @@
    ]
   },
   "🎓 НМТ": {
-   "t": "16.12 02:11",
-   "ts": 1797379889,
+   "t": "16.12 02:42",
+   "ts": 1797381758,
    "ok": true,
-   "d": 22.2,
+   "d": 72.3,
    "l": [
-    "🎓 українська мова · тест 940: +15 завдань (ШІ дав 19, відповідей на сторінці 0)",
-    "🎓 українська мова · тест 938: +14 завдань (ШІ дав 18, відповідей на сторінці 5)"
+    "Gemini gemma-4-26b-a4b-it: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.go",
+    "Gemini gemma-4-26b-a4b-it: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.go",
+    "🎓 українська мова · тест 936: +19 завдань (ШІ дав 23, відповідей на сторінці 0)"
    ]
   },
   "🇬🇧 English": {
@@ -57506,11 +57511,11 @@
   },
   "Київстар": {
    "st": "ok",
-   "at": "16.12 02:26"
+   "at": "16.12 02:40"
   },
   "Воля": {
    "st": "ok",
-   "at": "16.12 02:26"
+   "at": "16.12 02:40"
   },
   "Ланет": {
    "st": "ok",
@@ -57518,7 +57523,7 @@
   },
   "Датагруп": {
    "st": "ok",
-   "at": "16.12 02:26"
+   "at": "16.12 02:40"
   },
   "Укртелеком": {
    "st": "ok",
@@ -57797,7 +57802,7 @@
    "gtr_build": 11,
    "quiz_refresh": 6,
    "kino_pool_refresh": 93,
-   "nmt_build": 20,
+   "nmt_build": 29,
    "en_live_fill": 10,
    "sexed_refresh": 1
   },
@@ -57807,7 +57812,7 @@
    "kino_pool_refresh|gemini-flash-lite-latest": 19,
    "gtr_build|gemini-flash-lite-latest": 4,
    "kino_pool_refresh|gemma-4-26b-a4b-it": 1,
-   "nmt_build|gemini-flash-lite-latest": 10,
+   "nmt_build|gemini-flash-lite-latest": 12,
    "en_live_fill|gemini-flash-lite-latest": 4,
    "quiz_refresh|gemini-flash-lite-latest": 1,
    "sexed_refresh|gemini-flash-lite-latest": 1
@@ -57831,7 +57836,7 @@
  },
  "sbm_off_pushed": 1,
  "heavy_to": {},
- "net_pause": 1797378094.7235353,
+ "net_pause": 1797383485.531231,
  "heavy_to_last": {
   "n": "кіно, пули",
   "t": "15.12 08:06",
