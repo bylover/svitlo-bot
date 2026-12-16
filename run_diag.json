@@ -6170,16 +6170,12 @@
    ]
   },
   {
-   "t": "16.12 16:06",
-   "run": "49814115860",
+   "t": "16.12 16:12",
+   "run": "49815153382",
    "ev": "workflow_dispatch",
-   "sec": 307,
+   "sec": 321,
    "ok": true,
    "heavy": [
-    [
-     "вікторина",
-     0
-    ],
     [
      "ранковий імпульс",
      0
@@ -6250,32 +6246,32 @@
     ],
     [
      "кіно, пули",
-     286
+     298
     ]
    ],
    "hot": {
-    "kino_pool_refresh": 286,
+    "kino_pool_refresh": 298,
     "_fetch_deadline": 176,
     "http_json": 170,
-    "_gemini_core": 152,
-    "review_summaries": 152,
-    "gemini": 152,
-    "kino_candidates": 66,
-    "_telegraph_core": 64,
-    "telegraph_page": 64,
-    "kino_page": 64,
+    "review_summaries": 160,
+    "gemini": 160,
+    "_gemini_core": 160,
+    "kino_candidates": 68,
+    "kino_page": 66,
+    "telegraph_page": 66,
+    "_telegraph_core": 66,
     "wd_festivals": 60,
-    "http_text": 6,
+    "pick_titles": 8,
+    "fill": 8,
     "channel_posts": 6,
-    "fill": 6,
-    "pick_titles": 6
+    "http_text": 6
    },
    "self": {
     "_fetch_deadline": 176,
     "wd_festivals": 60,
-    "_telegraph_core": 56,
-    "_gemini_core": 8,
-    "pick_titles": 6
+    "_telegraph_core": 60,
+    "_gemini_core": 14,
+    "pick_titles": 8
    },
    "ph": [
     [
@@ -6284,91 +6280,87 @@
     ],
     [
      "pre-heavy",
-     13
-    ],
-    [
-     "heavy:вікторина",
-     13
+     16
     ],
     [
      "heavy:ранковий імпульс",
-     13
+     16
     ],
     [
      "heavy:музика",
-     13
+     16
     ],
     [
      "heavy:здоров'я",
-     15
+     18
     ],
     [
      "heavy:ігри PS5",
-     15
+     18
     ],
     [
      "heavy:аудіокниги",
-     15
+     18
     ],
     [
      "heavy:кіномэтч",
-     15
+     18
     ],
     [
      "heavy:пп-страви",
-     15
+     18
     ],
     [
      "heavy:фантазія тижня",
-     15
+     18
     ],
     [
      "heavy:prom.ua",
-     16
+     18
     ],
     [
      "heavy:youtube канали",
-     16
+     18
     ],
     [
      "heavy:живий english",
-     16
+     18
     ],
     [
      "heavy:кіно-категорії",
-     16
+     18
     ],
     [
      "heavy:youtube для вас",
-     16
+     18
     ],
     [
      "heavy:режисери",
-     16
+     18
     ],
     [
      "heavy:smm-інструменти",
-     16
+     18
     ],
     [
      "heavy:аромати",
-     16
+     18
     ],
     [
      "heavy:найкращі аромати й догляд",
-     16
+     18
     ],
     [
      "heavy:кіно, пули",
-     16
+     19
     ],
     [
      "tail",
-     303
+     317
     ],
     [
      "save",
-     303
+     317
     ]
    ]
   }
