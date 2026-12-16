@@ -3,7 +3,8 @@ name: Silpo weekly digest
 # Claude раз на тиждень комітить зашифрований текст у .silpo-digest/digest.enc
 # (репозиторій публічний, тому відкритим текстом зведення не зберігаємо),
 # цей workflow розшифровує його ключем SILPO_DIGEST_KEY і надсилає в чат від імені бота.
-# Чат: secrets.SILPO_CHAT, якщо задано, інакше secrets.GROUP.
+# Кому: secrets.SILPO_CHAT (один або кілька ID через кому), якщо задано;
+# інакше — особисто CHAT_ID і WIFE_ID (обидва вже пишуть боту).
 on:
   push:
     paths:
@@ -28,7 +29,9 @@ jobs:
       - name: Send digest
         env:
           BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
-          TARGET: ${{ secrets.SILPO_CHAT || secrets.GROUP }}
+          TARGET: ${{ secrets.SILPO_CHAT }}
+          CHAT_ID: ${{ secrets.CHAT_ID }}
+          WIFE_ID: ${{ secrets.WIFE_ID }}
           KEY: ${{ secrets.SILPO_DIGEST_KEY }}
           FIND_CHAT: ${{ github.event.inputs.find_chat || '0' }}
         run: |
@@ -52,9 +55,11 @@ jobs:
               if not seen:
                   print('Оновлень немає: напишіть щось у потрібний чат (бот має бути учасником) і запустіть ще раз')
               raise SystemExit(0)
-          key, chat = os.environ.get('KEY'), os.environ.get('TARGET')
-          if not key or not chat:
-              raise SystemExit('Не задано SILPO_DIGEST_KEY або чат (SILPO_CHAT / GROUP)')
+          key = os.environ.get('KEY')
+          chats = [c.strip() for c in (os.environ.get('TARGET') or '').split(',') if c.strip()] \
+                  or [c for c in (os.environ.get('CHAT_ID'), os.environ.get('WIFE_ID')) if c]
+          if not key or not chats:
+              raise SystemExit('Не задано SILPO_DIGEST_KEY або отримувачів (SILPO_CHAT / CHAT_ID / WIFE_ID)')
           enc = open('.silpo-digest/digest.enc').read().strip()
           txt = subprocess.run(['openssl', 'enc', '-d', '-aes-256-cbc', '-pbkdf2', '-a', '-A', '-pass', 'env:KEY'],
                                input=enc.encode(), capture_output=True, check=True).stdout.decode()
@@ -65,8 +70,12 @@ jobs:
               cur += line
           if cur.strip():
               parts.append(cur)
-          for p in parts:
-              data = urllib.parse.urlencode({'chat_id': chat, 'text': p, 'disable_web_page_preview': 'true'}).encode()
-              urllib.request.urlopen(api + 'sendMessage', data)
-          print('Надіслано частин:', len(parts))
+          for chat in chats:
+              for p in parts:
+                  data = urllib.parse.urlencode({'chat_id': chat, 'text': p, 'disable_web_page_preview': 'true'}).encode()
+                  try:
+                      urllib.request.urlopen(api + 'sendMessage', data)
+                  except Exception as e:
+                      print('Не вдалося надіслати в один із чатів:', e)
+          print('Отримувачів:', len(chats), 'частин:', len(parts))
           PY
