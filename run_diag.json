@@ -1,45 +1,6 @@
 {
  "runs": [
   {
-   "t": "16.12 16:25",
-   "run": "49818295903",
-   "ev": "workflow_dispatch",
-   "sec": 269,
-   "ok": true,
-   "heavy": [],
-   "hot": {
-    "collect_content": 248,
-    "_fetch_deadline": 230,
-    "http_text": 158,
-    "http_json": 78,
-    "emergency_yasno": 6,
-    "channel_posts": 6,
-    "emergency_channels": 6
-   },
-   "self": {
-    "_fetch_deadline": 230,
-    "collect_content": 32
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     265
-    ],
-    [
-     "tail",
-     265
-    ],
-    [
-     "save",
-     265
-    ]
-   ]
-  },
-  {
    "t": "16.12 16:26",
    "run": "49819360239",
    "ev": "workflow_dispatch",
@@ -7477,6 +7438,55 @@
     [
      "save",
      28
+    ]
+   ]
+  },
+  {
+   "t": "16.12 19:42",
+   "run": "49862090063",
+   "ev": "workflow_dispatch",
+   "sec": 85,
+   "ok": true,
+   "heavy": [
+    [
+     "музика",
+     2
+    ]
+   ],
+   "hot": {
+    "_fetch_deadline": 84,
+    "jobs_build": 50,
+    "http_text": 48,
+    "http_json": 36,
+    "_job_rss": 36,
+    "jobs_dirs_build": 28,
+    "channel_posts": 12,
+    "emergency_yasno": 12,
+    "emergency_channels": 12
+   },
+   "self": {
+    "_fetch_deadline": 84
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     79
+    ],
+    [
+     "heavy:музика",
+     79
+    ],
+    [
+     "tail",
+     81
+    ],
+    [
+     "save",
+     81
     ]
    ]
   }
