@@ -781,7 +781,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-16T15:40:54.042849+02:00",
+ "gh_beat": "2026-12-16T15:45:59.691163+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -792,11 +792,11 @@
   "groups": [
    "GPV3.1"
   ],
-  "updated": "15:16 16.12.2026",
+  "updated": "15:34 16.12.2026",
   "emergency": false,
   "city_emergency": false,
   "city_text": "Повідомити про аварійні ситуації",
-  "checked": "2026-12-16T15:33:26.228332+02:00",
+  "checked": "2026-12-16T15:43:03.818220+02:00",
   "street_vi": 0,
   "planned": false
  },
@@ -3068,8 +3068,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "16.12 15:31",
-   "ts": 1797427897,
+   "at": "16.12 15:46",
+   "ts": 1797428814,
    "ok": true,
    "note": ""
   },
@@ -30187,7 +30187,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "5fe10e149836",
+  "gs": "08e9d31e4f17",
   "quiz_pool.json": "4706a33d0432",
   "fact.png": "3d41f00830fd",
   "sexed.json": "cbaa8697e7ca",
@@ -53905,7 +53905,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-16",
  "silpo_week": "2026-50",
- "sbm_at": 1797428459.9847655,
+ "sbm_at": 1797428764.442609,
  "sbm_hist": [
   [
    "12:30",
@@ -57665,14 +57665,14 @@
    ]
   },
   "🍿 Кіно: пули": {
-   "t": "16.12 15:31",
-   "ts": 1797427897,
+   "t": "16.12 15:46",
+   "ts": 1797428814,
    "ok": true,
-   "d": 38.8,
+   "d": 47.4,
    "l": [
     "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
     "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
-    "Кіно: пул «ser_comedy» — 25 кандидатів"
+    "Кіно: пул «ser_drama» — 25 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
@@ -58365,7 +58365,7 @@
   "ser_new": "2026-12-16T15:20:54.364410+02:00",
   "ser_crime": "2026-12-16T15:25:52.758784+02:00",
   "ser_comedy": "2026-12-16T15:30:51.198619+02:00",
-  "ser_drama": "2026-12-16T03:25:49.983913+02:00",
+  "ser_drama": "2026-12-16T15:45:59.824589+02:00",
   "ser_scifi": "2026-12-16T03:30:53.817083+02:00",
   "ser_mystery": "2026-12-16T03:35:52.487398+02:00"
  },
@@ -58385,11 +58385,11 @@
    "sizes_build": 17,
    "gtr_build": 5,
    "quiz_refresh": 5,
-   "kino_pool_refresh": 29
+   "kino_pool_refresh": 30
   },
   "ok": {
    "gtr_build|gemini-4-hydrogen": 2,
-   "kino_pool_refresh|gemini-flash-lite-latest": 10,
+   "kino_pool_refresh|gemini-flash-lite-latest": 11,
    "kino_pool_refresh|gemma-4-26b-a4b-it": 1
   },
   "e429": [
