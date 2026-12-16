@@ -1,8 +1,7 @@
-name: TC promos
+name: TC promos (лише секс-шопи 18+)
 on:
   schedule:
     - cron: "30 7 * * *"
-    - cron: "0 15 * * *"
   workflow_dispatch:
     inputs:
       chat:

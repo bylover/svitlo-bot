@@ -3497,6 +3497,9 @@ def tc_valid(it: dict, today: str, first_seen: str, now: datetime) -> bool:
     return it.get("status") == "active" and (now.date() - datetime.fromisoformat(first_seen).date()).days <= 14
 
 
+TC_MALLS_OFF = True                                   # 16.12: розділ «Знижки в ТЦ» закрито — ТЦ і бренди не збираємо, лише секс-шопи (18+)
+
+
 def tc_refresh(st: dict, now: datetime, force: bool = False) -> str | None:
     """Двічі на день (≈8:00 і ≈18:00) або за командою /tcnow: усі ТЦ, бренди, секс-шопи; лише чинні акції → Cloudflare."""
     if not WORKER_MODE:
@@ -3509,7 +3512,7 @@ def tc_refresh(st: dict, now: datetime, force: bool = False) -> str | None:
     today = now.date().isoformat()
     first = st.setdefault("tc_first", {})             # коли акцію вперше побачили (для акцій без дат — максимум 10 днів)
     rep = []
-    for city, malls in MALLS.items():
+    for city, malls in ({} if TC_MALLS_OFF else MALLS).items():
         items = []
         for mall, root in malls:
             try:
@@ -3535,7 +3538,7 @@ def tc_refresh(st: dict, now: datetime, force: bool = False) -> str | None:
             print(f"ТЦ ({city}): {err_text(e)[:100]}")
         print(f"ТЦ {city}: чинних акцій {len(items)} · ТЦ відкрилось {sum(1 for r in rep if r['city'] == city and r['ok'])}/{len(malls)}")
     br_items = []                                     # 👙 білизна, жіночий одяг, косметика, ювелірка — бренди (онлайн і магазини)
-    for shop, roots, kind in WOMEN_BRANDS:
+    for shop, roots, kind in ([] if TC_MALLS_OFF else WOMEN_BRANDS):
         try:
             root = tc_root(roots)
             url = tc_promo_url(root) or root
@@ -3552,8 +3555,12 @@ def tc_refresh(st: dict, now: datetime, force: bool = False) -> str | None:
                 continue
             br_items.append(it)
     try:
+        if TC_MALLS_OFF:
+            raise StopIteration
         http_json(f"{SYNC_URL}/tcpush?key={urllib.parse.quote(SYNC_KEY)}",
                   {"city": "brands", "items": br_items[:300], "at": now.strftime("%d.%m %H:%M"), "rep": [r for r in rep if r["city"] == "brands"]})
+    except StopIteration:
+        pass
     except Exception as e:
         print(f"Бренди: {err_text(e)[:100]}")
     print(f"Бренди (білизна, одяг, косметика): чинних акцій {len(br_items)}")
