@@ -781,7 +781,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-16T03:25:49.907245+02:00",
+ "gh_beat": "2026-12-16T03:30:53.661977+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3061,8 +3061,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "16.12 03:26",
-   "ts": 1797384414,
+   "at": "16.12 03:31",
+   "ts": 1797384704,
    "ok": true,
    "note": ""
   },
@@ -30020,7 +30020,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "330665cbc1b1",
+  "gs": "cd84bff68c04",
   "quiz_pool.json": "edf01b0a7e48",
   "fact.png": "3d41f00830fd",
   "sexed.json": "cbaa8697e7ca",
@@ -33255,7 +33255,7 @@
     18
    ],
    "ov": "Сюжет розгортається в недалекому майбутньому навколо пригод сучасної багатонаціональної розвідувальної команди, що подорожує на космічному кораблі Древніх «Доля» за багато мільярдів світлових років від Чумацького Шляху. ",
-   "poster": "https://image.tmdb.org/t/p/w500/dHOaOZGUhnoRXeK9mhYeSRPh59H.jpg"
+   "poster": "https://image.tmdb.org/t/p/w500/nq9ga7YkixdXx0QgDEJ0U19bSR8.jpg"
   },
   "m77016": {
    "title": "Патруль",
@@ -53246,6 +53246,23 @@
    ],
    "ov": "Argentine re-make of American television series Married... with Children. It follows the Argento family and their lives.",
    "poster": "https://image.tmdb.org/t/p/w500/dtH2Rn6MqZ8pstFzvEC2XGROKpt.jpg"
+  },
+  "t1437": {
+   "title": "Світляк",
+   "year": "2002",
+   "rating": 8.9,
+   "genres": [
+    "Драма",
+    "Екшн і Пригоди",
+    "Науково фантастичний"
+   ],
+   "g": [
+    18,
+    10759,
+    10765
+   ],
+   "ov": "Капітан Малькольм Рейнольдс - загартований в боях ветеран галактичної громадянської війни, що боровся не на тій (що програла) стороні, заробляє на життя дрібними злочинами і перевозить вантажі на своєму кораблі «Сереніті",
+   "poster": "https://image.tmdb.org/t/p/w500/wOckCjURyP580IIGSMF7ybkueiT.jpg"
   }
  },
  "cofid_pushed": "07.12.2026",
@@ -53373,7 +53390,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-16",
  "silpo_week": "2026-50",
- "sbm_at": 1797384353.2894328,
+ "sbm_at": 1797384657.6507947,
  "sbm_hist": [
   [
    "12:30",
@@ -57131,14 +57148,14 @@
    ]
   },
   "🍿 Кіно: пули": {
-   "t": "16.12 03:26",
-   "ts": 1797384414,
+   "t": "16.12 03:31",
+   "ts": 1797384704,
    "ok": true,
-   "d": 47.6,
+   "d": 43.4,
    "l": [
     "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
     "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
-    "Кіно: пул «ser_drama» — 25 кандидатів"
+    "Кіно: пул «ser_scifi» — 25 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
@@ -57829,7 +57846,7 @@
   "ser_crime": "2026-12-16T03:15:50.937620+02:00",
   "ser_comedy": "2026-12-16T03:20:54.252834+02:00",
   "ser_drama": "2026-12-16T03:25:49.983913+02:00",
-  "ser_scifi": "2026-12-15T15:25:51.594134+02:00",
+  "ser_scifi": "2026-12-16T03:30:53.817083+02:00",
   "ser_mystery": "2026-12-15T15:30:52.673757+02:00"
  },
  "kb_probe2": "2026-51",
@@ -57848,7 +57865,7 @@
    "ideas_build": 25,
    "gtr_build": 12,
    "quiz_refresh": 6,
-   "kino_pool_refresh": 109,
+   "kino_pool_refresh": 110,
    "nmt_build": 32,
    "en_live_fill": 10,
    "sexed_refresh": 1
@@ -57856,7 +57873,7 @@
   "ok": {
    "gtr_build|gemma-4-31b-it": 1,
    "kino_pool_refresh|gemini-4-hydrogen": 3,
-   "kino_pool_refresh|gemini-flash-lite-latest": 27,
+   "kino_pool_refresh|gemini-flash-lite-latest": 28,
    "gtr_build|gemini-flash-lite-latest": 5,
    "kino_pool_refresh|gemma-4-26b-a4b-it": 1,
    "nmt_build|gemini-flash-lite-latest": 14,
