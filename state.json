@@ -781,7 +781,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-16T18:30:53.443577+02:00",
+ "gh_beat": "2026-12-16T18:36:12.058577+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -792,11 +792,11 @@
   "groups": [
    "GPV3.1"
   ],
-  "updated": "18:18 16.12.2026",
+  "updated": "18:31 16.12.2026",
   "emergency": false,
   "city_emergency": false,
   "city_text": "Повідомити про аварійні ситуації",
-  "checked": "2026-12-16T18:23:03.117949+02:00",
+  "checked": "2026-12-16T18:33:00.908339+02:00",
   "street_vi": 0,
   "planned": false
  },
@@ -3218,8 +3218,8 @@
    "note": "208 постів"
   },
   "🔥 Тренди Google": {
-   "at": "16.12 15:36",
-   "ts": 1797428210,
+   "at": "16.12 18:38",
+   "ts": 1797439093,
    "ok": true,
    "note": "10 у RSS"
   },
@@ -30193,7 +30193,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "04cf7a1f3da0",
+  "gs": "2b0ff475d241",
   "quiz_pool.json": "4706a33d0432",
   "fact.png": "3d41f00830fd",
   "sexed.json": "cbaa8697e7ca",
@@ -53946,7 +53946,7 @@
  "silpo_snap": "2026-12-09",
  "live_day": "2026-12-16",
  "silpo_week": "2026-50",
- "sbm_at": 1797438660.9122503,
+ "sbm_at": 1797438981.3217943,
  "sbm_hist": [
   [
    "12:30",
@@ -57615,7 +57615,7 @@
   "UCb5z8rkQv3jTo14UTC4__dA": "2026-12-14"
  },
  "fest_fail": 1797430082.9431639,
- "gtr_at": 1797428158.5679395,
+ "gtr_at": 1797438981.3218448,
  "gq_at": 1797437467.4200683,
  "ideas_at": {
   "wife": 1796841975.2438533,
@@ -57935,13 +57935,14 @@
    ]
   },
   "🔎 Тренди Google": {
-   "t": "16.12 15:36",
-   "ts": 1797428210,
+   "t": "16.12 18:38",
+   "ts": 1797439093,
    "ok": true,
-   "d": 51.6,
+   "d": 112.6,
    "l": [
-    "Gemini gemini-3.8-flash: The read operation timed out",
-    "🔥 Тренди Google: у RSS 10, нових 7 · за тиждень 452 · в архіві 766 · сфера від ШІ 766, за словами 0"
+    "Gemini gemini-flash-latest: The read operation timed out",
+    "Gemini gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAV",
+    "🔥 Тренди Google: у RSS 10, нових 9 · за тиждень 453 · в архіві 775 · сфера від ШІ 775, за словами 0"
    ]
   },
   "🧵 Threads UA": {
@@ -58426,7 +58427,7 @@
   "req": {
    "ideas_build": 24,
    "sizes_build": 26,
-   "gtr_build": 5,
+   "gtr_build": 12,
    "quiz_refresh": 5,
    "kino_pool_refresh": 42,
    "?": 7
@@ -58435,7 +58436,8 @@
    "gtr_build|gemini-4-hydrogen": 2,
    "kino_pool_refresh|gemini-flash-lite-latest": 13,
    "kino_pool_refresh|gemma-4-26b-a4b-it": 1,
-   "?|gemini-flash-lite-latest": 1
+   "?|gemini-flash-lite-latest": 1,
+   "gtr_build|gemini-flash-lite-latest": 1
   },
   "e429": [
    "gemini-flash-lite-latest: studio.google.com/rate-limit. \", \"status\": \"RESOURCE_EXHAUSTED\", \"details\": [ { \"@type\": \"type.googleapis.com/google.rpc.Help\", \"links\": [ { \"description\": \"Learn more about Gemini API quotas\", \"url\": \"https://aistudio.google.com/docs/rate-limits\" } ] } ] } } ",
