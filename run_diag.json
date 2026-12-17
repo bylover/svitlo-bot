@@ -1,135 +1,6 @@
 {
  "runs": [
   {
-   "t": "17.12 00:13",
-   "run": "49917556598",
-   "ev": "workflow_dispatch",
-   "sec": 142,
-   "ok": true,
-   "heavy": [
-    [
-     "секс-освіта",
-     0
-    ],
-    [
-     "вікторина",
-     0
-    ],
-    [
-     "ранковий імпульс",
-     0
-    ],
-    [
-     "музика",
-     5
-    ],
-    [
-     "здоров'я",
-     0
-    ],
-    [
-     "ігри PS5",
-     0
-    ],
-    [
-     "аудіокниги",
-     0
-    ],
-    [
-     "кіномэтч",
-     0
-    ],
-    [
-     "пп-страви",
-     0
-    ],
-    [
-     "фантазія тижня",
-     0
-    ],
-    [
-     "prom.ua",
-     103
-    ]
-   ],
-   "hot": {
-    "prom_top": 104,
-    "prom_offers": 100,
-    "prom_page": 92,
-    "_fetch_deadline": 40,
-    "http_json": 36,
-    "yt_fit_build": 16,
-    "_ytapi": 16
-   },
-   "self": {
-    "prom_page": 92,
-    "_fetch_deadline": 40,
-    "prom_offers": 8
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     31
-    ],
-    [
-     "heavy:секс-освіта",
-     31
-    ],
-    [
-     "heavy:вікторина",
-     31
-    ],
-    [
-     "heavy:ранковий імпульс",
-     31
-    ],
-    [
-     "heavy:музика",
-     31
-    ],
-    [
-     "heavy:здоров'я",
-     35
-    ],
-    [
-     "heavy:ігри PS5",
-     35
-    ],
-    [
-     "heavy:аудіокниги",
-     35
-    ],
-    [
-     "heavy:кіномэтч",
-     35
-    ],
-    [
-     "heavy:пп-страви",
-     35
-    ],
-    [
-     "heavy:фантазія тижня",
-     35
-    ],
-    [
-     "heavy:prom.ua",
-     35
-    ],
-    [
-     "tail",
-     138
-    ],
-    [
-     "save",
-     138
-    ]
-   ]
-  },
-  {
    "t": "17.12 00:18",
    "run": "49918546922",
    "ev": "workflow_dispatch",
@@ -5891,6 +5762,56 @@
     [
      "save",
      57
+    ]
+   ]
+  },
+  {
+   "t": "17.12 03:31",
+   "run": "49951193951",
+   "ev": "workflow_dispatch",
+   "sec": 59,
+   "ok": true,
+   "heavy": [
+    [
+     "кіно, пули",
+     43
+    ]
+   ],
+   "hot": {
+    "kino_pool_refresh": 44,
+    "_fetch_deadline": 34,
+    "http_json": 32,
+    "telegraph_page": 26,
+    "_telegraph_core": 26,
+    "kino_page": 26,
+    "_gemini_core": 8,
+    "review_summaries": 8,
+    "gemini": 8
+   },
+   "self": {
+    "_fetch_deadline": 34,
+    "_telegraph_core": 18
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     13
+    ],
+    [
+     "heavy:кіно, пули",
+     13
+    ],
+    [
+     "tail",
+     56
+    ],
+    [
+     "save",
+     56
     ]
    ]
   }
