@@ -1,52 +1,6 @@
 {
  "runs": [
   {
-   "t": "17.12 12:52",
-   "run": "50035582107",
-   "ev": "workflow_dispatch",
-   "sec": 75,
-   "ok": true,
-   "heavy": [
-    [
-     "ігри PS5",
-     0
-    ]
-   ],
-   "hot": {
-    "_fetch_deadline": 74,
-    "http_json": 70,
-    "gtr_build": 54,
-    "gemini": 50,
-    "_gemini_core": 50,
-    "emergency_yasno": 6
-   },
-   "self": {
-    "_fetch_deadline": 74
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     71
-    ],
-    [
-     "heavy:ігри PS5",
-     71
-    ],
-    [
-     "tail",
-     71
-    ],
-    [
-     "save",
-     71
-    ]
-   ]
-  },
-  {
    "t": "17.12 12:56",
    "run": "50036452563",
    "ev": "workflow_dispatch",
@@ -6634,6 +6588,185 @@
     [
      "save",
      100
+    ]
+   ]
+  },
+  {
+   "t": "17.12 16:20",
+   "run": "50073278787",
+   "ev": "workflow_dispatch",
+   "sec": 275,
+   "ok": true,
+   "heavy": [
+    [
+     "здоров'я",
+     0
+    ],
+    [
+     "ігри PS5",
+     0
+    ],
+    [
+     "аудіокниги",
+     0
+    ],
+    [
+     "кіномэтч",
+     0
+    ],
+    [
+     "пп-страви",
+     0
+    ],
+    [
+     "фантазія тижня",
+     0
+    ],
+    [
+     "prom.ua",
+     0
+    ],
+    [
+     "youtube канали",
+     0
+    ],
+    [
+     "живий english",
+     0
+    ],
+    [
+     "кіно-категорії",
+     0
+    ],
+    [
+     "youtube для вас",
+     0
+    ],
+    [
+     "режисери",
+     0
+    ],
+    [
+     "smm-інструменти",
+     0
+    ],
+    [
+     "аромати",
+     0
+    ],
+    [
+     "найкращі аромати й догляд",
+     1
+    ],
+    [
+     "кіно, пули",
+     255
+    ]
+   ],
+   "hot": {
+    "kino_pool_refresh": 254,
+    "_fetch_deadline": 132,
+    "http_json": 124,
+    "_gemini_core": 120,
+    "gemini": 120,
+    "review_summaries": 120,
+    "kino_candidates": 66,
+    "kino_page": 64,
+    "_telegraph_core": 64,
+    "telegraph_page": 64,
+    "wd_festivals": 60,
+    "emergency_channels": 8,
+    "emergency_yasno": 8,
+    "channel_posts": 8,
+    "http_text": 8
+   },
+   "self": {
+    "_fetch_deadline": 132,
+    "wd_festivals": 60,
+    "_telegraph_core": 58,
+    "_gemini_core": 18,
+    "pick_titles": 6
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     16
+    ],
+    [
+     "heavy:здоров'я",
+     16
+    ],
+    [
+     "heavy:ігри PS5",
+     16
+    ],
+    [
+     "heavy:аудіокниги",
+     16
+    ],
+    [
+     "heavy:кіномэтч",
+     16
+    ],
+    [
+     "heavy:пп-страви",
+     16
+    ],
+    [
+     "heavy:фантазія тижня",
+     16
+    ],
+    [
+     "heavy:prom.ua",
+     16
+    ],
+    [
+     "heavy:youtube канали",
+     16
+    ],
+    [
+     "heavy:живий english",
+     16
+    ],
+    [
+     "heavy:кіно-категорії",
+     16
+    ],
+    [
+     "heavy:youtube для вас",
+     16
+    ],
+    [
+     "heavy:режисери",
+     16
+    ],
+    [
+     "heavy:smm-інструменти",
+     16
+    ],
+    [
+     "heavy:аромати",
+     16
+    ],
+    [
+     "heavy:найкращі аромати й догляд",
+     16
+    ],
+    [
+     "heavy:кіно, пули",
+     16
+    ],
+    [
+     "tail",
+     271
+    ],
+    [
+     "save",
+     271
     ]
    ]
   }
