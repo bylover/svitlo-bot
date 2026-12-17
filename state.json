@@ -782,7 +782,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-17T15:20:58.529004+02:00",
+ "gh_beat": "2026-12-17T15:25:53.387392+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -793,11 +793,11 @@
   "groups": [
    "GPV3.1"
   ],
-  "updated": "15:02 17.12.2026",
+  "updated": "15:18 17.12.2026",
   "emergency": false,
   "city_emergency": false,
   "city_text": "Повідомити про аварійні ситуації",
-  "checked": "2026-12-17T15:13:04.322838+02:00",
+  "checked": "2026-12-17T15:23:04.635733+02:00",
   "street_vi": 0,
   "planned": false
  },
@@ -3069,8 +3069,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "17.12 15:24",
-   "ts": 1797513886,
+   "at": "17.12 15:29",
+   "ts": 1797514151,
    "ok": true,
    "note": ""
   },
@@ -3189,26 +3189,26 @@
    "note": ""
   },
   "режисери": {
-   "at": "17.12 15:21",
-   "ts": 1797513669,
+   "at": "17.12 15:26",
+   "ts": 1797513963,
    "ok": true,
    "note": ""
   },
   "smm-інструменти": {
-   "at": "17.12 15:21",
-   "ts": 1797513669,
+   "at": "17.12 15:26",
+   "ts": 1797513963,
    "ok": true,
    "note": ""
   },
   "найкращі аромати й догляд": {
-   "at": "17.12 15:21",
-   "ts": 1797513670,
+   "at": "17.12 15:26",
+   "ts": 1797513965,
    "ok": true,
    "note": ""
   },
   "аромати": {
-   "at": "17.12 15:21",
-   "ts": 1797513669,
+   "at": "17.12 15:26",
+   "ts": 1797513963,
    "ok": true,
    "note": ""
   },
@@ -30503,7 +30503,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "f89ba7fbd116",
+  "gs": "9ac6278a5f7f",
   "quiz_pool.json": "48449d34265e",
   "fact.png": "3d41f00830fd",
   "sexed.json": "dbe362e8f95c",
@@ -54514,6 +54514,21 @@
    ],
    "ov": "Йон Сі Ин - зразковий учень, який очолює рейтинг учнів старшої школи Пьоксан. Фізично Йон Сі Ин дуже слабкий, але використовуючи розум та психологію, він бореться з насильством, яке відбувається всередині школи та за її ",
    "poster": "https://image.tmdb.org/t/p/w500/2lf8jDO4QQNTXokL9eRRT54n91j.jpg"
+  },
+  "t456": {
+   "title": "Сімпсони",
+   "year": "1989",
+   "rating": 8.6,
+   "genres": [
+    "Мультфільм",
+    "Комедія"
+   ],
+   "g": [
+    16,
+    35
+   ],
+   "ov": "Американський анімаційний серіал, створений Меттом Ґрейнінґом для компанії Fox. Мультсеріал — сатирична пародія на стиль життя середнього класу США, втілена в сім'ї Сімпсонів, яка складається з Гомера, Мардж, Барта, Ліси",
+   "poster": "https://image.tmdb.org/t/p/w500/aNFV1eTckRkyGyCsXkWiEOSeM8X.jpg"
   }
  },
  "cofid_pushed": "07.12.2026",
@@ -54643,7 +54658,7 @@
  "silpo_snap": "2026-12-16",
  "live_day": "2026-12-17",
  "silpo_week": "2026-51",
- "sbm_at": 1797513665.6141138,
+ "sbm_at": 1797513958.6858938,
  "sbm_hist": [
   [
    "12:30",
@@ -58169,7 +58184,7 @@
  "aro_sub_s": 5,
  "aro_sub_k": 4,
  "jobs_last": 1797507662.7487907,
- "nmt_last": 1797512161.1894948,
+ "nmt_last": 1797513959.3987758,
  "kino_v": 2,
  "yt_v": 4,
  "toycat_last": 1797513074.144544,
@@ -58401,14 +58416,14 @@
    ]
   },
   "🍿 Кіно: пули": {
-   "t": "17.12 15:24",
-   "ts": 1797513886,
+   "t": "17.12 15:29",
+   "ts": 1797514151,
    "ok": true,
-   "d": 215.9,
+   "d": 186.0,
    "l": [
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_449'}",
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_438'}",
-    "Кіно: пул «ser_gems» — 25 кандидатів"
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_180'}",
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_169'}",
+    "Кіно: пул «ser_hot» — 12 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
@@ -59122,7 +59137,7 @@
   "gems": "2026-12-17T15:00:52.845551+02:00",
   "ser_best": "2026-12-17T15:11:00.835235+02:00",
   "ser_gems": "2026-12-17T15:20:58.657320+02:00",
-  "ser_hot": "2026-12-17T03:21:06.314020+02:00",
+  "ser_hot": "2026-12-17T15:25:53.466210+02:00",
   "ser_new": "2026-12-17T03:25:52.634909+02:00",
   "ser_crime": "2026-12-17T03:30:51.757350+02:00",
   "ser_comedy": "2026-12-17T03:35:57.899197+02:00",
@@ -59146,13 +59161,13 @@
    "gtr_build": 2,
    "sizes_build": 10,
    "quiz_refresh": 3,
-   "kino_pool_refresh": 25
+   "kino_pool_refresh": 30
   },
   "ok": {
    "gtr_build|gemini-4-hydrogen": 1,
    "quiz_refresh|gemini-flash-lite-latest": 3,
    "kino_pool_refresh|gemini-flash-lite-latest": 7,
-   "kino_pool_refresh|gemma-4-26b-a4b-it": 1
+   "kino_pool_refresh|gemma-4-26b-a4b-it": 2
   },
   "e429": [
    "gemini-flash-lite-latest: studio.google.com/rate-limit. \", \"status\": \"RESOURCE_EXHAUSTED\", \"details\": [ { \"@type\": \"type.googleapis.com/google.rpc.Help\", \"links\": [ { \"description\": \"Learn more about Gemini API quotas\", \"url\": \"https://aistudio.google.com/docs/rate-limits\" } ] } ] } } ",
@@ -59162,12 +59177,12 @@
    "gemini-flash-lite-latest: studio.google.com/rate-limit. \", \"status\": \"RESOURCE_EXHAUSTED\", \"details\": [ { \"@type\": \"type.googleapis.com/google.rpc.Help\", \"links\": [ { \"description\": \"Learn more about Gemini API quotas\", \"url\": \"https://aistudio.google.com/docs/rate-limits\" } ] } ] } } "
   ],
   "err": [
-   "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "kino_pool_refresh|gemma-4-31b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "kino_pool_refresh|gemma-4-31b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "kino_pool_refresh|gemma-4-26b-a4b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "kino_pool_refresh|gemma-4-26b-a4b-it: The read operation timed out"
+   "kino_pool_refresh|gemma-4-26b-a4b-it: The read operation timed out",
+   "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "kino_pool_refresh|gemma-4-31b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "kino_pool_refresh|gemma-4-31b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a"
   ]
  },
  "thr_note": "2026-12",
