@@ -1,143 +1,6 @@
 {
  "runs": [
   {
-   "t": "17.12 00:07",
-   "run": "49916566219",
-   "ev": "workflow_dispatch",
-   "sec": 130,
-   "ok": true,
-   "heavy": [
-    [
-     "фільми 18+",
-     0
-    ],
-    [
-     "секс-освіта",
-     0
-    ],
-    [
-     "вікторина",
-     0
-    ],
-    [
-     "ранковий імпульс",
-     0
-    ],
-    [
-     "музика",
-     4
-    ],
-    [
-     "здоров'я",
-     0
-    ],
-    [
-     "ігри PS5",
-     1
-    ],
-    [
-     "аудіокниги",
-     0
-    ],
-    [
-     "кіномэтч",
-     0
-    ],
-    [
-     "пп-страви",
-     0
-    ],
-    [
-     "фантазія тижня",
-     0
-    ],
-    [
-     "prom.ua",
-     92
-    ]
-   ],
-   "hot": {
-    "prom_top": 92,
-    "prom_offers": 90,
-    "prom_page": 74,
-    "_fetch_deadline": 36,
-    "http_json": 32,
-    "yt_fit_build": 18,
-    "_ytapi": 18
-   },
-   "self": {
-    "prom_page": 74,
-    "_fetch_deadline": 36,
-    "prom_offers": 16
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     29
-    ],
-    [
-     "heavy:фільми 18+",
-     29
-    ],
-    [
-     "heavy:секс-освіта",
-     29
-    ],
-    [
-     "heavy:вікторина",
-     30
-    ],
-    [
-     "heavy:ранковий імпульс",
-     30
-    ],
-    [
-     "heavy:музика",
-     30
-    ],
-    [
-     "heavy:здоров'я",
-     34
-    ],
-    [
-     "heavy:ігри PS5",
-     34
-    ],
-    [
-     "heavy:аудіокниги",
-     34
-    ],
-    [
-     "heavy:кіномэтч",
-     34
-    ],
-    [
-     "heavy:пп-страви",
-     34
-    ],
-    [
-     "heavy:фантазія тижня",
-     34
-    ],
-    [
-     "heavy:prom.ua",
-     34
-    ],
-    [
-     "tail",
-     127
-    ],
-    [
-     "save",
-     127
-    ]
-   ]
-  },
-  {
    "t": "17.12 00:13",
    "run": "49917556598",
    "ev": "workflow_dispatch",
@@ -5966,6 +5829,68 @@
     [
      "save",
      115
+    ]
+   ]
+  },
+  {
+   "t": "17.12 03:26",
+   "run": "49950473449",
+   "ev": "workflow_dispatch",
+   "sec": 61,
+   "ok": true,
+   "heavy": [
+    [
+     "найкращі аромати й догляд",
+     2
+    ],
+    [
+     "кіно, пули",
+     41
+    ]
+   ],
+   "hot": {
+    "_fetch_deadline": 46,
+    "http_json": 42,
+    "kino_pool_refresh": 42,
+    "kino_page": 24,
+    "telegraph_page": 24,
+    "_telegraph_core": 24,
+    "fill": 6,
+    "pick_titles": 6,
+    "series_candidates": 6,
+    "kino_candidates": 6,
+    "gemini": 6,
+    "review_summaries": 6,
+    "_gemini_core": 6
+   },
+   "self": {
+    "_fetch_deadline": 46,
+    "_telegraph_core": 10
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     14
+    ],
+    [
+     "heavy:найкращі аромати й догляд",
+     14
+    ],
+    [
+     "heavy:кіно, пули",
+     16
+    ],
+    [
+     "tail",
+     57
+    ],
+    [
+     "save",
+     57
     ]
    ]
   }
