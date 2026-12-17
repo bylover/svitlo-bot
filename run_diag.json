@@ -6744,25 +6744,24 @@
    ]
   },
   {
-   "t": "17.12 16:35",
-   "run": "50076376488",
+   "t": "17.12 16:38",
+   "run": "50077449570",
    "ev": "workflow_dispatch",
-   "sec": 300,
+   "sec": 124,
    "ok": true,
    "heavy": [],
    "hot": {
-    "collect_content": 282,
-    "_fetch_deadline": 220,
-    "http_text": 170,
-    "http_json": 58,
-    "emergency_channels": 6,
-    "channel_posts": 6,
-    "emergency_yasno": 6
+    "collect_content": 100,
+    "_fetch_deadline": 88,
+    "http_text": 46,
+    "http_json": 44,
+    "channel_posts": 10,
+    "emergency_channels": 8,
+    "emergency_yasno": 8
    },
    "self": {
-    "_fetch_deadline": 220,
-    "collect_content": 70,
-    "http_text": 6
+    "_fetch_deadline": 88,
+    "collect_content": 30
    },
    "ph": [
     [
@@ -6771,15 +6770,15 @@
     ],
     [
      "pre-heavy",
-     297
+     121
     ],
     [
      "tail",
-     297
+     121
     ],
     [
      "save",
-     297
+     121
     ]
    ]
   }
