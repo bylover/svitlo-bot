@@ -1,44 +1,6 @@
 {
  "runs": [
   {
-   "t": "17.12 11:24",
-   "run": "50019398805",
-   "ev": "workflow_dispatch",
-   "sec": 201,
-   "ok": true,
-   "heavy": [],
-   "hot": {
-    "_fetch_deadline": 196,
-    "http_json": 190,
-    "ideas_build": 186,
-    "gemini": 186,
-    "_gemini_core": 186,
-    "http_text": 6,
-    "channel_posts": 6
-   },
-   "self": {
-    "_fetch_deadline": 196
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     198
-    ],
-    [
-     "tail",
-     198
-    ],
-    [
-     "save",
-     198
-    ]
-   ]
-  },
-  {
    "t": "17.12 11:26",
    "run": "50020294164",
    "ev": "workflow_dispatch",
@@ -7454,6 +7416,168 @@
     [
      "save",
      63
+    ]
+   ]
+  },
+  {
+   "t": "17.12 14:43",
+   "run": "50055080991",
+   "ev": "workflow_dispatch",
+   "sec": 163,
+   "ok": true,
+   "heavy": [
+    [
+     "аудіокниги",
+     0
+    ],
+    [
+     "кіномэтч",
+     0
+    ],
+    [
+     "пп-страви",
+     0
+    ],
+    [
+     "фантазія тижня",
+     0
+    ],
+    [
+     "prom.ua",
+     0
+    ],
+    [
+     "youtube канали",
+     0
+    ],
+    [
+     "живий english",
+     0
+    ],
+    [
+     "кіно-категорії",
+     0
+    ],
+    [
+     "youtube для вас",
+     0
+    ],
+    [
+     "режисери",
+     0
+    ],
+    [
+     "smm-інструменти",
+     0
+    ],
+    [
+     "аромати",
+     0
+    ],
+    [
+     "найкращі аромати й догляд",
+     1
+    ],
+    [
+     "кіно, пули",
+     147
+    ]
+   ],
+   "hot": {
+    "kino_pool_refresh": 148,
+    "_fetch_deadline": 130,
+    "http_json": 124,
+    "review_summaries": 110,
+    "gemini": 110,
+    "_gemini_core": 110,
+    "kino_page": 26,
+    "telegraph_page": 26,
+    "_telegraph_core": 26,
+    "emergency_channels": 6,
+    "http_text": 6,
+    "emergency_yasno": 6,
+    "channel_posts": 6,
+    "fill": 6,
+    "pick_titles": 6
+   },
+   "self": {
+    "_fetch_deadline": 130,
+    "_telegraph_core": 20,
+    "pick_titles": 6,
+    "_gemini_core": 6
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     12
+    ],
+    [
+     "heavy:аудіокниги",
+     12
+    ],
+    [
+     "heavy:кіномэтч",
+     12
+    ],
+    [
+     "heavy:пп-страви",
+     12
+    ],
+    [
+     "heavy:фантазія тижня",
+     12
+    ],
+    [
+     "heavy:prom.ua",
+     12
+    ],
+    [
+     "heavy:youtube канали",
+     12
+    ],
+    [
+     "heavy:живий english",
+     12
+    ],
+    [
+     "heavy:кіно-категорії",
+     12
+    ],
+    [
+     "heavy:youtube для вас",
+     12
+    ],
+    [
+     "heavy:режисери",
+     12
+    ],
+    [
+     "heavy:smm-інструменти",
+     12
+    ],
+    [
+     "heavy:аромати",
+     12
+    ],
+    [
+     "heavy:найкращі аромати й догляд",
+     12
+    ],
+    [
+     "heavy:кіно, пули",
+     13
+    ],
+    [
+     "tail",
+     160
+    ],
+    [
+     "save",
+     160
     ]
    ]
   }
