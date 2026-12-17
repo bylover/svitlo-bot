@@ -1508,7 +1508,7 @@ GEMINI_BLOCK: dict = {}                               # {модель: до як
 #    як свої матеріали зберуть 18+ (статті, каталог поз), Секс-освіта, English тощо. Доба — від скидання ліміту (~10:00 Київ).
 GEM_CAP = {"toys_build": 5, "toys_news": 3, "toy_catalog_build": 3, "toys_verify": 2, "aroma_monthly": 5, "sizes_build": 3, "ideas_build": 4, "quiz_refresh": 3}   # 12.12: безкоштовний ліміт малий — лишаємо запас освіті 18+ і перекладам
 GEM_LITE = {"gemini-flash-lite-latest"}               # легкі моделі: більша квота, ніж 20 запитів/добу в основних
-GEM_LOW = {"kino_pool_refresh", "ideas_build", "sizes_build", "quiz_refresh", "toys_build", "toys_news", "toy_catalog_build",
+GEM_LOW = {"kino_pool_refresh", "sizes_build", "quiz_refresh", "toys_build", "toys_news", "toy_catalog_build",
            "toys_verify", "aroma_monthly", "recipes_refresh", "review_summaries"}   # 15.12: основні моделі мають лише 20 запитів/добу
                                                       # на ключ (e429: RequestsPerDayPerProjectPerModel-FreeTier, quotaValue 20) —
                                                       # бережемо їх для Секс-освіти, перекладів, статей; другорядне — на flash-lite/Gemma
@@ -12302,7 +12302,7 @@ def main() -> None:
                     topic_msgs.append(("radar", rm_[0], {"inline_keyboard": [[{"text": "🎯 Відкрити радар", "callback_data": "rad:h:0:"}]]}, rm_[1]))
             except Exception as e_:
                 print(f"🎯 Радар: {err_text(e_)[:80]}")
-        if budget_ok(110):
+        if False and budget_ok(110):           # 17.12: розділ «Розміри» закрито — не збираємо
             try:
                 sizes_build(st, now)           # 📏 офіційні таблиці розмірів брендів — 1 бренд за запуск, раз на місяць
             except Exception as e_:
