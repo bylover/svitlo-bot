@@ -782,7 +782,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-17T12:45:53.509440+02:00",
+ "gh_beat": "2026-12-17T12:50:59.144636+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3063,8 +3063,8 @@
    "note": ""
   },
   "ігри PS5": {
-   "at": "17.12 12:46",
-   "ts": 1797504370,
+   "at": "17.12 12:52",
+   "ts": 1797504724,
    "ok": true,
    "note": ""
   },
@@ -3219,8 +3219,8 @@
    "note": "208 постів"
   },
   "🔥 Тренди Google": {
-   "at": "17.12 09:51",
-   "ts": 1797493907,
+   "at": "17.12 12:51",
+   "ts": 1797504718,
    "ok": true,
    "note": "10 у RSS"
   },
@@ -30370,7 +30370,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "fadf67de60da",
+  "gs": "32cf97f43b64",
   "quiz_pool.json": "e40b6443bcb7",
   "fact.png": "3d41f00830fd",
   "sexed.json": "dbe362e8f95c",
@@ -54481,7 +54481,7 @@
  "silpo_snap": "2026-12-16",
  "live_day": "2026-12-17",
  "silpo_week": "2026-51",
- "sbm_at": 1797504363.9847226,
+ "sbm_at": 1797504665.0231056,
  "sbm_hist": [
   [
    "12:30",
@@ -58010,7 +58010,7 @@
  "nmt_last": 1797503159.830678,
  "kino_v": 2,
  "yt_v": 4,
- "toycat_last": 1797503460.5787778,
+ "toycat_last": 1797504722.6721234,
  "toy_la": {
   "dildo": 1796981966.4757893,
   "kegel": 1796880357.7562332,
@@ -58148,7 +58148,7 @@
   "UCb5z8rkQv3jTo14UTC4__dA": "2026-12-14"
  },
  "fest_fail": 1797473526.2149265,
- "gtr_at": 1797493859.9881802,
+ "gtr_at": 1797504665.0231578,
  "gq_at": 1797437467.4200683,
  "ideas_at": {
   "wife": 1796902737.5432622,
@@ -58157,7 +58157,7 @@
   "dad": 1796906767.6829727,
   "k03": 1796907982.7491195,
   "k47": 1796909459.436711,
-  "k812": 1796880982.3726156,
+  "k812": 1796910720.4667745,
   "teen": 1796882467.222995,
   "gf": 1796883953.8506265,
   "fr": 1796885167.65748,
@@ -58174,7 +58174,7 @@
   "souv": 1796899907.868588,
   "blk": 1796901549.1578047
  },
- "ideas_t": 1797503458.4452221,
+ "ideas_t": 1797504718.6768334,
  "rz_off": 1797347493.9201365,
  "content_at": 1797496259.82128,
  "ideas_lim_note": "2026-12-09",
@@ -58464,14 +58464,13 @@
    ]
   },
   "🔎 Тренди Google": {
-   "t": "17.12 09:51",
-   "ts": 1797493907,
+   "t": "17.12 12:51",
+   "ts": 1797504718,
    "ok": true,
-   "d": 47.2,
+   "d": 53.7,
    "l": [
-    "Gemini gemini-3.8-flash: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"",
-    "Gemini gemini-4-hydrogen: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE",
-    "🔥 Тренди Google: у RSS 10, нових 7 · за тиждень 450 · в архіві 811 · сфера від ШІ 811, за словами 0"
+    "Gemini gemini-3.8-flash: The read operation timed out",
+    "🔥 Тренди Google: у RSS 10, нових 9 · за тиждень 451 · в архіві 820 · сфера від ШІ 820, за словами 0"
    ]
   },
   "🧵 Threads UA": {
@@ -58493,12 +58492,12 @@
    ]
   },
   "✨ Подарунки й покупки": {
-   "t": "17.12 12:30",
-   "ts": 1797503459,
+   "t": "17.12 12:52",
+   "ts": 1797504720,
    "ok": true,
-   "d": 1.0,
+   "d": 1.8,
    "l": [
-    "✨ Ідеї «🧸 Дитині 4–7»: ШІ дав 0 ідей (порожня/некоректна відповідь) — лишаю минулий список"
+    "✨ Ідеї «🧒 Дитині 8–12»: ШІ дав 0 ідей (порожня/некоректна відповідь) — лишаю минулий список"
    ]
   },
   "📏 Розміри брендів": {
@@ -58977,9 +58976,12 @@
    "ideas_build": 5
   },
   "req": {
-   "ideas_build": 28
+   "ideas_build": 28,
+   "gtr_build": 2
   },
-  "ok": {},
+  "ok": {
+   "gtr_build|gemini-4-hydrogen": 1
+  },
   "e429": [
    "gemini-flash-lite-latest: studio.google.com/rate-limit. \", \"status\": \"RESOURCE_EXHAUSTED\", \"details\": [ { \"@type\": \"type.googleapis.com/google.rpc.Help\", \"links\": [ { \"description\": \"Learn more about Gemini API quotas\", \"url\": \"https://aistudio.google.com/docs/rate-limits\" } ] } ] } } ",
    "gemini-flash-lite-latest: studio.google.com/rate-limit. \", \"status\": \"RESOURCE_EXHAUSTED\", \"details\": [ { \"@type\": \"type.googleapis.com/google.rpc.Help\", \"links\": [ { \"description\": \"Learn more about Gemini API quotas\", \"url\": \"https://aistudio.google.com/docs/rate-limits\" } ] } ] } } ",
