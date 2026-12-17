@@ -782,7 +782,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-17T23:26:10.826714+02:00",
+ "gh_beat": "2026-12-17T23:30:54.226399+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -15749,7 +15749,16 @@
   }
  },
  "subs": "iIja4nHufWu7m7s8iWBH5/nde81WrjQxl3xI+4YkXgowwmdQTz4ecF5Asb6X+ZmTwjjnsktRoz/OP53BRxHgFuAyp9aJs9ZVpHlVPZ4v3sdfCeOLPcUY6Ff6R4wwAWY7Em+ILVlvIP9aBLnWQZRuUhJPk7ngU7huCRT2FvztPo4a5MWkOzK8xe+P6oEwrxIu601ChyFX84K7O8hRcnKgpYE1GxSo3JUYpwQl1tU=",
- "gem_block": {},
+ "gem_block": {
+  "Nz9lkQ:gemini-3.8-flash": "2026-12-18T00:01:00.694038+02:00",
+  "Nz9lkQ:gemini-4-hydrogen": "2026-12-18T00:01:00.805921+02:00",
+  "Nz9lkQ:gemini-flash-latest": "2026-12-18T00:01:00.904713+02:00",
+  "Nz9lkQ:gemini-flash-lite-latest": "2026-12-18T00:01:01.005930+02:00",
+  "iDpywg:gemini-3.8-flash": "2026-12-18T00:03:15.320277+02:00",
+  "iDpywg:gemini-4-hydrogen": "2026-12-18T00:03:15.430933+02:00",
+  "iDpywg:gemini-flash-latest": "2026-12-18T00:03:15.537722+02:00",
+  "iDpywg:gemini-flash-lite-latest": "2026-12-18T00:03:15.622554+02:00"
+ },
  "omdb_cache": {
   "tt5978724": [
    6.5,
@@ -30537,7 +30546,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "fe71eda913b8",
+  "gs": "92cfeb67298a",
   "quiz_pool.json": "48449d34265e",
   "fact.png": "3d41f00830fd",
   "sexed.json": "dbe362e8f95c",
@@ -54809,7 +54818,7 @@
  "silpo_snap": "2026-12-16",
  "live_day": "2026-12-17",
  "silpo_week": "2026-51",
- "sbm_at": 1797542774.0656426,
+ "sbm_at": 1797543059.0858302,
  "sbm_hist": [
   [
    "12:30",
@@ -58338,7 +58347,7 @@
  "nmt_last": 1797541859.814736,
  "kino_v": 2,
  "yt_v": 4,
- "toycat_last": 1797541863.7636,
+ "toycat_last": 1797543240.8454819,
  "toy_la": {
   "dildo": 1796981966.4757893,
   "kegel": 1796880357.7562332,
@@ -58491,7 +58500,7 @@
   "fr": 1796945335.3405938,
   "col": 1796946564.0428014,
   "any": 1796947757.6211405,
-  "home": 1796919071.9394763,
+  "home": 1796949239.3204908,
   "tech": 1796920278.0624804,
   "kit": 1796921777.5418591,
   "chem": 1796923299.6419237,
@@ -58502,7 +58511,7 @@
   "souv": 1796929573.490768,
   "blk": 1796931065.2580185
  },
- "ideas_t": 1797541578.2750795,
+ "ideas_t": 1797543059.0859659,
  "rz_off": 1797347493.9201365,
  "content_at": 1797540071.7243202,
  "ideas_lim_note": "2026-12-09",
@@ -58820,14 +58829,14 @@
    ]
   },
   "✨ Подарунки й покупки": {
-   "t": "17.12 23:09",
-   "ts": 1797541757,
+   "t": "17.12 23:33",
+   "ts": 1797543239,
    "ok": true,
-   "d": 179.3,
+   "d": 180.2,
    "l": [
     "Gemini gemma-4-26b-a4b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL",
     "Запасна модель: The read operation timed out",
-    "✨ Ідеї «🎁 Кому завгодно»: ШІ дав 0 ідей (денний ліміт Gemini) — лишаю минулий список"
+    "✨ Ідеї «🏠 Дім і затишок»: ШІ дав 0 ідей (денний ліміт Gemini) — лишаю минулий список"
    ]
   },
   "📏 Розміри брендів": {
@@ -59310,7 +59319,7 @@
    "quiz_refresh": 3
   },
   "req": {
-   "ideas_build": 89,
+   "ideas_build": 102,
    "gtr_build": 13,
    "sizes_build": 10,
    "quiz_refresh": 3,
@@ -59332,7 +59341,7 @@
    "gemini-flash-lite-latest: 429 { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rat"
   ],
   "err": [
-   "ideas_build|gemma-4-26b-a4b-it: The read operation timed out",
+   "ideas_build|gemma-4-26b-a4b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "ideas_build|gemma-4-31b-it: The read operation timed out",
    "ideas_build|gemma-4-26b-a4b-it: The read operation timed out",
    "ideas_build|gemma-4-31b-it: The read operation timed out",
