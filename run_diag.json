@@ -1,72 +1,6 @@
 {
  "runs": [
   {
-   "t": "17.12 00:02",
-   "run": "49915572579",
-   "ev": "workflow_dispatch",
-   "sec": 98,
-   "ok": true,
-   "heavy": [
-    [
-     "кіно, пули",
-     0
-    ],
-    [
-     "фільми 18+",
-     0
-    ],
-    [
-     "секс-освіта",
-     61
-    ]
-   ],
-   "hot": {
-    "sexed_refresh": 62,
-    "_fetch_deadline": 56,
-    "http_json": 50,
-    "sx_bsp_watch": 36,
-    "sx_sio_watch": 26,
-    "yt_fit_build": 18,
-    "_ytapi": 16,
-    "http_text": 6
-   },
-   "self": {
-    "_fetch_deadline": 56,
-    "sx_bsp_watch": 32,
-    "sx_sio_watch": 6
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     32
-    ],
-    [
-     "heavy:кіно, пули",
-     32
-    ],
-    [
-     "heavy:фільми 18+",
-     32
-    ],
-    [
-     "heavy:секс-освіта",
-     32
-    ],
-    [
-     "tail",
-     93
-    ],
-    [
-     "save",
-     93
-    ]
-   ]
-  },
-  {
    "t": "17.12 00:07",
    "run": "49916566219",
    "ev": "workflow_dispatch",
@@ -5965,6 +5899,73 @@
     [
      "save",
      98
+    ]
+   ]
+  },
+  {
+   "t": "17.12 03:22",
+   "run": "49949729675",
+   "ev": "workflow_dispatch",
+   "sec": 119,
+   "ok": true,
+   "heavy": [
+    [
+     "аромати",
+     0
+    ],
+    [
+     "найкращі аромати й догляд",
+     1
+    ],
+    [
+     "кіно, пули",
+     98
+    ]
+   ],
+   "hot": {
+    "kino_pool_refresh": 98,
+    "telegraph_page": 66,
+    "kino_page": 66,
+    "_telegraph_core": 66,
+    "_fetch_deadline": 50,
+    "http_json": 46,
+    "review_summaries": 26,
+    "_gemini_core": 26,
+    "gemini": 26
+   },
+   "self": {
+    "_telegraph_core": 60,
+    "_fetch_deadline": 50,
+    "_gemini_core": 8
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     16
+    ],
+    [
+     "heavy:аромати",
+     16
+    ],
+    [
+     "heavy:найкращі аромати й догляд",
+     16
+    ],
+    [
+     "heavy:кіно, пули",
+     18
+    ],
+    [
+     "tail",
+     115
+    ],
+    [
+     "save",
+     115
     ]
    ]
   }
