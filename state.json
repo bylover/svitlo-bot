@@ -782,7 +782,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-17T15:35:51.664807+02:00",
+ "gh_beat": "2026-12-17T15:40:53.833449+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3069,8 +3069,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "17.12 15:36",
-   "ts": 1797514612,
+   "at": "17.12 15:43",
+   "ts": 1797515011,
    "ok": true,
    "note": ""
   },
@@ -3201,8 +3201,8 @@
    "note": ""
   },
   "найкращі аромати й догляд": {
-   "at": "17.12 15:36",
-   "ts": 1797514561,
+   "at": "17.12 15:41",
+   "ts": 1797514907,
    "ok": true,
    "note": ""
   },
@@ -30500,10 +30500,16 @@
    null,
    null,
    "2026-12-17"
+  ],
+  "tt2401754": [
+   7.2,
+   null,
+   null,
+   "2026-12-17"
   ]
  },
  "pushed_h": {
-  "gs": "8aa60575574f",
+  "gs": "ecfe5f586237",
   "quiz_pool.json": "48449d34265e",
   "fact.png": "3d41f00830fd",
   "sexed.json": "dbe362e8f95c",
@@ -54529,6 +54535,21 @@
    ],
    "ov": "Американський анімаційний серіал, створений Меттом Ґрейнінґом для компанії Fox. Мультсеріал — сатирична пародія на стиль життя середнього класу США, втілена в сім'ї Сімпсонів, яка складається з Гомера, Мардж, Барта, Ліси",
    "poster": "https://image.tmdb.org/t/p/w500/aNFV1eTckRkyGyCsXkWiEOSeM8X.jpg"
+  },
+  "t104877": {
+   "title": "Постукай в мої двері",
+   "year": "2020",
+   "rating": 7.3,
+   "genres": [
+    "Драма",
+    "Комедія"
+   ],
+   "g": [
+    18,
+    35
+   ],
+   "ov": "Еда працює квіткаркою, допомагаючи таким чином сім’ї. Дівчина мріє виїхати вчитися за кордон, вона вже майже отримала грант, як тут з’являється молодий бізнесмен Серкан Болат і повідомляє їй, що вона порушила всі його пл",
+   "poster": "https://image.tmdb.org/t/p/w500/s6NXrNKEMp0sMdo0YvsW0BapNVG.jpg"
   }
  },
  "cofid_pushed": "07.12.2026",
@@ -54658,7 +54679,7 @@
  "silpo_snap": "2026-12-16",
  "live_day": "2026-12-17",
  "silpo_week": "2026-51",
- "sbm_at": 1797514557.614005,
+ "sbm_at": 1797514863.6371233,
  "sbm_hist": [
   [
    "12:30",
@@ -58183,7 +58204,7 @@
  "arob_v": 2,
  "aro_sub_s": 5,
  "aro_sub_k": 4,
- "jobs_last": 1797507662.7487907,
+ "jobs_last": 1797514864.1977363,
  "nmt_last": 1797513959.3987758,
  "kino_v": 2,
  "yt_v": 4,
@@ -58416,14 +58437,14 @@
    ]
   },
   "🍿 Кіно: пули": {
-   "t": "17.12 15:36",
-   "ts": 1797514612,
+   "t": "17.12 15:43",
+   "ts": 1797515011,
    "ok": true,
-   "d": 51.0,
+   "d": 103.9,
    "l": [
     "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
     "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
-    "Кіно: пул «ser_crime» — 25 кандидатів"
+    "Кіно: пул «ser_comedy» — 25 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
@@ -58711,25 +58732,25 @@
    ]
   },
   "🧑‍💻 Вакансії": {
-   "t": "17.12 13:41",
-   "ts": 1797507709,
+   "t": "17.12 15:41",
+   "ts": 1797514904,
    "ok": true,
-   "d": 47.8,
+   "d": 40.8,
    "l": [
-    "🧑‍💻 Вакансії слово «support»: у стрічках 170, нових 11, у базі 200",
-    "🧑‍💻 Вакансії слово «team lead»: у стрічках 145, нових 5, у базі 200",
-    "🧑‍💻 Вакансії слово «teamlead»: у стрічках 145, нових 5, у базі 200"
+    "🧑‍💻 Вакансії слово «support»: у стрічках 170, нових 14, у базі 200",
+    "🧑‍💻 Вакансії слово «team lead»: у стрічках 145, нових 0, у базі 200",
+    "🧑‍💻 Вакансії слово «teamlead»: у стрічках 145, нових 0, у базі 200"
    ]
   },
   "🧑‍💻 Вакансії: напрями й слова": {
-   "t": "17.12 13:41",
-   "ts": 1797507709,
+   "t": "17.12 15:41",
+   "ts": 1797514904,
    "ok": true,
-   "d": 28.5,
+   "d": 24.6,
    "l": [
-    "🧑‍💻 Вакансії слово «support»: у стрічках 170, нових 11, у базі 200",
-    "🧑‍💻 Вакансії слово «team lead»: у стрічках 145, нових 5, у базі 200",
-    "🧑‍💻 Вакансії слово «teamlead»: у стрічках 145, нових 5, у базі 200"
+    "🧑‍💻 Вакансії слово «support»: у стрічках 170, нових 14, у базі 200",
+    "🧑‍💻 Вакансії слово «team lead»: у стрічках 145, нових 0, у базі 200",
+    "🧑‍💻 Вакансії слово «teamlead»: у стрічках 145, нових 0, у базі 200"
    ]
   },
   "🎓 НМТ": {
@@ -59140,7 +59161,7 @@
   "ser_hot": "2026-12-17T15:25:53.466210+02:00",
   "ser_new": "2026-12-17T15:31:07.518572+02:00",
   "ser_crime": "2026-12-17T15:35:51.850178+02:00",
-  "ser_comedy": "2026-12-17T03:35:57.899197+02:00",
+  "ser_comedy": "2026-12-17T15:40:53.980270+02:00",
   "ser_drama": "2026-12-17T03:50:54.507997+02:00",
   "ser_scifi": "2026-12-17T03:55:51.405362+02:00",
   "ser_mystery": "2026-12-17T04:00:55.775070+02:00"
@@ -59161,14 +59182,14 @@
    "gtr_build": 2,
    "sizes_build": 10,
    "quiz_refresh": 3,
-   "kino_pool_refresh": 34
+   "kino_pool_refresh": 37
   },
   "ok": {
    "gtr_build|gemini-4-hydrogen": 1,
    "quiz_refresh|gemini-flash-lite-latest": 3,
    "kino_pool_refresh|gemini-flash-lite-latest": 8,
    "kino_pool_refresh|gemma-4-26b-a4b-it": 2,
-   "kino_pool_refresh|gemma-4-31b-it": 1
+   "kino_pool_refresh|gemma-4-31b-it": 2
   },
   "e429": [
    "gemini-flash-lite-latest: studio.google.com/rate-limit. \", \"status\": \"RESOURCE_EXHAUSTED\", \"details\": [ { \"@type\": \"type.googleapis.com/google.rpc.Help\", \"links\": [ { \"description\": \"Learn more about Gemini API quotas\", \"url\": \"https://aistudio.google.com/docs/rate-limits\" } ] } ] } } ",
@@ -59178,10 +59199,10 @@
    "gemini-flash-lite-latest: studio.google.com/rate-limit. \", \"status\": \"RESOURCE_EXHAUSTED\", \"details\": [ { \"@type\": \"type.googleapis.com/google.rpc.Help\", \"links\": [ { \"description\": \"Learn more about Gemini API quotas\", \"url\": \"https://aistudio.google.com/docs/rate-limits\" } ] } ] } } "
   ],
   "err": [
-   "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "kino_pool_refresh|gemma-4-31b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "kino_pool_refresh|gemma-4-31b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a"
   ]
