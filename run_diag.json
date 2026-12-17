@@ -1,69 +1,6 @@
 {
  "runs": [
   {
-   "t": "17.12 00:52",
-   "run": "49925103107",
-   "ev": "workflow_dispatch",
-   "sec": 102,
-   "ok": true,
-   "heavy": [
-    [
-     "пп-страви",
-     0
-    ],
-    [
-     "фантазія тижня",
-     0
-    ],
-    [
-     "prom.ua",
-     89
-    ]
-   ],
-   "hot": {
-    "prom_offers": 88,
-    "prom_top": 88,
-    "prom_page": 72,
-    "_fetch_deadline": 12,
-    "http_json": 10
-   },
-   "self": {
-    "prom_page": 72,
-    "prom_offers": 16,
-    "_fetch_deadline": 12
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     10
-    ],
-    [
-     "heavy:пп-страви",
-     10
-    ],
-    [
-     "heavy:фантазія тижня",
-     10
-    ],
-    [
-     "heavy:prom.ua",
-     10
-    ],
-    [
-     "tail",
-     99
-    ],
-    [
-     "save",
-     99
-    ]
-   ]
-  },
-  {
    "t": "17.12 00:57",
    "run": "49925995188",
    "ev": "workflow_dispatch",
@@ -6528,6 +6465,164 @@
     [
      "save",
      14
+    ]
+   ]
+  },
+  {
+   "t": "17.12 04:13",
+   "run": "49957000695",
+   "ev": "workflow_dispatch",
+   "sec": 166,
+   "ok": true,
+   "heavy": [
+    [
+     "аудіокниги",
+     0
+    ],
+    [
+     "кіномэтч",
+     0
+    ],
+    [
+     "пп-страви",
+     0
+    ],
+    [
+     "фантазія тижня",
+     0
+    ],
+    [
+     "prom.ua",
+     0
+    ],
+    [
+     "youtube канали",
+     0
+    ],
+    [
+     "живий english",
+     0
+    ],
+    [
+     "кіно-категорії",
+     0
+    ],
+    [
+     "youtube для вас",
+     0
+    ],
+    [
+     "режисери",
+     0
+    ],
+    [
+     "smm-інструменти",
+     0
+    ],
+    [
+     "аромати",
+     0
+    ],
+    [
+     "найкращі аромати й догляд",
+     1
+    ],
+    [
+     "кіно, пули",
+     146
+    ]
+   ],
+   "hot": {
+    "kino_pool_refresh": 146,
+    "kino_candidates": 70,
+    "_telegraph_core": 68,
+    "telegraph_page": 68,
+    "kino_page": 68,
+    "wd_festivals": 60,
+    "_fetch_deadline": 34,
+    "http_json": 30,
+    "pick_titles": 10,
+    "fill": 10,
+    "emergency_yasno": 6
+   },
+   "self": {
+    "wd_festivals": 60,
+    "_telegraph_core": 60,
+    "_fetch_deadline": 34,
+    "pick_titles": 10
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     17
+    ],
+    [
+     "heavy:аудіокниги",
+     17
+    ],
+    [
+     "heavy:кіномэтч",
+     17
+    ],
+    [
+     "heavy:пп-страви",
+     17
+    ],
+    [
+     "heavy:фантазія тижня",
+     17
+    ],
+    [
+     "heavy:prom.ua",
+     17
+    ],
+    [
+     "heavy:youtube канали",
+     17
+    ],
+    [
+     "heavy:живий english",
+     17
+    ],
+    [
+     "heavy:кіно-категорії",
+     17
+    ],
+    [
+     "heavy:youtube для вас",
+     17
+    ],
+    [
+     "heavy:режисери",
+     17
+    ],
+    [
+     "heavy:smm-інструменти",
+     17
+    ],
+    [
+     "heavy:аромати",
+     17
+    ],
+    [
+     "heavy:найкращі аромати й догляд",
+     17
+    ],
+    [
+     "heavy:кіно, пули",
+     17
+    ],
+    [
+     "tail",
+     163
+    ],
+    [
+     "save",
+     163
     ]
    ]
   }
