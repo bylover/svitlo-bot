@@ -1599,6 +1599,7 @@ def _gemini_core(prompt: str, json_mode: bool = False, relaxed: bool = False, ma
                     GEM_STATE["src"] = ("Gemma" if model.startswith("gemma") else "Gemini") + (" (фоновий ключ)" if gkey == GEMINI_KEY_BG and GEMINI_KEY_BG != GEMINI_KEY else "")
                     return text
                 print(f"Gemini {model}: порожня відповідь ({(r.get('candidates') or [{}])[0].get('finishReason')})")
+                GEM_USED["err"] = ((GEM_USED.get("err") or []) + [f"{job}|{model}: empty {(r.get('candidates') or [{}])[0].get('finishReason')}"])[-6:]
                 g_empty += 1
                 if g_empty >= 2:                      # 14.12: «Вікторина» обрізалась на кожній моделі й за 2 год спалила денну квоту всіх 8
                     print("⏱ Gemini: 2 порожні/обрізані відповіді поспіль — не перебираю решту моделей")
@@ -1607,6 +1608,8 @@ def _gemini_core(prompt: str, json_mode: bool = False, relaxed: bool = False, ma
             except urllib.error.HTTPError as e:
                 msg = err_text(e, 3000)                   # повністю: тип ліміту (PerMinute / PerDay) — у кінці відповіді Google
                 print(f"Gemini {model}: {msg[:200]}")
+                if e.code != 429:
+                    GEM_USED["err"] = ((GEM_USED.get("err") or []) + [f"{job}|{model}: {e.code} {re.sub(r'\s+', ' ', msg)[:110]}"])[-6:]
                 if e.code == 400 and "tools" in body and re.search(r"tool|search|ground", msg, re.I):
                     body.pop("tools")                 # модель/ключ без пошуку Google — повторюємо без нього
                     continue
@@ -1624,7 +1627,8 @@ def _gemini_core(prompt: str, json_mode: bool = False, relaxed: bool = False, ma
                     blocked[bk] = (datetime.now(TZ) + timedelta(minutes=2)).isoformat()   # пауза 2 хв, а не до ранку
                     break
                 if e.code == 429:                         # 🧪 текст 429 — для діагностики (останні 5)
-                    GEM_USED["e429"] = ((GEM_USED.get("e429") or []) + [f"{model}: {re.sub(r'\s+', ' ', msg)[-260:]}"])[-5:]
+                    _qid = re.findall(r'"quotaId":\s*"([^"]+)"', msg)
+                    GEM_USED["e429"] = ((GEM_USED.get("e429") or []) + [f"{model}: {','.join(_qid) or re.sub(r'\s+', ' ', msg)[:200]}"])[-5:]
                 if e.code == 429 and not re.search(r"per_?day|perday|daily", msg, re.I):
                     blocked[bk] = (datetime.now(TZ) + timedelta(minutes=30)).isoformat()   # 15.12: 429 без «PerDay» (перевантаження/
                     break                                 #   загальне «resource exhausted») блокував модель до ранку → увесь Gemini падав до обіду
@@ -1640,6 +1644,7 @@ def _gemini_core(prompt: str, json_mode: bool = False, relaxed: bool = False, ma
                 break
             except Exception as e:
                 print(f"Gemini {model}: {err_text(e)[:200]}")
+                GEM_USED["err"] = ((GEM_USED.get("err") or []) + [f"{job}|{model}: {err_text(e)[:120]}"])[-6:]   # 17.12: діагностика (Gemma не підхоплює)
                 break
     GEM_STATE["err"] = "денний ліміт Gemini" if any(v > datetime.now(TZ).isoformat() for v in blocked.values()) else "Gemini не відповів"
     if WORKER_MODE:                                   # запасна модель (Cloudflare Workers AI через воркер)
