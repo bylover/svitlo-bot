@@ -781,7 +781,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-17T10:55:55.833870+02:00",
+ "gh_beat": "2026-12-17T11:00:52.120314+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -823,7 +823,8 @@
   "368433217": "2026-12-17",
   "793378623": "2026-12-17",
   "936688574": "2026-12-17",
-  "8283670046": "2026-12-17"
+  "8283670046": "2026-12-17",
+  "396425365": "2026-12-17"
  },
  "log": [
   "02.12 08:45 Сьогодні 2026-12-02 ScheduleApplies: 00:00–06:30, 09:30–19:00, 20:30–24:00",
@@ -15608,7 +15609,10 @@
   }
  },
  "subs": "iIja4nHufWu7m7s8iWBH5/nde81WrjQxl3xI+4YkXgowwmdQTz4ecF5Asb6X+ZmTwjjnsktRoz/OP53BRxHgFuAyp9aJs9ZVpHlVPZ4v3sdfCeOLPcUY6Ff6R4wwAWY7Em+ILVlvIP9aBLnWQZRuUhJPk7ngU7huCRT2FvztPo4a5MWkOzK8xe+P6oEwrxIu601ChyFX84K7O8hRcnKgpYE1GxSo3JUYpwQl1tU=",
- "gem_block": {},
+ "gem_block": {
+  "Nz9lkQ:gemini-flash-lite-latest": "2026-12-17T11:31:00.146270+02:00",
+  "iDpywg:gemini-flash-lite-latest": "2026-12-17T11:32:33.762868+02:00"
+ },
  "omdb_cache": {
   "tt5978724": [
    6.5,
@@ -30366,7 +30370,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "2e509a5b9884",
+  "gs": "019ab87070eb",
   "quiz_pool.json": "e40b6443bcb7",
   "fact.png": "3d41f00830fd",
   "sexed.json": "dbe362e8f95c",
@@ -54438,7 +54442,7 @@
  "kino_week": "2026-50",
  "rz_day": "2026-10-23",
  "rz_force": true,
- "morning_sent": "2026-12-17T10:00:52.329011+02:00",
+ "morning_sent": "2026-12-17T11:00:52.179524+02:00",
  "prom_v": 8,
  "prom_last_n": 1232,
  "para_i": 16,
@@ -54477,7 +54481,7 @@
  "silpo_snap": "2026-12-16",
  "live_day": "2026-12-17",
  "silpo_week": "2026-51",
- "sbm_at": 1797497759.9491727,
+ "sbm_at": 1797498056.3909504,
  "sbm_hist": [
   [
    "12:30",
@@ -55065,7 +55069,7 @@
   }
  },
  "sbm_grp": {},
- "net_at": 1797497157.418094,
+ "net_at": 1797498056.3909595,
  "net_asn": {
   "triolan": [
    "13188",
@@ -58006,7 +58010,7 @@
  "nmt_last": 1797497481.6708896,
  "kino_v": 2,
  "yt_v": 4,
- "toycat_last": 1797496868.0995684,
+ "toycat_last": 1797498235.9022374,
  "toy_la": {
   "dildo": 1796981966.4757893,
   "kegel": 1796880357.7562332,
@@ -58148,7 +58152,7 @@
  "gq_at": 1797437467.4200683,
  "ideas_at": {
   "wife": 1796902737.5432622,
-  "husb": 1796873468.1083367,
+  "husb": 1796904234.8675148,
   "mom": 1796874961.2726989,
   "dad": 1796876473.365372,
   "k03": 1796877979.1125424,
@@ -58170,7 +58174,7 @@
   "souv": 1796899907.868588,
   "blk": 1796901549.1578047
  },
- "ideas_t": 1797496571.6475255,
+ "ideas_t": 1797498058.5878077,
  "rz_off": 1797347493.9201365,
  "content_at": 1797496259.82128,
  "ideas_lim_note": "2026-12-09",
@@ -58204,10 +58208,10 @@
    ]
   },
   "🌐 Мережі провайдерів": {
-   "t": "17.12 10:45",
-   "ts": 1797497159,
+   "t": "17.12 11:00",
+   "ts": 1797498058,
    "ok": true,
-   "d": 2.5,
+   "d": 2.2,
    "l": [
     "Мережі: Triolan ok (AS13188), SunNet ok (AS47889), Київстар ok (AS15895), Воля ok (AS25229), Ланет ok (AS39608), Датагруп ok (AS3326), Укртелеком ok (AS6849), Vodafone ok (AS21497), lifecell ok (AS34058)"
    ]
@@ -58489,14 +58493,14 @@
    ]
   },
   "✨ Подарунки й покупки": {
-   "t": "17.12 10:38",
-   "ts": 1797496737,
+   "t": "17.12 11:03",
+   "ts": 1797498234,
    "ok": true,
-   "d": 165.9,
+   "d": 176.3,
    "l": [
     "Gemini gemma-4-26b-a4b-it: The read operation timed out",
     "Запасна модель: The read operation timed out",
-    "✨ Ідеї «👩 Дружині / коханій»: ШІ дав 0 ідей (денний ліміт Gemini) — лишаю минулий список"
+    "✨ Ідеї «👨 Чоловікові / коханому»: ШІ дав 0 ідей (денний ліміт Gemini) — лишаю минулий список"
    ]
   },
   "📏 Розміри брендів": {
@@ -58656,39 +58660,39 @@
  "net_good": {
   "Triolan": {
    "st": "ok",
-   "at": "17.12 10:45"
+   "at": "17.12 11:00"
   },
   "SunNet": {
    "st": "ok",
-   "at": "17.12 10:45"
+   "at": "17.12 11:00"
   },
   "Київстар": {
    "st": "ok",
-   "at": "17.12 10:45"
+   "at": "17.12 11:00"
   },
   "Воля": {
    "st": "ok",
-   "at": "17.12 10:45"
+   "at": "17.12 11:00"
   },
   "Ланет": {
    "st": "ok",
-   "at": "17.12 10:45"
+   "at": "17.12 11:00"
   },
   "Датагруп": {
    "st": "ok",
-   "at": "17.12 10:45"
+   "at": "17.12 11:00"
   },
   "Укртелеком": {
    "st": "ok",
-   "at": "17.12 10:45"
+   "at": "17.12 11:00"
   },
   "Vodafone": {
    "st": "ok",
-   "at": "17.12 10:45"
+   "at": "17.12 11:00"
   },
   "lifecell": {
    "st": "ok",
-   "at": "17.12 10:45"
+   "at": "17.12 11:00"
   }
  },
  "gq_tr_off": 1797091640.4635541,
@@ -58972,13 +58976,15 @@
  "gem_used": {
   "day": "2026-12-17",
   "n": {
-   "ideas_build": 2
+   "ideas_build": 3
   },
   "req": {
-   "ideas_build": 16
+   "ideas_build": 23
   },
   "ok": {},
   "e429": [
+   "gemini-flash-lite-latest: studio.google.com/rate-limit. \", \"status\": \"RESOURCE_EXHAUSTED\", \"details\": [ { \"@type\": \"type.googleapis.com/google.rpc.Help\", \"links\": [ { \"description\": \"Learn more about Gemini API quotas\", \"url\": \"https://aistudio.google.com/docs/rate-limits\" } ] } ] } } ",
+   "gemini-flash-lite-latest: studio.google.com/rate-limit. \", \"status\": \"RESOURCE_EXHAUSTED\", \"details\": [ { \"@type\": \"type.googleapis.com/google.rpc.Help\", \"links\": [ { \"description\": \"Learn more about Gemini API quotas\", \"url\": \"https://aistudio.google.com/docs/rate-limits\" } ] } ] } } ",
    "gemini-flash-lite-latest: studio.google.com/rate-limit. \", \"status\": \"RESOURCE_EXHAUSTED\", \"details\": [ { \"@type\": \"type.googleapis.com/google.rpc.Help\", \"links\": [ { \"description\": \"Learn more about Gemini API quotas\", \"url\": \"https://aistudio.google.com/docs/rate-limits\" } ] } ] } } ",
    "gemini-flash-lite-latest: studio.google.com/rate-limit. \", \"status\": \"RESOURCE_EXHAUSTED\", \"details\": [ { \"@type\": \"type.googleapis.com/google.rpc.Help\", \"links\": [ { \"description\": \"Learn more about Gemini API quotas\", \"url\": \"https://aistudio.google.com/docs/rate-limits\" } ] } ] } } "
   ]
