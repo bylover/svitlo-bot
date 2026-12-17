@@ -1506,7 +1506,7 @@ PARA_FALLBACK = [
 GEMINI_BLOCK: dict = {}                               # {модель: до якого часу не використовувати}
 # 🧮 Бюджет Gemini на добу для «ненажерливих» збірок: щоб іграшки й подібне не з'їдали денний ліміт до того,
 #    як свої матеріали зберуть 18+ (статті, каталог поз), Секс-освіта, English тощо. Доба — від скидання ліміту (~10:00 Київ).
-GEM_CAP = {"toys_build": 5, "toys_news": 3, "toy_catalog_build": 3, "toys_verify": 2, "aroma_monthly": 5, "sizes_build": 3, "ideas_build": 4, "quiz_refresh": 3}   # 12.12: безкоштовний ліміт малий — лишаємо запас освіті 18+ і перекладам
+GEM_CAP = {"toys_build": 5, "toys_news": 3, "toy_catalog_build": 3, "toys_verify": 2, "aroma_monthly": 5, "sizes_build": 3, "ideas_build": 6, "quiz_refresh": 3}   # 12.12: безкоштовний ліміт малий — лишаємо запас освіті 18+ і перекладам
 GEM_LITE = {"gemini-flash-lite-latest"}               # легкі моделі: більша квота, ніж 20 запитів/добу в основних
 GEM_LOW = {"kino_pool_refresh", "sizes_build", "quiz_refresh", "toys_build", "toys_news", "toy_catalog_build",
            "toys_verify", "aroma_monthly", "recipes_refresh", "review_summaries"}   # 15.12: основні моделі мають лише 20 запитів/добу
@@ -1539,14 +1539,13 @@ def _gemini_core(prompt: str, json_mode: bool = False, relaxed: bool = False, ma
     job = CUR_JOB[-1] if CUR_JOB else ""
     if GEM_USED.get("day") != _gem_day():
         GEM_USED.clear(); GEM_USED.update({"day": _gem_day(), "n": {}, "req": {}, "ok": {}})
-    if job in GEM_CAP:                                   # 🧮 денний бюджет збірки
-        used = GEM_USED.setdefault("n", {}).get(job, 0)
+    if job in GEM_CAP:                                   # 🧮 денний бюджет збірки — рахуємо лише вдалі відповіді (невдалі спроби на перевантажених моделях не з'їдають бюджет)
+        used = sum(v for k_, v in (GEM_USED.get("ok") or {}).items() if k_.split("|")[0] == job)
         if used >= GEM_CAP[job]:
-            if used == GEM_CAP[job]:
+            if not GEM_USED.setdefault("n", {}).get(job):
                 print(f"🧮 Gemini: бюджет «{job}» на добу ({GEM_CAP[job]}) вичерпано — решта ліміту для 18+, освіти й інших")
-                GEM_USED["n"][job] = used + 1
+                GEM_USED["n"][job] = 1
             return None
-        GEM_USED["n"][job] = used + 1
     cfg = {"temperature": 0.7 if json_mode else 1.0, "maxOutputTokens": max(max_tokens, 1500) + 2500,
            "thinkingConfig": {"thinkingLevel": "low"}}      # «думати» коротко, щоб текст не обрізався
     if json_mode:
