@@ -782,7 +782,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-17T23:46:19.085165+02:00",
+ "gh_beat": "2026-12-17T23:51:19.368599+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -30546,7 +30546,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "2316b1fb2aab",
+  "gs": "7ab0dba0561c",
   "quiz_pool.json": "48449d34265e",
   "fact.png": "3d41f00830fd",
   "sexed.json": "dbe362e8f95c",
@@ -54818,7 +54818,7 @@
  "silpo_snap": "2026-12-16",
  "live_day": "2026-12-17",
  "silpo_week": "2026-51",
- "sbm_at": 1797543984.2019422,
+ "sbm_at": 1797544282.5857553,
  "sbm_hist": [
   [
    "12:30",
@@ -58347,7 +58347,7 @@
  "nmt_last": 1797543663.702723,
  "kino_v": 2,
  "yt_v": 4,
- "toycat_last": 1797543240.8454819,
+ "toycat_last": 1797544462.5985308,
  "toy_la": {
   "dildo": 1796981966.4757893,
   "kegel": 1796880357.7562332,
@@ -58501,7 +58501,7 @@
   "col": 1796946564.0428014,
   "any": 1796947757.6211405,
   "home": 1796949239.3204908,
-  "tech": 1796920278.0624804,
+  "tech": 1796950461.74009,
   "kit": 1796921777.5418591,
   "chem": 1796923299.6419237,
   "care": 1796924760.9259062,
@@ -58511,7 +58511,7 @@
   "souv": 1796929573.490768,
   "blk": 1796931065.2580185
  },
- "ideas_t": 1797543059.0859659,
+ "ideas_t": 1797544282.5858905,
  "rz_off": 1797347493.9201365,
  "content_at": 1797540071.7243202,
  "ideas_lim_note": "2026-12-09",
@@ -58829,14 +58829,14 @@
    ]
   },
   "✨ Подарунки й покупки": {
-   "t": "17.12 23:33",
-   "ts": 1797543239,
+   "t": "17.12 23:54",
+   "ts": 1797544461,
    "ok": true,
-   "d": 180.2,
+   "d": 179.2,
    "l": [
-    "Gemini gemma-4-26b-a4b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL",
+    "Gemini gemma-4-26b-a4b-it: The read operation timed out",
     "Запасна модель: The read operation timed out",
-    "✨ Ідеї «🏠 Дім і затишок»: ШІ дав 0 ідей (денний ліміт Gemini) — лишаю минулий список"
+    "✨ Ідеї «🔌 Техніка й гаджети»: ШІ дав 0 ідей (денний ліміт Gemini) — лишаю минулий список"
    ]
   },
   "📏 Розміри брендів": {
@@ -59319,7 +59319,7 @@
    "quiz_refresh": 3
   },
   "req": {
-   "ideas_build": 102,
+   "ideas_build": 110,
    "gtr_build": 13,
    "sizes_build": 10,
    "quiz_refresh": 3,
@@ -59342,11 +59342,11 @@
   ],
   "err": [
    "ideas_build|gemma-4-26b-a4b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "ideas_build|gemma-4-31b-it: The read operation timed out",
-   "ideas_build|gemma-4-26b-a4b-it: The read operation timed out",
+   "ideas_build|gemma-4-26b-a4b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "ideas_build|gemma-4-31b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "ideas_build|gemma-4-31b-it: The read operation timed out",
    "ideas_build|gemma-4-26b-a4b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "ideas_build|gemma-4-26b-a4b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a"
+   "ideas_build|gemma-4-26b-a4b-it: The read operation timed out"
   ]
  },
  "thr_note": "2026-12",
