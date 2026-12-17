@@ -1,43 +1,6 @@
 {
  "runs": [
   {
-   "t": "17.12 22:29",
-   "run": "50149770873",
-   "ev": "workflow_dispatch",
-   "sec": 193,
-   "ok": true,
-   "heavy": [],
-   "hot": {
-    "_fetch_deadline": 184,
-    "http_json": 180,
-    "ideas_build": 178,
-    "_gemini_core": 176,
-    "gemini": 176
-   },
-   "self": {
-    "_fetch_deadline": 184,
-    "_gemini_core": 6
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     191
-    ],
-    [
-     "tail",
-     191
-    ],
-    [
-     "save",
-     191
-    ]
-   ]
-  },
-  {
    "t": "17.12 22:31",
    "run": "50150721938",
    "ev": "workflow_dispatch",
@@ -4825,6 +4788,52 @@
     [
      "save",
      19
+    ]
+   ]
+  },
+  {
+   "t": "18.12 01:47",
+   "run": "50186070058",
+   "ev": "workflow_dispatch",
+   "sec": 72,
+   "ok": true,
+   "heavy": [
+    [
+     "кіно, пули",
+     0
+    ]
+   ],
+   "hot": {
+    "_fetch_deadline": 70,
+    "jobs_build": 52,
+    "http_text": 40,
+    "_job_rss": 36,
+    "http_json": 30,
+    "jobs_dirs_build": 30
+   },
+   "self": {
+    "_fetch_deadline": 70
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     69
+    ],
+    [
+     "heavy:кіно, пули",
+     69
+    ],
+    [
+     "tail",
+     69
+    ],
+    [
+     "save",
+     69
     ]
    ]
   }
