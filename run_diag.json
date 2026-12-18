@@ -1,70 +1,6 @@
 {
  "runs": [
   {
-   "t": "18.12 01:17",
-   "run": "50181230732",
-   "ev": "workflow_dispatch",
-   "sec": 71,
-   "ok": true,
-   "heavy": [
-    [
-     "кіно-категорії",
-     15
-    ],
-    [
-     "youtube для вас",
-     0
-    ],
-    [
-     "режисери",
-     40
-    ]
-   ],
-   "hot": {
-    "_fetch_deadline": 70,
-    "http_json": 68,
-    "tmdb": 44,
-    "directors_build": 38,
-    "kino_cats": 16,
-    "dir_score": 12,
-    "dir_films": 12,
-    "omdb_full": 8
-   },
-   "self": {
-    "_fetch_deadline": 70
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     13
-    ],
-    [
-     "heavy:кіно-категорії",
-     13
-    ],
-    [
-     "heavy:youtube для вас",
-     28
-    ],
-    [
-     "heavy:режисери",
-     28
-    ],
-    [
-     "tail",
-     68
-    ],
-    [
-     "save",
-     68
-    ]
-   ]
-  },
-  {
    "t": "18.12 01:21",
    "run": "50182044001",
    "ev": "workflow_dispatch",
@@ -4918,6 +4854,47 @@
     [
      "save",
      298
+    ]
+   ]
+  },
+  {
+   "t": "18.12 04:52",
+   "run": "50211875462",
+   "ev": "workflow_dispatch",
+   "sec": 328,
+   "ok": true,
+   "heavy": [],
+   "hot": {
+    "_fetch_deadline": 288,
+    "http_json": 190,
+    "ideas_build": 184,
+    "gemini": 184,
+    "_gemini_core": 184,
+    "collect_content": 126,
+    "http_text": 100,
+    "channel_posts": 6
+   },
+   "self": {
+    "_fetch_deadline": 288,
+    "collect_content": 30,
+    "_gemini_core": 8
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     326
+    ],
+    [
+     "tail",
+     326
+    ],
+    [
+     "save",
+     326
     ]
    ]
   }
