@@ -1508,6 +1508,7 @@ GEMINI_BLOCK: dict = {}                               # {модель: до як
 #    як свої матеріали зберуть 18+ (статті, каталог поз), Секс-освіта, English тощо. Доба — від скидання ліміту (~10:00 Київ).
 GEM_CAP = {"toys_build": 5, "toys_news": 3, "toy_catalog_build": 3, "toys_verify": 2, "aroma_monthly": 5, "sizes_build": 3, "ideas_build": 6, "quiz_refresh": 3}   # 12.12: безкоштовний ліміт малий — лишаємо запас освіті 18+ і перекладам
 GEM_LITE = {"gemini-flash-lite-latest"}               # легкі моделі: більша квота, ніж 20 запитів/добу в основних
+GEM_MID = {"ideas_build"}
 GEM_LOW = {"kino_pool_refresh", "sizes_build", "quiz_refresh", "toys_build", "toys_news", "toy_catalog_build",
            "toys_verify", "aroma_monthly", "recipes_refresh", "review_summaries"}   # 15.12: основні моделі мають лише 20 запитів/добу
                                                       # на ключ (e429: RequestsPerDayPerProjectPerModel-FreeTier, quotaValue 20) —
@@ -1541,7 +1542,8 @@ def _gemini_core(prompt: str, json_mode: bool = False, relaxed: bool = False, ma
         GEM_USED.clear(); GEM_USED.update({"day": _gem_day(), "n": {}, "req": {}, "ok": {}})
     if job in GEM_CAP:                                   # 🧮 денний бюджет збірки — рахуємо лише вдалі відповіді (невдалі спроби на перевантажених моделях не з'їдають бюджет)
         used = sum(v for k_, v in (GEM_USED.get("ok") or {}).items() if k_.split("|")[0] == job)
-        if used >= GEM_CAP[job]:
+        tries = GEM_USED.setdefault("t", {}); tries[job] = tries.get(job, 0) + 1
+        if used >= GEM_CAP[job] or tries[job] > 3 * GEM_CAP[job]:          # 18.12: і не більше 3× спроб (невдачі теж мають межу)
             if not GEM_USED.setdefault("n", {}).get(job):
                 print(f"🧮 Gemini: бюджет «{job}» на добу ({GEM_CAP[job]}) вичерпано — решта ліміту для 18+, освіти й інших")
                 GEM_USED["n"][job] = 1
@@ -1566,6 +1568,8 @@ def _gemini_core(prompt: str, json_mode: bool = False, relaxed: bool = False, ma
     g_t0 = _time.time()                          # ⏱ 13.12: один виклик (Gemma × 2 ключі × 3 спроби по 90 с) з'їв 384 с запуску
     g_dl = min(150, max(30, 560 - (g_t0 - RUN_T0) - 120), max(20, 170 - GEM_TIME.get(job or "?", 0)))   #    → загальний дедлайн на виклик, з запасом на збереження запуску
     models = GEMINI_MODELS
+    if job in GEM_MID:                                   # 18.12: Ідеї — одна основна модель + lite/Gemma; 3.8-flash і hydrogen бережемо для 18+ освіти й перекладів
+        models = [m_ for m_ in GEMINI_MODELS if m_ == "gemini-flash-latest" or m_ in GEM_LITE or m_.startswith("gemma")] or models
     if job in GEM_LOW and any(m_ in GEM_LITE or m_.startswith("gemma") for m_ in GEMINI_MODELS):
         models = [m_ for m_ in GEMINI_MODELS if m_ in GEM_LITE or m_.startswith("gemma")]   # 💡 другорядне — лише легкі моделі
     for gkey, model in [(k_, m_) for k_ in keys for m_ in models]:   # фоновий ключ → основний; у кожного — свої моделі й ліміти
@@ -1628,10 +1632,11 @@ def _gemini_core(prompt: str, json_mode: bool = False, relaxed: bool = False, ma
                 if e.code == 429:                         # 🧪 текст 429 — для діагностики (останні 5)
                     _qid = re.findall(r'"quotaId":\s*"([^"]+)"', msg)
                     GEM_USED["e429"] = ((GEM_USED.get("e429") or []) + [f"{model}: {','.join(_qid) or re.sub(r'\s+', ' ', msg)[:200]}"])[-5:]
-                if e.code == 429 and not re.search(r"per_?day|perday|daily", msg, re.I):
+                _q = GEM_USED.setdefault("q429", {}); _q[bk] = _q.get(bk, 0) + (e.code == 429)
+                if e.code == 429 and not re.search(r"per_?day|perday|daily", msg, re.I) and _q[bk] < 2:   # 18.12: другий 429 за добу — вважаємо денним лімітом
                     blocked[bk] = (datetime.now(TZ) + timedelta(minutes=30)).isoformat()   # 15.12: 429 без «PerDay» (перевантаження/
                     break                                 #   загальне «resource exhausted») блокував модель до ранку → увесь Gemini падав до обіду
-                if e.code == 429 and "quota" in msg.lower():  # ліміт на добу — не чіпаємо до ~10:00 (Київ)
+                if e.code == 429 and ("quota" in msg.lower() or _q[bk] >= 2):  # ліміт на добу — не чіпаємо до ~10:00 (Київ)
                     nxt = datetime.now(TZ).replace(hour=10, minute=5, second=0, microsecond=0)
                     if nxt <= datetime.now(TZ):
                         nxt += timedelta(days=1)
