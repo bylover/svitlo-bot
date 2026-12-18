@@ -1,110 +1,6 @@
 {
  "runs": [
   {
-   "t": "18.12 00:27",
-   "run": "50172592935",
-   "ev": "workflow_dispatch",
-   "sec": 121,
-   "ok": true,
-   "heavy": [
-    [
-     "музика",
-     5
-    ],
-    [
-     "здоров'я",
-     0
-    ],
-    [
-     "ігри PS5",
-     0
-    ],
-    [
-     "аудіокниги",
-     0
-    ],
-    [
-     "кіномэтч",
-     0
-    ],
-    [
-     "пп-страви",
-     0
-    ],
-    [
-     "фантазія тижня",
-     0
-    ],
-    [
-     "prom.ua",
-     95
-    ]
-   ],
-   "hot": {
-    "prom_top": 94,
-    "prom_offers": 92,
-    "prom_page": 82,
-    "_fetch_deadline": 24,
-    "http_json": 20,
-    "music_refresh": 6
-   },
-   "self": {
-    "prom_page": 82,
-    "_fetch_deadline": 24,
-    "prom_offers": 10
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     18
-    ],
-    [
-     "heavy:музика",
-     18
-    ],
-    [
-     "heavy:здоров'я",
-     23
-    ],
-    [
-     "heavy:ігри PS5",
-     23
-    ],
-    [
-     "heavy:аудіокниги",
-     23
-    ],
-    [
-     "heavy:кіномэтч",
-     23
-    ],
-    [
-     "heavy:пп-страви",
-     23
-    ],
-    [
-     "heavy:фантазія тижня",
-     23
-    ],
-    [
-     "heavy:prom.ua",
-     23
-    ],
-    [
-     "tail",
-     117
-    ],
-    [
-     "save",
-     117
-    ]
-   ]
-  },
-  {
    "t": "18.12 00:32",
    "run": "50173470777",
    "ev": "workflow_dispatch",
@@ -4640,6 +4536,52 @@
     [
      "save",
      221
+    ]
+   ]
+  },
+  {
+   "t": "18.12 03:47",
+   "run": "50203806073",
+   "ev": "workflow_dispatch",
+   "sec": 67,
+   "ok": true,
+   "heavy": [
+    [
+     "вікторина",
+     0
+    ]
+   ],
+   "hot": {
+    "_fetch_deadline": 66,
+    "jobs_build": 48,
+    "http_text": 34,
+    "http_json": 32,
+    "_job_rss": 30,
+    "jobs_dirs_build": 28
+   },
+   "self": {
+    "_fetch_deadline": 66
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     63
+    ],
+    [
+     "heavy:вікторина",
+     63
+    ],
+    [
+     "tail",
+     63
+    ],
+    [
+     "save",
+     63
     ]
    ]
   }
