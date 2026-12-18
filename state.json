@@ -782,7 +782,7 @@
   "t157744",
   "t4598"
  ],
- "gh_beat": "2026-12-18T15:36:17.604851+02:00",
+ "gh_beat": "2026-12-18T15:41:01.367662+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3069,8 +3069,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "18.12 15:39",
-   "ts": 1797601162,
+   "at": "18.12 15:44",
+   "ts": 1797601463,
    "ok": true,
    "note": ""
   },
@@ -3201,8 +3201,8 @@
    "note": ""
   },
   "найкращі аромати й догляд": {
-   "at": "18.12 15:36",
-   "ts": 1797600985,
+   "at": "18.12 15:41",
+   "ts": 1797601271,
    "ok": true,
    "note": ""
   },
@@ -31547,10 +31547,88 @@
    68,
    null,
    "2026-12-18"
+  ],
+  "tt0118437": [
+   7.7,
+   null,
+   null,
+   "2026-12-18"
+  ],
+  "tt10691888": [
+   8.3,
+   null,
+   null,
+   "2026-12-18"
+  ],
+  "tt34063491": [
+   6.4,
+   null,
+   null,
+   "2026-12-18"
+  ],
+  "tt17543592": [
+   7.7,
+   null,
+   null,
+   "2026-12-18"
+  ],
+  "tt11198330": [
+   8.2,
+   null,
+   null,
+   "2026-12-18"
+  ],
+  "tt4532368": [
+   6.7,
+   null,
+   null,
+   "2026-12-18"
+  ],
+  "tt0197182": [
+   8.0,
+   null,
+   null,
+   "2026-12-18"
+  ],
+  "tt2442560": [
+   8.7,
+   null,
+   null,
+   "2026-12-18"
+  ],
+  "tt2085059": [
+   8.7,
+   null,
+   null,
+   "2026-12-18"
+  ],
+  "tt3487356": [
+   7.3,
+   null,
+   null,
+   "2026-12-18"
+  ],
+  "tt0118401": [
+   7.9,
+   null,
+   null,
+   "2026-12-18"
+  ],
+  "tt0141842": [
+   9.2,
+   null,
+   null,
+   "2026-12-18"
+  ],
+  "tt5420376": [
+   6.4,
+   null,
+   null,
+   "2026-12-18"
   ]
  },
  "pushed_h": {
-  "gs": "0bcae25d7104",
+  "gs": "187ae3d8f3ca",
   "quiz_pool.json": "6d37e1caa0fe",
   "fact.png": "3d41f00830fd",
   "sexed.json": "2c928866dc4c",
@@ -55996,6 +56074,49 @@
    ],
    "ov": "У сиквелі «Вікінгів» показано нове покоління славетних героїв, що прийшли на зміну старим легендам через сто років після знаних подвигів. Нині їхня черга творити історію.",
    "poster": "https://image.tmdb.org/t/p/w500/bUwSLCLlwmrFXA5e2jAHuX9LlmP.jpg"
+  },
+  "t3050": {
+   "title": "The Practice",
+   "year": "1997",
+   "rating": 7.7,
+   "genres": [
+    "Драма"
+   ],
+   "g": [
+    18
+   ],
+   "ov": "A provocative legal drama focused on young associates at a bare-bones Boston firm and their scrappy boss, Bobby Donnell. The show's forte is its storylines about “people who walk a moral tightrope.”",
+   "poster": "https://image.tmdb.org/t/p/w500/7OKZSUIWhjFP0F2s478zTrAYwDB.jpg"
+  },
+  "t12637": {
+   "title": "Бунтарі",
+   "year": "2004",
+   "rating": 7.1,
+   "genres": [
+    "Драма",
+    "Комедія"
+   ],
+   "g": [
+    18,
+    35
+   ],
+   "ov": "A group of young adults will spend their adolescence at the Elite Way School, where they will learn about love, life and live their passion for music.",
+   "poster": "https://image.tmdb.org/t/p/w500/kQHXg2BOiODkF4yVI75NcodMmAJ.jpg"
+  },
+  "t60574": {
+   "title": "Гострі картузи",
+   "year": "2013",
+   "rating": 8.7,
+   "genres": [
+    "Драма",
+    "Кримінал"
+   ],
+   "g": [
+    18,
+    80
+   ],
+   "ov": "Британський серіал про кримінальний світ Бірмінгема 20-х років минулого століття, в якому багатолюдна родина Шелбі стала однією з найбільш жорстоких і впливових гангстерських банд післявоєнного часу. Фірмовим знаком угру",
+   "poster": "https://image.tmdb.org/t/p/w500/p31236J7inywGNh1uY1bR0RlQU7.jpg"
   }
  },
  "cofid_pushed": "07.12.2026",
@@ -56126,7 +56247,7 @@
  "silpo_snap": "2026-12-16",
  "live_day": "2026-12-18",
  "silpo_week": "2026-51",
- "sbm_at": 1797600982.5331862,
+ "sbm_at": 1797601266.7942529,
  "sbm_hist": [
   [
    "12:30",
@@ -59666,7 +59787,7 @@
  "aro_sub_s": 5,
  "aro_sub_k": 4,
  "jobs_last": 1797594389.4044266,
- "nmt_last": 1797599521.9326558,
+ "nmt_last": 1797601267.2131183,
  "kino_v": 2,
  "yt_v": 4,
  "toycat_last": 1797600850.8792505,
@@ -59898,14 +60019,14 @@
    ]
   },
   "🍿 Кіно: пули": {
-   "t": "18.12 15:39",
-   "ts": 1797601162,
+   "t": "18.12 15:44",
+   "ts": 1797601463,
    "ok": true,
-   "d": 176.2,
+   "d": 192.7,
    "l": [
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_2046'}",
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_2036'}",
-    "Кіно: пул «ser_gems» — 25 кандидатів"
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_1745'}",
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_1734'}",
+    "Кіно: пул «ser_hot» — 25 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
@@ -60624,7 +60745,7 @@
   "gems": "2026-12-18T15:21:10.233572+02:00",
   "ser_best": "2026-12-18T15:25:58.843556+02:00",
   "ser_gems": "2026-12-18T15:36:17.660819+02:00",
-  "ser_hot": "2026-12-18T03:35:52.969152+02:00",
+  "ser_hot": "2026-12-18T15:41:01.442052+02:00",
   "ser_new": "2026-12-18T03:41:11.200907+02:00",
   "ser_crime": "2026-12-18T04:06:20.351292+02:00",
   "ser_comedy": "2026-12-18T04:11:13.171230+02:00",
@@ -60643,10 +60764,10 @@
    "ideas_build": 101,
    "gtr_build": 5,
    "quiz_refresh": 8,
-   "kino_pool_refresh": 39
+   "kino_pool_refresh": 42
   },
   "ok": {
-   "kino_pool_refresh|gemma-4-26b-a4b-it": 2,
+   "kino_pool_refresh|gemma-4-26b-a4b-it": 3,
    "kino_pool_refresh|gemma-4-31b-it": 1
   },
   "t": {
@@ -60671,10 +60792,10 @@
    "iDpywg:gemma-4-26b-a4b-it": 0
   },
   "err": [
-   "ideas_build|gemma-4-31b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "ideas_build|gemma-4-31b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "ideas_build|gemma-4-26b-a4b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "ideas_build|gemma-4-26b-a4b-it: The read operation timed out",
+   "kino_pool_refresh|gemma-4-31b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "kino_pool_refresh|gemma-4-31b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "kino_pool_refresh|gemma-4-31b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "kino_pool_refresh|gemma-4-31b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a"
   ]
