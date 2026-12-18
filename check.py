@@ -1631,7 +1631,7 @@ def _gemini_core(prompt: str, json_mode: bool = False, relaxed: bool = False, ma
                     break
                 if e.code == 429:                         # 🧪 текст 429 — для діагностики (останні 5)
                     _qid = re.findall(r'"quotaId":\s*"([^"]+)"', msg)
-                    GEM_USED["e429"] = ((GEM_USED.get("e429") or []) + [f"{model}: {','.join(_qid) or re.sub(r'\s+', ' ', msg)[:200]}"])[-5:]
+                    GEM_USED["e429"] = ((GEM_USED.get("e429") or []) + [f"{model}: {','.join(_qid) or re.sub(r'\s+', ' ', msg)[-300:]}"])[-5:]
                 _q = GEM_USED.setdefault("q429", {}); _q[bk] = _q.get(bk, 0) + (e.code == 429)
                 if e.code == 429 and not re.search(r"per_?day|perday|daily", msg, re.I) and _q[bk] < 2:   # 18.12: другий 429 за добу — вважаємо денним лімітом
                     blocked[bk] = (datetime.now(TZ) + timedelta(minutes=30)).isoformat()   # 15.12: 429 без «PerDay» (перевантаження/
