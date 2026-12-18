@@ -1,52 +1,6 @@
 {
  "runs": [
   {
-   "t": "18.12 05:12",
-   "run": "50215098516",
-   "ev": "workflow_dispatch",
-   "sec": 76,
-   "ok": true,
-   "heavy": [
-    [
-     "найкращі аромати й догляд",
-     1
-    ]
-   ],
-   "hot": {
-    "_fetch_deadline": 64,
-    "ideas_build": 64,
-    "gemini": 62,
-    "_gemini_core": 62,
-    "http_json": 60
-   },
-   "self": {
-    "_fetch_deadline": 64,
-    "_gemini_core": 12
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     73
-    ],
-    [
-     "heavy:найкращі аромати й догляд",
-     73
-    ],
-    [
-     "tail",
-     74
-    ],
-    [
-     "save",
-     74
-    ]
-   ]
-  },
-  {
    "t": "18.12 05:16",
    "run": "50215755511",
    "ev": "workflow_dispatch",
@@ -6049,6 +6003,45 @@
     [
      "save",
      244
+    ]
+   ]
+  },
+  {
+   "t": "18.12 08:34",
+   "run": "50240531864",
+   "ev": "workflow_dispatch",
+   "sec": 184,
+   "ok": true,
+   "heavy": [],
+   "hot": {
+    "_fetch_deadline": 174,
+    "http_json": 168,
+    "gemini": 168,
+    "_gemini_core": 168,
+    "ideas_build": 168,
+    "http_text": 6,
+    "channel_posts": 6
+   },
+   "self": {
+    "_fetch_deadline": 174,
+    "_gemini_core": 8
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     182
+    ],
+    [
+     "tail",
+     182
+    ],
+    [
+     "save",
+     182
     ]
    ]
   }
