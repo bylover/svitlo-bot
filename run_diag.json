@@ -5458,38 +5458,21 @@
    ]
   },
   {
-   "t": "18.12 15:50",
-   "run": "50307994229",
+   "t": "18.12 15:54",
+   "run": "50308837540",
    "ev": "workflow_dispatch",
-   "sec": 300,
+   "sec": 199,
    "ok": true,
-   "heavy": [
-    [
-     "кіно, пули",
-     234
-    ]
-   ],
+   "heavy": [],
    "hot": {
-    "kino_pool_refresh": 232,
-    "_fetch_deadline": 220,
-    "http_json": 180,
-    "_gemini_core": 158,
-    "gemini": 158,
-    "review_summaries": 158,
-    "_telegraph_core": 66,
-    "kino_page": 66,
-    "telegraph_page": 66,
-    "jobs_build": 44,
-    "http_text": 40,
-    "_job_rss": 32,
-    "jobs_dirs_build": 26,
-    "channel_posts": 8,
-    "emergency_channels": 6
+    "_fetch_deadline": 194,
+    "http_json": 192,
+    "ideas_build": 186,
+    "_gemini_core": 184,
+    "gemini": 184
    },
    "self": {
-    "_fetch_deadline": 220,
-    "_telegraph_core": 60,
-    "_gemini_core": 12
+    "_fetch_deadline": 194
    },
    "ph": [
     [
@@ -5498,19 +5481,15 @@
     ],
     [
      "pre-heavy",
-     62
-    ],
-    [
-     "heavy:кіно, пули",
-     62
+     196
     ],
     [
      "tail",
-     296
+     196
     ],
     [
      "save",
-     296
+     196
     ]
    ]
   }
