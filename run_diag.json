@@ -1,102 +1,6 @@
 {
  "runs": [
   {
-   "t": "18.12 08:23",
-   "run": "50239188957",
-   "ev": "workflow_dispatch",
-   "sec": 155,
-   "ok": true,
-   "heavy": [
-    [
-     "youtube для вас",
-     0
-    ],
-    [
-     "режисери",
-     0
-    ],
-    [
-     "smm-інструменти",
-     0
-    ],
-    [
-     "аромати",
-     0
-    ],
-    [
-     "найкращі аромати й догляд",
-     1
-    ],
-    [
-     "кіно, пули",
-     136
-    ]
-   ],
-   "hot": {
-    "kino_pool_refresh": 138,
-    "_fetch_deadline": 136,
-    "http_json": 130,
-    "_gemini_core": 98,
-    "gemini": 98,
-    "review_summaries": 98,
-    "telegraph_page": 26,
-    "kino_page": 26,
-    "_telegraph_core": 26,
-    "kino_candidates": 8,
-    "pick_titles": 8,
-    "fill": 8,
-    "channel_posts": 6,
-    "http_text": 6
-   },
-   "self": {
-    "_fetch_deadline": 136,
-    "_telegraph_core": 10,
-    "pick_titles": 6
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     15
-    ],
-    [
-     "heavy:youtube для вас",
-     15
-    ],
-    [
-     "heavy:режисери",
-     15
-    ],
-    [
-     "heavy:smm-інструменти",
-     15
-    ],
-    [
-     "heavy:аромати",
-     15
-    ],
-    [
-     "heavy:найкращі аромати й догляд",
-     15
-    ],
-    [
-     "heavy:кіно, пули",
-     16
-    ],
-    [
-     "tail",
-     152
-    ],
-    [
-     "save",
-     152
-    ]
-   ]
-  },
-  {
    "t": "18.12 08:30",
    "run": "50239864345",
    "ev": "workflow_dispatch",
@@ -6257,6 +6161,42 @@
     [
      "save",
      14
+    ]
+   ]
+  },
+  {
+   "t": "18.12 11:44",
+   "run": "50268447698",
+   "ev": "workflow_dispatch",
+   "sec": 188,
+   "ok": true,
+   "heavy": [],
+   "hot": {
+    "_fetch_deadline": 184,
+    "http_json": 180,
+    "_gemini_core": 174,
+    "gemini": 174,
+    "ideas_build": 174
+   },
+   "self": {
+    "_fetch_deadline": 184
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     186
+    ],
+    [
+     "tail",
+     186
+    ],
+    [
+     "save",
+     186
     ]
    ]
   }
