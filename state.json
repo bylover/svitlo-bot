@@ -782,7 +782,7 @@
   "t157744",
   "t4598"
  ],
- "gh_beat": "2026-12-18T08:46:02.560173+02:00",
+ "gh_beat": "2026-12-18T08:51:16.208398+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -31517,7 +31517,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "b3845a7bcb38",
+  "gs": "63a42f9747c4",
   "quiz_pool.json": "66773f311e46",
   "fact.png": "3d41f00830fd",
   "sexed.json": "2c928866dc4c",
@@ -55961,7 +55961,7 @@
  "silpo_snap": "2026-12-16",
  "live_day": "2026-12-18",
  "silpo_week": "2026-51",
- "sbm_at": 1797576366.8523066,
+ "sbm_at": 1797576679.6387734,
  "sbm_hist": [
   [
    "12:30",
@@ -56549,7 +56549,7 @@
   }
  },
  "sbm_grp": {},
- "net_at": 1797575775.4303207,
+ "net_at": 1797576679.6387832,
  "net_asn": {
   "triolan": [
    "13188",
@@ -59658,7 +59658,7 @@
   "col": 1796978647.3984942,
   "any": 1796980151.3933702,
   "home": 1796981644.0850472,
-  "tech": 1796950461.74009,
+  "tech": 1796982779.2833788,
   "kit": 1796951935.4648201,
   "chem": 1796953458.3128273,
   "care": 1796954932.8131416,
@@ -59668,7 +59668,7 @@
   "souv": 1796960943.0534976,
   "blk": 1796962441.1070018
  },
- "ideas_t": 1797575475.417289,
+ "ideas_t": 1797576681.2564423,
  "rz_off": 1797347493.9201365,
  "content_at": 1797562205.2516599,
  "ideas_lim_note": "2026-12-09",
@@ -59702,10 +59702,10 @@
    ]
   },
   "🌐 Мережі провайдерів": {
-   "t": "18.12 08:36",
-   "ts": 1797575777,
+   "t": "18.12 08:51",
+   "ts": 1797576681,
    "ok": true,
-   "d": 2.3,
+   "d": 1.6,
    "l": [
     "Мережі: Triolan ok (AS13188), SunNet ok (AS47889), Київстар ok (AS15895), Воля ok (AS25229), Ланет ok (AS39608), Датагруп ok (AS3326), Укртелеком ok (AS6849), Vodafone ok (AS21497), lifecell ok (AS34058)"
    ]
@@ -59988,14 +59988,14 @@
    ]
   },
   "✨ Подарунки й покупки": {
-   "t": "18.12 08:34",
-   "ts": 1797575644,
+   "t": "18.12 08:52",
+   "ts": 1797576779,
    "ok": true,
-   "d": 168.7,
+   "d": 98.0,
    "l": [
     "Gemini gemma-4-26b-a4b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL",
     "Запасна модель: The read operation timed out",
-    "✨ Ідеї «🏠 Дім і затишок»: ШІ дав 0 ідей (денний ліміт Gemini) — лишаю минулий список"
+    "✨ Ідеї «🔌 Техніка й гаджети»: ШІ дав 0 ідей (денний ліміт Gemini) — лишаю минулий список"
    ]
   },
   "📏 Розміри брендів": {
@@ -60155,39 +60155,39 @@
  "net_good": {
   "Triolan": {
    "st": "ok",
-   "at": "18.12 08:36"
+   "at": "18.12 08:51"
   },
   "SunNet": {
    "st": "ok",
-   "at": "18.12 08:36"
+   "at": "18.12 08:51"
   },
   "Київстар": {
    "st": "ok",
-   "at": "18.12 08:36"
+   "at": "18.12 08:51"
   },
   "Воля": {
    "st": "ok",
-   "at": "18.12 08:36"
+   "at": "18.12 08:51"
   },
   "Ланет": {
    "st": "ok",
-   "at": "18.12 08:36"
+   "at": "18.12 08:51"
   },
   "Датагруп": {
    "st": "ok",
-   "at": "18.12 08:36"
+   "at": "18.12 08:51"
   },
   "Укртелеком": {
    "st": "ok",
-   "at": "18.12 08:36"
+   "at": "18.12 08:51"
   },
   "Vodafone": {
    "st": "ok",
-   "at": "18.12 08:36"
+   "at": "18.12 08:51"
   },
   "lifecell": {
    "st": "ok",
-   "at": "18.12 08:36"
+   "at": "18.12 08:51"
   }
  },
  "gq_tr_off": 1797091640.4635541,
@@ -60477,7 +60477,7 @@
    "quiz_refresh": 3
   },
   "req": {
-   "ideas_build": 340,
+   "ideas_build": 348,
    "gtr_build": 27,
    "sizes_build": 10,
    "quiz_refresh": 3,
@@ -60503,13 +60503,22 @@
    "gemini-flash-lite-latest: 429 { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rat"
   ],
   "err": [
-   "ideas_build|gemma-4-31b-it: The read operation timed out",
    "ideas_build|gemma-4-26b-a4b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "ideas_build|gemma-4-26b-a4b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "ideas_build|gemma-4-31b-it: The read operation timed out",
+   "ideas_build|gemma-4-31b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "ideas_build|gemma-4-31b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "ideas_build|gemma-4-26b-a4b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "ideas_build|gemma-4-26b-a4b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a"
-  ]
+  ],
+  "t": {
+   "ideas_build": 1
+  },
+  "q429": {
+   "Nz9lkQ:gemma-4-31b-it": 0,
+   "Nz9lkQ:gemma-4-26b-a4b-it": 0,
+   "iDpywg:gemma-4-31b-it": 0,
+   "iDpywg:gemma-4-26b-a4b-it": 0
+  }
  },
  "thr_note": "2026-12",
  "ps_fail": 7,
