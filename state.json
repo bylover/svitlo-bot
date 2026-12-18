@@ -782,7 +782,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-18T02:40:57.096446+02:00",
+ "gh_beat": "2026-12-18T02:46:04.504557+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -797,7 +797,7 @@
   "emergency": false,
   "city_emergency": false,
   "city_text": "Повідомити про аварійні ситуації",
-  "checked": "2026-12-18T02:32:58.850685+02:00",
+  "checked": "2026-12-18T02:43:45.188138+02:00",
   "street_vi": 0,
   "planned": false
  },
@@ -15730,7 +15730,16 @@
   }
  },
  "subs": "iIja4nHufWu7m7s8iWBH5/nde81WrjQxl3xI+4YkXgowwmdQTz4ecF5Asb6X+ZmTwjjnsktRoz/OP53BRxHgFuAyp9aJs9ZVpHlVPZ4v3sdfCeOLPcUY6Ff6R4wwAWY7Em+ILVlvIP9aBLnWQZRuUhJPk7ngU7huCRT2FvztPo4a5MWkOzK8xe+P6oEwrxIu601ChyFX84K7O8hRcnKgpYE1GxSo3JUYpwQl1tU=",
- "gem_block": {},
+ "gem_block": {
+  "Nz9lkQ:gemini-3.8-flash": "2026-12-18T03:16:10.862540+02:00",
+  "Nz9lkQ:gemini-4-hydrogen": "2026-12-18T03:16:10.999305+02:00",
+  "Nz9lkQ:gemini-flash-latest": "2026-12-18T03:16:11.133862+02:00",
+  "Nz9lkQ:gemini-flash-lite-latest": "2026-12-18T03:16:11.246324+02:00",
+  "iDpywg:gemini-3.8-flash": "2026-12-18T03:18:18.988326+02:00",
+  "iDpywg:gemini-4-hydrogen": "2026-12-18T03:18:19.129578+02:00",
+  "iDpywg:gemini-flash-latest": "2026-12-18T03:18:19.263786+02:00",
+  "iDpywg:gemini-flash-lite-latest": "2026-12-18T03:18:19.398738+02:00"
+ },
  "omdb_cache": {
   "tt0420509": [
    7.1,
@@ -31616,7 +31625,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "839eb83e6171",
+  "gs": "56502d0d32df",
   "quiz_pool.json": "66773f311e46",
   "fact.png": "3d41f00830fd",
   "sexed.json": "2c928866dc4c",
@@ -55955,7 +55964,7 @@
  "silpo_snap": "2026-12-16",
  "live_day": "2026-12-18",
  "silpo_week": "2026-51",
- "sbm_at": 1797554460.2451763,
+ "sbm_at": 1797554769.642233,
  "sbm_hist": [
   [
    "12:30",
@@ -59498,7 +59507,7 @@
  "nmt_last": 1797552960.8540723,
  "kino_v": 2,
  "yt_v": 4,
- "toycat_last": 1797553475.0936394,
+ "toycat_last": 1797554944.2725737,
  "toy_la": {
   "dildo": 1796981966.4757893,
   "kegel": 1796880357.7562332,
@@ -59659,10 +59668,10 @@
   "kids": 1796956451.9216425,
   "sport": 1796957949.041853,
   "car": 1796959473.6154487,
-  "souv": 1796929573.490768,
+  "souv": 1796960943.0534976,
   "blk": 1796931065.2580185
  },
- "ideas_t": 1797553285.3670628,
+ "ideas_t": 1797554769.6423666,
  "rz_off": 1797347493.9201365,
  "content_at": 1797540071.7243202,
  "ideas_lim_note": "2026-12-09",
@@ -59982,14 +59991,14 @@
    ]
   },
   "✨ Подарунки й покупки": {
-   "t": "18.12 02:24",
-   "ts": 1797553473,
+   "t": "18.12 02:49",
+   "ts": 1797554943,
    "ok": true,
-   "d": 188.2,
+   "d": 173.4,
    "l": [
-    "Gemini gemma-4-26b-a4b-it: The read operation timed out",
+    "Gemini gemma-4-26b-a4b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL",
     "Запасна модель: The read operation timed out",
-    "✨ Ідеї «🚗 Авто й подорожі»: ШІ дав 0 ідей (денний ліміт Gemini) — лишаю минулий список"
+    "✨ Ідеї «🎁 Сувеніри й дрібниці»: ШІ дав 0 ідей (денний ліміт Gemini) — лишаю минулий список"
    ]
   },
   "📏 Розміри брендів": {
@@ -60471,7 +60480,7 @@
    "quiz_refresh": 3
   },
   "req": {
-   "ideas_build": 170,
+   "ideas_build": 184,
    "gtr_build": 17,
    "sizes_build": 10,
    "quiz_refresh": 3,
@@ -60495,12 +60504,12 @@
    "gemini-flash-lite-latest: 429 { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rat"
   ],
   "err": [
-   "ideas_build|gemma-4-31b-it: The read operation timed out",
+   "ideas_build|gemma-4-31b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "ideas_build|gemma-4-31b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "ideas_build|gemma-4-26b-a4b-it: The read operation timed out",
    "ideas_build|gemma-4-31b-it: The read operation timed out",
    "ideas_build|gemma-4-26b-a4b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "ideas_build|gemma-4-26b-a4b-it: The read operation timed out",
-   "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a"
+   "ideas_build|gemma-4-26b-a4b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a"
   ]
  },
  "thr_note": "2026-12",
