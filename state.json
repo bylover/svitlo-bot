@@ -782,7 +782,7 @@
   "t157744",
   "t4598"
  ],
- "gh_beat": "2026-12-18T21:26:03.965356+02:00",
+ "gh_beat": "2026-12-18T21:31:06.252382+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3089,8 +3089,8 @@
    "note": ""
   },
   "❤️ Здоровʼя": {
-   "at": "18.12 21:26",
-   "ts": 1797621983,
+   "at": "18.12 21:32",
+   "ts": 1797622343,
    "ok": true,
    "note": ""
   },
@@ -3257,10 +3257,10 @@
    "note": "зависло понад 300 с — перервано, пауза 6 год"
   },
   "✨ Ідеї": {
-   "at": "18.12 21:12",
-   "ts": 1797621133,
+   "at": "18.12 21:32",
+   "ts": 1797622339,
    "ok": true,
-   "note": "👨 Чоловікові / коханому"
+   "note": "👵 Мамі / бабусі"
   }
  },
  "kino_ver": 2,
@@ -31645,7 +31645,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "07cd392f081d",
+  "gs": "82254ddaa5e7",
   "quiz_pool.json": "6d37e1caa0fe",
   "fact.png": "3d41f00830fd",
   "sexed.json": "2c928866dc4c",
@@ -56318,7 +56318,7 @@
  "silpo_snap": "2026-12-16",
  "live_day": "2026-12-18",
  "silpo_week": "2026-51",
- "sbm_at": 1797621974.107779,
+ "sbm_at": 1797622276.8081777,
  "sbm_hist": [
   [
    "12:30",
@@ -59861,7 +59861,7 @@
  "nmt_last": 1797621134.095681,
  "kino_v": 2,
  "yt_v": 4,
- "toycat_last": 1797621137.2342713,
+ "toycat_last": 1797622340.100006,
  "toy_la": {
   "dildo": 1796981966.4757893,
   "kegel": 1796880357.7562332,
@@ -60006,7 +60006,7 @@
  "ideas_at": {
   "wife": 1797025873.2686691,
   "husb": 1797621133.381619,
-  "mom": 1796998457.3322084,
+  "mom": 1797622339.1694078,
   "dad": 1796999669.504306,
   "k03": 1797001099.0082598,
   "k47": 1797002636.9678712,
@@ -60027,7 +60027,7 @@
   "souv": 1797022874.8594425,
   "blk": 1797024366.5355425
  },
- "ideas_t": 1797621074.858434,
+ "ideas_t": 1797622276.8083408,
  "rz_off": 1797347493.9201365,
  "content_at": 1797605520.652509,
  "ideas_lim_note": "2026-12-09",
@@ -60347,14 +60347,13 @@
    ]
   },
   "✨ Подарунки й покупки": {
-   "t": "18.12 21:12",
-   "ts": 1797621133,
+   "t": "18.12 21:32",
+   "ts": 1797622339,
    "ok": true,
-   "d": 58.5,
+   "d": 62.4,
    "l": [
-    "Gemini gemini-flash-latest: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
     "Gemini gemini-flash-latest: The read operation timed out",
-    "✨ Ідеї «👨 Чоловікові / коханому»: свіжих 24 (нових 24), в архіві 0 · джерел пошуку 0 · хітів Rozetka 0 · Google-запитів 20 · Gemini (фоновий ключ)"
+    "✨ Ідеї «👵 Мамі / бабусі»: свіжих 25 (нових 25), в архіві 0 · джерел пошуку 0 · хітів Rozetka 0 · Google-запитів 20 · Gemini (фоновий ключ)"
    ]
   },
   "📏 Розміри брендів": {
@@ -60834,7 +60833,7 @@
    "ideas_build": 1
   },
   "req": {
-   "ideas_build": 121,
+   "ideas_build": 123,
    "gtr_build": 12,
    "quiz_refresh": 8,
    "kino_pool_refresh": 69,
@@ -60844,7 +60843,7 @@
    "kino_pool_refresh|gemma-4-26b-a4b-it": 5,
    "kino_pool_refresh|gemma-4-31b-it": 3,
    "gtr_build|gemini-3.8-flash": 1,
-   "ideas_build|gemini-flash-lite-latest": 1
+   "ideas_build|gemini-flash-lite-latest": 2
   },
   "e429": [
    "gemini-flash-lite-latest: 429 { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rat",
@@ -60854,15 +60853,15 @@
    "gemini-flash-lite-latest: 429 { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rat"
   ],
   "err": [
-   "|gemma-4-31b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "|gemma-4-26b-a4b-it: The read operation timed out",
    "|gemini-3.8-flash: The read operation timed out",
    "|gemini-4-hydrogen: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "|gemini-4-hydrogen: The read operation timed out",
+   "ideas_build|gemini-flash-latest: The read operation timed out",
    "ideas_build|gemini-flash-latest: The read operation timed out"
   ],
   "t": {
-   "ideas_build": 1
+   "ideas_build": 2
   },
   "nosearch": 1,
   "q429": {
