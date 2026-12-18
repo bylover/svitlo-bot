@@ -782,7 +782,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-18T03:56:01.316284+02:00",
+ "gh_beat": "2026-12-18T04:00:55.506330+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3212,8 +3212,8 @@
    "note": "208 постів"
   },
   "🔥 Тренди Google": {
-   "at": "18.12 01:03",
-   "ts": 1797548595,
+   "at": "18.12 04:02",
+   "ts": 1797559358,
    "ok": true,
    "note": "10 у RSS"
   },
@@ -31655,7 +31655,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "711fb5770c49",
+  "gs": "4c0c8b558710",
   "quiz_pool.json": "66773f311e46",
   "fact.png": "3d41f00830fd",
   "sexed.json": "2c928866dc4c",
@@ -56035,7 +56035,7 @@
  "silpo_snap": "2026-12-16",
  "live_day": "2026-12-18",
  "silpo_week": "2026-51",
- "sbm_at": 1797558964.8369904,
+ "sbm_at": 1797559259.8399909,
  "sbm_hist": [
   [
    "12:30",
@@ -59716,7 +59716,7 @@
   "UCb5z8rkQv3jTo14UTC4__dA": "2026-12-14"
  },
  "fest_fail": 1797517027.5869937,
- "gtr_at": 1797548457.5074303,
+ "gtr_at": 1797559259.8400536,
  "gq_at": 1797437467.4200683,
  "ideas_at": {
   "wife": 1796963665.040471,
@@ -60033,14 +60033,13 @@
    ]
   },
   "🔎 Тренди Google": {
-   "t": "18.12 01:03",
-   "ts": 1797548595,
+   "t": "18.12 04:02",
+   "ts": 1797559358,
    "ok": true,
-   "d": 137.8,
+   "d": 98.8,
    "l": [
-    "Gemini gemini-4-hydrogen: The read operation timed out",
-    "Gemini gemini-flash-latest: The read operation timed out",
-    "🔥 Тренди Google: у RSS 10, нових 6 · за тиждень 452 · в архіві 849 · сфера від ШІ 843, за словами 6"
+    "Gemini gemma-4-31b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n ",
+    "🔥 Тренди Google: у RSS 10, нових 2 · за тиждень 445 · в архіві 851 · сфера від ШІ 851, за словами 0"
    ]
   },
   "🧵 Threads UA": {
@@ -60552,7 +60551,7 @@
   },
   "req": {
    "ideas_build": 210,
-   "gtr_build": 17,
+   "gtr_build": 19,
    "sizes_build": 10,
    "quiz_refresh": 3,
    "kino_pool_refresh": 100,
@@ -60565,7 +60564,8 @@
    "kino_pool_refresh|gemini-flash-lite-latest": 17,
    "kino_pool_refresh|gemma-4-26b-a4b-it": 6,
    "kino_pool_refresh|gemma-4-31b-it": 3,
-   "gtr_build|gemini-flash-lite-latest": 2
+   "gtr_build|gemini-flash-lite-latest": 2,
+   "gtr_build|gemma-4-31b-it": 1
   },
   "e429": [
    "gemini-flash-lite-latest: 429 { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rat",
@@ -60575,12 +60575,12 @@
    "gemini-flash-lite-latest: 429 { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rat"
   ],
   "err": [
-   "kino_pool_refresh|gemma-4-26b-a4b-it: The read operation timed out",
    "ideas_build|gemma-4-31b-it: The read operation timed out",
    "ideas_build|gemma-4-26b-a4b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "ideas_build|gemma-4-26b-a4b-it: The read operation timed out",
    "ideas_build|gemma-4-31b-it: The read operation timed out",
-   "ideas_build|gemma-4-26b-a4b-it: The read operation timed out"
+   "ideas_build|gemma-4-26b-a4b-it: The read operation timed out",
+   "gtr_build|gemma-4-31b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a"
   ]
  },
  "thr_note": "2026-12",

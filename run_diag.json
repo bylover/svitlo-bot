@@ -1,93 +1,6 @@
 {
  "runs": [
   {
-   "t": "18.12 00:37",
-   "run": "50174381186",
-   "ev": "workflow_dispatch",
-   "sec": 101,
-   "ok": true,
-   "heavy": [
-    [
-     "ігри PS5",
-     0
-    ],
-    [
-     "аудіокниги",
-     0
-    ],
-    [
-     "кіномэтч",
-     0
-    ],
-    [
-     "пп-страви",
-     0
-    ],
-    [
-     "фантазія тижня",
-     0
-    ],
-    [
-     "prom.ua",
-     89
-    ]
-   ],
-   "hot": {
-    "prom_top": 88,
-    "prom_offers": 86,
-    "prom_page": 70,
-    "_fetch_deadline": 14,
-    "http_json": 12
-   },
-   "self": {
-    "prom_page": 70,
-    "prom_offers": 16,
-    "_fetch_deadline": 14
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     10
-    ],
-    [
-     "heavy:ігри PS5",
-     10
-    ],
-    [
-     "heavy:аудіокниги",
-     10
-    ],
-    [
-     "heavy:кіномэтч",
-     10
-    ],
-    [
-     "heavy:пп-страви",
-     10
-    ],
-    [
-     "heavy:фантазія тижня",
-     10
-    ],
-    [
-     "heavy:prom.ua",
-     10
-    ],
-    [
-     "tail",
-     99
-    ],
-    [
-     "save",
-     99
-    ]
-   ]
-  },
-  {
    "t": "18.12 00:44",
    "run": "50175254503",
    "ev": "workflow_dispatch",
@@ -4523,6 +4436,42 @@
     [
      "save",
      197
+    ]
+   ]
+  },
+  {
+   "t": "18.12 04:02",
+   "run": "50205816793",
+   "ev": "workflow_dispatch",
+   "sec": 113,
+   "ok": true,
+   "heavy": [],
+   "hot": {
+    "_fetch_deadline": 108,
+    "http_json": 104,
+    "gtr_build": 98,
+    "_gemini_core": 96,
+    "gemini": 96
+   },
+   "self": {
+    "_fetch_deadline": 108
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     110
+    ],
+    [
+     "tail",
+     110
+    ],
+    [
+     "save",
+     110
     ]
    ]
   }
