@@ -782,7 +782,7 @@
   "t157744",
   "t4598"
  ],
- "gh_beat": "2026-12-18T22:11:02.144783+02:00",
+ "gh_beat": "2026-12-18T22:16:01.332558+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -797,7 +797,7 @@
   "emergency": false,
   "city_emergency": false,
   "city_text": "Повідомити про аварійні ситуації",
-  "checked": "2026-12-18T22:03:05.981531+02:00",
+  "checked": "2026-12-18T22:13:17.398234+02:00",
   "street_vi": 0,
   "planned": false
  },
@@ -3227,8 +3227,8 @@
    "note": "208 постів"
   },
   "🔥 Тренди Google": {
-   "at": "18.12 19:12",
-   "ts": 1797613946,
+   "at": "18.12 22:17",
+   "ts": 1797625069,
    "ok": true,
    "note": "10 у RSS"
   },
@@ -31645,7 +31645,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "11ac3c9e42db",
+  "gs": "6d3f31f260a7",
   "quiz_pool.json": "6d37e1caa0fe",
   "fact.png": "3d41f00830fd",
   "sexed.json": "2c928866dc4c",
@@ -56318,7 +56318,7 @@
  "silpo_snap": "2026-12-16",
  "live_day": "2026-12-18",
  "silpo_week": "2026-51",
- "sbm_at": 1797624665.0374234,
+ "sbm_at": 1797624964.4527683,
  "sbm_hist": [
   [
    "12:30",
@@ -59861,7 +59861,7 @@
  "nmt_last": 1797624667.4502769,
  "kino_v": 2,
  "yt_v": 4,
- "toycat_last": 1797623544.3698056,
+ "toycat_last": 1797625070.6731412,
  "toy_la": {
   "dildo": 1796981966.4757893,
   "kegel": 1796880357.7562332,
@@ -60001,7 +60001,7 @@
   "UCb5z8rkQv3jTo14UTC4__dA": "2026-12-14"
  },
  "fest_fail": 1797605238.1519563,
- "gtr_at": 1797613901.061113,
+ "gtr_at": 1797624964.4528277,
  "gq_at": 1797610301.053603,
  "ideas_at": {
   "wife": 1797025873.2686691,
@@ -60320,12 +60320,14 @@
    ]
   },
   "🔎 Тренди Google": {
-   "t": "18.12 19:12",
-   "ts": 1797613946,
+   "t": "18.12 22:17",
+   "ts": 1797625069,
    "ok": true,
-   "d": 45.1,
+   "d": 105.0,
    "l": [
-    "🔥 Тренди Google: у RSS 10, нових 7 · за тиждень 447 · в архіві 886 · сфера від ШІ 886, за словами 0"
+    "Gemini gemini-flash-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILAB",
+    "Gemini gemini-flash-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILAB",
+    "🔥 Тренди Google: у RSS 10, нових 8 · за тиждень 455 · в архіві 894 · сфера від ШІ 886, за словами 8"
    ]
   },
   "🧵 Threads UA": {
@@ -60835,7 +60837,7 @@
   },
   "req": {
    "ideas_build": 126,
-   "gtr_build": 12,
+   "gtr_build": 17,
    "quiz_refresh": 8,
    "kino_pool_refresh": 69,
    "?": 8
@@ -60844,7 +60846,8 @@
    "kino_pool_refresh|gemma-4-26b-a4b-it": 5,
    "kino_pool_refresh|gemma-4-31b-it": 3,
    "gtr_build|gemini-3.8-flash": 1,
-   "ideas_build|gemini-flash-lite-latest": 3
+   "ideas_build|gemini-flash-lite-latest": 3,
+   "gtr_build|gemini-flash-lite-latest": 1
   },
   "e429": [
    "gemini-flash-lite-latest: 429 { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rat",
@@ -60854,12 +60857,12 @@
    "gemini-flash-lite-latest: 429 { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rat"
   ],
   "err": [
-   "|gemini-4-hydrogen: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "|gemini-4-hydrogen: The read operation timed out",
    "ideas_build|gemini-flash-latest: The read operation timed out",
-   "ideas_build|gemini-flash-latest: The read operation timed out",
-   "ideas_build|gemini-flash-latest: The read operation timed out",
-   "ideas_build|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a"
+   "ideas_build|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "gtr_build|gemini-3.8-flash: The read operation timed out",
+   "gtr_build|gemini-4-hydrogen: The read operation timed out",
+   "gtr_build|gemini-flash-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "gtr_build|gemini-flash-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a"
   ],
   "t": {
    "ideas_build": 3
