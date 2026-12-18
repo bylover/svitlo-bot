@@ -1,61 +1,6 @@
 {
  "runs": [
   {
-   "t": "18.12 03:27",
-   "run": "50201005498",
-   "ev": "workflow_dispatch",
-   "sec": 90,
-   "ok": true,
-   "heavy": [
-    [
-     "найкращі аромати й догляд",
-     1
-    ],
-    [
-     "кіно, пули",
-     75
-    ]
-   ],
-   "hot": {
-    "kino_pool_refresh": 74,
-    "_telegraph_core": 62,
-    "telegraph_page": 62,
-    "kino_page": 62,
-    "_fetch_deadline": 24,
-    "http_json": 22
-   },
-   "self": {
-    "_telegraph_core": 58,
-    "_fetch_deadline": 24
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     12
-    ],
-    [
-     "heavy:найкращі аромати й догляд",
-     12
-    ],
-    [
-     "heavy:кіно, пули",
-     13
-    ],
-    [
-     "tail",
-     88
-    ],
-    [
-     "save",
-     88
-    ]
-   ]
-  },
-  {
    "t": "18.12 03:34",
    "run": "50201689204",
    "ev": "workflow_dispatch",
@@ -5865,6 +5810,50 @@
     [
      "save",
      17
+    ]
+   ]
+  },
+  {
+   "t": "18.12 07:05",
+   "run": "50228866392",
+   "ev": "workflow_dispatch",
+   "sec": 263,
+   "ok": true,
+   "heavy": [],
+   "hot": {
+    "_fetch_deadline": 142,
+    "gtr_build": 138,
+    "http_json": 136,
+    "gemini": 134,
+    "_gemini_core": 134,
+    "build_silpo": 106,
+    "silpo_get": 100,
+    "silpo_products": 96,
+    "http_text": 6,
+    "channel_posts": 6,
+    "push_to_worker": 6
+   },
+   "self": {
+    "_fetch_deadline": 142,
+    "silpo_get": 100,
+    "_gemini_core": 14
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     151
+    ],
+    [
+     "tail",
+     151
+    ],
+    [
+     "save",
+     258
     ]
    ]
   }
