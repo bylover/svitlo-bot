@@ -1,53 +1,6 @@
 {
  "runs": [
   {
-   "t": "18.12 08:04",
-   "run": "50236520261",
-   "ev": "workflow_dispatch",
-   "sec": 181,
-   "ok": true,
-   "heavy": [],
-   "hot": {
-    "_fetch_deadline": 170,
-    "build_kino": 166,
-    "http_json": 164,
-    "finish_kino": 156,
-    "gemini": 150,
-    "review_summaries": 150,
-    "_gemini_core": 150,
-    "pick_titles": 10,
-    "fill": 8,
-    "emergency_channels": 6,
-    "http_text": 6,
-    "emergency_yasno": 6,
-    "channel_posts": 6,
-    "telegraph_page": 6,
-    "kino_page": 6
-   },
-   "self": {
-    "_fetch_deadline": 170,
-    "pick_titles": 6
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     178
-    ],
-    [
-     "tail",
-     178
-    ],
-    [
-     "save",
-     178
-    ]
-   ]
-  },
-  {
    "t": "18.12 08:09",
    "run": "50237183171",
    "ev": "workflow_dispatch",
@@ -5904,6 +5857,43 @@
     [
      "save",
      32
+    ]
+   ]
+  },
+  {
+   "t": "18.12 11:24",
+   "run": "50265222586",
+   "ev": "workflow_dispatch",
+   "sec": 191,
+   "ok": true,
+   "heavy": [],
+   "hot": {
+    "_fetch_deadline": 178,
+    "ideas_build": 178,
+    "_gemini_core": 178,
+    "gemini": 178,
+    "http_json": 174
+   },
+   "self": {
+    "_fetch_deadline": 178,
+    "_gemini_core": 12
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     188
+    ],
+    [
+     "tail",
+     188
+    ],
+    [
+     "save",
+     188
     ]
    ]
   }
