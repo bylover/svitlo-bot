@@ -1,68 +1,6 @@
 {
  "runs": [
   {
-   "t": "18.12 15:44",
-   "run": "50307144963",
-   "ev": "workflow_dispatch",
-   "sec": 208,
-   "ok": true,
-   "heavy": [
-    [
-     "найкращі аромати й догляд",
-     1
-    ],
-    [
-     "кіно, пули",
-     193
-    ]
-   ],
-   "hot": {
-    "kino_pool_refresh": 194,
-    "_fetch_deadline": 142,
-    "http_json": 136,
-    "gemini": 122,
-    "_gemini_core": 122,
-    "review_summaries": 122,
-    "telegraph_page": 64,
-    "kino_page": 64,
-    "_telegraph_core": 64,
-    "http_text": 6,
-    "emergency_channels": 6,
-    "emergency_yasno": 6,
-    "channel_posts": 6
-   },
-   "self": {
-    "_fetch_deadline": 142,
-    "_telegraph_core": 60
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     13
-    ],
-    [
-     "heavy:найкращі аромати й догляд",
-     13
-    ],
-    [
-     "heavy:кіно, пули",
-     13
-    ],
-    [
-     "tail",
-     206
-    ],
-    [
-     "save",
-     206
-    ]
-   ]
-  },
-  {
    "t": "18.12 15:54",
    "run": "50308837540",
    "ev": "workflow_dispatch",
@@ -6750,6 +6688,55 @@
     [
      "save",
      22
+    ]
+   ]
+  },
+  {
+   "t": "18.12 19:12",
+   "run": "50346315581",
+   "ev": "workflow_dispatch",
+   "sec": 81,
+   "ok": true,
+   "heavy": [
+    [
+     "найкращі аромати й догляд",
+     1
+    ]
+   ],
+   "hot": {
+    "_fetch_deadline": 78,
+    "http_json": 62,
+    "gtr_build": 46,
+    "gemini": 42,
+    "_gemini_core": 42,
+    "channel_posts": 16,
+    "http_text": 16,
+    "emergency_channels": 14,
+    "emergency_yasno": 14
+   },
+   "self": {
+    "_fetch_deadline": 78
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     78
+    ],
+    [
+     "heavy:найкращі аромати й догляд",
+     78
+    ],
+    [
+     "tail",
+     79
+    ],
+    [
+     "save",
+     79
     ]
    ]
   }
