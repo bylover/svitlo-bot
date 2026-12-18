@@ -5913,28 +5913,28 @@
    ]
   },
   {
-   "t": "18.12 15:06",
-   "run": "50300461388",
+   "t": "18.12 15:11",
+   "run": "50301300253",
    "ev": "workflow_dispatch",
-   "sec": 307,
+   "sec": 270,
    "ok": true,
    "heavy": [],
    "hot": {
-    "_fetch_deadline": 194,
-    "http_json": 186,
-    "_gemini_core": 178,
-    "ideas_build": 178,
-    "gemini": 178,
-    "build_silpo": 108,
-    "silpo_get": 106,
-    "silpo_products": 102,
-    "http_text": 8,
-    "channel_posts": 8,
-    "emergency_yasno": 6
+    "_fetch_deadline": 174,
+    "http_json": 168,
+    "gemini": 164,
+    "ideas_build": 164,
+    "_gemini_core": 164,
+    "build_silpo": 88,
+    "silpo_get": 88,
+    "silpo_products": 86,
+    "http_text": 6,
+    "channel_posts": 6
    },
    "self": {
-    "_fetch_deadline": 194,
-    "silpo_get": 106
+    "_fetch_deadline": 174,
+    "silpo_get": 88,
+    "_gemini_core": 8
    },
    "ph": [
     [
@@ -5943,15 +5943,15 @@
     ],
     [
      "pre-heavy",
-     196
+     180
     ],
     [
      "tail",
-     196
+     180
     ],
     [
      "save",
-     303
+     266
     ]
    ]
   }
