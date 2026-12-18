@@ -2,9 +2,9 @@
  "to_delete": [],
  "group": "3.1",
  "fp": {
-  "2026-12-17": "{\"s\": \"ScheduleApplies\", \"slots\": [{\"end\": 120, \"start\": 0, \"type\": \"Definite\"}, {\"end\": 840, \"start\": 480, \"type\": \"Definite\"}, {\"end\": 1380, \"start\": 1050, \"type\": \"Definite\"}]}",
   "2026-12-18": "{\"s\": \"ScheduleApplies\", \"slots\": [{\"end\": 630, \"start\": 330, \"type\": \"Definite\"}, {\"end\": 1260, \"start\": 840, \"type\": \"Definite\"}]}",
-  "2026-12-19": "{\"s\": \"ScheduleApplies\", \"slots\": [{\"end\": 420, \"start\": 150, \"type\": \"Definite\"}, {\"end\": 1110, \"start\": 690, \"type\": \"Definite\"}, {\"end\": 1440, \"start\": 1380, \"type\": \"Definite\"}]}"
+  "2026-12-19": "{\"s\": \"ScheduleApplies\", \"slots\": [{\"end\": 420, \"start\": 150, \"type\": \"Definite\"}, {\"end\": 1110, \"start\": 690, \"type\": \"Definite\"}, {\"end\": 1440, \"start\": 1380, \"type\": \"Definite\"}]}",
+  "2026-12-20": "{\"s\": \"WaitingForSchedule\", \"slots\": []}"
  },
  "reminded": [],
  "taste": {
@@ -782,7 +782,7 @@
   "t157744",
   "t4598"
  ],
- "gh_beat": "2026-12-18T23:56:03.093358+02:00",
+ "gh_beat": "2026-12-19T00:00:59.650080+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -819,16 +819,8 @@
   "total": "0 хв",
   "list": []
  },
- "mo_sent": {
-  "160603556": "2026-12-18",
-  "368433217": "2026-12-18",
-  "793378623": "2026-12-18",
-  "936688574": "2026-12-18",
-  "8283670046": "2026-12-18",
-  "396425365": "2026-12-18"
- },
+ "mo_sent": {},
  "log": [
-  "02.12 22:00 Завтра 2026-12-03 ScheduleApplies: 00:00–02:00, 08:00–14:30, 17:00–24:00",
   "03.12 00:00 Завтра 2026-12-04 WaitingForSchedule: без відключень",
   "03.12 22:50 Завтра 2026-12-04 ScheduleApplies: 06:00–11:00, 14:30–20:30",
   "03.12 23:25 Сьогодні 2026-12-03 ScheduleApplies: 00:00–02:00, 08:00–14:30, 17:00–24:00 (перший запуск — без повідомлення)",
@@ -867,18 +859,11 @@
   "17.12 00:00 Завтра 2026-12-18 WaitingForSchedule: без відключень",
   "17.12 22:11 Завтра 2026-12-18 ScheduleApplies: 05:30–10:30, 14:00–21:00",
   "18.12 00:01 Завтра 2026-12-19 WaitingForSchedule: без відключень",
-  "18.12 22:01 Завтра 2026-12-19 ScheduleApplies: 02:30–07:00, 11:30–18:30, 23:00–24:00"
+  "18.12 22:01 Завтра 2026-12-19 ScheduleApplies: 02:30–07:00, 11:30–18:30, 23:00–24:00",
+  "19.12 00:00 Завтра 2026-12-20 WaitingForSchedule: без відключень"
  ],
  "week_fp": "{\"1\": [], \"2\": [], \"3\": [], \"4\": [], \"5\": [], \"6\": [], \"7\": []}",
- "we_sent": {
-  "368433217": "2026-12-18",
-  "396425365": "2026-12-18",
-  "590261825": "2026-12-18",
-  "793378623": "2026-12-18",
-  "936688574": "2026-12-18",
-  "8283670046": "2026-12-18",
-  "160603556": "2026-12-18"
- },
+ "we_sent": {},
  "tgph": "8d020e91ef2b6894855e405f8973a51da385fca8e1cfd990c9e41c2a32c2",
  "yt_try": "2026-12-07 13",
  "yt_seen": [
@@ -3053,8 +3038,8 @@
    "note": ""
   },
   "пп-страви": {
-   "at": "18.12 23:56",
-   "ts": 1797630992,
+   "at": "19.12 00:01",
+   "ts": 1797631296,
    "ok": true,
    "note": ""
   },
@@ -3071,26 +3056,26 @@
    "note": ""
   },
   "ігри PS5": {
-   "at": "18.12 23:56",
-   "ts": 1797630992,
+   "at": "19.12 00:01",
+   "ts": 1797631296,
    "ok": true,
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "18.12 23:56",
-   "ts": 1797630975,
+   "at": "19.12 00:01",
+   "ts": 1797631284,
    "ok": true,
    "note": ""
   },
   "🎵 Музика": {
-   "at": "18.12 23:56",
-   "ts": 1797630991,
+   "at": "19.12 00:01",
+   "ts": 1797631296,
    "ok": true,
    "note": ""
   },
   "❤️ Здоровʼя": {
-   "at": "18.12 23:56",
-   "ts": 1797630991,
+   "at": "19.12 00:01",
+   "ts": 1797631296,
    "ok": true,
    "note": ""
   },
@@ -3101,26 +3086,26 @@
    "note": ""
   },
   "аудіокниги": {
-   "at": "18.12 23:56",
-   "ts": 1797630992,
+   "at": "19.12 00:01",
+   "ts": 1797631296,
    "ok": true,
    "note": ""
   },
   "🎓 Секс-освіта": {
-   "at": "18.12 23:56",
-   "ts": 1797630990,
+   "at": "19.12 00:01",
+   "ts": 1797631292,
    "ok": true,
    "note": ""
   },
   "🎯 Вікторини": {
-   "at": "18.12 23:56",
-   "ts": 1797630990,
+   "at": "19.12 00:01",
+   "ts": 1797631292,
    "ok": true,
    "note": ""
   },
   "🌅 Імпульс / 🕯 класика": {
-   "at": "18.12 23:56",
-   "ts": 1797630990,
+   "at": "19.12 00:01",
+   "ts": 1797631292,
    "ok": true,
    "note": ""
   },
@@ -3131,32 +3116,32 @@
    "note": ""
   },
   "кіномэтч": {
-   "at": "18.12 23:56",
-   "ts": 1797630992,
+   "at": "19.12 00:01",
+   "ts": 1797631296,
    "ok": true,
    "note": ""
   },
   "🔥 Фільми 18+": {
-   "at": "18.12 23:56",
-   "ts": 1797630990,
+   "at": "19.12 00:01",
+   "ts": 1797631292,
    "ok": true,
    "note": ""
   },
   "🛍 Prom.ua": {
-   "at": "18.12 00:57",
-   "ts": 1797548255,
+   "at": "19.12 00:02",
+   "ts": 1797631376,
    "ok": true,
    "note": ""
   },
   "prom.ua": {
-   "at": "18.12 23:56",
-   "ts": 1797630992,
+   "at": "19.12 00:02",
+   "ts": 1797631376,
    "ok": true,
    "note": ""
   },
   "фантазія тижня": {
-   "at": "18.12 23:56",
-   "ts": 1797630992,
+   "at": "19.12 00:01",
+   "ts": 1797631296,
    "ok": true,
    "note": ""
   },
@@ -15492,12 +15477,8 @@
  "fav_sent": {
   "160603556": "2026-12-17"
  },
- "imp_sent": {
-  "396425365": "2026-12-18"
- },
- "ero_sent": {
-  "936688574": "2026-12-18"
- },
+ "imp_sent": {},
+ "ero_sent": {},
  "pend": {
   "yt": {
    "id": "2026-12-14 08",
@@ -15581,60 +15562,6 @@
  "subs": "iIja4nHufWu7m7s8iWBH5/nde81WrjQxl3xI+4YkXgowwmdQTz4ecF5Asb6X+ZmTwjjnsktRoz/OP53BRxHgFuAyp9aJs9ZVpHlVPZ4v3sdfCeOLPcUY6Ff6R4wwAWY7Em+ILVlvIP9aBLnWQZRuUhJPk7ngU7huCRT2FvztPo4a5MWkOzK8xe+P6oEwrxIu601ChyFX84K7O8hRcnKgpYE1GxSo3JUYpwQl1tU=",
  "gem_block": {},
  "omdb_cache": {
-  "tt0420509": [
-   7.1,
-   88,
-   78,
-   "2026-11-18"
-  ],
-  "tt32558705": [
-   null,
-   null,
-   null,
-   "2026-11-18"
-  ],
-  "tt11995650": [
-   null,
-   null,
-   null,
-   "2026-11-18"
-  ],
-  "tt30235784": [
-   null,
-   95,
-   null,
-   "2026-11-18"
-  ],
-  "tt10329642": [
-   7.6,
-   null,
-   null,
-   "2026-11-18"
-  ],
-  "tt3528756": [
-   6.3,
-   83,
-   null,
-   "2026-11-18"
-  ],
-  "tt0796366": [
-   7.9,
-   94,
-   82,
-   "2026-11-18"
-  ],
-  "tt5729348": [
-   7.2,
-   null,
-   null,
-   "2026-11-18"
-  ],
-  "tt5133998": [
-   7.3,
-   null,
-   null,
-   "2026-11-18"
-  ],
   "tt1832382": [
    8.3,
    99,
@@ -31681,7 +31608,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "2f208257851d",
+  "gs": "4376bdfba699",
   "quiz_pool.json": "6d37e1caa0fe",
   "fact.png": "3d41f00830fd",
   "sexed.json": "2c928866dc4c",
@@ -56377,8 +56304,8 @@
   "new": "2026-12-18T23:51:00.299146+02:00",
   "best": "2026-12-18T23:56:03.224164+02:00",
   "women": "2026-12-18T23:56:03.224164+02:00",
-  "rom": "2026-12-18T17:51:02.552811+02:00",
-  "cpl": "2026-12-18T17:51:02.552811+02:00",
+  "rom": "2026-12-19T00:00:59.682743+02:00",
+  "cpl": "2026-12-19T00:00:59.682743+02:00",
   "mas": "2026-12-18T18:16:04.578980+02:00",
   "lin": "2026-12-18T18:16:04.578980+02:00",
   "wet": "2026-12-18T23:25:59.436843+02:00",
@@ -56485,7 +56412,7 @@
  "para_sent": "2026-12-18",
  "fan_wk": "2026-51",
  "weather": "2026-12-18",
- "prom_i": 4,
+ "prom_i": 10,
  "yt_week": "2026-51",
  "smm_week": "2026-51",
  "yt_mute": [],
@@ -56498,7 +56425,7 @@
  "silpo_snap": "2026-12-16",
  "live_day": "2026-12-18",
  "silpo_week": "2026-51",
- "sbm_at": 1797630968.1233337,
+ "sbm_at": 1797631262.7136223,
  "sbm_hist": [
   [
    "12:30",
@@ -60031,7 +59958,7 @@
  "warned": "2026-11-13",
  "toyn_week": "202651",
  "toys_v": 3,
- "toys_last": 1797321962.1471953,
+ "toys_last": 1797631265.3431706,
  "toy_ban": [],
  "aro_v": 2,
  "arob_v": 2,
@@ -60075,7 +60002,7 @@
   "lubecool": 1796846067.0453565,
   "lubeanal": 1796900108.5931084,
   "prolong": 1796844288.602294,
-  "tap": 1796940533.6660135,
+  "tap": 1797631265.3431716,
   "wand": 1796881859.0852172,
   "bullet": 1796868340.1746292,
   "lubetaste": 1796842349.2671535
@@ -60084,9 +60011,7 @@
  "toys_idle": 1797627138.6125329,
  "toy_seed2": 1,
  "toy_bmsg": "2026-12-13 20",
- "pa_got": {
-  "160603556": "2026-12-18"
- },
+ "pa_got": {},
  "jobs_nv": 1795429854566,
  "yt_polch": {
   "UCthfjHehYgSyhf8ONjzJMUw": "2026-11-30",
@@ -60192,7 +60117,7 @@
   "k47": 1797627137.1639812,
   "k812": 1797628380.4408736,
   "teen": 1797035788.162207,
-  "gf": 1797006849.5838284,
+  "gf": 1797037263.951308,
   "fr": 1797008084.8478386,
   "col": 1797009535.4912105,
   "any": 1797010753.7368617,
@@ -60207,7 +60132,7 @@
   "souv": 1797022874.8594425,
   "blk": 1797024366.5355425
  },
- "ideas_t": 1797629786.3181286,
+ "ideas_t": 1797631262.713766,
  "rz_off": 1797347493.9201365,
  "content_at": 1797627139.9570813,
  "ideas_lim_note": "2026-12-09",
@@ -60311,14 +60236,14 @@
    ]
   },
   "🔥 Фільми 18+": {
-   "t": "18.12 23:56",
-   "ts": 1797630990,
+   "t": "19.12 00:01",
+   "ts": 1797631292,
    "ok": true,
-   "d": 15.0,
+   "d": 8.5,
    "l": [
-    "ThePornDB: 429 {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-10",
-    "ThePornDB: 429 {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-10",
-    "Фільми 18+: розділ women — 26 кандидатів"
+    "StashDB приклад полів: ['id', 'title', 'release_date', 'details', 'duration', 'urls', 'images', 'studio', 'performers', 'tags', '_date']",
+    "Фільми 18+: розділ rom — 0 кандидатів",
+    "Фільми 18+: розділ cpl — 5 кандидатів"
    ]
   },
   "▶️ YouTube тижня": {
@@ -60351,12 +60276,13 @@
    ]
   },
   "🎵 Музика": {
-   "t": "18.12 23:56",
-   "ts": 1797630991,
+   "t": "19.12 00:01",
+   "ts": 1797631296,
    "ok": true,
-   "d": 1.7,
+   "d": 3.6,
    "l": [
-    "Музика: жанрів зі знімком сьогодні 31, треків 6488"
+    "Last.fm (ua): 403 ",
+    "Музика: жанрів зі знімком сьогодні 3, треків 6488"
    ]
   },
   "🎧 Плейлисти Deezer": {
@@ -60428,14 +60354,13 @@
    ]
   },
   "🧸 Іграшки 18+": {
-   "t": "15.12 10:09",
-   "ts": 1797322173,
+   "t": "19.12 00:01",
+   "ts": 1797631283,
    "ok": true,
-   "d": 212.6,
+   "d": 19.1,
    "l": [
-    "Gemini gemini-flash-latest: The read operation timed out",
     "Gemini gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAV",
-    "🧸 «new» 🆕 Новинки року: ШІ (Gemini (фоновий ключ)) 15 → у топі 13 · ✗ 5 (бренд/перевірка 3, пошук 2) · готово розділів 36/36"
+    "🧸 «tap» 🫳 «Тапалки» (tapping): ШІ (Gemini (фоновий ключ)) 9 → у топі 12 · ✗ 1 (вид 1) · готово розділів 36/36"
    ]
   },
   "🎯 Вікторини": {
@@ -60529,12 +60454,12 @@
    ]
   },
   "✨ Подарунки й покупки": {
-   "t": "18.12 23:36",
-   "ts": 1797629788,
+   "t": "19.12 00:01",
+   "ts": 1797631263,
    "ok": true,
-   "d": 1.8,
+   "d": 1.2,
    "l": [
-    "✨ Ідеї «🧑 Підлітку 13–17»: ШІ дав 0 ідей (порожня/некоректна відповідь) — лишаю минулий список"
+    "✨ Ідеї «👭 Подрузі»: ШІ дав 0 ідей (порожня/некоректна відповідь) — лишаю минулий список"
    ]
   },
   "📏 Розміри брендів": {
@@ -60561,13 +60486,13 @@
    "never": 1
   },
   "🛍 Prom.ua": {
-   "t": "18.12 00:57",
-   "ts": 1797548255,
+   "t": "19.12 00:02",
+   "ts": 1797631376,
    "ok": true,
-   "d": 93.9,
+   "d": 80.2,
    "l": [
     "Prom → бот: 283 КБ",
-    "Prom.ua: зібрано категорій 59 з 59 (цей прохід: 6), позицій 1262 · «шуруповерт акумуляторний»: сторінка 510924 симв., JSON-блоків 3, обʼєктів 491; «шуруповерт акумуляторний» розбір: {'товарів': 29, 'без ціни/назви/продав"
+    "Prom.ua: зібрано категорій 59 з 59 (цей прохід: 6), позицій 1262 · «мастурбатор»: сторінка 7011 симв., JSON-блоків 1, обʼєктів 0; «мастурбатор» розбір: {'товарів': 0, 'без ціни/назви/продавця': 0, 'не в наявності': 0}; «"
    ]
   },
   "🧑‍💻 Вакансії": {
@@ -60844,8 +60769,8 @@
   "it": 1
  },
  "ytpl_units": {
-  "d": "2026-12-18",
-  "n": 226
+  "d": "2026-12-19",
+  "n": 0
  },
  "fam_group": "3.1",
  "kino_q": [
@@ -61018,7 +60943,8 @@
    "gtr_build": 17,
    "quiz_refresh": 8,
    "kino_pool_refresh": 74,
-   "?": 8
+   "?": 8,
+   "toys_build": 3
   },
   "ok": {
    "kino_pool_refresh|gemma-4-26b-a4b-it": 5,
@@ -61027,7 +60953,8 @@
    "ideas_build|gemini-flash-lite-latest": 5,
    "gtr_build|gemini-flash-lite-latest": 1,
    "ideas_build|gemini-flash-latest": 1,
-   "kino_pool_refresh|gemini-flash-lite-latest": 5
+   "kino_pool_refresh|gemini-flash-lite-latest": 5,
+   "toys_build|gemini-flash-lite-latest": 2
   },
   "e429": [
    "gemini-flash-lite-latest: 429 { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rat",
@@ -61038,14 +60965,15 @@
   ],
   "err": [
    "gtr_build|gemini-flash-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "gtr_build|gemini-flash-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "ideas_build|gemini-flash-latest: The read operation timed out",
    "ideas_build|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "ideas_build|gemini-flash-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "ideas_build|gemini-flash-latest: The read operation timed out"
+   "ideas_build|gemini-flash-latest: The read operation timed out",
+   "toys_build|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a"
   ],
   "t": {
-   "ideas_build": 7
+   "ideas_build": 8,
+   "toys_build": 2
   },
   "nosearch": 1,
   "q429": {
