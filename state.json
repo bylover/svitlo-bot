@@ -782,7 +782,7 @@
   "t157744",
   "t4598"
  ],
- "gh_beat": "2026-12-18T16:25:59.799808+02:00",
+ "gh_beat": "2026-12-18T16:31:08.357545+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3045,8 +3045,8 @@
    "note": ""
   },
   "пп-страви": {
-   "at": "18.12 16:26",
-   "ts": 1797603969,
+   "at": "18.12 16:31",
+   "ts": 1797604280,
    "ok": true,
    "note": ""
   },
@@ -3069,8 +3069,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "18.12 16:28",
-   "ts": 1797604084,
+   "at": "18.12 16:34",
+   "ts": 1797604474,
    "ok": true,
    "note": ""
   },
@@ -3123,8 +3123,8 @@
    "note": ""
   },
   "кіномэтч": {
-   "at": "18.12 16:26",
-   "ts": 1797603969,
+   "at": "18.12 16:31",
+   "ts": 1797604280,
    "ok": true,
    "note": ""
   },
@@ -3141,14 +3141,14 @@
    "note": ""
   },
   "prom.ua": {
-   "at": "18.12 16:26",
-   "ts": 1797603969,
+   "at": "18.12 16:31",
+   "ts": 1797604280,
    "ok": true,
    "note": ""
   },
   "фантазія тижня": {
-   "at": "18.12 16:26",
-   "ts": 1797603969,
+   "at": "18.12 16:31",
+   "ts": 1797604280,
    "ok": true,
    "note": ""
   },
@@ -3165,50 +3165,50 @@
    "note": ""
   },
   "youtube канали": {
-   "at": "18.12 16:26",
-   "ts": 1797603969,
+   "at": "18.12 16:31",
+   "ts": 1797604280,
    "ok": true,
    "note": ""
   },
   "живий english": {
-   "at": "18.12 16:26",
-   "ts": 1797603969,
+   "at": "18.12 16:31",
+   "ts": 1797604280,
    "ok": true,
    "note": ""
   },
   "кіно-категорії": {
-   "at": "18.12 16:26",
-   "ts": 1797603969,
+   "at": "18.12 16:31",
+   "ts": 1797604280,
    "ok": true,
    "note": ""
   },
   "youtube для вас": {
-   "at": "18.12 16:26",
-   "ts": 1797603969,
+   "at": "18.12 16:31",
+   "ts": 1797604280,
    "ok": true,
    "note": ""
   },
   "режисери": {
-   "at": "18.12 16:26",
-   "ts": 1797603969,
+   "at": "18.12 16:31",
+   "ts": 1797604280,
    "ok": true,
    "note": ""
   },
   "smm-інструменти": {
-   "at": "18.12 16:26",
-   "ts": 1797603969,
+   "at": "18.12 16:31",
+   "ts": 1797604280,
    "ok": true,
    "note": ""
   },
   "найкращі аромати й догляд": {
-   "at": "18.12 16:26",
-   "ts": 1797603970,
+   "at": "18.12 16:31",
+   "ts": 1797604281,
    "ok": true,
    "note": ""
   },
   "аромати": {
-   "at": "18.12 16:26",
-   "ts": 1797603969,
+   "at": "18.12 16:31",
+   "ts": 1797604280,
    "ok": true,
    "note": ""
   },
@@ -31634,7 +31634,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "e5769d3168d3",
+  "gs": "6ce7c8db5c85",
   "quiz_pool.json": "6d37e1caa0fe",
   "fact.png": "3d41f00830fd",
   "sexed.json": "2c928866dc4c",
@@ -56305,7 +56305,7 @@
  "silpo_snap": "2026-12-16",
  "live_day": "2026-12-18",
  "silpo_week": "2026-51",
- "sbm_at": 1797603967.6402807,
+ "sbm_at": 1797604277.3730178,
  "sbm_hist": [
   [
    "12:30",
@@ -60077,14 +60077,14 @@
    ]
   },
   "🍿 Кіно: пули": {
-   "t": "18.12 16:28",
-   "ts": 1797604084,
+   "t": "18.12 16:34",
+   "ts": 1797604474,
    "ok": true,
-   "d": 114.4,
+   "d": 193.0,
    "l": [
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
-    "Кіно: пул «ser_drama» — 25 кандидатів"
+    "Gemini gemma-4-31b-it: The read operation timed out",
+    "Кіно: Gemini не підсумував відгуки",
+    "Кіно: пул «ser_scifi» — 25 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
@@ -60808,7 +60808,7 @@
   "ser_crime": "2026-12-18T16:10:59.403748+02:00",
   "ser_comedy": "2026-12-18T16:21:05.603030+02:00",
   "ser_drama": "2026-12-18T16:25:59.856683+02:00",
-  "ser_scifi": "2026-12-18T04:25:58.171663+02:00",
+  "ser_scifi": "2026-12-18T16:31:08.490651+02:00",
   "ser_mystery": "2026-12-18T04:31:21.543226+02:00"
  },
  "kb_probe2": "2026-51",
@@ -60822,7 +60822,7 @@
    "ideas_build": 112,
    "gtr_build": 11,
    "quiz_refresh": 8,
-   "kino_pool_refresh": 59
+   "kino_pool_refresh": 64
   },
   "ok": {
    "kino_pool_refresh|gemma-4-26b-a4b-it": 5,
@@ -60850,12 +60850,12 @@
    "iDpywg:gemma-4-26b-a4b-it": 0
   },
   "err": [
-   "ideas_build|gemma-4-26b-a4b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "ideas_build|gemma-4-31b-it: The read operation timed out",
-   "ideas_build|gemma-4-26b-a4b-it: The read operation timed out",
    "kino_pool_refresh|gemma-4-31b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "kino_pool_refresh|gemma-4-31b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "kino_pool_refresh|gemma-4-31b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a"
+   "kino_pool_refresh|gemma-4-31b-it: The read operation timed out",
+   "kino_pool_refresh|gemma-4-26b-a4b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "kino_pool_refresh|gemma-4-26b-a4b-it: The read operation timed out",
+   "kino_pool_refresh|gemma-4-31b-it: The read operation timed out"
   ]
  },
  "thr_note": "2026-12",
