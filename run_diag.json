@@ -1,43 +1,6 @@
 {
  "runs": [
   {
-   "t": "18.12 11:24",
-   "run": "50265222586",
-   "ev": "workflow_dispatch",
-   "sec": 191,
-   "ok": true,
-   "heavy": [],
-   "hot": {
-    "_fetch_deadline": 178,
-    "ideas_build": 178,
-    "_gemini_core": 178,
-    "gemini": 178,
-    "http_json": 174
-   },
-   "self": {
-    "_fetch_deadline": 178,
-    "_gemini_core": 12
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     188
-    ],
-    [
-     "tail",
-     188
-    ],
-    [
-     "save",
-     188
-    ]
-   ]
-  },
-  {
    "t": "18.12 11:26",
    "run": "50266037600",
    "ev": "workflow_dispatch",
@@ -6062,6 +6025,47 @@
     [
      "save",
      171
+    ]
+   ]
+  },
+  {
+   "t": "18.12 14:44",
+   "run": "50297267358",
+   "ev": "workflow_dispatch",
+   "sec": 189,
+   "ok": true,
+   "heavy": [],
+   "hot": {
+    "_fetch_deadline": 180,
+    "gemini": 174,
+    "_gemini_core": 174,
+    "ideas_build": 174,
+    "http_json": 172,
+    "channel_posts": 8,
+    "http_text": 8,
+    "emergency_channels": 6,
+    "emergency_yasno": 6
+   },
+   "self": {
+    "_fetch_deadline": 180,
+    "_gemini_core": 8
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     187
+    ],
+    [
+     "tail",
+     187
+    ],
+    [
+     "save",
+     187
     ]
    ]
   }
