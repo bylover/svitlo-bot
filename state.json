@@ -782,7 +782,7 @@
   "t157744",
   "t4598"
  ],
- "gh_beat": "2026-12-18T15:15:58.700073+02:00",
+ "gh_beat": "2026-12-18T15:21:10.153619+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3069,8 +3069,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "18.12 15:19",
-   "ts": 1797599971,
+   "at": "18.12 15:24",
+   "ts": 1797600280,
    "ok": true,
    "note": ""
   },
@@ -3183,32 +3183,32 @@
    "note": ""
   },
   "youtube для вас": {
-   "at": "18.12 15:16",
-   "ts": 1797599770,
+   "at": "18.12 15:21",
+   "ts": 1797600080,
    "ok": true,
    "note": ""
   },
   "режисери": {
-   "at": "18.12 15:16",
-   "ts": 1797599770,
+   "at": "18.12 15:21",
+   "ts": 1797600080,
    "ok": true,
    "note": ""
   },
   "smm-інструменти": {
-   "at": "18.12 15:16",
-   "ts": 1797599770,
+   "at": "18.12 15:21",
+   "ts": 1797600080,
    "ok": true,
    "note": ""
   },
   "найкращі аромати й догляд": {
-   "at": "18.12 15:16",
-   "ts": 1797599772,
+   "at": "18.12 15:21",
+   "ts": 1797600080,
    "ok": true,
    "note": ""
   },
   "аромати": {
-   "at": "18.12 15:16",
-   "ts": 1797599770,
+   "at": "18.12 15:21",
+   "ts": 1797600080,
    "ok": true,
    "note": ""
   },
@@ -15567,7 +15567,8 @@
   "Nz9lkQ:gemini-flash-latest": "2026-12-19T10:05:00+02:00",
   "Nz9lkQ:gemini-flash-lite-latest": "2026-12-19T10:05:00+02:00",
   "iDpywg:gemini-flash-latest": "2026-12-19T10:05:00+02:00",
-  "iDpywg:gemini-flash-lite-latest": "2026-12-19T10:05:00+02:00"
+  "iDpywg:gemini-flash-lite-latest": "2026-12-19T10:05:00+02:00",
+  "Nz9lkQ:gemma-4-31b-it": "2026-12-18T15:23:54.110183+02:00"
  },
  "omdb_cache": {
   "tt0420509": [
@@ -31550,7 +31551,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "cb138898e8be",
+  "gs": "4e621fef847b",
   "quiz_pool.json": "6d37e1caa0fe",
   "fact.png": "3d41f00830fd",
   "sexed.json": "2c928866dc4c",
@@ -56126,7 +56127,7 @@
  "silpo_snap": "2026-12-16",
  "live_day": "2026-12-18",
  "silpo_week": "2026-51",
- "sbm_at": 1797599519.2315042,
+ "sbm_at": 1797600078.1945856,
  "sbm_hist": [
   [
    "12:30",
@@ -59898,14 +59899,14 @@
    ]
   },
   "🍿 Кіно: пули": {
-   "t": "18.12 15:19",
-   "ts": 1797599971,
+   "t": "18.12 15:24",
+   "ts": 1797600280,
    "ok": true,
-   "d": 199.5,
+   "d": 199.7,
    "l": [
-    "Запасна модель: The read operation timed out",
-    "Кіно: Gemini не підсумував відгуки",
-    "Кіно: пул «now» — 20 кандидатів"
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
+    "Кіно: пул «gems» — 25 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
@@ -60621,7 +60622,7 @@
   "series": "2026-12-18T14:51:03.054978+02:00",
   "ua": "2026-12-18T15:11:52.551330+02:00",
   "now": "2026-12-18T15:15:58.831687+02:00",
-  "gems": "2026-12-18T03:05:53.436786+02:00",
+  "gems": "2026-12-18T15:21:10.233572+02:00",
   "ser_best": "2026-12-18T03:16:06.379779+02:00",
   "ser_gems": "2026-12-18T03:26:04.549242+02:00",
   "ser_hot": "2026-12-18T03:35:52.969152+02:00",
@@ -60643,7 +60644,7 @@
    "ideas_build": 95,
    "gtr_build": 5,
    "quiz_refresh": 8,
-   "kino_pool_refresh": 25
+   "kino_pool_refresh": 30
   },
   "ok": {
    "kino_pool_refresh|gemma-4-26b-a4b-it": 1,
@@ -60671,10 +60672,10 @@
    "iDpywg:gemma-4-26b-a4b-it": 0
   },
   "err": [
-   "kino_pool_refresh|gemma-4-31b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "kino_pool_refresh|gemma-4-31b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "kino_pool_refresh|gemma-4-31b-it: The read operation timed out",
    "kino_pool_refresh|gemma-4-26b-a4b-it: The read operation timed out",
    "kino_pool_refresh|gemma-4-31b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "kino_pool_refresh|gemma-4-26b-a4b-it: The read operation timed out",
    "kino_pool_refresh|gemma-4-31b-it: The read operation timed out",
    "kino_pool_refresh|gemma-4-26b-a4b-it: The read operation timed out"
   ]
