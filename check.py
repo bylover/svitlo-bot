@@ -1553,7 +1553,7 @@ def _gemini_core(prompt: str, json_mode: bool = False, relaxed: bool = False, ma
     if json_mode:
         cfg["responseMimeType"] = "application/json"
     body = {"contents": [{"parts": [{"text": prompt}]}], "generationConfig": cfg}
-    if search:                                   # 🔎 пошук Google (свіжі тренди); з JSON-режимом не сумісний — JSON просимо в тексті
+    if search and not GEM_USED.get("nosearch"):  # 🔎 пошук Google (свіжі тренди); з JSON-режимом не сумісний — JSON просимо в тексті
         body["tools"] = [{"google_search": {}}]
         cfg.pop("responseMimeType", None)
     if relaxed:                                  # відверті, але не порнографічні обговорення не блокувати
@@ -1613,6 +1613,10 @@ def _gemini_core(prompt: str, json_mode: bool = False, relaxed: bool = False, ma
                 print(f"Gemini {model}: {msg[:200]}")
                 if e.code != 429:
                     GEM_USED["err"] = ((GEM_USED.get("err") or []) + [f"{job}|{model}: {e.code} {re.sub(r'\s+', ' ', msg)[:110]}"])[-6:]
+                if e.code == 429 and "tools" in body:  # 18.12: безкоштовний тариф не дає пошук Google для Gemini 3+ → 429 «quota»; це не ліміт моделі
+                    body.pop("tools"); GEM_USED["nosearch"] = 1
+                    _q = GEM_USED.setdefault("q429", {}); _q[bk] = max(0, _q.get(bk, 0) - 1)
+                    continue
                 if e.code == 400 and "tools" in body and re.search(r"tool|search|ground", msg, re.I):
                     body.pop("tools")                 # модель/ключ без пошуку Google — повторюємо без нього
                     continue
@@ -11779,10 +11783,13 @@ def main() -> None:
     cleanup_expired(st)
     cut_ = (datetime.now(TZ).date() - timedelta(days=30)).isoformat()
     OMDB_CACHE.update({k: v for k, v in (st.get("omdb_cache") or {}).items() if len(v) > 3 and v[3] >= cut_})
-    if st.get("gem_block_v") != 2:                    # 15.12: старі «добові» блоки могли стати через випадковий 429 — знімаємо один раз;
-        st["gem_block"], st["gem_block_v"] = {}, 2      #   справжній денний ліміт (PerDay) поставить блок знову
+    if st.get("gem_block_v") != 3:                    # 15.12: старі «добові» блоки могли стати через випадковий 429 — знімаємо один раз;
+        st["gem_block"], st["gem_block_v"] = {}, 3      #   справжній денний ліміт (PerDay) поставить блок знову
+        st["gem_unblock_now"] = 1                     # 18.12: блоки через 429 пошуку Google (не ліміт моделі) — знімаємо разом з лічильниками
     GEMINI_BLOCK.update(st.get("gem_block") or {})
     GEM_USED.update(st.get("gem_used") or {})
+    if st.pop("gem_unblock_now", 0):
+        GEM_USED.pop("q429", None); GEM_USED.pop("t", None)
     YT_SQ.update(st.get("yt_sq") or {})
     raw_subs = dec(st.get("subs"))               # {chat_id: [теми]}; старий формат — список id
     subs: dict[str, list[str]] = ({str(x): list(DEFAULT_TOPICS) for x in raw_subs} if isinstance(raw_subs, list)
