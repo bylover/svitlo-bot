@@ -1,43 +1,6 @@
 {
  "runs": [
   {
-   "t": "18.12 12:24",
-   "run": "50274976740",
-   "ev": "workflow_dispatch",
-   "sec": 192,
-   "ok": true,
-   "heavy": [],
-   "hot": {
-    "_fetch_deadline": 180,
-    "ideas_build": 180,
-    "_gemini_core": 178,
-    "gemini": 178,
-    "http_json": 176
-   },
-   "self": {
-    "_fetch_deadline": 180,
-    "_gemini_core": 8
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     190
-    ],
-    [
-     "tail",
-     190
-    ],
-    [
-     "save",
-     190
-    ]
-   ]
-  },
-  {
    "t": "18.12 12:26",
    "run": "50275792932",
    "ev": "workflow_dispatch",
@@ -5491,6 +5454,63 @@
     [
      "save",
      206
+    ]
+   ]
+  },
+  {
+   "t": "18.12 15:50",
+   "run": "50307994229",
+   "ev": "workflow_dispatch",
+   "sec": 300,
+   "ok": true,
+   "heavy": [
+    [
+     "кіно, пули",
+     234
+    ]
+   ],
+   "hot": {
+    "kino_pool_refresh": 232,
+    "_fetch_deadline": 220,
+    "http_json": 180,
+    "_gemini_core": 158,
+    "gemini": 158,
+    "review_summaries": 158,
+    "_telegraph_core": 66,
+    "kino_page": 66,
+    "telegraph_page": 66,
+    "jobs_build": 44,
+    "http_text": 40,
+    "_job_rss": 32,
+    "jobs_dirs_build": 26,
+    "channel_posts": 8,
+    "emergency_channels": 6
+   },
+   "self": {
+    "_fetch_deadline": 220,
+    "_telegraph_core": 60,
+    "_gemini_core": 12
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     62
+    ],
+    [
+     "heavy:кіно, пули",
+     62
+    ],
+    [
+     "tail",
+     296
+    ],
+    [
+     "save",
+     296
     ]
    ]
   }
