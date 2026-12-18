@@ -782,7 +782,7 @@
   "t157744",
   "t4598"
  ],
- "gh_beat": "2026-12-18T10:25:56.887334+02:00",
+ "gh_beat": "2026-12-18T10:31:17.448022+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -31519,7 +31519,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "88d960670d39",
+  "gs": "8cdced16237b",
   "quiz_pool.json": "66773f311e46",
   "fact.png": "3d41f00830fd",
   "sexed.json": "2c928866dc4c",
@@ -55963,7 +55963,7 @@
  "silpo_snap": "2026-12-16",
  "live_day": "2026-12-18",
  "silpo_week": "2026-51",
- "sbm_at": 1797582362.072537,
+ "sbm_at": 1797582682.758222,
  "sbm_hist": [
   [
    "12:30",
@@ -59664,13 +59664,13 @@
   "kit": 1796984300.1519902,
   "chem": 1796985535.7915194,
   "care": 1796987377.3497567,
-  "kids": 1796956451.9216425,
+  "kids": 1796988861.3437269,
   "sport": 1796957949.041853,
   "car": 1796959473.6154487,
   "souv": 1796960943.0534976,
   "blk": 1796962441.1070018
  },
- "ideas_t": 1797581198.0579672,
+ "ideas_t": 1797582682.75836,
  "rz_off": 1797347493.9201365,
  "content_at": 1797562205.2516599,
  "ideas_lim_note": "2026-12-09",
@@ -59990,14 +59990,14 @@
    ]
   },
   "✨ Подарунки й покупки": {
-   "t": "18.12 10:09",
-   "ts": 1797581377,
+   "t": "18.12 10:34",
+   "ts": 1797582861,
    "ok": true,
-   "d": 179.3,
+   "d": 178.6,
    "l": [
     "Gemini gemma-4-26b-a4b-it: The read operation timed out",
     "Запасна модель: The read operation timed out",
-    "✨ Ідеї «💆 Догляд і здоровʼя»: ШІ дав 0 ідей (денний ліміт Gemini) — лишаю минулий список"
+    "✨ Ідеї «🧸 Для дітей»: ШІ дав 0 ідей (денний ліміт Gemini) — лишаю минулий список"
    ]
   },
   "📏 Розміри брендів": {
@@ -60475,11 +60475,11 @@
   "day": "2026-12-18",
   "n": {},
   "req": {
-   "ideas_build": 12
+   "ideas_build": 17
   },
   "ok": {},
   "t": {
-   "ideas_build": 1
+   "ideas_build": 2
   },
   "e429": [
    "gemini-flash-latest: 429 { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rat",
@@ -60498,11 +60498,11 @@
    "iDpywg:gemma-4-26b-a4b-it": 0
   },
   "err": [
-   "ideas_build|gemma-4-26b-a4b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "ideas_build|gemma-4-26b-a4b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "ideas_build|gemma-4-31b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "ideas_build|gemma-4-26b-a4b-it: The read operation timed out",
    "ideas_build|gemma-4-31b-it: The read operation timed out",
-   "ideas_build|gemma-4-26b-a4b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "ideas_build|gemma-4-26b-a4b-it: The read operation timed out",
+   "ideas_build|gemma-4-31b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "ideas_build|gemma-4-31b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "ideas_build|gemma-4-26b-a4b-it: The read operation timed out"
   ]
  },
