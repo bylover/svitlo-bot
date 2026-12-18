@@ -782,7 +782,7 @@
   "t202555",
   "t39483"
  ],
- "gh_beat": "2026-12-18T02:56:02.299416+02:00",
+ "gh_beat": "2026-12-18T03:00:56.054995+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3062,8 +3062,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "18.12 02:58",
-   "ts": 1797555480,
+   "at": "18.12 03:04",
+   "ts": 1797555861,
    "ok": true,
    "note": ""
   },
@@ -3170,38 +3170,38 @@
    "note": ""
   },
   "кіно-категорії": {
-   "at": "18.12 02:56",
-   "ts": 1797555372,
+   "at": "18.12 03:01",
+   "ts": 1797555662,
    "ok": true,
    "note": ""
   },
   "youtube для вас": {
-   "at": "18.12 02:56",
-   "ts": 1797555372,
+   "at": "18.12 03:01",
+   "ts": 1797555662,
    "ok": true,
    "note": ""
   },
   "режисери": {
-   "at": "18.12 02:56",
-   "ts": 1797555372,
+   "at": "18.12 03:01",
+   "ts": 1797555662,
    "ok": true,
    "note": ""
   },
   "smm-інструменти": {
-   "at": "18.12 02:56",
-   "ts": 1797555372,
+   "at": "18.12 03:01",
+   "ts": 1797555662,
    "ok": true,
    "note": ""
   },
   "найкращі аромати й догляд": {
-   "at": "18.12 02:56",
-   "ts": 1797555373,
+   "at": "18.12 03:01",
+   "ts": 1797555663,
    "ok": true,
    "note": ""
   },
   "аромати": {
-   "at": "18.12 02:56",
-   "ts": 1797555372,
+   "at": "18.12 03:01",
+   "ts": 1797555662,
    "ok": true,
    "note": ""
   },
@@ -31640,10 +31640,16 @@
    null,
    null,
    "2026-12-18"
+  ],
+  "tt34006829": [
+   null,
+   null,
+   null,
+   "2026-12-18"
   ]
  },
  "pushed_h": {
-  "gs": "b44183e16bd7",
+  "gs": "79283b988e89",
   "quiz_pool.json": "66773f311e46",
   "fact.png": "3d41f00830fd",
   "sexed.json": "2c928866dc4c",
@@ -39983,7 +39989,7 @@
   "m1125627": {
    "title": "Дрімквіль. Корпорація мрій",
    "year": "2026",
-   "rating": 6.0,
+   "rating": 6.1,
    "genres": [
     "Жахи",
     "Детектив",
@@ -42887,7 +42893,7 @@
   "m656908": {
    "title": "Рамаяна: Народження легенди",
    "year": "2026",
-   "rating": 7.4,
+   "rating": 7.3,
    "genres": [
     "Бойовик",
     "Пригоди",
@@ -55134,7 +55140,7 @@
   "m1003596": {
    "title": "Месники: Сходження Доктора Дума",
    "year": "2026",
-   "rating": 6.9,
+   "rating": 6.8,
    "genres": [
     "Фантастика",
     "Бойовик",
@@ -55151,7 +55157,7 @@
   "m1170608": {
    "title": "Дюна: Частина третя",
    "year": "2026",
-   "rating": 7.1,
+   "rating": 7.2,
    "genres": [
     "Фантастика",
     "Пригоди"
@@ -55865,6 +55871,21 @@
    ],
    "ov": "У мальовничому каліфорнійському містечку Монтерей життя трьох матерів — Меделін, Селести та Джейн — здається цілком благополучним. Проте за фасадом ідеальних родин приховуються давні образи, болісні таємниці, подружні ко",
    "poster": "https://image.tmdb.org/t/p/w500/eIVdPejNINSRi4vRA84KViuYrKT.jpg"
+  },
+  "m1386749": {
+   "title": "Ідеальне різдвяне побачення",
+   "year": "2026",
+   "rating": 4.0,
+   "genres": [
+    "Мелодрама",
+    "Телефільм"
+   ],
+   "g": [
+    10749,
+    10770
+   ],
+   "ov": "31-річна Марі має, здавалося б, усе, чого можна бажати, — окрім кохання. Протягом останніх 24 років вона ретельно занотовувала своє життя в щоденнику, де зібрала не лише спогади, а й цілий список вимог до ідеального чоло",
+   "poster": "https://image.tmdb.org/t/p/w500/jDiN82us5EPpXxklwQubxFuZCq1.jpg"
   }
  },
  "cofid_pushed": "07.12.2026",
@@ -55995,7 +56016,7 @@
  "silpo_snap": "2026-12-16",
  "live_day": "2026-12-18",
  "silpo_week": "2026-51",
- "sbm_at": 1797555366.5997982,
+ "sbm_at": 1797555659.7628708,
  "sbm_hist": [
   [
    "12:30",
@@ -59767,14 +59788,14 @@
    ]
   },
   "🍿 Кіно: пули": {
-   "t": "18.12 02:58",
-   "ts": 1797555480,
+   "t": "18.12 03:04",
+   "ts": 1797555861,
    "ok": true,
-   "d": 106.5,
+   "d": 197.4,
    "l": [
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
-    "Кіно: пул «ua» — 25 кандидатів"
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_1934'}",
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_1923'}",
+    "Кіно: пул «now» — 20 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
@@ -60487,7 +60508,7 @@
   "romance": "2026-12-18T02:40:57.173941+02:00",
   "series": "2026-12-18T02:50:56.713263+02:00",
   "ua": "2026-12-18T02:56:02.534104+02:00",
-  "now": "2026-12-17T14:55:55.092347+02:00",
+  "now": "2026-12-18T03:00:56.123749+02:00",
   "gems": "2026-12-17T15:00:52.845551+02:00",
   "ser_best": "2026-12-17T15:11:00.835235+02:00",
   "ser_gems": "2026-12-17T15:20:58.657320+02:00",
@@ -60515,7 +60536,7 @@
    "gtr_build": 17,
    "sizes_build": 10,
    "quiz_refresh": 3,
-   "kino_pool_refresh": 78,
+   "kino_pool_refresh": 81,
    "en_live_fill": 7,
    "sexed_refresh": 7
   },
@@ -60523,7 +60544,7 @@
    "gtr_build|gemini-4-hydrogen": 3,
    "quiz_refresh|gemini-flash-lite-latest": 3,
    "kino_pool_refresh|gemini-flash-lite-latest": 15,
-   "kino_pool_refresh|gemma-4-26b-a4b-it": 4,
+   "kino_pool_refresh|gemma-4-26b-a4b-it": 5,
    "kino_pool_refresh|gemma-4-31b-it": 3,
    "gtr_build|gemini-flash-lite-latest": 2
   },
@@ -60535,12 +60556,12 @@
    "gemini-flash-lite-latest: 429 { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rat"
   ],
   "err": [
-   "ideas_build|gemma-4-26b-a4b-it: The read operation timed out",
-   "ideas_build|gemma-4-31b-it: The read operation timed out",
    "ideas_build|gemma-4-26b-a4b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "ideas_build|gemma-4-26b-a4b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "kino_pool_refresh|gemma-4-31b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "kino_pool_refresh|gemma-4-31b-it: The read operation timed out"
+   "kino_pool_refresh|gemma-4-31b-it: The read operation timed out",
+   "kino_pool_refresh|gemma-4-31b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "kino_pool_refresh|gemma-4-31b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a"
   ]
  },
  "thr_note": "2026-12",
