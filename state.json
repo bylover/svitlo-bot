@@ -782,7 +782,7 @@
   "t157744",
   "t4598"
  ],
- "gh_beat": "2026-12-19T03:16:05.888938+02:00",
+ "gh_beat": "2026-12-19T03:21:02.071568+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3062,8 +3062,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "19.12 03:16",
-   "ts": 1797643017,
+   "at": "19.12 03:21",
+   "ts": 1797643295,
    "ok": true,
    "note": ""
   },
@@ -3194,14 +3194,14 @@
    "note": ""
   },
   "найкращі аромати й догляд": {
-   "at": "19.12 03:16",
-   "ts": 1797642980,
+   "at": "19.12 03:21",
+   "ts": 1797643267,
    "ok": true,
    "note": ""
   },
   "аромати": {
-   "at": "19.12 03:16",
-   "ts": 1797642979,
+   "at": "19.12 03:21",
+   "ts": 1797643267,
    "ok": true,
    "note": ""
   },
@@ -31644,10 +31644,22 @@
    null,
    null,
    "2026-12-19"
+  ],
+  "tt32558705": [
+   7.6,
+   67,
+   56,
+   "2026-12-19"
+  ],
+  "tt11995650": [
+   null,
+   88,
+   null,
+   "2026-12-19"
   ]
  },
  "pushed_h": {
-  "gs": "3fbd2d2840e5",
+  "gs": "67e57da58aff",
   "quiz_pool.json": "62361f476203",
   "fact.png": "3d41f00830fd",
   "sexed.json": "d7c4dcb3382a",
@@ -35641,7 +35653,7 @@
   "m1078446": {
    "title": "Люта нічка 2",
    "year": "2026",
-   "rating": 6.9,
+   "rating": 7.0,
    "genres": [
     "Бойовик",
     "Комедія"
@@ -42906,7 +42918,7 @@
   "m1400336": {
    "title": "Знайомство з Факерами 3",
    "year": "2026",
-   "rating": 7.0,
+   "rating": 6.9,
    "genres": [
     "Комедія",
     "Мелодрама"
@@ -49992,7 +50004,7 @@
   "m1391239": {
    "title": "Дебют",
    "year": "2026",
-   "rating": 6.4,
+   "rating": 6.5,
    "genres": [
     "Музика",
     "Комедія",
@@ -55136,7 +55148,7 @@
   "m1003596": {
    "title": "Месники: Сходження Доктора Дума",
    "year": "2026",
-   "rating": 6.8,
+   "rating": 6.7,
    "genres": [
     "Фантастика",
     "Бойовик",
@@ -55153,7 +55165,7 @@
   "m1170608": {
    "title": "Дюна: Частина третя",
    "year": "2026",
-   "rating": 7.2,
+   "rating": 7.3,
    "genres": [
     "Фантастика",
     "Пригоди"
@@ -56564,7 +56576,7 @@
  "silpo_snap": "2026-12-16",
  "live_day": "2026-12-19",
  "silpo_week": "2026-51",
- "sbm_at": 1797642970.7752814,
+ "sbm_at": 1797643265.1511137,
  "sbm_hist": [
   [
    "12:30",
@@ -60107,7 +60119,7 @@
  "nmt_last": 1797642974.2153587,
  "kino_v": 2,
  "yt_v": 4,
- "toycat_last": 1797641780.1003444,
+ "toycat_last": 1797643266.3697712,
  "toy_la": {
   "dildo": 1796981966.4757893,
   "kegel": 1796880357.7562332,
@@ -60336,12 +60348,14 @@
    ]
   },
   "🍿 Кіно: пули": {
-   "t": "19.12 03:16",
-   "ts": 1797643017,
+   "t": "19.12 03:21",
+   "ts": 1797643295,
    "ok": true,
-   "d": 37.6,
+   "d": 27.6,
    "l": [
-    "Кіно: пул «ua» — 25 кандидатів"
+    "Gemini gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAV",
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
+    "Кіно: пул «now» — 20 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
@@ -61050,7 +61064,7 @@
   "romance": "2026-12-19T02:46:13.092687+02:00",
   "series": "2026-12-19T02:51:12.747967+02:00",
   "ua": "2026-12-19T03:16:05.988079+02:00",
-  "now": "2026-12-18T15:15:58.831687+02:00",
+  "now": "2026-12-19T03:21:02.130275+02:00",
   "gems": "2026-12-18T15:21:10.233572+02:00",
   "ser_best": "2026-12-18T15:25:58.843556+02:00",
   "ser_gems": "2026-12-18T15:36:17.660819+02:00",
@@ -61075,7 +61089,7 @@
    "ideas_build": 133,
    "gtr_build": 23,
    "quiz_refresh": 10,
-   "kino_pool_refresh": 80,
+   "kino_pool_refresh": 82,
    "?": 8,
    "toys_build": 3,
    "en_live_fill": 4,
@@ -61088,7 +61102,7 @@
    "ideas_build|gemini-flash-lite-latest": 5,
    "gtr_build|gemini-flash-lite-latest": 2,
    "ideas_build|gemini-flash-latest": 1,
-   "kino_pool_refresh|gemini-flash-lite-latest": 9,
+   "kino_pool_refresh|gemini-flash-lite-latest": 10,
    "toys_build|gemini-flash-lite-latest": 2,
    "en_live_fill|gemini-flash-lite-latest": 1,
    "sexed_refresh|gemini-flash-lite-latest": 1,
@@ -61102,10 +61116,10 @@
    "gemini-3.8-flash: GenerateRequestsPerDayPerProjectPerModel-FreeTier"
   ],
   "err": [
-   "gtr_build|gemini-3.8-flash: The read operation timed out",
    "gtr_build|gemini-4-hydrogen: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "gtr_build|gemini-4-hydrogen: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "sexed_refresh|gemini-4-hydrogen: The read operation timed out",
+   "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a"
   ],
