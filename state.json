@@ -782,7 +782,7 @@
   "t157744",
   "t4598"
  ],
- "gh_beat": "2026-12-19T10:15:54.162628+02:00",
+ "gh_beat": "2026-12-19T10:21:08.874624+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3206,8 +3206,8 @@
    "note": ""
   },
   "аромати": {
-   "at": "19.12 10:16",
-   "ts": 1797668163,
+   "at": "19.12 10:22",
+   "ts": 1797668528,
    "ok": true,
    "note": ""
   },
@@ -3248,10 +3248,10 @@
    "note": "зависло понад 300 с — перервано, пауза 6 год"
   },
   "✨ Ідеї": {
-   "at": "18.12 23:13",
-   "ts": 1797628380,
+   "at": "19.12 10:22",
+   "ts": 1797668526,
    "ok": true,
-   "note": "🧒 Дитині 8–12"
+   "note": "🚗 Авто й подорожі"
   }
  },
  "kino_ver": 2,
@@ -31692,7 +31692,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "7e4040ae8584",
+  "gs": "826092e22a59",
   "quiz_pool.json": "62361f476203",
   "fact.png": "3d41f00830fd",
   "sexed.json": "d7c4dcb3382a",
@@ -56639,7 +56639,7 @@
  "silpo_snap": "2026-12-16",
  "live_day": "2026-12-19",
  "silpo_week": "2026-51",
- "sbm_at": 1797668159.0561619,
+ "sbm_at": 1797668472.9516048,
  "sbm_hist": [
   [
    "12:30",
@@ -60182,7 +60182,7 @@
  "nmt_last": 1797668159.4981015,
  "kino_v": 2,
  "yt_v": 4,
- "toycat_last": 1797667271.8209698,
+ "toycat_last": 1797668528.0308218,
  "toy_la": {
   "dildo": 1796981966.4757893,
   "kegel": 1796880357.7562332,
@@ -60342,11 +60342,11 @@
   "care": 1797070580.3307593,
   "kids": 1797072064.6580055,
   "sport": 1797073270.0518088,
-  "car": 1797052565.0615692,
+  "car": 1797668526.8861558,
   "souv": 1797053766.6702688,
   "blk": 1797055283.9735157
  },
- "ideas_t": 1797667269.1719263,
+ "ideas_t": 1797668472.9517474,
  "rz_off": 1797347493.9201365,
  "content_at": 1797648963.8502812,
  "ideas_lim_note": "2026-12-09",
@@ -60663,12 +60663,14 @@
    ]
   },
   "✨ Подарунки й покупки": {
-   "t": "19.12 10:01",
-   "ts": 1797667270,
+   "t": "19.12 10:22",
+   "ts": 1797668526,
    "ok": true,
-   "d": 0.9,
+   "d": 53.9,
    "l": [
-    "✨ Ідеї «⚽ Спорт і відпочинок»: ШІ дав 0 ідей (порожня/некоректна відповідь) — лишаю минулий список"
+    "Gemini gemini-flash-latest: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+    "Gemini gemini-flash-latest: The read operation timed out",
+    "✨ Ідеї «🚗 Авто й подорожі»: свіжих 25 (нових 25), в архіві 0 · джерел пошуку 0 · хітів Rozetka 0 · Google-запитів 0 · Gemini (фоновий ключ)"
    ]
   },
   "📏 Розміри брендів": {
@@ -61143,60 +61145,24 @@
  "smm_last": "📈 <b>SMM І ТАРГЕТ · ДАЙДЖЕСТ ЗА ТИЖДЕНЬ</b> · 07.12–14.12\n<blockquote>🆕 <b>1. Threads отримує функцію «Близькі друзі»</b>\nMeta перенесла популярний інструмент з Instagram у Threads, дозволяючи користувачам обирати обмежене коло людей для перегляду певних постів.\n💡 Використовуйте це для створення більш інтимного та лояльного ком'юніті навколо бренду, публікуючи ексклюзивний контент лише для 'своїх'.\n🔗 <a href=\"https://www.socialmediatoday.com/news/threads-expands-close-friends-feature-to-us-users/877031/\">Social Media Today</a></blockquote>\n<blockquote>🎯 <b>2. Google запускає оновлення Demand Gen для стимулювання попиту</b>\nGoogle оновлює інструменти Demand Gen, щоб допомогти рекламодавцям краще працювати з візуальним контентом та залучати нову аудиторію.\n💡 Інтегруйте більше креативів формату Shorts та високої якості зображень у кампанії Demand Gen для підвищення конверсії.\n🔗 <a href=\"https://blog.google/products/ads-commerce/demand-gen-drop-december-2026/\">The Keyword (Google)</a></blockquote>\n<blockquote>🎯 <b>3. TikTok Shop показав рекордні продажі через креаторів</b>\nПід час кампанії Black Friday продажі через TikTok Shop досягли $1 млрд завдяки активності контент-мейкерів.\n💡 Для масштабування e-commerce проектів робіть ставку на колаборації з креаторами, які вміють нативно інтегрувати товари в TikTok.\n🔗 <a href=\"https://www.marketingdive.com/news/creators-drive-1b-in-sales-on-tiktok-shop-during-black-friday-campaign/876953/\">Marketing Dive</a></blockquote>\n<blockquote>📊 <b>4. YouTube тестує динамічні обкладинки для відео</b>\nПлатформа впроваджує динамічні мініатюри, які можуть змінюватися, щоб краще привертати увагу глядача.\n💡 Тестуйте різні варіанти обкладинок, оскільки алгоритми можуть надавати перевагу тим, що краще резонують із поточним станом користувача.\n🔗 <a href=\"https://www.socialmediatoday.com/news/youtube-launches-dynamic-thumbnails/877023/\">Social Media Today</a></blockquote>\n<blockquote>🆕 <b>5. Meta запускає AI-агента Muse в ЄС</b>\nMeta розширює доступ до свого персонального AI-агента Muse, що допоможе користувачам та малому бізнесу автоматизувати рутинні завдання.\n💡 Використовуйте можливості AI-агентів для швидкої генерації ідей та автоматизації первинної комунікації з клієнтами.\n🔗 <a href=\"https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/\">Meta Newsroom</a></blockquote>\n<blockquote>🎯 <b>6. Google Analytics додає AI-помічника Ask Advisor</b>\nНова функція в Google Analytics дозволяє використовувати ШІ для аналізу попередніх результатів та планування стратегій на майбутнє.\n💡 Використовуйте Ask Advisor для швидкого пошуку аномалій у трафіку та отримання інсайтів без глибокого ручного аналізу даних.\n🔗 <a href=\"https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/\">The Keyword (Google)</a></blockquote>\n<blockquote>🆕 <b>7. YouTube дозволив використовувати GIF у коментарях на мобільних пристроях</b>\nКористувачі мобільних додатків YouTube тепер можуть додавати GIF-анімації до своїх коментарів.\n💡 Використовуйте GIF у відповідях на коментарі під відео бренду, щоб підвищити рівень залученості та зробити комунікацію живішою.\n🔗 <a href=\"https://www.socialmediatoday.com/news/youtube-adds-gifs-in-comments-on-mobile/877177/\">Social Media Today</a></blockquote>\n§§\n<blockquote>🎯 <b>8. Meta програла суд у ЄС щодо таргетованої реклами</b>\nСуд ЄС підтвердив заборону Meta використовувати персональні дані для таргетингу без чіткої згоди користувачів.\n💡 Готуйтеся до посилення обмежень на таргетинг і фокусуйтеся на контекстній рекламі та використанні First-party data.\n🔗 <a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE9kTFBYNFpIZm5ZMXdoVUxqcDk5Qzl6Zm81My0tLW9Bd05tM1dnREJmend5NEYycWlRdXNKMjlJQ0NhQnE5dWRDM3lVcDJyWU81R2JYekJ30gFYQVVfeXFMT00wMGw0Tm5aN0VELW84VHJSRm0tYklySExFTDVEQ29DUUw2YkxzNzV3MEkxamM1LTlTU0h2VlNRWTJQWjU4VmtqLTNrR25SNHhpRUt1d1JScA?oc=5\">Голос Америки Українською</a></blockquote>\n<blockquote>🆕 <b>9. YouTube тестує ШІ-інструменти для редагування відео через діалог</b>\nПлатформа розробляє інструменти, що дозволяють редагувати відео за допомогою текстових або голосових команд ШІ.\n💡 Слідкуйте за релізом, це значно прискорить створення контенту для Shorts без професійного софту.\n🔗 <a href=\"https://www.socialmediatoday.com/news/youtube-tests-conversational-ai-editing-tools/877032/\">Social Media Today</a></blockquote>\n<blockquote>🎯 <b>10. YouTube запускає дашборд для аналітики платформи</b>\nYouTube впроваджує новий інструмент для отримання глибшого розуміння метрик та інсайтів платформи.\n💡 Використовуйте нові дашборди для глибшого аналізу ефективності відеоконтенту та коригування стратегії залучення.\n🔗 <a href=\"https://www.marketingdive.com/news/youtube-launches-platform-insights-dashboard/876990/\">Marketing Dive</a></blockquote>\n\n<i>🆕 нова функція · 🎯 реклама · 📊 алгоритми · 👀 тести й чутки</i>\n§RT:smm:202651\n§§\n💬 <b>ФІШКИ ВІД ПРАКТИКІВ</b> · за тиждень\n<blockquote>💬 <b>1. AEO-стратегія: як потрапити у відповіді ШІ</b> · Hootsuite\nМетодологія створення контенту для Answer Engine Optimization (AEO). Замість фокусу лише на сайті, стратегія пропонує використовувати соцмережі для цитування штучним інтелектом.\n💡 Використовуйте соціальний слухання, щоб знаходити реальні запитання аудиторії, і створюйте контент у форматі відповідей на ці питання для Reddit та YouTube — ШІ часто цитує ці платформи.\n<a href=\"https://blog.hootsuite.com/aeo-content-workflow/\">джерело</a></blockquote>\n<blockquote>💬 <b>2. Створення контентних стовпів для стабільного росту</b> · Buffer\nПосібник з розробки 3–5 ключових тем (content pillars), на яких базується весь ваш контент. Це допомагає аудиторії краще розуміти вашу нішу та полегшує планування.\n💡 Спробуйте протестувати кожен стовп у контенті: складіть список із 10 ідей під кожною темою. Якщо ідей не вистачає, тема занадто вузька — зробіть її ширшою.\n<a href=\"https://buffer.com/resources/content-pillars-for-social-media/\">джерело</a></blockquote>\n<blockquote>💬 <b>3. Вибір формату відео: який аспектний співвідношення кращий</b> · Medium · facebook-ads\nПорівняння популярних форматів відео для реклами. Аналіз того, як різні розміри впливають на сприйняття контенту в різних каналах.\n💡 Зробіть вертикальний формат 9:16 вашим основним креативом, оскільки Meta рекомендує його для Reels та Instagram Feed, а TikTok вважає його стандартом.\n<a href=\"https://medium.com/@BLVcreatives/9-16-vs-1-1-vs-16-9-video-ads-which-aspect-ratio-to-use-1a696e02feb0?source=rss------facebook_ads-5\">джерело</a></blockquote>\n<blockquote>💬 <b>4. Кейс: 8 млн охоплень через реперпостинг контенту</b> · Buffer\nДосвід медіа-бренду, який за допомогою Buffer публікує 45–50 постів на тиждень у 6 каналах. Вони використовують соцмережі як верхню частину воронки продажів.\n💡 Використовуйте соцмережі для перепакування (repurposing) основного контенту (наприклад, розсилок), щоб масштабувати охоплення без значного збільшення штату.\n<a href=\"https://buffer.com/resources/ai-central-case-study/\">джерело</a></blockquote>\n<blockquote>💬 <b>5. Реклама з переходом у WhatsApp: секрет у відповіді</b> · Medium · facebook-ads\nРозбір механіки оголошень, які ведуть користувача безпосередньо в месенджер. Автор наголошує, що технічне налаштування — це лише половина успіху.\n💡 У рекламі Click-to-WhatsApp ключовим показником ефективності є не клік, а швидкість та якість першої відповіді менеджера, яка визначає конверсію в продаж.\n<a href=\"https://medium.com/@getsetsales/click-to-whatsapp-ads-the-setup-is-easy-the-reply-is-what-pays-9a80a4f67713?source=rss------facebook_ads-5\">джерело</a></blockquote>\n<blockquote>💬 <b>6. Employee Advocacy: як залучити співробітників до просування бренду</b> · Hootsuite\nАналіз інструментів для стимулювання співробітників ділитися брендованим контентом у власних соцмережах. Це дозволяє значно розширити органічне охоплення.\n💡 Контент, поширений реальними людьми (співробітниками), отримує набагато більше залучення, ніж той самий пост від офіційного акаунту бренду.\n<a href=\"https://blog.hootsuite.com/employee-advocacy-tools/\">джерело</a></blockquote>\n<blockquote>💬 <b>7. POAS проти ROAS: що краще для масштабування прибутку</b> · Medium · facebook-ads\nПорівняння стратегій призначення ставок. Обговорення того, чому орієнтація лише на дохід (ROAS) може бути менш ефективною, ніж орієнтація на прибуток (POAS).\n💡 Переходьте від ROAS (Return on Ad Spend) до POAS (Profit on Ad Spend), щоб система автоматизації Meta оптимізувала кампанії під реальний прибуток, а не просто під оборот.\n<a href=\"https://medium.com/@nadeer2004/poas-vs-roas-your-bidding-system-maximises-whatever-number-you-feed-it-7ab6dc1a9cce?source=rss------facebook_ads-5\">джерело</a></blockquote>\n§§\n<blockquote>💬 <b>8. Meta Advantage+: де автоматизація допомагає, а де — заважає</b> · Medium · facebook-ads\nАналіз роботи інструментів автоматизації Meta. Як правильно використовувати AI-асистентів для пошуку аудиторій та роботи з креативами.\n💡 Давайте системі Advantage+ чітку ціль та достатньо різноманітних креативів, але тримайте контроль над стратегією, щоб автоматизація не витрачала бюджет на нерелевантні сегменти.\n<a href=\"https://medium.com/@ovaideu/meta-advantage-and-ai-assistants-where-automation-helps-and-where-to-hold-back-fa33692c8b09?source=rss------facebook_ads-5\">джерело</a></blockquote>\n<blockquote>💬 <b>9. Пріоритети контенту в Instagram: на що витрачати час</b> · Social Media Examiner\nОгляд актуальних форматів Instagram для отримання максимального охоплення. Аналіз ефективності каруселей, Reels та прямих ефірів.\n💡 Фокусуйтеся на форматах, які забезпечують максимальне охоплення (reach), і не витрачайте час на низькопродуктивні типи контенту, якщо ваша мета — ріст аудиторії.\n<a href=\"https://www.socialmediaexaminer.com/instagram-content-in-2027-whats-worth-your-time-and-what-isnt/\">джерело</a></blockquote>\n<blockquote>💬 <b>10. Як правильно вимірювати ROI у соціальних мережах</b> · Hootsuite\nМетодики розрахунку повернення інвестицій, що включають як грошові, так і нематеріальні показники (впізнаваність, лояльність).\n💡 Для захисту маркетингового бюджету під час звітності поєднуйте прямі продажі з показниками brand awareness та sentiment, щоб показати повну цінність каналу.\n<a href=\"https://blog.hootsuite.com/social-media-roi/\">джерело</a></blockquote>\n§RT:smm:202651p",
  "rad_note": "2026-12",
  "gem_used": {
-  "day": "2026-12-18",
-  "n": {
-   "ideas_build": 1
-  },
+  "day": "2026-12-19",
+  "n": {},
   "req": {
-   "ideas_build": 133,
-   "gtr_build": 27,
-   "quiz_refresh": 10,
-   "kino_pool_refresh": 93,
-   "?": 8,
-   "toys_build": 3,
-   "en_live_fill": 4,
-   "sexed_refresh": 3
+   "ideas_build": 3
   },
   "ok": {
-   "kino_pool_refresh|gemma-4-26b-a4b-it": 5,
-   "kino_pool_refresh|gemma-4-31b-it": 3,
-   "gtr_build|gemini-3.8-flash": 1,
-   "ideas_build|gemini-flash-lite-latest": 5,
-   "gtr_build|gemini-flash-lite-latest": 4,
-   "ideas_build|gemini-flash-latest": 1,
-   "kino_pool_refresh|gemini-flash-lite-latest": 20,
-   "toys_build|gemini-flash-lite-latest": 2,
-   "en_live_fill|gemini-flash-lite-latest": 1,
-   "sexed_refresh|gemini-flash-lite-latest": 1,
-   "quiz_refresh|gemini-flash-lite-latest": 2
+   "ideas_build|gemini-flash-lite-latest": 1
   },
-  "e429": [
-   "gemini-flash-lite-latest: 429 { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rat",
-   "gemini-flash-latest: 429 { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rat",
-   "gemini-flash-lite-latest: 429 { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rat",
-   "gemini-flash-latest: GenerateRequestsPerDayPerProjectPerModel-FreeTier",
-   "gemini-3.8-flash: GenerateRequestsPerDayPerProjectPerModel-FreeTier"
-  ],
-  "err": [
-   "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "gtr_build|gemini-4-hydrogen: The read operation timed out",
-   "gtr_build|gemini-4-hydrogen: The read operation timed out"
-  ],
   "t": {
-   "ideas_build": 34,
-   "toys_build": 2,
-   "quiz_refresh": 2
+   "ideas_build": 1
   },
   "nosearch": 1,
   "q429": {
-   "Nz9lkQ:gemini-flash-latest": 1,
-   "Nz9lkQ:gemini-flash-lite-latest": 0,
-   "Nz9lkQ:gemini-3.8-flash": 1,
-   "Nz9lkQ:gemini-4-hydrogen": 0
-  }
+   "Nz9lkQ:gemini-flash-latest": 0
+  },
+  "err": [
+   "ideas_build|gemini-flash-latest: The read operation timed out"
+  ]
  },
  "thr_note": "2026-12",
  "ps_fail": 7,
