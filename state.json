@@ -782,7 +782,7 @@
   "t157744",
   "t4598"
  ],
- "gh_beat": "2026-12-19T04:20:56.881313+02:00",
+ "gh_beat": "2026-12-19T04:26:01.999462+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -793,11 +793,11 @@
   "groups": [
    "GPV3.1"
   ],
-  "updated": "04:01 19.12.2026",
+  "updated": "04:17 19.12.2026",
   "emergency": false,
   "city_emergency": false,
   "city_text": "Повідомити про аварійні ситуації",
-  "checked": "2026-12-19T04:13:13.878597+02:00",
+  "checked": "2026-12-19T04:23:09.802349+02:00",
   "street_vi": 0,
   "planned": false
  },
@@ -3140,8 +3140,8 @@
    "note": ""
   },
   "фантазія тижня": {
-   "at": "19.12 04:21",
-   "ts": 1797646863,
+   "at": "19.12 04:27",
+   "ts": 1797647223,
    "ok": true,
    "note": ""
   },
@@ -3212,8 +3212,8 @@
    "note": "208 постів"
   },
   "🔥 Тренди Google": {
-   "at": "19.12 01:22",
-   "ts": 1797636130,
+   "at": "19.12 04:26",
+   "ts": 1797647219,
    "ok": true,
    "note": "10 у RSS"
   },
@@ -31659,7 +31659,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "f3f4395823e5",
+  "gs": "d53291395bb6",
   "quiz_pool.json": "62361f476203",
   "fact.png": "3d41f00830fd",
   "sexed.json": "d7c4dcb3382a",
@@ -56606,7 +56606,7 @@
  "silpo_snap": "2026-12-16",
  "live_day": "2026-12-19",
  "silpo_week": "2026-51",
- "sbm_at": 1797646860.8886468,
+ "sbm_at": 1797647166.8175573,
  "sbm_hist": [
   [
    "12:30",
@@ -57194,7 +57194,7 @@
   }
  },
  "sbm_grp": {},
- "net_at": 1797646259.0644426,
+ "net_at": 1797647166.8175676,
  "net_asn": {
   "triolan": [
    "13188",
@@ -60149,7 +60149,7 @@
  "nmt_last": 1797646565.4783413,
  "kino_v": 2,
  "yt_v": 4,
- "toycat_last": 1797645969.3362045,
+ "toycat_last": 1797647222.516103,
  "toy_la": {
   "dildo": 1796981966.4757893,
   "kegel": 1796880357.7562332,
@@ -60287,7 +60287,7 @@
   "UCb5z8rkQv3jTo14UTC4__dA": "2026-12-14"
  },
  "fest_fail": 1797627369.8979769,
- "gtr_at": 1797636061.9741852,
+ "gtr_at": 1797647170.1785183,
  "gq_at": 1797610301.053603,
  "ideas_at": {
   "wife": 1797025873.2686691,
@@ -60347,10 +60347,10 @@
    ]
   },
   "🌐 Мережі провайдерів": {
-   "t": "19.12 04:11",
-   "ts": 1797646260,
+   "t": "19.12 04:26",
+   "ts": 1797647170,
    "ok": true,
-   "d": 1.6,
+   "d": 3.4,
    "l": [
     "Мережі: Triolan ok (AS13188), SunNet ok (AS47889), Київстар ok (AS15895), Воля ok (AS25229), Ланет ok (AS39608), Датагруп ok (AS3326), Укртелеком ok (AS6849), Vodafone ok (AS21497), lifecell ok (AS34058)"
    ]
@@ -60602,14 +60602,13 @@
    ]
   },
   "🔎 Тренди Google": {
-   "t": "19.12 01:22",
-   "ts": 1797636130,
+   "t": "19.12 04:26",
+   "ts": 1797647219,
    "ok": true,
-   "d": 68.2,
+   "d": 49.4,
    "l": [
-    "Gemini gemini-4-hydrogen: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE",
-    "Gemini gemini-flash-latest: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
-    "🔥 Тренди Google: у RSS 10, нових 5 · за тиждень 459 · в архіві 899 · сфера від ШІ 886, за словами 13"
+    "Gemini gemini-4-hydrogen: The read operation timed out",
+    "🔥 Тренди Google: у RSS 10, нових 2 · за тиждень 453 · в архіві 901 · сфера від ШІ 886, за словами 15"
    ]
   },
   "🧵 Threads UA": {
@@ -60796,39 +60795,39 @@
  "net_good": {
   "Triolan": {
    "st": "ok",
-   "at": "19.12 04:10"
+   "at": "19.12 04:26"
   },
   "SunNet": {
    "st": "ok",
-   "at": "19.12 04:10"
+   "at": "19.12 04:26"
   },
   "Київстар": {
    "st": "ok",
-   "at": "19.12 04:10"
+   "at": "19.12 04:26"
   },
   "Воля": {
    "st": "ok",
-   "at": "19.12 04:10"
+   "at": "19.12 04:26"
   },
   "Ланет": {
    "st": "ok",
-   "at": "19.12 04:10"
+   "at": "19.12 04:26"
   },
   "Датагруп": {
    "st": "ok",
-   "at": "19.12 04:10"
+   "at": "19.12 04:26"
   },
   "Укртелеком": {
    "st": "ok",
-   "at": "19.12 04:10"
+   "at": "19.12 04:26"
   },
   "Vodafone": {
    "st": "ok",
-   "at": "19.12 04:10"
+   "at": "19.12 04:26"
   },
   "lifecell": {
    "st": "ok",
-   "at": "19.12 04:10"
+   "at": "19.12 04:26"
   }
  },
  "gq_tr_off": 1797091640.4635541,
@@ -61117,7 +61116,7 @@
   },
   "req": {
    "ideas_build": 133,
-   "gtr_build": 23,
+   "gtr_build": 25,
    "quiz_refresh": 10,
    "kino_pool_refresh": 89,
    "?": 8,
@@ -61130,7 +61129,7 @@
    "kino_pool_refresh|gemma-4-31b-it": 3,
    "gtr_build|gemini-3.8-flash": 1,
    "ideas_build|gemini-flash-lite-latest": 5,
-   "gtr_build|gemini-flash-lite-latest": 2,
+   "gtr_build|gemini-flash-lite-latest": 3,
    "ideas_build|gemini-flash-latest": 1,
    "kino_pool_refresh|gemini-flash-lite-latest": 16,
    "toys_build|gemini-flash-lite-latest": 2,
@@ -61146,12 +61145,12 @@
    "gemini-3.8-flash: GenerateRequestsPerDayPerProjectPerModel-FreeTier"
   ],
   "err": [
-   "sexed_refresh|gemini-4-hydrogen: The read operation timed out",
    "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a"
+   "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "gtr_build|gemini-4-hydrogen: The read operation timed out"
   ],
   "t": {
    "ideas_build": 19,
