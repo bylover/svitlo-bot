@@ -784,7 +784,7 @@
   "t157744",
   "t4598"
  ],
- "gh_beat": "2026-12-20T01:40:59.730657+02:00",
+ "gh_beat": "2026-12-20T01:45:58.625963+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -799,7 +799,7 @@
   "emergency": false,
   "city_emergency": false,
   "city_text": "Повідомити про аварійні ситуації",
-  "checked": "2026-12-20T01:33:09.581293+02:00",
+  "checked": "2026-12-20T01:43:07.592894+02:00",
   "street_vi": 0,
   "planned": false
  },
@@ -3214,8 +3214,8 @@
    "note": "208 постів"
   },
   "🔥 Тренди Google": {
-   "at": "19.12 22:41",
-   "ts": 1797712895,
+   "at": "20.12 01:48",
+   "ts": 1797724095,
    "ok": true,
    "note": "10 у RSS"
   },
@@ -31694,7 +31694,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "54461db5989a",
+  "gs": "9abf27f18049",
   "quiz_pool.json": "06289e04fa02",
   "fact.png": "3d41f00830fd",
   "sexed.json": "d7c4dcb3382a",
@@ -56938,7 +56938,7 @@
  "silpo_snap": "2026-12-16",
  "live_day": "2026-12-20",
  "silpo_week": "2026-51",
- "sbm_at": 1797723663.2097542,
+ "sbm_at": 1797723961.7438486,
  "sbm_hist": [
   [
    "12:30",
@@ -60481,7 +60481,7 @@
  "nmt_last": 1797722163.475797,
  "kino_v": 2,
  "yt_v": 4,
- "toycat_last": 1797722768.40659,
+ "toycat_last": 1797724096.9084275,
  "toy_la": {
   "dildo": 1796981966.4757893,
   "kegel": 1796880357.7562332,
@@ -60619,7 +60619,7 @@
   "UCb5z8rkQv3jTo14UTC4__dA": "2026-12-14"
  },
  "fest_fail": 1797715062.149001,
- "gtr_at": 1797712878.167706,
+ "gtr_at": 1797723963.6815062,
  "gq_at": 1797610301.053603,
  "ideas_at": {
   "wife": 1797672732.2677393,
@@ -60659,10 +60659,10 @@
  "rad_wait": "2026-12-09",
  "bj": {
   "🗺 Мапа світла": {
-   "t": "13.12 01:44",
-   "ts": 1797119083,
+   "t": "20.12 01:46",
+   "ts": 1797723963,
    "ok": true,
-   "d": 1.2,
+   "d": 1.9,
    "l": [
     "Мапа СвітлоБотів: 401 — власник закрив автоматичний доступ. Збір вимкнено (повторна перевірка через 7 днів); у боті — посилання на svitlobot.in.ua/maps"
    ]
@@ -60935,12 +60935,14 @@
    ]
   },
   "🔎 Тренди Google": {
-   "t": "19.12 22:41",
-   "ts": 1797712895,
+   "t": "20.12 01:48",
+   "ts": 1797724095,
    "ok": true,
-   "d": 17.2,
+   "d": 131.9,
    "l": [
-    "🔥 Тренди Google: у RSS 10, нових 7 · за тиждень 459 · в архіві 944 · сфера від ШІ 944, за словами 0"
+    "Gemini gemini-3.8-flash: The read operation timed out",
+    "Gemini gemini-4-hydrogen: The read operation timed out",
+    "🔥 Тренди Google: у RSS 10, нових 1 · за тиждень 456 · в архіві 945 · сфера від ШІ 945, за словами 0"
    ]
   },
   "🧵 Threads UA": {
@@ -61123,7 +61125,7 @@
   "Dr. Martens": 1794945737.8204691
  },
  "szb_t": 1797505269.5899577,
- "sbm_off": 1797119082.8444033,
+ "sbm_off": 1797723963.0675197,
  "net_good": {
   "Triolan": {
    "st": "ok",
@@ -61448,7 +61450,7 @@
   },
   "req": {
    "ideas_build": 19,
-   "gtr_build": 9,
+   "gtr_build": 12,
    "kino_pool_refresh": 39,
    "quiz_refresh": 2,
    "en_live_fill": 7
@@ -61460,7 +61462,7 @@
    "ideas_build|gemini-flash-latest": 1,
    "gtr_build|gemini-4-hydrogen": 1,
    "quiz_refresh|gemini-flash-lite-latest": 1,
-   "gtr_build|gemini-flash-latest": 1,
+   "gtr_build|gemini-flash-latest": 2,
    "en_live_fill|gemini-3.8-flash": 1,
    "en_live_fill|gemini-flash-lite-latest": 1
   },
@@ -61480,12 +61482,12 @@
    "Nz9lkQ:gemini-3.8-flash": 0
   },
   "err": [
-   "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "en_live_fill|gemini-3.8-flash: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "en_live_fill|gemini-3.8-flash: The read operation timed out",
    "en_live_fill|gemini-4-hydrogen: The read operation timed out",
    "en_live_fill|gemini-flash-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "en_live_fill|gemini-flash-latest: The read operation timed out"
+   "en_live_fill|gemini-flash-latest: The read operation timed out",
+   "gtr_build|gemini-3.8-flash: The read operation timed out",
+   "gtr_build|gemini-4-hydrogen: The read operation timed out"
   ]
  },
  "thr_note": "2026-12",
@@ -61497,7 +61499,6 @@
    "tv202555"
   ]
  },
- "sbm_off_pushed": 1,
  "heavy_to": {},
  "net_pause": 1797450094.502699,
  "heavy_to_last": {
@@ -61512,5 +61513,6 @@
   },
   "dead": 0
  },
- "gem_block_v": 3
+ "gem_block_v": 3,
+ "sbm_off_pushed": 1
 }
