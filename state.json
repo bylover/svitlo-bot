@@ -782,7 +782,7 @@
   "t157744",
   "t4598"
  ],
- "gh_beat": "2026-12-19T10:55:58.754452+02:00",
+ "gh_beat": "2026-12-19T11:01:15.047392+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -824,7 +824,8 @@
   "368433217": "2026-12-19",
   "793378623": "2026-12-19",
   "936688574": "2026-12-19",
-  "8283670046": "2026-12-19"
+  "8283670046": "2026-12-19",
+  "396425365": "2026-12-19"
  },
  "log": [
   "03.12 00:00 Завтра 2026-12-04 WaitingForSchedule: без відключень",
@@ -1310,31 +1311,21 @@
   {
    "src": "Medium",
    "kind": "experience",
+   "title": "[18+] After the Wedding Planning: Stress, Fatigue and Finding Your Way Back to Each Other",
+   "link": "https://medium.com/@estewaycom/18-after-the-wedding-planning-stress-fatigue-and-finding-your-way-back-to-each-other-214e43dda394?source=rss------relationships-5",
+   "age": 0,
+   "comments": 0,
+   "text": "Wedding planning can turn two partners into project managers. Continue reading on Medium »",
+   "d": "2026-12-19"
+  },
+  {
+   "src": "Medium",
+   "kind": "experience",
    "title": "How to Say No to Your Partner Without Feeling Guilty",
    "link": "https://medium.com/@paowens59/how-to-say-no-to-your-partner-without-feeling-guilty-4e444ae36b09?source=rss------relationships-5",
    "age": 0,
    "comments": 0,
    "text": "Being a good man doesn’t mean being a man who agrees to everything. Continue reading on Medium »",
-   "d": "2026-12-19"
-  },
-  {
-   "src": "Medium",
-   "kind": "experience",
-   "title": "5 Signs You Shouldn’t Give a Cheating Partner Another Chance",
-   "link": "https://medium.com/@morganalden/5-signs-you-shouldnt-give-a-cheating-partner-another-chance-c286f4a7dd8c?source=rss------relationships-5",
-   "age": 0,
-   "comments": 0,
-   "text": "Someone can be genuinely afraid of losing you and still be unwilling to change Continue reading on Medium »",
-   "d": "2026-12-19"
-  },
-  {
-   "src": "Medium",
-   "kind": "experience",
-   "title": "When You Have Nothing to Offer, You Discover Who Truly Values You",
-   "link": "https://medium.com/@khan.db.admin/when-you-have-nothing-to-offer-you-discover-who-truly-values-you-9b2fede92b45?source=rss------relationships-5",
-   "age": 0,
-   "comments": 0,
-   "text": "The hidden psychology of conditional relationships, human behavior, and why some people disappear when you stop being useful. Continue reading on Medium »",
    "d": "2026-12-19"
   },
   {
@@ -1425,6 +1416,16 @@
    "age": 0,
    "comments": 0,
    "text": "Sexual wellness is an important part of overall health, yet many people feel uncomfortable discussing it. In India, conversations about… Continue reading on Medium »",
+   "d": "2026-12-19"
+  },
+  {
+   "src": "Selfish Sexuality",
+   "kind": "experience",
+   "title": "Rick: Surrogate Partner Therapy in His Own Words",
+   "link": "https://selfishsexuality.substack.com/p/rick-surrogate-partner-therapy-in",
+   "age": 0,
+   "comments": 0,
+   "text": "If you are new to this Substack, welcome! I’m Miranda Wylie a surrogate partner therapist. I write about intimacy, sex, gender, and identity. To learn more about my practice, Selfish Sexuality, and consider working together check out my website . Photo by Lawless Capture on Unsplash To receive new posts and support my work, consider becoming a free or paid subscriber. This is a multi-part series. For the full experience, read or listen to: Part 1, Rick: Before He Walked Through the Door Part 2, Rick: The Body Keeps the Silence Part 3, Rick: The Room and The Key Part 4, Rick: When We Have Sex Part 5, Rick: Regardless of What My Anatomy Is Doing Part 6, Rick: The Soft Cock Revolution Part 7: Rick: Where There is Awe, There is Wholeness Part 8, Rick: Surrogate Partner Therapy in His Own Words If there is one thing we can agree on, it’s that we love a before and after — the hero’s journey. A",
    "d": "2026-12-19"
   },
   {
@@ -2388,16 +2389,6 @@
    "d": "2026-12-17"
   },
   {
-   "src": "Sex on Wednesday",
-   "kind": "article",
-   "title": "Promises Made, Promises Broken",
-   "link": "https://sexonwednesday.substack.com/p/promises-made-promises-broken",
-   "age": 2,
-   "comments": 0,
-   "text": "I keep my promises—some of them at least—which means this week’s issue will be a schadenfreude-fueled look at the fall of Shane Winnings, the CEO of Promise Keepers who was fired after admitting to (gasp) watching porn and cheating on his wife. Winnings told a Christian newspaper that he did not sleep with another woman, but he was “unfaithful physically.” In what I would argue is a pretty shitty public apology, Shane wrote , “Three years of hardship, a wife that was bedridden, coupled with mountaintop moments, resulted in my coping through a secret battle with pornography which only created more stress, anxiety, depression and bondage. This escalated, and I further betrayed my wife’s trust through unfaithfulness in my marriage.” Way to blame the sick wife and porn, dude. A little ironic for the leader of an organization that was founded on male accountability. Thanks for reading Sex on ",
-   "d": "2026-12-17"
-  },
-  {
    "src": "Cosmopolitan",
    "kind": "article",
    "title": "Simu Liu Is a Hopeful Romantic",
@@ -3020,10 +3011,10 @@
  ],
  "upd": {
   "💞 Матеріали 18+ (журнали)": {
-   "at": "19.12 11:00",
-   "ts": 1797670839,
+   "at": "19.12 11:04",
+   "ts": 1797671064,
    "ok": true,
-   "note": "350 шт."
+   "note": "313 шт."
   },
   "🛒 Сільпо (основна)": {
    "at": "19.12 07:02",
@@ -31692,7 +31683,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "02ed57ce31a1",
+  "gs": "87b10e09eccd",
   "quiz_pool.json": "62361f476203",
   "fact.png": "3d41f00830fd",
   "sexed.json": "d7c4dcb3382a",
@@ -56599,7 +56590,7 @@
  "kino_week": "2026-51",
  "rz_day": "2026-10-23",
  "rz_force": true,
- "morning_sent": "2026-12-19T10:01:02.203838+02:00",
+ "morning_sent": "2026-12-19T11:01:15.178059+02:00",
  "prom_v": 8,
  "prom_last_n": 1270,
  "para_i": 17,
@@ -56639,7 +56630,7 @@
  "silpo_snap": "2026-12-16",
  "live_day": "2026-12-19",
  "silpo_week": "2026-51",
- "sbm_at": 1797670563.0788038,
+ "sbm_at": 1797670883.694548,
  "sbm_hist": [
   [
    "12:30",
@@ -57227,7 +57218,7 @@
   }
  },
  "sbm_grp": {},
- "net_at": 1797670563.078813,
+ "net_at": 1797670883.6945589,
  "net_asn": {
   "triolan": [
    "13188",
@@ -60222,7 +60213,7 @@
   "lubetaste": 1796842349.2671535
  },
  "yt_diag": "поріг 30 тис., у топі 20 з 33",
- "toys_idle": 1797670566.6953144,
+ "toys_idle": 1797670887.3512516,
  "toy_seed2": 1,
  "toy_bmsg": "2026-12-13 20",
  "pa_got": {},
@@ -60348,7 +60339,7 @@
  },
  "ideas_t": 1797669976.75102,
  "rz_off": 1797347493.9201365,
- "content_at": 1797670568.040458,
+ "content_at": 1797670888.5720344,
  "ideas_lim_note": "2026-12-09",
  "thr_at": 1795714610.657497,
  "thr_spend": {
@@ -60380,8 +60371,8 @@
    ]
   },
   "🌐 Мережі провайдерів": {
-   "t": "19.12 10:56",
-   "ts": 1797670565,
+   "t": "19.12 11:01",
+   "ts": 1797670885,
    "ok": true,
    "d": 2.3,
    "l": [
@@ -60535,14 +60526,14 @@
    ]
   },
   "💞 Матеріали 18+": {
-   "t": "19.12 11:00",
-   "ts": 1797670839,
+   "t": "19.12 11:04",
+   "ts": 1797671064,
    "ok": true,
-   "d": 271.8,
+   "d": 176.3,
    "l": [
-    "Поради 18+: джерел працює 45 з 52, щойно знайдено 243, у пулі 200 (за 3 дні 212, за тиждень 230)",
-    "Поради 18+: не відповіли 6: More Than Sex (HTTP Error 429: Too Many ); Erin Alexander, Sexologist (HTTP Error 429: Too Many ); Sex on Wednesday (HTTP Error 429: Too Many ); Laid Bare (HTTP Error 429: Too Many ); Selfish ",
-    "Поради 18+: працюють ['Allure', 'Archives of Sexual Behavior', 'Bustle', 'Cosmopolitan', \"Dildo or Dildon't\", 'Elle', 'Esquire', 'Europe PMC (54)', 'GQ', 'Girl on the Net', 'Glamour', 'Gottman Institute', 'Great Sex Guid"
+    "Поради 18+: джерел працює 49 з 52, щойно знайдено 205, у пулі 200 (за 3 дні 212, за тиждень 227)",
+    "Поради 18+: не відповіли 2: Erin Alexander, Sexologist (HTTP Error 429: Too Many ); Europe PMC (timed out: загальний лімі)",
+    "Поради 18+: працюють ['ASHA Sexual Health', 'Allure', 'Archives of Sexual Behavior', 'Bustle', 'Cosmopolitan', \"Dildo or Dildon't\", 'Elle', 'Esquire', 'GQ', 'Girl on the Net', 'Glamour', 'Gottman Institute', 'Great Sex G"
    ]
   },
   "🎓 Секс-освіта": {
@@ -60828,39 +60819,39 @@
  "net_good": {
   "Triolan": {
    "st": "ok",
-   "at": "19.12 10:55"
+   "at": "19.12 11:01"
   },
   "SunNet": {
    "st": "ok",
-   "at": "19.12 10:55"
+   "at": "19.12 11:01"
   },
   "Київстар": {
    "st": "ok",
-   "at": "19.12 10:55"
+   "at": "19.12 11:01"
   },
   "Воля": {
    "st": "ok",
-   "at": "19.12 10:55"
+   "at": "19.12 11:01"
   },
   "Ланет": {
    "st": "ok",
-   "at": "19.12 10:55"
+   "at": "19.12 11:01"
   },
   "Датагруп": {
    "st": "ok",
-   "at": "19.12 10:55"
+   "at": "19.12 11:01"
   },
   "Укртелеком": {
    "st": "ok",
-   "at": "19.12 10:55"
+   "at": "19.12 11:01"
   },
   "Vodafone": {
    "st": "ok",
-   "at": "19.12 10:55"
+   "at": "19.12 11:01"
   },
   "lifecell": {
    "st": "ok",
-   "at": "19.12 10:55"
+   "at": "19.12 11:01"
   }
  },
  "gq_tr_off": 1797091640.4635541,

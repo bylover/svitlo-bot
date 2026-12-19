@@ -7450,21 +7450,24 @@
    ]
   },
   {
-   "t": "19.12 11:00",
-   "run": "50467796791",
+   "t": "19.12 11:04",
+   "run": "50468222542",
    "ev": "workflow_dispatch",
-   "sec": 288,
+   "sec": 197,
    "ok": true,
    "heavy": [],
    "hot": {
-    "collect_content": 272,
-    "_fetch_deadline": 194,
-    "http_text": 104,
-    "http_json": 94
+    "collect_content": 176,
+    "_fetch_deadline": 138,
+    "http_json": 106,
+    "http_text": 34,
+    "emergency_yasno": 6,
+    "channel_posts": 6,
+    "emergency_channels": 6
    },
    "self": {
-    "_fetch_deadline": 194,
-    "collect_content": 84
+    "_fetch_deadline": 138,
+    "collect_content": 54
    },
    "ph": [
     [
@@ -7473,15 +7476,15 @@
     ],
     [
      "pre-heavy",
-     285
+     194
     ],
     [
      "tail",
-     285
+     194
     ],
     [
      "save",
-     285
+     195
     ]
    ]
   }
