@@ -782,7 +782,7 @@
   "t157744",
   "t4598"
  ],
- "gh_beat": "2026-12-19T10:40:59.762855+02:00",
+ "gh_beat": "2026-12-19T10:46:10.214683+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -793,11 +793,11 @@
   "groups": [
    "GPV3.1"
   ],
-  "updated": "10:17 19.12.2026",
+  "updated": "10:35 19.12.2026",
   "emergency": false,
   "city_emergency": false,
   "city_text": "Повідомити про аварійні ситуації",
-  "checked": "2026-12-19T10:33:03.631336+02:00",
+  "checked": "2026-12-19T10:43:09.449531+02:00",
   "street_vi": 0,
   "planned": false
  },
@@ -3104,8 +3104,8 @@
    "note": ""
   },
   "🎯 Вікторини": {
-   "at": "19.12 10:41",
-   "ts": 1797669666,
+   "at": "19.12 10:47",
+   "ts": 1797670035,
    "ok": true,
    "note": ""
   },
@@ -3248,10 +3248,10 @@
    "note": "зависло понад 300 с — перервано, пауза 6 год"
   },
   "✨ Ідеї": {
-   "at": "19.12 10:22",
-   "ts": 1797668526,
+   "at": "19.12 10:47",
+   "ts": 1797670030,
    "ok": true,
-   "note": "🚗 Авто й подорожі"
+   "note": "🎁 Сувеніри й дрібниці"
   }
  },
  "kino_ver": 2,
@@ -31692,7 +31692,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "ccdd43a39a7b",
+  "gs": "3c0343475bf0",
   "quiz_pool.json": "62361f476203",
   "fact.png": "3d41f00830fd",
   "sexed.json": "d7c4dcb3382a",
@@ -56639,7 +56639,7 @@
  "silpo_snap": "2026-12-16",
  "live_day": "2026-12-19",
  "silpo_week": "2026-51",
- "sbm_at": 1797669663.3383644,
+ "sbm_at": 1797669976.750888,
  "sbm_hist": [
   [
    "12:30",
@@ -60179,10 +60179,10 @@
  "aro_sub_s": 5,
  "aro_sub_k": 4,
  "jobs_last": 1797666381.0504282,
- "nmt_last": 1797668159.4981015,
+ "nmt_last": 1797670030.7727962,
  "kino_v": 2,
  "yt_v": 4,
- "toycat_last": 1797668528.0308218,
+ "toycat_last": 1797670034.1555176,
  "toy_la": {
   "dildo": 1796981966.4757893,
   "kegel": 1796880357.7562332,
@@ -60343,10 +60343,10 @@
   "kids": 1797072064.6580055,
   "sport": 1797073270.0518088,
   "car": 1797668526.8861558,
-  "souv": 1797053766.6702688,
+  "souv": 1797670030.2032504,
   "blk": 1797055283.9735157
  },
- "ideas_t": 1797668472.9517474,
+ "ideas_t": 1797669976.75102,
  "rz_off": 1797347493.9201365,
  "content_at": 1797648963.8502812,
  "ideas_lim_note": "2026-12-09",
@@ -60662,14 +60662,13 @@
    ]
   },
   "✨ Подарунки й покупки": {
-   "t": "19.12 10:22",
-   "ts": 1797668526,
+   "t": "19.12 10:47",
+   "ts": 1797670030,
    "ok": true,
-   "d": 53.9,
+   "d": 53.5,
    "l": [
-    "Gemini gemini-flash-latest: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
     "Gemini gemini-flash-latest: The read operation timed out",
-    "✨ Ідеї «🚗 Авто й подорожі»: свіжих 25 (нових 25), в архіві 0 · джерел пошуку 0 · хітів Rozetka 0 · Google-запитів 0 · Gemini (фоновий ключ)"
+    "✨ Ідеї «🎁 Сувеніри й дрібниці»: свіжих 25 (нових 25), в архіві 0 · джерел пошуку 0 · хітів Rozetka 0 · Google-запитів 0 · Gemini (фоновий ключ)"
    ]
   },
   "📏 Розміри брендів": {
@@ -61147,21 +61146,22 @@
   "day": "2026-12-19",
   "n": {},
   "req": {
-   "ideas_build": 3,
+   "ideas_build": 5,
    "gtr_build": 1
   },
   "ok": {
-   "ideas_build|gemini-flash-lite-latest": 1,
+   "ideas_build|gemini-flash-lite-latest": 2,
    "gtr_build|gemini-3.8-flash": 1
   },
   "t": {
-   "ideas_build": 1
+   "ideas_build": 2
   },
   "nosearch": 1,
   "q429": {
    "Nz9lkQ:gemini-flash-latest": 0
   },
   "err": [
+   "ideas_build|gemini-flash-latest: The read operation timed out",
    "ideas_build|gemini-flash-latest: The read operation timed out"
   ]
  },
