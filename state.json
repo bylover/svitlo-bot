@@ -784,7 +784,7 @@
   "t157744",
   "t4598"
  ],
- "gh_beat": "2026-12-19T13:25:58.690857+02:00",
+ "gh_beat": "2026-12-19T13:31:13.257003+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3169,8 +3169,8 @@
    "note": ""
   },
   "кіно-категорії": {
-   "at": "19.12 13:26",
-   "ts": 1797679568,
+   "at": "19.12 13:32",
+   "ts": 1797679936,
    "ok": true,
    "note": ""
   },
@@ -3211,8 +3211,8 @@
    "note": "208 постів"
   },
   "🔥 Тренди Google": {
-   "at": "19.12 10:31",
-   "ts": 1797669116,
+   "at": "19.12 13:32",
+   "ts": 1797679933,
    "ok": true,
    "note": "10 у RSS"
   },
@@ -31699,7 +31699,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "be17eacec61f",
+  "gs": "0e5da94935a3",
   "quiz_pool.json": "62361f476203",
   "fact.png": "3d41f00830fd",
   "sexed.json": "d7c4dcb3382a",
@@ -56801,7 +56801,7 @@
  "silpo_snap": "2026-12-16",
  "live_day": "2026-12-19",
  "silpo_week": "2026-51",
- "sbm_at": 1797679565.102657,
+ "sbm_at": 1797679879.946702,
  "sbm_hist": [
   [
    "12:30",
@@ -57389,7 +57389,7 @@
   }
  },
  "sbm_grp": {},
- "net_at": 1797678966.8083882,
+ "net_at": 1797679879.9467123,
  "net_asn": {
   "triolan": [
    "13188",
@@ -60482,7 +60482,7 @@
   "UCb5z8rkQv3jTo14UTC4__dA": "2026-12-14"
  },
  "fest_fail": 1797671224.4522462,
- "gtr_at": 1797669073.8111105,
+ "gtr_at": 1797679882.400365,
  "gq_at": 1797610301.053603,
  "ideas_at": {
   "wife": 1797672732.2677393,
@@ -60542,8 +60542,8 @@
    ]
   },
   "🌐 Мережі провайдерів": {
-   "t": "19.12 13:16",
-   "ts": 1797678969,
+   "t": "19.12 13:31",
+   "ts": 1797679882,
    "ok": true,
    "d": 2.5,
    "l": [
@@ -60797,12 +60797,13 @@
    ]
   },
   "🔎 Тренди Google": {
-   "t": "19.12 10:31",
-   "ts": 1797669116,
+   "t": "19.12 13:32",
+   "ts": 1797679933,
    "ok": true,
-   "d": 42.5,
+   "d": 50.7,
    "l": [
-    "🔥 Тренди Google: у RSS 10, нових 9 · за тиждень 462 · в архіві 915 · сфера від ШІ 915, за словами 0"
+    "Gemini gemini-3.8-flash: The read operation timed out",
+    "🔥 Тренди Google: у RSS 10, нових 6 · за тиждень 460 · в архіві 921 · сфера від ШІ 921, за словами 0"
    ]
   },
   "🧵 Threads UA": {
@@ -60989,39 +60990,39 @@
  "net_good": {
   "Triolan": {
    "st": "ok",
-   "at": "19.12 13:16"
+   "at": "19.12 13:31"
   },
   "SunNet": {
    "st": "ok",
-   "at": "19.12 13:16"
+   "at": "19.12 13:31"
   },
   "Київстар": {
    "st": "ok",
-   "at": "19.12 13:16"
+   "at": "19.12 13:31"
   },
   "Воля": {
    "st": "ok",
-   "at": "19.12 13:16"
+   "at": "19.12 13:31"
   },
   "Ланет": {
    "st": "ok",
-   "at": "19.12 13:16"
+   "at": "19.12 13:31"
   },
   "Датагруп": {
    "st": "ok",
-   "at": "19.12 13:16"
+   "at": "19.12 13:31"
   },
   "Укртелеком": {
    "st": "ok",
-   "at": "19.12 13:16"
+   "at": "19.12 13:31"
   },
   "Vodafone": {
    "st": "ok",
-   "at": "19.12 13:16"
+   "at": "19.12 13:31"
   },
   "lifecell": {
    "st": "ok",
-   "at": "19.12 13:16"
+   "at": "19.12 13:31"
   }
  },
  "gq_tr_off": 1797091640.4635541,
@@ -61310,14 +61311,15 @@
   },
   "req": {
    "ideas_build": 19,
-   "gtr_build": 1,
+   "gtr_build": 3,
    "kino_pool_refresh": 17
   },
   "ok": {
    "ideas_build|gemini-flash-lite-latest": 5,
    "gtr_build|gemini-3.8-flash": 1,
    "kino_pool_refresh|gemini-flash-lite-latest": 4,
-   "ideas_build|gemini-flash-latest": 1
+   "ideas_build|gemini-flash-latest": 1,
+   "gtr_build|gemini-4-hydrogen": 1
   },
   "t": {
    "ideas_build": 9
@@ -61332,12 +61334,12 @@
    "iDpywg:gemma-4-31b-it": 0
   },
   "err": [
-   "kino_pool_refresh|gemma-4-26b-a4b-it: The read operation timed out",
    "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "ideas_build|gemini-flash-latest: The read operation timed out",
    "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "ideas_build|gemini-flash-latest: The read operation timed out",
-   "ideas_build|gemini-flash-latest: The read operation timed out"
+   "ideas_build|gemini-flash-latest: The read operation timed out",
+   "gtr_build|gemini-3.8-flash: The read operation timed out"
   ]
  },
  "thr_note": "2026-12",
