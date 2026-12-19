@@ -784,7 +784,7 @@
   "t157744",
   "t4598"
  ],
- "gh_beat": "2026-12-19T12:36:10.111111+02:00",
+ "gh_beat": "2026-12-19T12:41:04.242972+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -813,7 +813,7 @@
   "сайт ДТЕК": false
  },
  "fact": {
-  "last": 3114,
+  "last": 3115,
   "events": []
  },
  "fact_png": "2026-12-06 18|1|2026-12-04T18:26:28+02:00",
@@ -3067,8 +3067,8 @@
    "note": ""
   },
   "🎵 Музика": {
-   "at": "19.12 12:36",
-   "ts": 1797676581,
+   "at": "19.12 12:42",
+   "ts": 1797676930,
    "ok": true,
    "note": ""
   },
@@ -3241,10 +3241,10 @@
    "note": "зависло понад 300 с — перервано, пауза 6 год"
   },
   "✨ Ідеї": {
-   "at": "19.12 12:16",
-   "ts": 1797675411,
+   "at": "19.12 12:42",
+   "ts": 1797676924,
    "ok": true,
-   "note": "👭 Подрузі"
+   "note": "🤝 Другу"
   }
  },
  "kino_ver": 2,
@@ -31699,7 +31699,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "7964084d06f2",
+  "gs": "9ad93fe43bbe",
   "quiz_pool.json": "62361f476203",
   "fact.png": "3d41f00830fd",
   "sexed.json": "d7c4dcb3382a",
@@ -56801,7 +56801,7 @@
  "silpo_snap": "2026-12-16",
  "live_day": "2026-12-19",
  "silpo_week": "2026-51",
- "sbm_at": 1797676576.6048634,
+ "sbm_at": 1797676869.9920511,
  "sbm_hist": [
   [
    "12:30",
@@ -60344,7 +60344,7 @@
  "nmt_last": 1797675412.3974369,
  "kino_v": 2,
  "yt_v": 4,
- "toycat_last": 1797675667.291592,
+ "toycat_last": 1797676926.4454553,
  "toy_la": {
   "dildo": 1796981966.4757893,
   "kegel": 1796880357.7562332,
@@ -60494,7 +60494,7 @@
   "k812": 1797628380.4408736,
   "teen": 1797674223.835953,
   "gf": 1797675411.8156586,
-  "fr": 1797060680.1145608,
+  "fr": 1797676924.7458906,
   "col": 1797062166.0373323,
   "any": 1797063678.477367,
   "home": 1797064878.237241,
@@ -60508,7 +60508,7 @@
   "souv": 1797670030.2032504,
   "blk": 1797077618.117414
  },
- "ideas_t": 1797675384.1530707,
+ "ideas_t": 1797676869.992193,
  "rz_off": 1797347493.9201365,
  "content_at": 1797670888.5720344,
  "ideas_lim_note": "2026-12-09",
@@ -60651,10 +60651,10 @@
    ]
   },
   "🎵 Музика": {
-   "t": "19.12 12:36",
-   "ts": 1797676581,
+   "t": "19.12 12:42",
+   "ts": 1797676930,
    "ok": true,
-   "d": 2.2,
+   "d": 2.6,
    "l": [
     "Музика: жанрів зі знімком сьогодні 31, треків 6819"
    ]
@@ -60824,12 +60824,13 @@
    ]
   },
   "✨ Подарунки й покупки": {
-   "t": "19.12 12:16",
-   "ts": 1797675411,
+   "t": "19.12 12:42",
+   "ts": 1797676924,
    "ok": true,
-   "d": 27.7,
+   "d": 54.8,
    "l": [
-    "✨ Ідеї «👭 Подрузі»: свіжих 25 (нових 25), в архіві 0 · джерел пошуку 0 · хітів Rozetka 0 · Google-запитів 20 · Gemini (фоновий ключ)"
+    "Gemini gemini-flash-latest: The read operation timed out",
+    "✨ Ідеї «🤝 Другу»: свіжих 25 (нових 25), в архіві 0 · джерел пошуку 0 · хітів Rozetka 0 · Google-запитів 20 · Gemini (фоновий ключ)"
    ]
   },
   "📏 Розміри брендів": {
@@ -61307,18 +61308,18 @@
   "day": "2026-12-19",
   "n": {},
   "req": {
-   "ideas_build": 17,
+   "ideas_build": 19,
    "gtr_build": 1,
    "kino_pool_refresh": 17
   },
   "ok": {
-   "ideas_build|gemini-flash-lite-latest": 4,
+   "ideas_build|gemini-flash-lite-latest": 5,
    "gtr_build|gemini-3.8-flash": 1,
    "kino_pool_refresh|gemini-flash-lite-latest": 4,
    "ideas_build|gemini-flash-latest": 1
   },
   "t": {
-   "ideas_build": 6
+   "ideas_build": 7
   },
   "nosearch": 1,
   "q429": {
@@ -61330,11 +61331,11 @@
    "iDpywg:gemma-4-31b-it": 0
   },
   "err": [
-   "kino_pool_refresh|gemma-4-31b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "kino_pool_refresh|gemma-4-26b-a4b-it: The read operation timed out",
    "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "ideas_build|gemini-flash-latest: The read operation timed out",
    "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "ideas_build|gemini-flash-latest: The read operation timed out",
    "ideas_build|gemini-flash-latest: The read operation timed out"
   ]
  },
