@@ -782,7 +782,7 @@
   "t157744",
   "t4598"
  ],
- "gh_beat": "2026-12-19T11:05:57.468804+02:00",
+ "gh_beat": "2026-12-19T11:10:57.788132+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -31683,7 +31683,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "0ea3ab63ba00",
+  "gs": "4b0812ab496a",
   "quiz_pool.json": "62361f476203",
   "fact.png": "3d41f00830fd",
   "sexed.json": "d7c4dcb3382a",
@@ -56630,7 +56630,7 @@
  "silpo_snap": "2026-12-16",
  "live_day": "2026-12-19",
  "silpo_week": "2026-51",
- "sbm_at": 1797671162.0816545,
+ "sbm_at": 1797671463.3142898,
  "sbm_hist": [
   [
    "12:30",
@@ -60173,7 +60173,7 @@
  "nmt_last": 1797670030.7727962,
  "kino_v": 2,
  "yt_v": 4,
- "toycat_last": 1797670034.1555176,
+ "toycat_last": 1797671618.687169,
  "toy_la": {
   "dildo": 1796981966.4757893,
   "kegel": 1796880357.7562332,
@@ -60335,9 +60335,9 @@
   "sport": 1797073270.0518088,
   "car": 1797668526.8861558,
   "souv": 1797670030.2032504,
-  "blk": 1797055283.9735157
+  "blk": 1797077618.117414
  },
- "ideas_t": 1797669976.75102,
+ "ideas_t": 1797671463.3144238,
  "rz_off": 1797347493.9201365,
  "content_at": 1797670888.5720344,
  "ideas_lim_note": "2026-12-09",
@@ -60652,13 +60652,14 @@
    ]
   },
   "✨ Подарунки й покупки": {
-   "t": "19.12 10:47",
-   "ts": 1797670030,
+   "t": "19.12 11:13",
+   "ts": 1797671618,
    "ok": true,
-   "d": 53.5,
+   "d": 154.8,
    "l": [
+    "Gemini gemma-4-26b-a4b-it: The read operation timed out",
     "Gemini gemini-flash-latest: The read operation timed out",
-    "✨ Ідеї «🎁 Сувеніри й дрібниці»: свіжих 25 (нових 25), в архіві 0 · джерел пошуку 0 · хітів Rozetka 0 · Google-запитів 0 · Gemini (фоновий ключ)"
+    "✨ Ідеї «🔋 Блекаут: світло й енергія»: ШІ дав 0 ідей (порожня/некоректна відповідь) — лишаю минулий список"
    ]
   },
   "📏 Розміри брендів": {
@@ -61136,7 +61137,7 @@
   "day": "2026-12-19",
   "n": {},
   "req": {
-   "ideas_build": 5,
+   "ideas_build": 12,
    "gtr_build": 1,
    "kino_pool_refresh": 1
   },
@@ -61146,14 +61147,19 @@
    "kino_pool_refresh|gemini-flash-lite-latest": 1
   },
   "t": {
-   "ideas_build": 2
+   "ideas_build": 3
   },
   "nosearch": 1,
   "q429": {
-   "Nz9lkQ:gemini-flash-latest": 0
+   "Nz9lkQ:gemini-flash-latest": 0,
+   "Nz9lkQ:gemini-flash-lite-latest": 0
   },
   "err": [
    "ideas_build|gemini-flash-latest: The read operation timed out",
+   "ideas_build|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "ideas_build|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "ideas_build|gemma-4-31b-it: The read operation timed out",
+   "ideas_build|gemma-4-26b-a4b-it: The read operation timed out",
    "ideas_build|gemini-flash-latest: The read operation timed out"
   ]
  },
