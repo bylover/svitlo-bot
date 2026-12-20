@@ -784,7 +784,7 @@
   "t157744",
   "t4598"
  ],
- "gh_beat": "2026-12-20T04:55:56.043678+02:00",
+ "gh_beat": "2026-12-20T05:01:04.470450+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3064,8 +3064,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "20.12 04:56",
-   "ts": 1797735403,
+   "at": "20.12 05:01",
+   "ts": 1797735712,
    "ok": true,
    "note": ""
   },
@@ -3190,20 +3190,20 @@
    "note": ""
   },
   "smm-інструменти": {
-   "at": "20.12 04:56",
-   "ts": 1797735364,
+   "at": "20.12 05:01",
+   "ts": 1797735672,
    "ok": true,
    "note": ""
   },
   "найкращі аромати й догляд": {
-   "at": "20.12 04:56",
-   "ts": 1797735364,
+   "at": "20.12 05:01",
+   "ts": 1797735673,
    "ok": true,
    "note": ""
   },
   "аромати": {
-   "at": "20.12 04:56",
-   "ts": 1797735364,
+   "at": "20.12 05:01",
+   "ts": 1797735672,
    "ok": true,
    "note": ""
   },
@@ -31709,7 +31709,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "f68515c92eb7",
+  "gs": "d6e8c1ccbf3e",
   "quiz_pool.json": "5ff2531d9f59",
   "fact.png": "3d41f00830fd",
   "sexed.json": "088284fa9e6d",
@@ -57021,7 +57021,7 @@
  "silpo_snap": "2026-12-16",
  "live_day": "2026-12-20",
  "silpo_week": "2026-51",
- "sbm_at": 1797735359.2297482,
+ "sbm_at": 1797735669.885893,
  "sbm_hist": [
   [
    "12:30",
@@ -60793,14 +60793,12 @@
    ]
   },
   "🍿 Кіно: пули": {
-   "t": "20.12 04:56",
-   "ts": 1797735403,
+   "t": "20.12 05:01",
+   "ts": 1797735712,
    "ok": true,
-   "d": 38.7,
+   "d": 38.9,
    "l": [
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
-    "Кіно: пул «ser_scifi» — 25 кандидатів"
+    "Кіно: пул «ser_mystery» — 25 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
@@ -61520,7 +61518,7 @@
   "ser_comedy": "2026-12-20T04:41:10.935692+02:00",
   "ser_drama": "2026-12-20T04:50:58.382680+02:00",
   "ser_scifi": "2026-12-20T04:55:56.109638+02:00",
-  "ser_mystery": "2026-12-19T16:56:06.596583+02:00"
+  "ser_mystery": "2026-12-20T05:01:04.738757+02:00"
  },
  "kb_probe2": "2026-51",
  "sx_img_runs": 0,
@@ -61534,7 +61532,7 @@
   "req": {
    "ideas_build": 19,
    "gtr_build": 17,
-   "kino_pool_refresh": 55,
+   "kino_pool_refresh": 56,
    "quiz_refresh": 3,
    "en_live_fill": 7,
    "sexed_refresh": 5
@@ -61542,7 +61540,7 @@
   "ok": {
    "ideas_build|gemini-flash-lite-latest": 5,
    "gtr_build|gemini-3.8-flash": 3,
-   "kino_pool_refresh|gemini-flash-lite-latest": 38,
+   "kino_pool_refresh|gemini-flash-lite-latest": 39,
    "ideas_build|gemini-flash-latest": 1,
    "gtr_build|gemini-4-hydrogen": 1,
    "quiz_refresh|gemini-flash-lite-latest": 2,
