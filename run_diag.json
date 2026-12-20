@@ -1,103 +1,6 @@
 {
  "runs": [
   {
-   "t": "20.12 00:33",
-   "run": "50548142238",
-   "ev": "workflow_dispatch",
-   "sec": 106,
-   "ok": true,
-   "heavy": [
-    [
-     "здоров'я",
-     0
-    ],
-    [
-     "ігри PS5",
-     0
-    ],
-    [
-     "аудіокниги",
-     0
-    ],
-    [
-     "кіномэтч",
-     0
-    ],
-    [
-     "пп-страви",
-     0
-    ],
-    [
-     "фантазія тижня",
-     0
-    ],
-    [
-     "prom.ua",
-     88
-    ]
-   ],
-   "hot": {
-    "prom_top": 88,
-    "prom_offers": 86,
-    "prom_page": 72,
-    "_fetch_deadline": 18,
-    "http_json": 12,
-    "channel_posts": 6,
-    "http_text": 6
-   },
-   "self": {
-    "prom_page": 72,
-    "_fetch_deadline": 18,
-    "prom_offers": 14
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     14
-    ],
-    [
-     "heavy:здоров'я",
-     14
-    ],
-    [
-     "heavy:ігри PS5",
-     14
-    ],
-    [
-     "heavy:аудіокниги",
-     14
-    ],
-    [
-     "heavy:кіномэтч",
-     14
-    ],
-    [
-     "heavy:пп-страви",
-     14
-    ],
-    [
-     "heavy:фантазія тижня",
-     14
-    ],
-    [
-     "heavy:prom.ua",
-     14
-    ],
-    [
-     "tail",
-     102
-    ],
-    [
-     "save",
-     102
-    ]
-   ]
-  },
-  {
    "t": "20.12 00:37",
    "run": "50548670283",
    "ev": "workflow_dispatch",
@@ -6792,6 +6695,52 @@
     [
      "save",
      53
+    ]
+   ]
+  },
+  {
+   "t": "20.12 03:52",
+   "run": "50567064061",
+   "ev": "workflow_dispatch",
+   "sec": 64,
+   "ok": true,
+   "heavy": [
+    [
+     "ранковий імпульс",
+     0
+    ]
+   ],
+   "hot": {
+    "_fetch_deadline": 62,
+    "jobs_build": 46,
+    "http_text": 36,
+    "_job_rss": 32,
+    "jobs_dirs_build": 28,
+    "http_json": 26
+   },
+   "self": {
+    "_fetch_deadline": 62
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     62
+    ],
+    [
+     "heavy:ранковий імпульс",
+     62
+    ],
+    [
+     "tail",
+     62
+    ],
+    [
+     "save",
+     62
     ]
    ]
   }
