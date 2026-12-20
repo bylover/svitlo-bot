@@ -784,7 +784,7 @@
   "t157744",
   "t4598"
  ],
- "gh_beat": "2026-12-20T11:40:58.859468+02:00",
+ "gh_beat": "2026-12-20T11:46:02.516615+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -798,8 +798,8 @@
   "updated": "11:31 20.12.2026",
   "emergency": false,
   "city_emergency": false,
-  "city_text": "",
-  "checked": "2026-12-20T11:33:09.855171+02:00",
+  "city_text": "Повідомити про аварійні ситуації",
+  "checked": "2026-12-20T11:43:07.704880+02:00",
   "street_vi": 0,
   "planned": false
  },
@@ -31757,7 +31757,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "021929d6e05b",
+  "gs": "8761e929e931",
   "quiz_pool.json": "5ff2531d9f59",
   "fact.png": "3d41f00830fd",
   "sexed.json": "088284fa9e6d",
@@ -57131,7 +57131,7 @@
  "silpo_snap": "2026-12-16",
  "live_day": "2026-12-20",
  "silpo_week": "2026-51",
- "sbm_at": 1797759398.7827923,
+ "sbm_at": 1797759967.636446,
  "sbm_hist": [
   [
    "12:30",
@@ -60825,7 +60825,7 @@
   "teen": 1797674223.835953,
   "gf": 1797675411.8156586,
   "fr": 1797676924.7458906,
-  "col": 1797151614.1861985,
+  "col": 1797166128.237835,
   "any": 1797153065.6980724,
   "home": 1797154578.5838077,
   "tech": 1797156063.1433654,
@@ -60838,7 +60838,7 @@
   "souv": 1797670030.2032504,
   "blk": 1797758524.8439343
  },
- "ideas_t": 1797758469.5549471,
+ "ideas_t": 1797759967.6365724,
  "rz_off": 1797347493.9201365,
  "content_at": 1797758167.8934495,
  "ideas_lim_note": "2026-12-09",
@@ -61157,13 +61157,14 @@
    ]
   },
   "✨ Подарунки й покупки": {
-   "t": "20.12 11:22",
-   "ts": 1797758524,
+   "t": "20.12 11:48",
+   "ts": 1797760128,
    "ok": true,
-   "d": 55.3,
+   "d": 160.6,
    "l": [
-    "Gemini gemini-flash-latest: The read operation timed out",
-    "✨ Ідеї «🔋 Блекаут: світло й енергія»: свіжих 25 (нових 25), в архіві 0 · джерел пошуку 0 · хітів Rozetka 0 · Google-запитів 0 · Gemini (фоновий ключ)"
+    "Gemini gemini-flash-lite-latest: The read operation timed out",
+    "Gemini gemma-4-31b-it: The read operation timed out",
+    "✨ Ідеї «💼 Колезі / керівнику»: ШІ дав 0 ідей (порожня/некоректна відповідь) — лишаю минулий список"
    ]
   },
   "📏 Розміри брендів": {
@@ -61641,7 +61642,7 @@
   "day": "2026-12-20",
   "n": {},
   "req": {
-   "ideas_build": 10,
+   "ideas_build": 22,
    "gtr_build": 5,
    "kino_pool_refresh": 16
   },
@@ -61651,7 +61652,7 @@
    "kino_pool_refresh|gemini-flash-lite-latest": 2
   },
   "t": {
-   "ideas_build": 4
+   "ideas_build": 5
   },
   "nosearch": 1,
   "q429": {
@@ -61660,15 +61661,16 @@
    "Nz9lkQ:gemini-flash-lite-latest": 0,
    "Nz9lkQ:gemma-4-31b-it": 0,
    "iDpywg:gemini-flash-lite-latest": 0,
-   "iDpywg:gemma-4-31b-it": 0
+   "iDpywg:gemma-4-31b-it": 0,
+   "Nz9lkQ:gemma-4-26b-a4b-it": 0
   },
   "err": [
-   "kino_pool_refresh|gemma-4-31b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "kino_pool_refresh|gemma-4-31b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "kino_pool_refresh|gemma-4-26b-a4b-it: The read operation timed out",
-   "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "kino_pool_refresh|gemini-flash-lite-latest: The read operation timed out",
-   "kino_pool_refresh|gemma-4-31b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a"
+   "ideas_build|gemma-4-26b-a4b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "ideas_build|gemma-4-26b-a4b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "ideas_build|gemini-flash-latest: The read operation timed out",
+   "ideas_build|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "ideas_build|gemini-flash-lite-latest: The read operation timed out",
+   "ideas_build|gemma-4-31b-it: The read operation timed out"
   ]
  },
  "thr_note": "2026-12",
