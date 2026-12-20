@@ -1,53 +1,6 @@
 {
  "runs": [
   {
-   "t": "20.12 12:32",
-   "run": "50613636306",
-   "ev": "workflow_dispatch",
-   "sec": 74,
-   "ok": true,
-   "heavy": [
-    [
-     "вікторина",
-     0
-    ]
-   ],
-   "hot": {
-    "_fetch_deadline": 74,
-    "http_json": 68,
-    "ideas_build": 58,
-    "_gemini_core": 56,
-    "gemini": 56,
-    "channel_posts": 6,
-    "http_text": 6
-   },
-   "self": {
-    "_fetch_deadline": 74
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     71
-    ],
-    [
-     "heavy:вікторина",
-     71
-    ],
-    [
-     "tail",
-     71
-    ],
-    [
-     "save",
-     71
-    ]
-   ]
-  },
-  {
    "t": "20.12 12:36",
    "run": "50614133225",
    "ev": "workflow_dispatch",
@@ -7085,6 +7038,85 @@
     [
      "save",
      49
+    ]
+   ]
+  },
+  {
+   "t": "20.12 15:52",
+   "run": "50633562557",
+   "ev": "workflow_dispatch",
+   "sec": 64,
+   "ok": true,
+   "heavy": [
+    [
+     "фільми 18+",
+     0
+    ],
+    [
+     "секс-освіта",
+     0
+    ],
+    [
+     "вікторина",
+     0
+    ],
+    [
+     "ранковий імпульс",
+     0
+    ],
+    [
+     "музика",
+     2
+    ]
+   ],
+   "hot": {
+    "_fetch_deadline": 62,
+    "jobs_build": 46,
+    "http_text": 34,
+    "http_json": 28,
+    "_job_rss": 28,
+    "jobs_dirs_build": 28,
+    "channel_posts": 6
+   },
+   "self": {
+    "_fetch_deadline": 62
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     59
+    ],
+    [
+     "heavy:фільми 18+",
+     59
+    ],
+    [
+     "heavy:секс-освіта",
+     59
+    ],
+    [
+     "heavy:вікторина",
+     59
+    ],
+    [
+     "heavy:ранковий імпульс",
+     59
+    ],
+    [
+     "heavy:музика",
+     59
+    ],
+    [
+     "tail",
+     61
+    ],
+    [
+     "save",
+     61
     ]
    ]
   }
