@@ -2,9 +2,9 @@
  "to_delete": [],
  "group": "3.1",
  "fp": {
-  "2026-12-19": "{\"s\": \"ScheduleApplies\", \"slots\": [{\"end\": 420, \"start\": 150, \"type\": \"Definite\"}, {\"end\": 1110, \"start\": 690, \"type\": \"Definite\"}, {\"end\": 1440, \"start\": 1380, \"type\": \"Definite\"}]}",
   "2026-12-20": "{\"s\": \"ScheduleApplies\", \"slots\": [{\"end\": 150, \"start\": 0, \"type\": \"Definite\"}, {\"end\": 870, \"start\": 570, \"type\": \"Definite\"}, {\"end\": 1440, \"start\": 1200, \"type\": \"Definite\"}]}",
-  "2026-12-21": "{\"s\": \"ScheduleApplies\", \"slots\": [{\"end\": 30, \"start\": 0, \"type\": \"Definite\"}, {\"end\": 750, \"start\": 450, \"type\": \"Definite\"}, {\"end\": 1350, \"start\": 960, \"type\": \"Definite\"}]}"
+  "2026-12-21": "{\"s\": \"ScheduleApplies\", \"slots\": [{\"end\": 30, \"start\": 0, \"type\": \"Definite\"}, {\"end\": 750, \"start\": 450, \"type\": \"Definite\"}, {\"end\": 1350, \"start\": 960, \"type\": \"Definite\"}]}",
+  "2026-12-22": "{\"s\": \"WaitingForSchedule\", \"slots\": []}"
  },
  "reminded": [],
  "taste": {
@@ -784,7 +784,7 @@
   "t157744",
   "t4598"
  ],
- "gh_beat": "2026-12-20T23:55:55.586070+02:00",
+ "gh_beat": "2026-12-21T00:01:03.142751+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -821,16 +821,8 @@
   "total": "0 хв",
   "list": []
  },
- "mo_sent": {
-  "160603556": "2026-12-20",
-  "368433217": "2026-12-20",
-  "793378623": "2026-12-20",
-  "936688574": "2026-12-20",
-  "8283670046": "2026-12-20",
-  "396425365": "2026-12-20"
- },
+ "mo_sent": {},
  "log": [
-  "03.12 23:25 Завтра 2026-12-04 ScheduleApplies: 06:00–11:00, 14:30–20:30 (перший запуск — без повідомлення)",
   "04.12 00:01 Завтра 2026-12-05 WaitingForSchedule: без відключень",
   "04.12 22:45 Завтра 2026-12-05 ScheduleApplies: 02:30–06:00, 12:30–17:30",
   "05.12 00:00 Завтра 2026-12-06 WaitingForSchedule: без відключень",
@@ -869,18 +861,11 @@
   "19.12 00:00 Завтра 2026-12-20 WaitingForSchedule: без відключень",
   "19.12 20:45 Завтра 2026-12-20 ScheduleApplies: 00:00–02:30, 09:30–14:30, 20:00–24:00",
   "20.12 00:00 Завтра 2026-12-21 WaitingForSchedule: без відключень",
-  "20.12 20:40 Завтра 2026-12-21 ScheduleApplies: 00:00–00:30, 07:30–12:30, 16:00–22:30"
+  "20.12 20:40 Завтра 2026-12-21 ScheduleApplies: 00:00–00:30, 07:30–12:30, 16:00–22:30",
+  "21.12 00:01 Завтра 2026-12-22 WaitingForSchedule: без відключень"
  ],
  "week_fp": "{\"1\": [], \"2\": [], \"3\": [], \"4\": [], \"5\": [], \"6\": [], \"7\": []}",
- "we_sent": {
-  "368433217": "2026-12-20",
-  "396425365": "2026-12-20",
-  "590261825": "2026-12-20",
-  "793378623": "2026-12-20",
-  "936688574": "2026-12-20",
-  "8283670046": "2026-12-20",
-  "160603556": "2026-12-20"
- },
+ "we_sent": {},
  "tgph": "8d020e91ef2b6894855e405f8973a51da385fca8e1cfd990c9e41c2a32c2",
  "yt_try": "2026-12-07 13",
  "yt_seen": [
@@ -13238,7 +13223,7 @@
  },
  "silpo_last": "🛒 <b>АКЦІЇ СІЛЬПО</b> · актуально на 20.12 15:01 (оновлюється двічі на день)\n<i>🚚 Ціни — для доставки (як на сайті Сільпо). 🌐 «лише онлайн-замовлення» — ціна тільки при замовленні на сайті чи в застосунку. Великі знижки (від 50%) показуємо лише після підтвердження 2 дні поспіль.</i>\n<i>Сільпо · 🔥 — «Ціна тижня»</i>\n<i>Реальна вигода — порівняно з мінімальною ціною за останні тижні</i>\n🔥 <b>Топ-10 найвигідніших тижня</b>\n<blockquote>1. ☕ 📦 від 2 шт — 0.19 ₴/шт <code>Кава мелена Jacobs Origins Brazil&amp;Colombia смажена</code> <a href=\"https://silpo.ua/product/kava-melena-jacobs-origins-brazil-colombia-smazhena-1022000\">🔗</a> — <b>0.19 ₴</b> <s>369 ₴</s> · −100%\n2. 🛒 📦 від 3 шт — 0.19 ₴/шт <code>Корм для котів Club 4 Paws Premium Selection курка та телятина в соусі</code> <a href=\"https://silpo.ua/product/korm-dlia-kotiv-club-4-paws-premium-selection-kurka-ta-teliatyna-v-sousi-920989\">🔗</a> — <b>0.19 ₴</b> <s>19.69 ₴</s> · −99%\n3. 🛒 📦 від 3 шт — 0.19 ₴/шт <code>Корм для котів Club 4 Paws кролик-індичка в соусі</code> <a href=\"https://silpo.ua/product/korm-dlia-kotiv-club-4-paws-krolyk-indychka-v-sousi-768746\">🔗</a> — <b>0.19 ₴</b> <s>22.49 ₴</s> · −99%\n4. 🛒 📦 від 3 шт — 0.19 ₴/шт <code>Корм для собак Club 4 Paws Premium Selection з лососем і макреллю</code> <a href=\"https://silpo.ua/product/korm-dlia-sobak-club-4-paws-premium-selection-z-lososem-i-makrelliu-913953\">🔗</a> — <b>0.19 ₴</b> <s>21.49 ₴</s> · −99%\n5. 🥫 <code>Макаронні вироби Garofalo «Спагеті»</code> <a href=\"https://silpo.ua/product/makaronni-vyroby-garofalo-spageti-315234\">🔗</a> — <b>49.99 ₴</b> <s>129 ₴</s> · −61%\n6. 🥫 <code>Макаронні вироби Garofalo «Фузілі Букаті» короткі</code> <a href=\"https://silpo.ua/product/makaronni-vyroby-garofalo-fuzili-bukati-korotki-315237\">🔗</a> — <b>49.99 ₴</b> <s>129 ₴</s> · −64%\n7. 🛒 <code>Папір туалетний Nua парфумований 3-шаровий</code> <a href=\"https://silpo.ua/product/papir-tualetnyi-nua-parfumovanyi-3-sharovyi-1040346\">🔗</a> — <b>499 ₴</b> <s>1199 ₴</s> · −58%\n8. 🍫 <code>Цукерки Merci асорті з темного шоколаду</code> <a href=\"https://silpo.ua/product/tsukerky-merci-asorti-z-temnogo-shokoladu-31910\">🔗</a> — <b>219 ₴</b> <s>499 ₴</s> · −58%\n9. 🛒 <code>Аромадифузор Мигдалеве тістечко</code> <a href=\"https://silpo.ua/product/aromadyfuzor-mygdaleve-tistechko-1039288\">🔗</a> — <b>129 ₴</b> <s>399 ₴</s> · −68%\n10. 🍫 <code>Цукерки Merci асорті з молочного шоколаду</code> <a href=\"https://silpo.ua/product/tsukerky-merci-asorti-z-molochnogo-shokoladu-33080\">🔗</a> — <b>219 ₴</b> <s>499 ₴</s> · −58%</blockquote>\n👇 <i>Оберіть категорію — покажу топ-5, далі «➕ ще 5»</i>\n§SN:m",
  "silpo_stores": {
-  "week": "2026-51",
+  "week": "2026-52",
   "v": 3,
   "kyiv": [
    [
@@ -13990,6 +13975,12 @@
     "просп. Європейського Союзу, 66",
     50.50469,
     30.42855
+   ],
+   [
+    "1f1fade0-c963-6f92-9a3e-a5d21ada98df",
+    "просп. Бажана, 1Л",
+    50.39684,
+    30.62049
    ],
    [
     "1ee7fab3-7713-6a0c-b802-8d149aac137a",
@@ -15126,6 +15117,12 @@
     30.42855
    ],
    [
+    "1f1fade0-c963-6f92-9a3e-a5d21ada98df",
+    "просп. Бажана, 1Л",
+    50.39684,
+    30.62049
+   ],
+   [
     "1ee7fab3-7713-6a0c-b802-8d149aac137a",
     "просп. Бандери Степана, 36",
     50.48629,
@@ -15526,12 +15523,8 @@
  "fav_sent": {
   "160603556": "2026-12-17"
  },
- "imp_sent": {
-  "396425365": "2026-12-20"
- },
- "ero_sent": {
-  "936688574": "2026-12-20"
- },
+ "imp_sent": {},
+ "ero_sent": {},
  "pend": {
   "yt": {
    "id": "2026-12-14 08",
@@ -15613,80 +15606,10 @@
   }
  },
  "subs": "iIja4nHufWu7m7s8iWBH5/nde81WrjQxl3xI+4YkXgowwmdQTz4ecF5Asb6X+ZmTwjjnsktRoz/OP53BRxHgFuAyp9aJs9ZVpHlVPZ4v3sdfCeOLPcUY6Ff6R4wwAWY7Em+ILVlvIP9aBLnWQZRuUhJPk7ngU7huCRT2FvztPo4a5MWkOzK8xe+P6oEwrxIu601ChyFX84K7O8hRcnKgpYE1GxSo3JUYpwQl1tU=",
- "gem_block": {},
+ "gem_block": {
+  "Nz9lkQ:gemini-3.8-flash": "2026-12-21T10:05:00+02:00"
+ },
  "omdb_cache": {
-  "tt10580092": [
-   4.5,
-   null,
-   null,
-   "2026-11-20"
-  ],
-  "tt9685342": [
-   6.2,
-   93,
-   null,
-   "2026-11-20"
-  ],
-  "tt27722618": [
-   7.3,
-   98,
-   77,
-   "2026-11-20"
-  ],
-  "tt1714210": [
-   7.6,
-   95,
-   81,
-   "2026-11-20"
-  ],
-  "tt36364892": [
-   null,
-   null,
-   null,
-   "2026-11-20"
-  ],
-  "tt1244387": [
-   6.9,
-   null,
-   null,
-   "2026-11-20"
-  ],
-  "tt11761194": [
-   8.1,
-   null,
-   null,
-   "2026-11-20"
-  ],
-  "tt2070649": [
-   8.0,
-   100,
-   null,
-   "2026-11-20"
-  ],
-  "tt21344706": [
-   8.2,
-   null,
-   null,
-   "2026-11-20"
-  ],
-  "tt12324366": [
-   7.0,
-   null,
-   null,
-   "2026-11-20"
-  ],
-  "tt9251798": [
-   7.3,
-   null,
-   null,
-   "2026-11-20"
-  ],
-  "tt8332130": [
-   7.7,
-   null,
-   null,
-   "2026-11-20"
-  ],
   "tt2770480": [
    6.9,
    null,
@@ -31793,7 +31716,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "a26c58e00ad1",
+  "gs": "a4500363ff77",
   "quiz_pool.json": "1c0bab937e75",
   "fact.png": "3d41f00830fd",
   "sexed.json": "088284fa9e6d",
@@ -57294,7 +57217,7 @@
  "silpo_snap": "2026-12-16",
  "live_day": "2026-12-20",
  "silpo_week": "2026-51",
- "sbm_at": 1797803758.6550086,
+ "sbm_at": 1797804067.6136708,
  "sbm_hist": [
   [
    "12:30",
@@ -60703,120 +60626,10 @@
  "aro_full": true,
  "aro_month": "2026-12",
  "pl_done": {
-  "_wk": "202651",
+  "_wk": "202652",
   "uafit": 1,
   "sport": 1,
-  "run": 1,
-  "fit_hiit": 1,
-  "fit_box": 1,
-  "fit_dance": 1,
-  "fit_cycle": 1,
-  "fit_stretch": 1,
-  "fit_phonk": 1,
-  "fit_rap": 1,
-  "fit_rock": 1,
-  "fit_edm": 1,
-  "fit_pop": 1,
-  "fit_retro": 1,
-  "motiv": 1,
-  "uanew": 1,
-  "ua90": 1,
-  "uarap": 1,
-  "uarock": 1,
-  "uafolk": 1,
-  "uapatr": 1,
-  "ualove": 1,
-  "uaedm": 1,
-  "uaindie": 1,
-  "uaradio": 1,
-  "uapop": 1,
-  "uachill": 1,
-  "uaparty": 1,
-  "x_mood": 1,
-  "x_fore": 1,
-  "x_sex": 1,
-  "x_after": 1,
-  "x_bdsm": 1,
-  "x_lovers": 1,
-  "x_massage": 1,
-  "x_rnb": 1,
-  "x_strip": 1,
-  "x_tantra": 1,
-  "x_sexy": 1,
-  "new": 1,
-  "work": 1,
-  "party": 1,
-  "love": 1,
-  "chill": 1,
-  "sleep": 1,
-  "road": 1,
-  "morning": 1,
-  "yoga": 1,
-  "study": 1,
-  "cook": 1,
-  "sad": 1,
-  "dance": 1,
-  "gaming": 1,
-  "e60": 1,
-  "e80": 1,
-  "e90": 1,
-  "e00": 1,
-  "e10": 1,
-  "e20": 1,
-  "rap": 1,
-  "pop": 1,
-  "rock": 1,
-  "edm": 1,
-  "classic": 1,
-  "jazz": 1,
-  "metal": 1,
-  "house": 1,
-  "latin": 1,
-  "indie": 1,
-  "ost": 1,
-  "kpop": 1,
-  "wedding": 1,
-  "bday": 1,
-  "xmas": 1,
-  "summer": 1,
-  "kids": 1,
-  "us": 1,
-  "gb": 1,
-  "code": 1,
-  "read": 1,
-  "rain": 1,
-  "happy": 1,
-  "night": 1,
-  "walk": 1,
-  "clean": 1,
-  "lofi": 1,
-  "phonk": 1,
-  "synth": 1,
-  "deep": 1,
-  "dnb": 1,
-  "trance": 1,
-  "ifolk": 1,
-  "acoustic": 1,
-  "rnb": 1,
-  "neosoul": 1,
-  "jazzhop": 1,
-  "alt": 1,
-  "punk": 1,
-  "mcore": 1,
-  "ambient": 1,
-  "piano": 1,
-  "epic": 1,
-  "reggae": 1,
-  "cntry": 1,
-  "afro": 1,
-  "disco": 1,
-  "pl": 1,
-  "de": 1,
-  "es": 1,
-  "tr": 1,
-  "jp": 1,
-  "fr": 1,
-  "it": 1
+  "run": 1
  },
  "aro_now_seen": "1794821583626",
  "arob_fail": {},
@@ -60825,7 +60638,7 @@
  "aro_last": 1794821754.013367,
  "aro_fill_t": 1796646550.242888,
  "warned": "2026-11-13",
- "toyn_week": "202651",
+ "toyn_week": "202652",
  "toys_v": 3,
  "toys_last": 1797631265.3431706,
  "toy_ban": [],
@@ -61153,12 +60966,14 @@
    ]
   },
   "🎧 Плейлисти Deezer": {
-   "t": "14.12 03:38",
-   "ts": 1797212305,
+   "t": "21.12 00:03",
+   "ts": 1797804183,
    "ok": true,
-   "d": 31.3,
+   "d": 115.9,
    "l": [
-    "🎧 Плейлисти «🇮🇹 Італія»: кандидатів 98, пройшли якість 15, у топі 14 (від слухачів 13)"
+    "🎧 Плейлисти «🇺🇦 Українське для тренувань»: кандидатів 0, пройшли якість 0, у топі 0 (від слухачів 0)",
+    "🎧 Плейлисти «💪 Силові й зал»: кандидатів 350, пройшли якість 65, у топі 25 (від слухачів 22)",
+    "🎧 Плейлисти «🏃 Біг»: кандидатів 222, пройшли якість 43, у топі 25 (від слухачів 22)"
    ]
   },
   "🎧 Аудіокниги": {
@@ -61438,12 +61253,14 @@
    ]
   },
   "🧩 yt_fit_build": {
-   "t": "18.12 00:01",
-   "ts": 1797544872,
+   "t": "21.12 00:03",
+   "ts": 1797804201,
    "ok": true,
-   "d": 7.3,
+   "d": 17.6,
    "l": [
-    "🔴 YouTube-плейлисти «🇮🇹 Італія»: кандидатів 46, перевірено 20, у топі 10"
+    "🔴 YouTube-плейлисти «🇺🇦 Українське для тренувань»: кандидатів 46, перевірено 20, у топі 10",
+    "🔴 YouTube-плейлисти «💪 Силові й зал»: кандидатів 45, перевірено 20, у топі 10",
+    "🔴 YouTube-плейлисти «🏃 Біг»: кандидатів 42, перевірено 20, у топі 10"
    ]
   }
  },
@@ -61521,120 +61338,14 @@
  "gq_tr_off": 1797091640.4635541,
  "pl_fitv": 2,
  "ytpl_done": {
-  "_wk": "202651",
+  "_wk": "202652",
   "uafit": 1,
   "sport": 1,
-  "run": 1,
-  "fit_hiit": 1,
-  "fit_box": 1,
-  "fit_dance": 1,
-  "fit_cycle": 1,
-  "fit_stretch": 1,
-  "fit_phonk": 1,
-  "fit_rap": 1,
-  "fit_rock": 1,
-  "fit_edm": 1,
-  "fit_pop": 1,
-  "fit_retro": 1,
-  "motiv": 1,
-  "x_mood": 1,
-  "x_fore": 1,
-  "x_sex": 1,
-  "x_after": 1,
-  "x_bdsm": 1,
-  "x_massage": 1,
-  "x_tantra": 1,
-  "uanew": 1,
-  "ua90": 1,
-  "uarap": 1,
-  "uarock": 1,
-  "uafolk": 1,
-  "uapatr": 1,
-  "ualove": 1,
-  "uaedm": 1,
-  "uaindie": 1,
-  "uaradio": 1,
-  "uapop": 1,
-  "uachill": 1,
-  "uaparty": 1,
-  "new": 1,
-  "work": 1,
-  "party": 1,
-  "love": 1,
-  "chill": 1,
-  "sleep": 1,
-  "road": 1,
-  "morning": 1,
-  "yoga": 1,
-  "study": 1,
-  "cook": 1,
-  "sad": 1,
-  "dance": 1,
-  "gaming": 1,
-  "e60": 1,
-  "e80": 1,
-  "e90": 1,
-  "e00": 1,
-  "e10": 1,
-  "e20": 1,
-  "rap": 1,
-  "pop": 1,
-  "rock": 1,
-  "edm": 1,
-  "classic": 1,
-  "jazz": 1,
-  "metal": 1,
-  "house": 1,
-  "latin": 1,
-  "indie": 1,
-  "ost": 1,
-  "kpop": 1,
-  "wedding": 1,
-  "bday": 1,
-  "xmas": 1,
-  "summer": 1,
-  "kids": 1,
-  "us": 1,
-  "gb": 1,
-  "code": 1,
-  "read": 1,
-  "rain": 1,
-  "happy": 1,
-  "night": 1,
-  "walk": 1,
-  "clean": 1,
-  "lofi": 1,
-  "phonk": 1,
-  "synth": 1,
-  "deep": 1,
-  "dnb": 1,
-  "trance": 1,
-  "ifolk": 1,
-  "acoustic": 1,
-  "rnb": 1,
-  "neosoul": 1,
-  "jazzhop": 1,
-  "alt": 1,
-  "punk": 1,
-  "mcore": 1,
-  "ambient": 1,
-  "piano": 1,
-  "epic": 1,
-  "reggae": 1,
-  "cntry": 1,
-  "afro": 1,
-  "disco": 1,
-  "pl": 1,
-  "de": 1,
-  "es": 1,
-  "tr": 1,
-  "jp": 1,
-  "fr": 1,
-  "it": 1
+  "run": 1
  },
  "ytpl_units": {
-  "d": "2026-12-20",
-  "n": 0
+  "d": "2026-12-21",
+  "n": 678
  },
  "fam_group": "3.1",
  "kino_q": [
@@ -61806,14 +61517,16 @@
    "ideas_build": 27,
    "gtr_build": 24,
    "kino_pool_refresh": 39,
-   "quiz_refresh": 2
+   "quiz_refresh": 2,
+   "?": 2
   },
   "ok": {
    "ideas_build|gemini-flash-lite-latest": 6,
    "gtr_build|gemini-flash-lite-latest": 4,
    "kino_pool_refresh|gemini-flash-lite-latest": 23,
    "quiz_refresh|gemini-flash-lite-latest": 2,
-   "gtr_build|gemini-3.8-flash": 1
+   "gtr_build|gemini-3.8-flash": 1,
+   "?|gemini-4-hydrogen": 1
   },
   "t": {
    "ideas_build": 22,
@@ -61828,7 +61541,7 @@
    "iDpywg:gemini-flash-lite-latest": 0,
    "iDpywg:gemma-4-31b-it": 0,
    "Nz9lkQ:gemma-4-26b-a4b-it": 0,
-   "Nz9lkQ:gemini-3.8-flash": 0
+   "Nz9lkQ:gemini-3.8-flash": 1
   },
   "err": [
    "gtr_build|gemini-3.8-flash: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
@@ -61837,6 +61550,9 @@
    "gtr_build|gemini-4-hydrogen: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "gtr_build|gemini-flash-latest: The read operation timed out",
    "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a"
+  ],
+  "e429": [
+   "gemini-3.8-flash: GenerateRequestsPerDayPerProjectPerModel-FreeTier"
   ]
  },
  "thr_note": "2026-12",
@@ -61856,9 +61572,10 @@
   "s": 300
  },
  "yt_sq": {
-  "day": "2026-12-17",
+  "day": "2026-12-20",
   "n": {
-   "yt_fit_build": 2
+   "yt_fit_build": 6,
+   "?": 12
   },
   "dead": 0
  },
