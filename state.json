@@ -784,7 +784,7 @@
   "t157744",
   "t4598"
  ],
- "gh_beat": "2026-12-20T12:26:01.561320+02:00",
+ "gh_beat": "2026-12-20T12:31:14.290870+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3107,8 +3107,8 @@
    "note": ""
   },
   "🎯 Вікторини": {
-   "at": "20.12 12:26",
-   "ts": 1797762370,
+   "at": "20.12 12:32",
+   "ts": 1797762739,
    "ok": true,
    "note": ""
   },
@@ -3251,10 +3251,10 @@
    "note": "зависло понад 300 с — перервано, пауза 6 год"
   },
   "✨ Ідеї": {
-   "at": "20.12 12:06",
-   "ts": 1797761185,
+   "at": "20.12 12:32",
+   "ts": 1797762736,
    "ok": true,
-   "note": "🎁 Кому завгодно"
+   "note": "🏠 Дім і затишок"
   }
  },
  "kino_ver": 2,
@@ -31759,7 +31759,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "b8f4b9cde02c",
+  "gs": "f8671adc6bf6",
   "quiz_pool.json": "5ff2531d9f59",
   "fact.png": "3d41f00830fd",
   "sexed.json": "088284fa9e6d",
@@ -57133,7 +57133,7 @@
  "silpo_snap": "2026-12-16",
  "live_day": "2026-12-20",
  "silpo_week": "2026-51",
- "sbm_at": 1797762365.03543,
+ "sbm_at": 1797762679.7519662,
  "sbm_hist": [
   [
    "12:30",
@@ -60829,7 +60829,7 @@
   "fr": 1797676924.7458906,
   "col": 1797166128.237835,
   "any": 1797761185.61116,
-  "home": 1797154578.5838077,
+  "home": 1797762736.998733,
   "tech": 1797156063.1433654,
   "kit": 1797157266.233847,
   "chem": 1797158475.6060426,
@@ -60840,7 +60840,7 @@
   "souv": 1797670030.2032504,
   "blk": 1797758524.8439343
  },
- "ideas_t": 1797761167.7371268,
+ "ideas_t": 1797762679.7520945,
  "rz_off": 1797347493.9201365,
  "content_at": 1797758167.8934495,
  "ideas_lim_note": "2026-12-09",
@@ -61159,14 +61159,13 @@
    ]
   },
   "✨ Подарунки й покупки": {
-   "t": "20.12 12:06",
-   "ts": 1797761185,
+   "t": "20.12 12:32",
+   "ts": 1797762736,
    "ok": true,
-   "d": 17.9,
+   "d": 57.2,
    "l": [
-    "Gemini gemini-flash-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILAB",
-    "Gemini gemini-flash-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILAB",
-    "✨ Ідеї «🎁 Кому завгодно»: свіжих 25 (нових 25), в архіві 0 · джерел пошуку 0 · хітів Rozetka 0 · Google-запитів 20 · Gemini (фоновий ключ)"
+    "Gemini gemini-flash-latest: The read operation timed out",
+    "✨ Ідеї «🏠 Дім і затишок»: свіжих 25 (нових 25), в архіві 0 · джерел пошуку 0 · хітів Rozetka 0 · Google-запитів 0 · Gemini (фоновий ключ)"
    ]
   },
   "📏 Розміри брендів": {
@@ -61644,17 +61643,17 @@
   "day": "2026-12-20",
   "n": {},
   "req": {
-   "ideas_build": 25,
+   "ideas_build": 27,
    "gtr_build": 5,
    "kino_pool_refresh": 18
   },
   "ok": {
-   "ideas_build|gemini-flash-lite-latest": 5,
+   "ideas_build|gemini-flash-lite-latest": 6,
    "gtr_build|gemini-flash-lite-latest": 1,
    "kino_pool_refresh|gemini-flash-lite-latest": 3
   },
   "t": {
-   "ideas_build": 6
+   "ideas_build": 7
   },
   "nosearch": 1,
   "q429": {
@@ -61667,12 +61666,12 @@
    "Nz9lkQ:gemma-4-26b-a4b-it": 0
   },
   "err": [
-   "ideas_build|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "ideas_build|gemini-flash-lite-latest: The read operation timed out",
    "ideas_build|gemma-4-31b-it: The read operation timed out",
    "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "ideas_build|gemini-flash-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "ideas_build|gemini-flash-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a"
+   "ideas_build|gemini-flash-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "ideas_build|gemini-flash-latest: The read operation timed out"
   ]
  },
  "thr_note": "2026-12",
