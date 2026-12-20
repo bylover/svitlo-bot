@@ -784,7 +784,7 @@
   "t157744",
   "t4598"
  ],
- "gh_beat": "2026-12-20T19:55:58.927826+02:00",
+ "gh_beat": "2026-12-20T20:01:12.770582+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -872,7 +872,14 @@
   "20.12 00:00 Завтра 2026-12-21 WaitingForSchedule: без відключень"
  ],
  "week_fp": "{\"1\": [], \"2\": [], \"3\": [], \"4\": [], \"5\": [], \"6\": [], \"7\": []}",
- "we_sent": {},
+ "we_sent": {
+  "368433217": "2026-12-20",
+  "396425365": "2026-12-20",
+  "590261825": "2026-12-20",
+  "793378623": "2026-12-20",
+  "936688574": "2026-12-20",
+  "8283670046": "2026-12-20"
+ },
  "tgph": "8d020e91ef2b6894855e405f8973a51da385fca8e1cfd990c9e41c2a32c2",
  "yt_try": "2026-12-07 13",
  "yt_seen": [
@@ -3125,8 +3132,8 @@
    "note": ""
   },
   "кіномэтч": {
-   "at": "20.12 19:56",
-   "ts": 1797789370,
+   "at": "20.12 20:02",
+   "ts": 1797789736,
    "ok": true,
    "note": ""
   },
@@ -3221,8 +3228,8 @@
    "note": "208 постів"
   },
   "🔥 Тренди Google": {
-   "at": "20.12 16:57",
-   "ts": 1797778669,
+   "at": "20.12 20:02",
+   "ts": 1797789730,
    "ok": true,
    "note": "10 у RSS"
   },
@@ -15521,7 +15528,9 @@
  "imp_sent": {
   "396425365": "2026-12-20"
  },
- "ero_sent": {},
+ "ero_sent": {
+  "936688574": "2026-12-20"
+ },
  "pend": {
   "yt": {
    "id": "2026-12-14 08",
@@ -31771,7 +31780,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "4a8b25950198",
+  "gs": "e1017bcb099e",
   "quiz_pool.json": "1c0bab937e75",
   "fact.png": "3d41f00830fd",
   "sexed.json": "088284fa9e6d",
@@ -57122,12 +57131,13 @@
    "O Loveliness! thou spurnest corpses with",
    "Aux loges de balcon, il n'y avait qu'une",
    "Keats died admired only by his personal ",
-   "And I saw it was filled with graves, And"
+   "And I saw it was filled with graves, And",
+   "'Twill query--\"What use to thee, incompl"
   ]
  },
  "ero_book": {
   "160603556": "Women in Love",
-  "936688574": "Song of Songs"
+  "936688574": "Flowers of Evil"
  },
  "prom_day": "2026-12-20",
  "prom_force": false,
@@ -57165,7 +57175,7 @@
  "para_bag": [],
  "para_sent": "2026-12-18",
  "fan_wk": "2026-51",
- "weather": "2026-12-19",
+ "weather": "2026-12-20",
  "prom_i": 0,
  "yt_week": "2026-51",
  "smm_week": "2026-51",
@@ -57179,7 +57189,7 @@
  "silpo_snap": "2026-12-16",
  "live_day": "2026-12-20",
  "silpo_week": "2026-51",
- "sbm_at": 1797789368.917089,
+ "sbm_at": 1797789685.6890612,
  "sbm_hist": [
   [
    "12:30",
@@ -57767,7 +57777,7 @@
   }
  },
  "sbm_grp": {},
- "net_at": 1797788775.0389411,
+ "net_at": 1797789685.6890724,
  "net_asn": {
   "triolan": [
    "13188",
@@ -60719,7 +60729,7 @@
  "aro_sub_s": 5,
  "aro_sub_k": 4,
  "jobs_last": 1797789076.6480215,
- "nmt_last": 1797787861.4826932,
+ "nmt_last": 1797789730.6149905,
  "kino_v": 2,
  "yt_v": 4,
  "toycat_last": 1797789107.2375276,
@@ -60860,7 +60870,7 @@
   "UCb5z8rkQv3jTo14UTC4__dA": "2026-12-14"
  },
  "fest_fail": 1797758771.74616,
- "gtr_at": 1797778579.0658674,
+ "gtr_at": 1797789691.984092,
  "gq_at": 1797784014.6356251,
  "ideas_at": {
   "wife": 1797672732.2677393,
@@ -60920,10 +60930,10 @@
    ]
   },
   "🌐 Мережі провайдерів": {
-   "t": "20.12 19:46",
-   "ts": 1797788778,
+   "t": "20.12 20:01",
+   "ts": 1797789691,
    "ok": true,
-   "d": 3.2,
+   "d": 6.3,
    "l": [
     "Мережі: Triolan ok (AS13188), SunNet ok (AS47889), Київстар ok (AS15895), Воля ok (AS25229), Ланет ok (AS39608), Датагруп ok (AS3326), Укртелеком ok (AS6849), Vodafone ok (AS21497), lifecell ok (AS34058)"
    ]
@@ -61175,14 +61185,12 @@
    ]
   },
   "🔎 Тренди Google": {
-   "t": "20.12 16:57",
-   "ts": 1797778669,
+   "t": "20.12 20:02",
+   "ts": 1797789730,
    "ok": true,
-   "d": 90.5,
+   "d": 38.1,
    "l": [
-    "Gemini gemini-flash-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILAB",
-    "Gemini gemini-flash-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILAB",
-    "🔥 Тренди Google: у RSS 10, нових 9 · за тиждень 455 · в архіві 976 · сфера від ШІ 967, за словами 9"
+    "🔥 Тренди Google: у RSS 10, нових 9 · за тиждень 465 · в архіві 985 · сфера від ШІ 985, за словами 0"
    ]
   },
   "🧵 Threads UA": {
@@ -61369,39 +61377,39 @@
  "net_good": {
   "Triolan": {
    "st": "ok",
-   "at": "20.12 19:46"
+   "at": "20.12 20:01"
   },
   "SunNet": {
    "st": "ok",
-   "at": "20.12 19:46"
+   "at": "20.12 20:01"
   },
   "Київстар": {
    "st": "ok",
-   "at": "20.12 19:46"
+   "at": "20.12 20:01"
   },
   "Воля": {
    "st": "ok",
-   "at": "20.12 19:46"
+   "at": "20.12 20:01"
   },
   "Ланет": {
    "st": "ok",
-   "at": "20.12 19:46"
+   "at": "20.12 20:01"
   },
   "Датагруп": {
    "st": "ok",
-   "at": "20.12 19:46"
+   "at": "20.12 20:01"
   },
   "Укртелеком": {
    "st": "ok",
-   "at": "20.12 19:46"
+   "at": "20.12 20:01"
   },
   "Vodafone": {
    "st": "ok",
-   "at": "20.12 19:46"
+   "at": "20.12 20:01"
   },
   "lifecell": {
    "st": "ok",
-   "at": "20.12 19:46"
+   "at": "20.12 20:01"
   }
  },
  "gq_tr_off": 1797091640.4635541,
@@ -61690,7 +61698,7 @@
   },
   "req": {
    "ideas_build": 27,
-   "gtr_build": 17,
+   "gtr_build": 18,
    "kino_pool_refresh": 33,
    "quiz_refresh": 2
   },
@@ -61698,7 +61706,8 @@
    "ideas_build|gemini-flash-lite-latest": 6,
    "gtr_build|gemini-flash-lite-latest": 3,
    "kino_pool_refresh|gemini-flash-lite-latest": 18,
-   "quiz_refresh|gemini-flash-lite-latest": 2
+   "quiz_refresh|gemini-flash-lite-latest": 2,
+   "gtr_build|gemini-3.8-flash": 1
   },
   "t": {
    "ideas_build": 18,
