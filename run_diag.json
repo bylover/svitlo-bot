@@ -1,133 +1,6 @@
 {
  "runs": [
   {
-   "t": "20.12 00:12",
-   "run": "50546134037",
-   "ev": "workflow_dispatch",
-   "sec": 114,
-   "ok": true,
-   "heavy": [
-    [
-     "секс-освіта",
-     0
-    ],
-    [
-     "вікторина",
-     0
-    ],
-    [
-     "ранковий імпульс",
-     0
-    ],
-    [
-     "музика",
-     5
-    ],
-    [
-     "здоров'я",
-     0
-    ],
-    [
-     "ігри PS5",
-     0
-    ],
-    [
-     "аудіокниги",
-     0
-    ],
-    [
-     "кіномэтч",
-     0
-    ],
-    [
-     "пп-страви",
-     0
-    ],
-    [
-     "фантазія тижня",
-     0
-    ],
-    [
-     "prom.ua",
-     95
-    ]
-   ],
-   "hot": {
-    "prom_top": 94,
-    "prom_offers": 92,
-    "prom_page": 82,
-    "_fetch_deadline": 18,
-    "http_json": 14
-   },
-   "self": {
-    "prom_page": 82,
-    "_fetch_deadline": 18,
-    "prom_offers": 10
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     12
-    ],
-    [
-     "heavy:секс-освіта",
-     12
-    ],
-    [
-     "heavy:вікторина",
-     12
-    ],
-    [
-     "heavy:ранковий імпульс",
-     12
-    ],
-    [
-     "heavy:музика",
-     12
-    ],
-    [
-     "heavy:здоров'я",
-     17
-    ],
-    [
-     "heavy:ігри PS5",
-     17
-    ],
-    [
-     "heavy:аудіокниги",
-     17
-    ],
-    [
-     "heavy:кіномэтч",
-     17
-    ],
-    [
-     "heavy:пп-страви",
-     17
-    ],
-    [
-     "heavy:фантазія тижня",
-     17
-    ],
-    [
-     "heavy:prom.ua",
-     17
-    ],
-    [
-     "tail",
-     111
-    ],
-    [
-     "save",
-     111
-    ]
-   ]
-  },
-  {
    "t": "20.12 00:17",
    "run": "50546641046",
    "ev": "workflow_dispatch",
@@ -6604,6 +6477,56 @@
     [
      "save",
      49
+    ]
+   ]
+  },
+  {
+   "t": "20.12 03:31",
+   "run": "50565247917",
+   "ev": "workflow_dispatch",
+   "sec": 34,
+   "ok": true,
+   "heavy": [
+    [
+     "кіно, пули",
+     25
+    ]
+   ],
+   "hot": {
+    "kino_pool_refresh": 26,
+    "_fetch_deadline": 22,
+    "http_json": 20,
+    "kino_page": 14,
+    "_telegraph_core": 14,
+    "telegraph_page": 14,
+    "review_summaries": 6,
+    "gemini": 6,
+    "_gemini_core": 6
+   },
+   "self": {
+    "_fetch_deadline": 22,
+    "_telegraph_core": 10
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     8
+    ],
+    [
+     "heavy:кіно, пули",
+     8
+    ],
+    [
+     "tail",
+     32
+    ],
+    [
+     "save",
+     32
     ]
    ]
   }
