@@ -1,56 +1,6 @@
 {
  "runs": [
   {
-   "t": "21.12 15:03",
-   "run": "50806144243",
-   "ev": "workflow_dispatch",
-   "sec": 183,
-   "ok": true,
-   "heavy": [
-    [
-     "prom.ua",
-     0
-    ]
-   ],
-   "hot": {
-    "build_silpo": 88,
-    "silpo_get": 88,
-    "silpo_products": 86,
-    "_fetch_deadline": 80,
-    "gtr_build": 78,
-    "http_json": 76,
-    "_gemini_core": 74,
-    "gemini": 74
-   },
-   "self": {
-    "silpo_get": 88,
-    "_fetch_deadline": 80,
-    "_gemini_core": 12
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     91
-    ],
-    [
-     "heavy:prom.ua",
-     91
-    ],
-    [
-     "tail",
-     91
-    ],
-    [
-     "save",
-     179
-    ]
-   ]
-  },
-  {
    "t": "21.12 15:06",
    "run": "50807042776",
    "ev": "workflow_dispatch",
@@ -7176,6 +7126,152 @@
     [
      "save",
      22
+    ]
+   ]
+  },
+  {
+   "t": "21.12 18:25",
+   "run": "50844709436",
+   "ev": "workflow_dispatch",
+   "sec": 233,
+   "ok": true,
+   "heavy": [
+    [
+     "пп-страви",
+     0
+    ],
+    [
+     "фантазія тижня",
+     0
+    ],
+    [
+     "prom.ua",
+     0
+    ],
+    [
+     "youtube канали",
+     0
+    ],
+    [
+     "живий english",
+     0
+    ],
+    [
+     "кіно-категорії",
+     0
+    ],
+    [
+     "youtube для вас",
+     0
+    ],
+    [
+     "режисери",
+     0
+    ],
+    [
+     "smm-інструменти",
+     0
+    ],
+    [
+     "аромати",
+     0
+    ],
+    [
+     "найкращі аромати й догляд",
+     1
+    ],
+    [
+     "кіно, пули",
+     211
+    ]
+   ],
+   "hot": {
+    "kino_pool_refresh": 212,
+    "_fetch_deadline": 204,
+    "http_json": 194,
+    "review_summaries": 174,
+    "_gemini_core": 174,
+    "gemini": 174,
+    "_telegraph_core": 26,
+    "kino_page": 26,
+    "telegraph_page": 26,
+    "http_text": 10,
+    "channel_posts": 10,
+    "emergency_yasno": 8,
+    "emergency_channels": 8,
+    "series_candidates": 6,
+    "kino_candidates": 6
+   },
+   "self": {
+    "_fetch_deadline": 204,
+    "_gemini_core": 12,
+    "_telegraph_core": 10,
+    "pick_titles": 6
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     18
+    ],
+    [
+     "heavy:пп-страви",
+     18
+    ],
+    [
+     "heavy:фантазія тижня",
+     18
+    ],
+    [
+     "heavy:prom.ua",
+     18
+    ],
+    [
+     "heavy:youtube канали",
+     18
+    ],
+    [
+     "heavy:живий english",
+     18
+    ],
+    [
+     "heavy:кіно-категорії",
+     18
+    ],
+    [
+     "heavy:youtube для вас",
+     18
+    ],
+    [
+     "heavy:режисери",
+     18
+    ],
+    [
+     "heavy:smm-інструменти",
+     18
+    ],
+    [
+     "heavy:аромати",
+     18
+    ],
+    [
+     "heavy:найкращі аромати й догляд",
+     18
+    ],
+    [
+     "heavy:кіно, пули",
+     19
+    ],
+    [
+     "tail",
+     230
+    ],
+    [
+     "save",
+     230
     ]
    ]
   }
