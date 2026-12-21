@@ -1,44 +1,6 @@
 {
  "runs": [
   {
-   "t": "21.12 00:28",
-   "run": "50688339312",
-   "ev": "workflow_dispatch",
-   "sec": 146,
-   "ok": true,
-   "heavy": [],
-   "hot": {
-    "pl_build": 122,
-    "_fetch_deadline": 34,
-    "http_json": 30,
-    "yt_fit_build": 10,
-    "_dz": 8,
-    "_ytapi": 8
-   },
-   "self": {
-    "pl_build": 110,
-    "_fetch_deadline": 34
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     143
-    ],
-    [
-     "tail",
-     143
-    ],
-    [
-     "save",
-     143
-    ]
-   ]
-  },
-  {
    "t": "21.12 00:33",
    "run": "50688857384",
    "ev": "workflow_dispatch",
@@ -1744,6 +1706,71 @@
     [
      "save",
      67
+    ]
+   ]
+  },
+  {
+   "t": "21.12 05:07",
+   "run": "50718682512",
+   "ev": "workflow_dispatch",
+   "sec": 54,
+   "ok": true,
+   "heavy": [
+    [
+     "аромати",
+     0
+    ],
+    [
+     "найкращі аромати й догляд",
+     1
+    ],
+    [
+     "кіно, пули",
+     36
+    ]
+   ],
+   "hot": {
+    "_fetch_deadline": 40,
+    "kino_pool_refresh": 36,
+    "http_json": 34,
+    "kino_page": 24,
+    "_telegraph_core": 24,
+    "telegraph_page": 24,
+    "channel_posts": 6,
+    "http_text": 6
+   },
+   "self": {
+    "_fetch_deadline": 40,
+    "_telegraph_core": 10
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     13
+    ],
+    [
+     "heavy:аромати",
+     13
+    ],
+    [
+     "heavy:найкращі аромати й догляд",
+     13
+    ],
+    [
+     "heavy:кіно, пули",
+     15
+    ],
+    [
+     "tail",
+     50
+    ],
+    [
+     "save",
+     50
     ]
    ]
   }
