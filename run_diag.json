@@ -1,55 +1,6 @@
 {
  "runs": [
   {
-   "t": "21.12 20:57",
-   "run": "50874561319",
-   "ev": "workflow_dispatch",
-   "sec": 69,
-   "ok": true,
-   "heavy": [
-    [
-     "найкращі аромати й догляд",
-     1
-    ]
-   ],
-   "hot": {
-    "_fetch_deadline": 68,
-    "jobs_build": 46,
-    "http_text": 44,
-    "_job_rss": 32,
-    "jobs_dirs_build": 26,
-    "http_json": 24,
-    "channel_posts": 12,
-    "emergency_yasno": 12,
-    "emergency_channels": 12
-   },
-   "self": {
-    "_fetch_deadline": 68
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     65
-    ],
-    [
-     "heavy:найкращі аромати й догляд",
-     65
-    ],
-    [
-     "tail",
-     66
-    ],
-    [
-     "save",
-     66
-    ]
-   ]
-  },
-  {
    "t": "21.12 21:03",
    "run": "50875473760",
    "ev": "workflow_dispatch",
@@ -7332,6 +7283,131 @@
     [
      "save",
      116
+    ]
+   ]
+  },
+  {
+   "t": "22.12 00:18",
+   "run": "50912220919",
+   "ev": "workflow_dispatch",
+   "sec": 116,
+   "ok": true,
+   "heavy": [
+    [
+     "вікторина",
+     0
+    ],
+    [
+     "ранковий імпульс",
+     0
+    ],
+    [
+     "музика",
+     3
+    ],
+    [
+     "здоров'я",
+     0
+    ],
+    [
+     "ігри PS5",
+     0
+    ],
+    [
+     "аудіокниги",
+     0
+    ],
+    [
+     "кіномэтч",
+     0
+    ],
+    [
+     "пп-страви",
+     0
+    ],
+    [
+     "фантазія тижня",
+     0
+    ],
+    [
+     "prom.ua",
+     83
+    ]
+   ],
+   "hot": {
+    "prom_top": 84,
+    "prom_offers": 82,
+    "prom_page": 66,
+    "_fetch_deadline": 32,
+    "http_json": 26,
+    "yt_fit_build": 14,
+    "_ytapi": 14,
+    "channel_posts": 6,
+    "emergency_yasno": 6,
+    "emergency_channels": 6,
+    "http_text": 6
+   },
+   "self": {
+    "prom_page": 66,
+    "_fetch_deadline": 32,
+    "prom_offers": 16
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     29
+    ],
+    [
+     "heavy:вікторина",
+     29
+    ],
+    [
+     "heavy:ранковий імпульс",
+     29
+    ],
+    [
+     "heavy:музика",
+     29
+    ],
+    [
+     "heavy:здоров'я",
+     32
+    ],
+    [
+     "heavy:ігри PS5",
+     32
+    ],
+    [
+     "heavy:аудіокниги",
+     32
+    ],
+    [
+     "heavy:кіномэтч",
+     32
+    ],
+    [
+     "heavy:пп-страви",
+     32
+    ],
+    [
+     "heavy:фантазія тижня",
+     32
+    ],
+    [
+     "heavy:prom.ua",
+     32
+    ],
+    [
+     "tail",
+     114
+    ],
+    [
+     "save",
+     114
     ]
    ]
   }
