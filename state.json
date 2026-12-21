@@ -784,7 +784,7 @@
   "t157744",
   "t4598"
  ],
- "gh_beat": "2026-12-21T03:47:08.679107+02:00",
+ "gh_beat": "2026-12-21T03:51:02.134788+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3106,8 +3106,8 @@
    "note": ""
   },
   "🌅 Імпульс / 🕯 класика": {
-   "at": "20.12 23:21",
-   "ts": 1797801671,
+   "at": "21.12 03:52",
+   "ts": 1797817930,
    "ok": true,
    "note": ""
   },
@@ -31717,7 +31717,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "d551dccd2758",
+  "gs": "23b3b0d46c0a",
   "quiz_pool.json": "80e22f7c0e77",
   "fact.png": "3d41f00830fd",
   "sexed.json": "088284fa9e6d",
@@ -60718,7 +60718,11 @@
   "synth": 1,
   "deep": 1,
   "dnb": 1,
-  "trance": 1
+  "trance": 1,
+  "ifolk": 1,
+  "acoustic": 1,
+  "rnb": 1,
+  "neosoul": 1
  },
  "aro_now_seen": "1794821583626",
  "arob_fail": {},
@@ -61055,13 +61059,14 @@
    ]
   },
   "🎧 Плейлисти Deezer": {
-   "t": "21.12 03:48",
-   "ts": 1797817726,
+   "t": "21.12 03:51",
+   "ts": 1797817871,
    "ok": true,
-   "d": 94.5,
+   "d": 7.1,
    "l": [
-    "🎧 Плейлисти «🥁 Drum & bass»: кандидатів 207, пройшли якість 31, у топі 25 (від слухачів 22)",
-    "🎧 Плейлисти «🌀 Транс»: кандидатів 223, пройшли якість 76, у топі 25 (від слухачів 22)"
+    "Deezer пошук «D'Angelo»: 403 <HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HE",
+    "Deezer пошук «Jordan Rakei»: 403 <HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HE",
+    "🎧 Плейлисти «🌿 Neo-soul і соул»: кандидатів 0, пройшли якість 0, у топі 0 (від слухачів 0)"
    ]
   },
   "🎧 Аудіокниги": {
@@ -61143,13 +61148,13 @@
    ]
   },
   "🌅 Імпульс / 🕯 класика": {
-   "t": "14.12 05:38",
-   "ts": 1797219490,
+   "t": "21.12 03:52",
+   "ts": 1797817930,
    "ok": true,
-   "d": 83.7,
+   "d": 56.2,
    "l": [
-    "Gemini gemma-4-31b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n ",
-    "Gemini gemma-4-31b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n "
+    "Gemini gemini-4-hydrogen: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE",
+    "Gemini gemini-4-hydrogen: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE"
    ]
   },
   "❤️ Здоровʼя": {
@@ -61631,7 +61636,8 @@
    "gtr_build": 27,
    "kino_pool_refresh": 39,
    "quiz_refresh": 2,
-   "?": 2
+   "?": 2,
+   "impulse_refresh": 3
   },
   "ok": {
    "ideas_build|gemini-flash-lite-latest": 6,
@@ -61639,7 +61645,8 @@
    "kino_pool_refresh|gemini-flash-lite-latest": 23,
    "quiz_refresh|gemini-flash-lite-latest": 2,
    "gtr_build|gemini-3.8-flash": 1,
-   "?|gemini-4-hydrogen": 1
+   "?|gemini-4-hydrogen": 1,
+   "impulse_refresh|gemini-flash-lite-latest": 1
   },
   "t": {
    "ideas_build": 26,
@@ -61657,12 +61664,12 @@
    "Nz9lkQ:gemini-3.8-flash": 1
   },
   "err": [
-   "gtr_build|gemini-3.8-flash: The read operation timed out",
-   "gtr_build|gemini-4-hydrogen: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "gtr_build|gemini-4-hydrogen: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "gtr_build|gemini-flash-latest: The read operation timed out",
    "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "gtr_build|gemini-4-hydrogen: The read operation timed out"
+   "gtr_build|gemini-4-hydrogen: The read operation timed out",
+   "impulse_refresh|gemini-4-hydrogen: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "impulse_refresh|gemini-4-hydrogen: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a"
   ],
   "e429": [
    "gemini-3.8-flash: GenerateRequestsPerDayPerProjectPerModel-FreeTier",

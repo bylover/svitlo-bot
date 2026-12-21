@@ -1957,6 +1957,53 @@
      105
     ]
    ]
+  },
+  {
+   "t": "21.12 03:52",
+   "run": "50710121309",
+   "ev": "workflow_dispatch",
+   "sec": 73,
+   "ok": true,
+   "heavy": [
+    [
+     "ранковий імпульс",
+     56
+    ]
+   ],
+   "hot": {
+    "_fetch_deadline": 64,
+    "http_json": 62,
+    "gemini": 56,
+    "_gemini_core": 56,
+    "impulse_refresh": 56,
+    "pl_build": 8,
+    "_dz": 6
+   },
+   "self": {
+    "_fetch_deadline": 64
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     15
+    ],
+    [
+     "heavy:ранковий імпульс",
+     15
+    ],
+    [
+     "tail",
+     71
+    ],
+    [
+     "save",
+     71
+    ]
+   ]
   }
  ],
  "hangs": [
