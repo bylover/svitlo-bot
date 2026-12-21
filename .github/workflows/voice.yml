@@ -1,0 +1,34 @@
+name: Voiceover (Reels/Stories)
+on:
+  workflow_dispatch:
+    inputs:
+      chat: { description: "chat id", required: true }
+      text: { description: "text to speak", required: true }
+      voice: { description: "Gemini voice", required: false, default: "Leda" }
+      style: { description: "delivery style", required: false, default: "" }
+      name: { description: "file name", required: false, default: "voiceover" }
+      file_id: { description: "ready WAV file_id (MP3 only)", required: false, default: "" }
+permissions:
+  contents: read
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - name: ffmpeg
+        run: sudo apt-get install -y -qq ffmpeg >/dev/null
+      - name: Speak
+        env:
+          BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
+          GEMINI_KEY: ${{ secrets.GEMINI_KEY }}
+          GEMINI_KEY_BG: ${{ secrets.GEMINI_KEY_BG }}
+          CHAT: ${{ inputs.chat }}
+          TEXT: ${{ inputs.text }}
+          VOICE: ${{ inputs.voice }}
+          STYLE: ${{ inputs.style }}
+          NAME: ${{ inputs.name }}
+          FILE_ID: ${{ inputs.file_id }}
+        run: python voice.py

@@ -5927,6 +5927,8 @@ def rc_ru(have: set, limit: int = 8) -> list:
     return out
 
 
+FANTASY_VOICE = False                                  # 🎧 озвучка фантазії тижня (вимкнено 21.12, текст лишається)
+
 # ---------- 🔥🎧 Фантазія тижня: відверта історія (ШІ) + озвучка українською (Gemini TTS → OGG/voice), раз на тиждень ----------
 def fantasy_refresh(st: dict, now: datetime) -> None:
     wk = f"{now:%G-%V}"
@@ -5940,7 +5942,9 @@ def fantasy_refresh(st: dict, now: datetime) -> None:
     if len(text) < 300:
         print("Фантазія тижня: ШІ не написав історію (ліміт або фільтр) — спробую пізніше"); return
     voice_id = ""
-    try:                                              # 🎧 озвучка: Gemini TTS (PCM 24 кГц) → ffmpeg → OGG/Opus → Telegram (file_id для миттєвої відправки)
+    try:                                              # 🎧 озвучка: Gemini TTS
+        if not FANTASY_VOICE:                         # 21.12: вимкнено — ліміт озвучки Gemini віддаємо 🎙 Озвучці Reels (SMM)
+            raise StopIteration                       # (PCM 24 кГц → ffmpeg → OGG/Opus → Telegram)
         r = None
         for tts_m in ("gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts"):   # актуальні моделі озвучки (жовтень 2026)
             try:
@@ -5962,6 +5966,8 @@ def fantasy_refresh(st: dict, now: datetime) -> None:
             res = tg_multipart("sendVoice", {"chat_id": CHAT_IDS[0], "caption": "🎧 Фантазія тижня — озвучка готова (службове)", "disable_notification": "true"},
                                "voice", "fantasy.ogg", Path(td, "a.ogg").read_bytes(), "audio/ogg")
             voice_id = ((res.get("result") or {}).get("voice") or {}).get("file_id", "")
+    except StopIteration:
+        pass
     except Exception as e:
         print(f"Фантазія тижня (озвучка): {err_text(e)[:80]}")
     try:
