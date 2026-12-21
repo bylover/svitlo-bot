@@ -784,7 +784,7 @@
   "t157744",
   "t4598"
  ],
- "gh_beat": "2026-12-21T04:35:53.784555+02:00",
+ "gh_beat": "2026-12-21T04:40:58.883212+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3166,8 +3166,8 @@
    "note": ""
   },
   "живий english": {
-   "at": "20.12 23:56",
-   "ts": 1797803760,
+   "at": "21.12 04:43",
+   "ts": 1797821013,
    "ok": true,
    "note": ""
   },
@@ -31717,7 +31717,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "ff59c4edeaba",
+  "gs": "4985ac52b310",
   "quiz_pool.json": "80e22f7c0e77",
   "fact.png": "3d41f00830fd",
   "sexed.json": "088284fa9e6d",
@@ -57216,9 +57216,9 @@
   "src": "Cosmopolitan"
  },
  "silpo_snap": "2026-12-16",
- "live_day": "2026-12-20",
+ "live_day": "2026-12-21",
  "silpo_week": "2026-51",
- "sbm_at": 1797820556.7778254,
+ "sbm_at": 1797820863.4255738,
  "sbm_hist": [
   [
    "12:30",
@@ -61322,14 +61322,14 @@
    ]
   },
   "🇬🇧 English": {
-   "t": "20.12 00:48",
-   "ts": 1797720537,
+   "t": "21.12 04:43",
+   "ts": 1797821013,
    "ok": true,
-   "d": 158.3,
+   "d": 146.1,
    "l": [
-    "Gemini gemini-flash-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILAB",
-    "Gemini gemini-flash-latest: The read operation timed out",
-    "Живий English: +21 фраз · idiom 108, phr 190, slang 156, prov 140"
+    "Gemini gemini-4-hydrogen: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE",
+    "Gemini gemini-4-hydrogen: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE",
+    "Живий English: +17 фраз · idiom 109, phr 196, slang 166, prov 140"
    ]
   },
   "🛍 Знижки в ТЦ": {
@@ -61657,7 +61657,8 @@
    "kino_pool_refresh": 39,
    "quiz_refresh": 2,
    "?": 2,
-   "impulse_refresh": 3
+   "impulse_refresh": 3,
+   "en_live_fill": 9
   },
   "ok": {
    "ideas_build|gemini-flash-lite-latest": 6,
@@ -61666,7 +61667,8 @@
    "quiz_refresh|gemini-flash-lite-latest": 2,
    "gtr_build|gemini-3.8-flash": 1,
    "?|gemini-4-hydrogen": 1,
-   "impulse_refresh|gemini-flash-lite-latest": 1
+   "impulse_refresh|gemini-flash-lite-latest": 1,
+   "en_live_fill|gemini-flash-lite-latest": 3
   },
   "t": {
    "ideas_build": 28,
@@ -61684,12 +61686,12 @@
    "Nz9lkQ:gemini-3.8-flash": 1
   },
   "err": [
-   "gtr_build|gemini-4-hydrogen: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "gtr_build|gemini-flash-latest: The read operation timed out",
-   "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "gtr_build|gemini-4-hydrogen: The read operation timed out",
-   "impulse_refresh|gemini-4-hydrogen: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "impulse_refresh|gemini-4-hydrogen: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a"
+   "en_live_fill|gemini-4-hydrogen: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "en_live_fill|gemini-4-hydrogen: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "en_live_fill|gemini-4-hydrogen: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "en_live_fill|gemini-4-hydrogen: The read operation timed out",
+   "en_live_fill|gemini-4-hydrogen: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "en_live_fill|gemini-4-hydrogen: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a"
   ],
   "e429": [
    "gemini-3.8-flash: GenerateRequestsPerDayPerProjectPerModel-FreeTier",
