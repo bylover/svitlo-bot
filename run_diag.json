@@ -1,124 +1,6 @@
 {
  "runs": [
   {
-   "t": "21.12 11:37",
-   "run": "50771393063",
-   "ev": "workflow_dispatch",
-   "sec": 64,
-   "ok": true,
-   "heavy": [
-    [
-     "youtube канали",
-     0
-    ],
-    [
-     "живий english",
-     0
-    ],
-    [
-     "кіно-категорії",
-     0
-    ],
-    [
-     "youtube для вас",
-     0
-    ],
-    [
-     "режисери",
-     0
-    ],
-    [
-     "smm-інструменти",
-     0
-    ],
-    [
-     "аромати",
-     0
-    ],
-    [
-     "найкращі аромати й догляд",
-     1
-    ],
-    [
-     "кіно, пули",
-     49
-    ]
-   ],
-   "hot": {
-    "kino_pool_refresh": 50,
-    "_fetch_deadline": 36,
-    "http_json": 32,
-    "_telegraph_core": 28,
-    "telegraph_page": 28,
-    "kino_page": 28,
-    "review_summaries": 10,
-    "_gemini_core": 10,
-    "gemini": 10,
-    "fill": 8,
-    "pick_titles": 8,
-    "kino_candidates": 8
-   },
-   "self": {
-    "_fetch_deadline": 36,
-    "_telegraph_core": 16,
-    "pick_titles": 8
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     11
-    ],
-    [
-     "heavy:youtube канали",
-     11
-    ],
-    [
-     "heavy:живий english",
-     11
-    ],
-    [
-     "heavy:кіно-категорії",
-     11
-    ],
-    [
-     "heavy:youtube для вас",
-     11
-    ],
-    [
-     "heavy:режисери",
-     11
-    ],
-    [
-     "heavy:smm-інструменти",
-     11
-    ],
-    [
-     "heavy:аромати",
-     11
-    ],
-    [
-     "heavy:найкращі аромати й догляд",
-     11
-    ],
-    [
-     "heavy:кіно, пули",
-     12
-    ],
-    [
-     "tail",
-     60
-    ],
-    [
-     "save",
-     60
-    ]
-   ]
-  },
-  {
    "t": "21.12 11:41",
    "run": "50772249878",
    "ev": "workflow_dispatch",
@@ -6950,6 +6832,56 @@
     [
      "save",
      64
+    ]
+   ]
+  },
+  {
+   "t": "21.12 15:03",
+   "run": "50806144243",
+   "ev": "workflow_dispatch",
+   "sec": 183,
+   "ok": true,
+   "heavy": [
+    [
+     "prom.ua",
+     0
+    ]
+   ],
+   "hot": {
+    "build_silpo": 88,
+    "silpo_get": 88,
+    "silpo_products": 86,
+    "_fetch_deadline": 80,
+    "gtr_build": 78,
+    "http_json": 76,
+    "_gemini_core": 74,
+    "gemini": 74
+   },
+   "self": {
+    "silpo_get": 88,
+    "_fetch_deadline": 80,
+    "_gemini_core": 12
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     91
+    ],
+    [
+     "heavy:prom.ua",
+     91
+    ],
+    [
+     "tail",
+     91
+    ],
+    [
+     "save",
+     179
     ]
    ]
   }
