@@ -8,6 +8,7 @@ on:
       style: { description: "delivery style", required: false, default: "" }
       name: { description: "file name", required: false, default: "voiceover" }
       file_id: { description: "ready WAV file_id (MP3 only)", required: false, default: "" }
+      demo: { description: "1 = record voice/style demos", required: false, default: "0" }
 permissions:
   contents: read
 jobs:
@@ -31,4 +32,8 @@ jobs:
           STYLE: ${{ inputs.style }}
           NAME: ${{ inputs.name }}
           FILE_ID: ${{ inputs.file_id }}
+          DEMO: ${{ inputs.demo }}
+          SYNC_URL: ${{ secrets.SYNC_URL }}
+          SYNC_KEY: ${{ secrets.SYNC_KEY }}
+          CHAT_ID: ${{ secrets.CHAT_ID }}
         run: python voice.py

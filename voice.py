@@ -1,5 +1,5 @@
 """🎙 Озвучка для Reels/Stories (довгі тексти): Gemini 3.8 TTS → WAV + MP3 → Telegram. Запуск — з бота (voice.yml)."""
-import base64, json, os, struct, subprocess, tempfile, time, urllib.request, urllib.error
+import base64, json, os, struct, subprocess, tempfile, time, urllib.parse, urllib.request, urllib.error
 from pathlib import Path
 
 BOT = os.environ["BOT_TOKEN"]; CHAT = os.environ["CHAT"]
@@ -65,7 +65,50 @@ def tg_file(fid):                                     # готовий WAV з ч
         return r.read()
 
 
+DEMO_TEXT = "Hi gorgeous! This little serum is my new morning ritual. Glowing skin in seconds. Tap the link and try it today."
+DEMO_VOICES = ["Leda", "Aoede", "Sulafat", "Despina", "Puck", "Achird"]
+DEMO_STYLES = {"ugc": "Casual, warm, friendly beauty creator talking to her followers, natural smile in the voice, relaxed conversational pace, not salesy",
+               "prem": "Calm, elegant, confident luxury beauty brand voiceover, unhurried pace, soft emphasis on key words",
+               "ener": "Energetic, upbeat ad read, lively and excited but natural, clear confident call to action",
+               "soft": "Soft, gentle, intimate, close to the microphone, almost whispering, slow and soothing"}
+ACC = "Native American English speaker with a natural Southern California accent"
+
+
+def demo():                                           # ▶️ демо голосів і стилів: озвучуємо раз, зберігаємо file_id у боті (ліміт далі не витрачається)
+    global TEXT, VOICE, STYLE
+    sync, skey, admin = os.environ["SYNC_URL"], os.environ["SYNC_KEY"], os.environ["CHAT_ID"]
+    q = urllib.parse.quote(skey)
+    try:
+        with urllib.request.urlopen(f"{sync}/fileget?key={q}&name=vo_demo.json", timeout=30) as r:
+            have = json.loads(r.read() or b"{}") or {}
+    except Exception:
+        have = {}
+    todo = [(f"v:{v}", v, DEMO_STYLES["ugc"]) for v in DEMO_VOICES] + [(f"s:{k}", "Leda", st) for k, st in DEMO_STYLES.items()]
+    for key, v, st in todo:
+        if have.get(key):
+            continue
+        TEXT, VOICE, STYLE = DEMO_TEXT, v, f"{st}. {ACC}"
+        try:
+            wav, _ = tts()
+        except Exception as e:
+            print("demo stop:", key, e); break
+        td = tempfile.mkdtemp(); w, o = Path(td, "a.wav"), Path(td, "a.ogg"); w.write_bytes(wav)
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(w), "-c:a", "libopus", "-b:a", "48k", str(o)], check=True)
+        res = tg("sendVoice", {"chat_id": admin, "disable_notification": "true"}, {"voice": ("demo.ogg", o.read_bytes(), "audio/ogg")})
+        have[key] = res["result"]["voice"]["file_id"]
+        try:
+            tg("deleteMessage", {"chat_id": admin, "message_id": res["result"]["message_id"]})
+        except Exception:
+            pass
+        req = urllib.request.Request(f"{sync}/filepush?key={q}", data=json.dumps({"name": "vo_demo.json", "json": have}).encode(), headers={"Content-Type": "application/json"})
+        urllib.request.urlopen(req, timeout=30).read()
+        print("demo ok", key)
+    print("demo:", len(have), "/", len(todo))
+
+
 def main():
+    if os.environ.get("DEMO") == "1":
+        return demo()
     if FILE_ID:
         wav, model = tg_file(FILE_ID), "file"
         return finish(wav, model, mp3_only=True)
