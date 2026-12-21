@@ -1,46 +1,6 @@
 {
  "runs": [
   {
-   "t": "21.12 21:03",
-   "run": "50875473760",
-   "ev": "workflow_dispatch",
-   "sec": 129,
-   "ok": true,
-   "heavy": [],
-   "hot": {
-    "_fetch_deadline": 126,
-    "http_json": 112,
-    "gtr_build": 102,
-    "gemini": 94,
-    "_gemini_core": 94,
-    "emergency_channels": 14,
-    "emergency_yasno": 14,
-    "channel_posts": 14,
-    "http_text": 14
-   },
-   "self": {
-    "_fetch_deadline": 126
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     125
-    ],
-    [
-     "tail",
-     125
-    ],
-    [
-     "save",
-     127
-    ]
-   ]
-  },
-  {
    "t": "21.12 21:06",
    "run": "50876431691",
    "ev": "workflow_dispatch",
@@ -7408,6 +7368,123 @@
     [
      "save",
      114
+    ]
+   ]
+  },
+  {
+   "t": "22.12 00:23",
+   "run": "50913146890",
+   "ev": "workflow_dispatch",
+   "sec": 131,
+   "ok": true,
+   "heavy": [
+    [
+     "ранковий імпульс",
+     0
+    ],
+    [
+     "музика",
+     4
+    ],
+    [
+     "здоров'я",
+     0
+    ],
+    [
+     "ігри PS5",
+     0
+    ],
+    [
+     "аудіокниги",
+     0
+    ],
+    [
+     "кіномэтч",
+     0
+    ],
+    [
+     "пп-страви",
+     0
+    ],
+    [
+     "фантазія тижня",
+     0
+    ],
+    [
+     "prom.ua",
+     88
+    ]
+   ],
+   "hot": {
+    "prom_top": 88,
+    "prom_offers": 86,
+    "prom_page": 74,
+    "_fetch_deadline": 40,
+    "http_json": 34,
+    "yt_fit_build": 16,
+    "_ytapi": 14,
+    "emergency_yasno": 6,
+    "channel_posts": 6,
+    "http_text": 6,
+    "emergency_channels": 6
+   },
+   "self": {
+    "prom_page": 74,
+    "_fetch_deadline": 40,
+    "prom_offers": 10
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     35
+    ],
+    [
+     "heavy:ранковий імпульс",
+     35
+    ],
+    [
+     "heavy:музика",
+     35
+    ],
+    [
+     "heavy:здоров'я",
+     40
+    ],
+    [
+     "heavy:ігри PS5",
+     40
+    ],
+    [
+     "heavy:аудіокниги",
+     40
+    ],
+    [
+     "heavy:кіномэтч",
+     40
+    ],
+    [
+     "heavy:пп-страви",
+     40
+    ],
+    [
+     "heavy:фантазія тижня",
+     40
+    ],
+    [
+     "heavy:prom.ua",
+     40
+    ],
+    [
+     "tail",
+     127
+    ],
+    [
+     "save",
+     127
     ]
    ]
   }
