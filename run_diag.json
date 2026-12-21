@@ -1,44 +1,6 @@
 {
  "runs": [
   {
-   "t": "21.12 00:08",
-   "run": "50686181752",
-   "ev": "workflow_dispatch",
-   "sec": 155,
-   "ok": true,
-   "heavy": [],
-   "hot": {
-    "pl_build": 126,
-    "_fetch_deadline": 36,
-    "http_json": 34,
-    "yt_fit_build": 16,
-    "_ytapi": 12,
-    "_dz": 8
-   },
-   "self": {
-    "pl_build": 114,
-    "_fetch_deadline": 36
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     152
-    ],
-    [
-     "tail",
-     152
-    ],
-    [
-     "save",
-     152
-    ]
-   ]
-  },
-  {
    "t": "21.12 00:13",
    "run": "50686733823",
    "ev": "workflow_dispatch",
@@ -1586,6 +1548,58 @@
     [
      "save",
      160
+    ]
+   ]
+  },
+  {
+   "t": "21.12 04:46",
+   "run": "50716462384",
+   "ev": "workflow_dispatch",
+   "sec": 40,
+   "ok": true,
+   "heavy": [
+    [
+     "кіно-категорії",
+     0
+    ],
+    [
+     "youtube для вас",
+     20
+    ]
+   ],
+   "hot": {
+    "_fetch_deadline": 38,
+    "http_json": 34,
+    "yt_foryou": 20,
+    "emergency_yasno": 6
+   },
+   "self": {
+    "_fetch_deadline": 38
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     17
+    ],
+    [
+     "heavy:кіно-категорії",
+     17
+    ],
+    [
+     "heavy:youtube для вас",
+     17
+    ],
+    [
+     "tail",
+     37
+    ],
+    [
+     "save",
+     37
     ]
    ]
   }
