@@ -1,53 +1,6 @@
 {
  "runs": [
   {
-   "t": "21.12 08:57",
-   "run": "50746881902",
-   "ev": "workflow_dispatch",
-   "sec": 63,
-   "ok": true,
-   "heavy": [
-    [
-     "секс-освіта",
-     0
-    ]
-   ],
-   "hot": {
-    "_fetch_deadline": 62,
-    "jobs_build": 48,
-    "http_text": 38,
-    "_job_rss": 32,
-    "jobs_dirs_build": 28,
-    "http_json": 24,
-    "channel_posts": 6
-   },
-   "self": {
-    "_fetch_deadline": 62
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     61
-    ],
-    [
-     "heavy:секс-освіта",
-     61
-    ],
-    [
-     "tail",
-     61
-    ],
-    [
-     "save",
-     61
-    ]
-   ]
-  },
-  {
    "t": "21.12 09:01",
    "run": "50747554007",
    "ev": "workflow_dispatch",
@@ -7278,6 +7231,53 @@
     [
      "save",
      24
+    ]
+   ]
+  },
+  {
+   "t": "21.12 12:22",
+   "run": "50779156251",
+   "ev": "workflow_dispatch",
+   "sec": 93,
+   "ok": true,
+   "heavy": [
+    [
+     "фільми 18+",
+     0
+    ]
+   ],
+   "hot": {
+    "_fetch_deadline": 88,
+    "http_json": 82,
+    "ideas_build": 76,
+    "gemini": 76,
+    "_gemini_core": 76,
+    "http_text": 6,
+    "channel_posts": 6
+   },
+   "self": {
+    "_fetch_deadline": 88
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     90
+    ],
+    [
+     "heavy:фільми 18+",
+     90
+    ],
+    [
+     "tail",
+     90
+    ],
+    [
+     "save",
+     90
     ]
    ]
   }
