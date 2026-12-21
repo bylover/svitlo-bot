@@ -1,52 +1,6 @@
 {
  "runs": [
   {
-   "t": "20.12 23:37",
-   "run": "50683076121",
-   "ev": "workflow_dispatch",
-   "sec": 86,
-   "ok": true,
-   "heavy": [
-    [
-     "пп-страви",
-     0
-    ]
-   ],
-   "hot": {
-    "collect_content": 66,
-    "_fetch_deadline": 50,
-    "http_text": 32,
-    "http_json": 18,
-    "emergency_yasno": 6
-   },
-   "self": {
-    "_fetch_deadline": 50,
-    "collect_content": 32
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     83
-    ],
-    [
-     "heavy:пп-страви",
-     83
-    ],
-    [
-     "tail",
-     83
-    ],
-    [
-     "save",
-     83
-    ]
-   ]
-  },
-  {
    "t": "20.12 23:41",
    "run": "50683585538",
    "ev": "workflow_dispatch",
@@ -1839,6 +1793,42 @@
     [
      "save",
      140
+    ]
+   ]
+  },
+  {
+   "t": "21.12 04:18",
+   "run": "50712999127",
+   "ev": "workflow_dispatch",
+   "sec": 138,
+   "ok": true,
+   "heavy": [],
+   "hot": {
+    "pl_build": 126,
+    "_fetch_deadline": 22,
+    "http_json": 18,
+    "_dz": 12
+   },
+   "self": {
+    "pl_build": 110,
+    "_fetch_deadline": 22
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     137
+    ],
+    [
+     "tail",
+     137
+    ],
+    [
+     "save",
+     137
     ]
    ]
   }
