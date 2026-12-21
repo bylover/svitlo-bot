@@ -130,7 +130,7 @@ def finish(wav, model, mp3_only=False):
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(w), "-ar", "44100", "-b:a", "192k", str(m)], check=True)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(w), "-c:a", "libopus", "-b:a", "48k", str(o)], check=True)
     sec = (len(wav) - 44) / 48000
-    cap = f"🎙 {VOICE} · {int(sec // 60)}:{int(sec % 60):02d} · для CapCut: WAV (без втрат) або MP3"
+    cap = f"🎙 {VOICE} · {int(sec // 60)}:{int(sec % 60):02d}" + (" · запасна модель (основна вичерпала денний ліміт)" if "lite" in model else "") + " · для CapCut: WAV (без втрат) або MP3"
     tg("sendVoice", {"chat_id": CHAT, "caption": "▶️ Прослухати"}, {"voice": ("preview.ogg", o.read_bytes(), "audio/ogg")})
     if not mp3_only:
         tg("sendDocument", {"chat_id": CHAT, "caption": cap}, {"document": (f"{NAME}.wav", wav, "audio/wav")})
