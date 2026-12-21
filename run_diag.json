@@ -1,63 +1,6 @@
 {
  "runs": [
   {
-   "t": "21.12 14:01",
-   "run": "50795871749",
-   "ev": "workflow_dispatch",
-   "sec": 42,
-   "ok": true,
-   "heavy": [
-    [
-     "кіно, пули",
-     0
-    ],
-    [
-     "фільми 18+",
-     23
-    ]
-   ],
-   "hot": {
-    "_fetch_deadline": 40,
-    "http_json": 34,
-    "x18_refresh": 22,
-    "stash_gql": 18,
-    "stash_scenes": 18,
-    "emergency_channels": 6,
-    "http_text": 6,
-    "emergency_yasno": 6,
-    "channel_posts": 6
-   },
-   "self": {
-    "_fetch_deadline": 40
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     17
-    ],
-    [
-     "heavy:кіно, пули",
-     17
-    ],
-    [
-     "heavy:фільми 18+",
-     17
-    ],
-    [
-     "tail",
-     39
-    ],
-    [
-     "save",
-     39
-    ]
-   ]
-  },
-  {
    "t": "21.12 14:06",
    "run": "50796718185",
    "ev": "workflow_dispatch",
@@ -7153,6 +7096,76 @@
     [
      "save",
      91
+    ]
+   ]
+  },
+  {
+   "t": "21.12 17:24",
+   "run": "50832661254",
+   "ev": "workflow_dispatch",
+   "sec": 230,
+   "ok": true,
+   "heavy": [
+    [
+     "аромати",
+     0
+    ],
+    [
+     "найкращі аромати й догляд",
+     1
+    ],
+    [
+     "кіно, пули",
+     216
+    ]
+   ],
+   "hot": {
+    "kino_pool_refresh": 216,
+    "_fetch_deadline": 156,
+    "http_json": 152,
+    "review_summaries": 144,
+    "_gemini_core": 144,
+    "gemini": 144,
+    "kino_page": 62,
+    "_telegraph_core": 62,
+    "telegraph_page": 62,
+    "fill": 6,
+    "pick_titles": 6,
+    "kino_candidates": 6
+   },
+   "self": {
+    "_fetch_deadline": 156,
+    "_telegraph_core": 62,
+    "_gemini_core": 6
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     11
+    ],
+    [
+     "heavy:аромати",
+     11
+    ],
+    [
+     "heavy:найкращі аромати й догляд",
+     11
+    ],
+    [
+     "heavy:кіно, пули",
+     12
+    ],
+    [
+     "tail",
+     227
+    ],
+    [
+     "save",
+     227
     ]
    ]
   }
