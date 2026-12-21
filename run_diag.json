@@ -1,42 +1,6 @@
 {
  "runs": [
   {
-   "t": "21.12 02:37",
-   "run": "50701840519",
-   "ev": "workflow_dispatch",
-   "sec": 108,
-   "ok": true,
-   "heavy": [],
-   "hot": {
-    "pl_build": 98,
-    "_fetch_deadline": 16,
-    "http_json": 14,
-    "_dz": 6
-   },
-   "self": {
-    "pl_build": 90,
-    "_fetch_deadline": 16
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     107
-    ],
-    [
-     "tail",
-     107
-    ],
-    [
-     "save",
-     107
-    ]
-   ]
-  },
-  {
    "t": "21.12 02:42",
    "run": "50702400173",
    "ev": "workflow_dispatch",
@@ -2319,6 +2283,57 @@
     [
      "save",
      112
+    ]
+   ]
+  },
+  {
+   "t": "21.12 07:03",
+   "run": "50731990829",
+   "ev": "workflow_dispatch",
+   "sec": 162,
+   "ok": true,
+   "heavy": [
+    [
+     "кіно, пули",
+     74
+    ]
+   ],
+   "hot": {
+    "kino_pool_refresh": 74,
+    "build_silpo": 74,
+    "silpo_get": 72,
+    "silpo_products": 70,
+    "telegraph_page": 64,
+    "kino_page": 64,
+    "_telegraph_core": 64,
+    "_fetch_deadline": 24,
+    "http_json": 20
+   },
+   "self": {
+    "silpo_get": 72,
+    "_telegraph_core": 60,
+    "_fetch_deadline": 24
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     10
+    ],
+    [
+     "heavy:кіно, пули",
+     10
+    ],
+    [
+     "tail",
+     85
+    ],
+    [
+     "save",
+     159
     ]
    ]
   }
