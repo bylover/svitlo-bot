@@ -71,6 +71,7 @@ DEMO_STYLES = {"ugc": "Casual, warm, friendly beauty creator talking to her foll
                "prem": "Calm, elegant, confident luxury beauty brand voiceover, unhurried pace, soft emphasis on key words",
                "ener": "Energetic, upbeat ad read, lively and excited but natural, clear confident call to action",
                "soft": "Soft, gentle, intimate, close to the microphone, almost whispering, slow and soothing"}
+UA = {"User-Agent": "Mozilla/5.0 (svitlo-bot voice)"}
 ACC = "Native American English speaker with a natural Southern California accent"
 
 
@@ -79,7 +80,7 @@ def demo():                                           # ▶️ демо голо
     sync, skey, admin = os.environ["SYNC_URL"], os.environ["SYNC_KEY"], os.environ["CHAT_ID"]
     q = urllib.parse.quote(skey)
     try:
-        with urllib.request.urlopen(f"{sync}/fileget?key={q}&name=vo_demo.json", timeout=30) as r:
+        with urllib.request.urlopen(urllib.request.Request(f"{sync}/fileget?key={q}&name=vo_demo.json", headers=UA), timeout=30) as r:
             have = json.loads(r.read() or b"{}") or {}
     except Exception:
         have = {}
@@ -100,7 +101,7 @@ def demo():                                           # ▶️ демо голо
             tg("deleteMessage", {"chat_id": admin, "message_id": res["result"]["message_id"]})
         except Exception:
             pass
-        req = urllib.request.Request(f"{sync}/filepush?key={q}", data=json.dumps({"name": "vo_demo.json", "json": have}).encode(), headers={"Content-Type": "application/json"})
+        req = urllib.request.Request(f"{sync}/filepush?key={q}", data=json.dumps({"name": "vo_demo.json", "json": have}).encode(), headers={"Content-Type": "application/json", **UA})
         urllib.request.urlopen(req, timeout=30).read()
         print("demo ok", key)
     print("demo:", len(have), "/", len(todo))
