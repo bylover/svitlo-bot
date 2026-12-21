@@ -1,52 +1,6 @@
 {
  "runs": [
   {
-   "t": "20.12 23:52",
-   "run": "50684637033",
-   "ev": "workflow_dispatch",
-   "sec": 66,
-   "ok": true,
-   "heavy": [
-    [
-     "youtube канали",
-     0
-    ]
-   ],
-   "hot": {
-    "_fetch_deadline": 64,
-    "jobs_build": 48,
-    "http_text": 38,
-    "_job_rss": 34,
-    "jobs_dirs_build": 28,
-    "http_json": 26
-   },
-   "self": {
-    "_fetch_deadline": 64
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     62
-    ],
-    [
-     "heavy:youtube канали",
-     62
-    ],
-    [
-     "tail",
-     62
-    ],
-    [
-     "save",
-     62
-    ]
-   ]
-  },
-  {
    "t": "20.12 23:57",
    "run": "50685148270",
    "ev": "workflow_dispatch",
@@ -1647,6 +1601,53 @@
     [
      "save",
      114
+    ]
+   ]
+  },
+  {
+   "t": "21.12 04:32",
+   "run": "50714744545",
+   "ev": "workflow_dispatch",
+   "sec": 116,
+   "ok": true,
+   "heavy": [
+    [
+     "prom.ua",
+     93
+    ]
+   ],
+   "hot": {
+    "prom_top": 94,
+    "prom_offers": 92,
+    "prom_page": 78,
+    "_fetch_deadline": 20,
+    "http_json": 16
+   },
+   "self": {
+    "prom_page": 78,
+    "_fetch_deadline": 20,
+    "prom_offers": 14
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     20
+    ],
+    [
+     "heavy:prom.ua",
+     20
+    ],
+    [
+     "tail",
+     113
+    ],
+    [
+     "save",
+     113
     ]
    ]
   }
