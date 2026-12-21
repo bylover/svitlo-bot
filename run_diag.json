@@ -1,42 +1,6 @@
 {
  "runs": [
   {
-   "t": "21.12 01:12",
-   "run": "50692961815",
-   "ev": "workflow_dispatch",
-   "sec": 119,
-   "ok": true,
-   "heavy": [],
-   "hot": {
-    "pl_build": 110,
-    "_fetch_deadline": 18,
-    "http_json": 16,
-    "_dz": 12
-   },
-   "self": {
-    "pl_build": 96,
-    "_fetch_deadline": 18
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     117
-    ],
-    [
-     "tail",
-     117
-    ],
-    [
-     "save",
-     117
-    ]
-   ]
-  },
-  {
    "t": "21.12 01:18",
    "run": "50693484656",
    "ev": "workflow_dispatch",
@@ -1960,6 +1924,53 @@
     [
      "save",
      106
+    ]
+   ]
+  },
+  {
+   "t": "21.12 06:17",
+   "run": "50726768526",
+   "ev": "workflow_dispatch",
+   "sec": 114,
+   "ok": true,
+   "heavy": [
+    [
+     "prom.ua",
+     93
+    ]
+   ],
+   "hot": {
+    "prom_top": 92,
+    "prom_offers": 90,
+    "prom_page": 82,
+    "_fetch_deadline": 20,
+    "http_json": 16
+   },
+   "self": {
+    "prom_page": 82,
+    "_fetch_deadline": 20,
+    "prom_offers": 8
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     16
+    ],
+    [
+     "heavy:prom.ua",
+     16
+    ],
+    [
+     "tail",
+     109
+    ],
+    [
+     "save",
+     109
     ]
    ]
   }
