@@ -7496,26 +7496,26 @@
    ]
   },
   {
-   "t": "21.12 11:56",
-   "run": "50773969227",
+   "t": "21.12 12:00",
+   "run": "50774820389",
    "ev": "workflow_dispatch",
-   "sec": 312,
+   "sec": 187,
    "ok": true,
    "heavy": [],
    "hot": {
-    "_fetch_deadline": 268,
-    "collect_content": 188,
-    "http_text": 150,
-    "http_json": 122,
-    "gtr_build": 108,
-    "gemini": 104,
-    "_gemini_core": 104,
-    "channel_posts": 6
+    "_fetch_deadline": 140,
+    "http_json": 104,
+    "_gemini_core": 100,
+    "gemini": 100,
+    "ideas_build": 78,
+    "collect_content": 70,
+    "http_text": 36,
+    "gtr_build": 24
    },
    "self": {
-    "_fetch_deadline": 268,
-    "collect_content": 32,
-    "_gemini_core": 8
+    "_fetch_deadline": 140,
+    "collect_content": 28,
+    "_gemini_core": 16
    },
    "ph": [
     [
@@ -7524,15 +7524,15 @@
     ],
     [
      "pre-heavy",
-     310
+     185
     ],
     [
      "tail",
-     310
+     185
     ],
     [
      "save",
-     310
+     185
     ]
    ]
   }
