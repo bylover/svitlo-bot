@@ -786,7 +786,7 @@
   "t157744",
   "t4598"
  ],
- "gh_beat": "2026-12-22T00:50:59.930872+02:00",
+ "gh_beat": "2026-12-22T00:56:02.635643+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -797,11 +797,11 @@
   "groups": [
    "GPV3.1"
   ],
-  "updated": "00:32 22.12.2026",
+  "updated": "00:49 22.12.2026",
   "emergency": false,
   "city_emergency": false,
   "city_text": "Повідомити про аварійні ситуації",
-  "checked": "2026-12-22T00:43:20.852258+02:00",
+  "checked": "2026-12-22T00:53:21.010048+02:00",
   "street_vi": 0,
   "planned": false
  },
@@ -3158,14 +3158,14 @@
    "note": ""
   },
   "prom.ua": {
-   "at": "22.12 00:52",
-   "ts": 1797893550,
+   "at": "22.12 00:56",
+   "ts": 1797893803,
    "ok": true,
    "note": ""
   },
   "фантазія тижня": {
-   "at": "22.12 00:51",
-   "ts": 1797893467,
+   "at": "22.12 00:56",
+   "ts": 1797893803,
    "ok": true,
    "note": ""
   },
@@ -3182,14 +3182,14 @@
    "note": ""
   },
   "youtube канали": {
-   "at": "21.12 23:56",
-   "ts": 1797890178,
+   "at": "22.12 00:56",
+   "ts": 1797893803,
    "ok": true,
    "note": ""
   },
   "живий english": {
-   "at": "21.12 23:56",
-   "ts": 1797890175,
+   "at": "22.12 00:59",
+   "ts": 1797893963,
    "ok": true,
    "note": ""
   },
@@ -15664,7 +15664,10 @@
   }
  },
  "subs": "iIja4nHufWu7m7s8iWBH5/nde81WrjQxl3xI+4YkXgowwmdQTz4ecF5Asb6X+ZmTwjjnsktRoz/OP53BRxHgFuAyp9aJs9ZVpHlVPZ4v3sdfCeOLPcUY6Ff6R4wwAWY7Em+ILVlvIP9aBLnWQZRuUhJPk7ngU7huCRT2FvztPo4a5MWkOzK8xe+P6oEwrxIu601ChyFX84K7O8hRcnKgpYE1GxSo3JUYpwQl1tU=",
- "gem_block": {},
+ "gem_block": {
+  "Nz9lkQ:gemini-flash-latest": "2026-12-22T10:05:00+02:00",
+  "Nz9lkQ:gemini-3.8-flash": "2026-12-22T10:05:00+02:00"
+ },
  "omdb_cache": {
   "tt27503384": [
    7.9,
@@ -31856,7 +31859,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "cf373eacdc9f",
+  "gs": "882c52287860",
   "quiz_pool.json": "fd3a15a8f6ff",
   "fact.png": "3d41f00830fd",
   "sexed.json": "ef277d7b10cf",
@@ -57561,9 +57564,9 @@
   "src": "Cosmopolitan"
  },
  "silpo_snap": "2026-12-16",
- "live_day": "2026-12-21",
+ "live_day": "2026-12-22",
  "silpo_week": "2026-51",
- "sbm_at": 1797893463.1207135,
+ "sbm_at": 1797893765.5843527,
  "sbm_hist": [
   [
    "12:30",
@@ -61102,7 +61105,7 @@
  "arob_v": 2,
  "aro_sub_s": 5,
  "aro_sub_k": 4,
- "jobs_last": 1797886571.9343805,
+ "jobs_last": 1797893766.1610475,
  "nmt_last": 1797893163.8557057,
  "kino_v": 2,
  "yt_v": 4,
@@ -61637,24 +61640,24 @@
    ]
   },
   "🧑‍💻 Вакансії": {
-   "t": "21.12 22:56",
-   "ts": 1797886612,
+   "t": "22.12 00:56",
+   "ts": 1797893800,
    "ok": true,
-   "d": 41.1,
+   "d": 35.2,
    "l": [
-    "🧑‍💻 Вакансії слово «support»: у стрічках 170, нових 1, у базі 200",
-    "🧑‍💻 Вакансії слово «team lead»: у стрічках 145, нових 1, у базі 200",
+    "🧑‍💻 Вакансії слово «support»: у стрічках 170, нових 3, у базі 200",
+    "🧑‍💻 Вакансії слово «team lead»: у стрічках 145, нових 0, у базі 200",
     "🧑‍💻 Вакансії слово «teamlead»: у стрічках 145, нових 1, у базі 200"
    ]
   },
   "🧑‍💻 Вакансії: напрями й слова": {
-   "t": "21.12 22:56",
-   "ts": 1797886612,
+   "t": "22.12 00:56",
+   "ts": 1797893800,
    "ok": true,
-   "d": 24.5,
+   "d": 21.9,
    "l": [
-    "🧑‍💻 Вакансії слово «support»: у стрічках 170, нових 1, у базі 200",
-    "🧑‍💻 Вакансії слово «team lead»: у стрічках 145, нових 1, у базі 200",
+    "🧑‍💻 Вакансії слово «support»: у стрічках 170, нових 3, у базі 200",
+    "🧑‍💻 Вакансії слово «team lead»: у стрічках 145, нових 0, у базі 200",
     "🧑‍💻 Вакансії слово «teamlead»: у стрічках 145, нових 1, у базі 200"
    ]
   },
@@ -61670,14 +61673,14 @@
    ]
   },
   "🇬🇧 English": {
-   "t": "21.12 04:43",
-   "ts": 1797821013,
+   "t": "22.12 00:59",
+   "ts": 1797893963,
    "ok": true,
-   "d": 146.1,
+   "d": 160.5,
    "l": [
-    "Gemini gemini-4-hydrogen: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE",
-    "Gemini gemini-4-hydrogen: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE",
-    "Живий English: +17 фраз · idiom 109, phr 196, slang 166, prov 140"
+    "Gemini gemini-4-hydrogen: The read operation timed out",
+    "Gemini gemini-4-hydrogen: The read operation timed out",
+    "Живий English: +6 фраз · idiom 109, phr 197, slang 171, prov 140"
    ]
   },
   "🛍 Знижки в ТЦ": {
@@ -62029,7 +62032,8 @@
    "ideas_build": 13,
    "kino_pool_refresh": 116,
    "gtr_build": 28,
-   "quiz_refresh": 4
+   "quiz_refresh": 4,
+   "en_live_fill": 10
   },
   "ok": {
    "ideas_build|gemini-flash-lite-latest": 4,
@@ -62037,7 +62041,8 @@
    "gtr_build|gemini-flash-lite-latest": 4,
    "quiz_refresh|gemini-flash-lite-latest": 3,
    "kino_pool_refresh|gemma-4-26b-a4b-it": 3,
-   "gtr_build|gemini-4-hydrogen": 1
+   "gtr_build|gemini-4-hydrogen": 1,
+   "en_live_fill|gemini-flash-lite-latest": 3
   },
   "t": {
    "ideas_build": 4,
@@ -62045,9 +62050,9 @@
   },
   "nosearch": 1,
   "q429": {
-   "Nz9lkQ:gemini-flash-latest": 0,
+   "Nz9lkQ:gemini-flash-latest": 1,
    "Nz9lkQ:gemini-flash-lite-latest": 0,
-   "Nz9lkQ:gemini-3.8-flash": 0,
+   "Nz9lkQ:gemini-3.8-flash": 1,
    "Nz9lkQ:gemini-4-hydrogen": 0,
    "Nz9lkQ:gemma-4-31b-it": 0,
    "Nz9lkQ:gemma-4-26b-a4b-it": 0,
@@ -62056,12 +62061,16 @@
    "iDpywg:gemma-4-26b-a4b-it": 0
   },
   "err": [
-   "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "kino_pool_refresh|gemma-4-31b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "kino_pool_refresh|gemma-4-31b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "kino_pool_refresh|gemma-4-26b-a4b-it: The read operation timed out",
-   "gtr_build|gemini-3.8-flash: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "gtr_build|gemini-3.8-flash: The read operation timed out"
+   "gtr_build|gemini-3.8-flash: The read operation timed out",
+   "en_live_fill|gemini-3.8-flash: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "en_live_fill|gemini-3.8-flash: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "en_live_fill|gemini-4-hydrogen: The read operation timed out",
+   "en_live_fill|gemini-4-hydrogen: The read operation timed out",
+   "en_live_fill|gemini-4-hydrogen: The read operation timed out"
+  ],
+  "e429": [
+   "gemini-flash-latest: GenerateRequestsPerDayPerProjectPerModel-FreeTier",
+   "gemini-3.8-flash: GenerateRequestsPerDayPerProjectPerModel-FreeTier"
   ]
  },
  "thr_note": "2026-12",
