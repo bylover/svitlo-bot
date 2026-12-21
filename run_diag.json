@@ -1,132 +1,6 @@
 {
  "runs": [
   {
-   "t": "21.12 11:31",
-   "run": "50770507158",
-   "ev": "workflow_dispatch",
-   "sec": 48,
-   "ok": true,
-   "heavy": [
-    [
-     "prom.ua",
-     0
-    ],
-    [
-     "youtube канали",
-     0
-    ],
-    [
-     "живий english",
-     0
-    ],
-    [
-     "кіно-категорії",
-     0
-    ],
-    [
-     "youtube для вас",
-     0
-    ],
-    [
-     "режисери",
-     0
-    ],
-    [
-     "smm-інструменти",
-     0
-    ],
-    [
-     "аромати",
-     0
-    ],
-    [
-     "найкращі аромати й догляд",
-     1
-    ],
-    [
-     "кіно, пули",
-     36
-    ]
-   ],
-   "hot": {
-    "kino_pool_refresh": 36,
-    "_fetch_deadline": 26,
-    "http_json": 22,
-    "_telegraph_core": 14,
-    "telegraph_page": 14,
-    "kino_page": 14,
-    "_gemini_core": 10,
-    "gemini": 10,
-    "review_summaries": 10,
-    "fill": 8,
-    "kino_candidates": 8,
-    "pick_titles": 8
-   },
-   "self": {
-    "_fetch_deadline": 26,
-    "_telegraph_core": 10,
-    "pick_titles": 8
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     10
-    ],
-    [
-     "heavy:prom.ua",
-     10
-    ],
-    [
-     "heavy:youtube канали",
-     10
-    ],
-    [
-     "heavy:живий english",
-     10
-    ],
-    [
-     "heavy:кіно-категорії",
-     10
-    ],
-    [
-     "heavy:youtube для вас",
-     10
-    ],
-    [
-     "heavy:режисери",
-     10
-    ],
-    [
-     "heavy:smm-інструменти",
-     10
-    ],
-    [
-     "heavy:аромати",
-     10
-    ],
-    [
-     "heavy:найкращі аромати й догляд",
-     10
-    ],
-    [
-     "heavy:кіно, пули",
-     11
-    ],
-    [
-     "tail",
-     46
-    ],
-    [
-     "save",
-     46
-    ]
-   ]
-  },
-  {
    "t": "21.12 11:37",
    "run": "50771393063",
    "ev": "workflow_dispatch",
@@ -7029,6 +6903,53 @@
     [
      "save",
      14
+    ]
+   ]
+  },
+  {
+   "t": "21.12 14:57",
+   "run": "50805306491",
+   "ev": "workflow_dispatch",
+   "sec": 66,
+   "ok": true,
+   "heavy": [
+    [
+     "фантазія тижня",
+     0
+    ]
+   ],
+   "hot": {
+    "_fetch_deadline": 66,
+    "jobs_build": 52,
+    "http_text": 40,
+    "_job_rss": 34,
+    "http_json": 26,
+    "jobs_dirs_build": 26,
+    "channel_posts": 6
+   },
+   "self": {
+    "_fetch_deadline": 66
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     64
+    ],
+    [
+     "heavy:фантазія тижня",
+     64
+    ],
+    [
+     "tail",
+     64
+    ],
+    [
+     "save",
+     64
     ]
    ]
   }
