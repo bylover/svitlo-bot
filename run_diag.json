@@ -1,46 +1,6 @@
 {
  "runs": [
   {
-   "t": "21.12 02:58",
-   "run": "50704034705",
-   "ev": "workflow_dispatch",
-   "sec": 138,
-   "ok": true,
-   "heavy": [],
-   "hot": {
-    "pl_build": 98,
-    "_fetch_deadline": 46,
-    "jobs_build": 30,
-    "http_json": 26,
-    "http_text": 20,
-    "_job_rss": 18,
-    "jobs_dirs_build": 16,
-    "_dz": 6
-   },
-   "self": {
-    "pl_build": 90,
-    "_fetch_deadline": 46
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     135
-    ],
-    [
-     "tail",
-     135
-    ],
-    [
-     "save",
-     135
-    ]
-   ]
-  },
-  {
    "t": "21.12 03:46",
    "run": "50704560927",
    "ev": "workflow_dispatch",
@@ -2616,6 +2576,119 @@
     [
      "save",
      118
+    ]
+   ]
+  },
+  {
+   "t": "21.12 07:22",
+   "run": "50734474910",
+   "ev": "workflow_dispatch",
+   "sec": 109,
+   "ok": true,
+   "heavy": [
+    [
+     "ранковий імпульс",
+     0
+    ],
+    [
+     "музика",
+     4
+    ],
+    [
+     "здоров'я",
+     0
+    ],
+    [
+     "ігри PS5",
+     0
+    ],
+    [
+     "аудіокниги",
+     0
+    ],
+    [
+     "кіномэтч",
+     0
+    ],
+    [
+     "пп-страви",
+     0
+    ],
+    [
+     "фантазія тижня",
+     0
+    ],
+    [
+     "prom.ua",
+     90
+    ]
+   ],
+   "hot": {
+    "prom_top": 90,
+    "prom_offers": 88,
+    "prom_page": 72,
+    "_fetch_deadline": 20,
+    "http_json": 14,
+    "http_text": 6,
+    "channel_posts": 6
+   },
+   "self": {
+    "prom_page": 72,
+    "_fetch_deadline": 20,
+    "prom_offers": 16
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     13
+    ],
+    [
+     "heavy:ранковий імпульс",
+     13
+    ],
+    [
+     "heavy:музика",
+     13
+    ],
+    [
+     "heavy:здоров'я",
+     16
+    ],
+    [
+     "heavy:ігри PS5",
+     16
+    ],
+    [
+     "heavy:аудіокниги",
+     16
+    ],
+    [
+     "heavy:кіномэтч",
+     16
+    ],
+    [
+     "heavy:пп-страви",
+     16
+    ],
+    [
+     "heavy:фантазія тижня",
+     16
+    ],
+    [
+     "heavy:prom.ua",
+     16
+    ],
+    [
+     "tail",
+     106
+    ],
+    [
+     "save",
+     106
     ]
    ]
   }
