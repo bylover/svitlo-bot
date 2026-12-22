@@ -786,7 +786,7 @@
   "t157744",
   "t4598"
  ],
- "gh_beat": "2026-12-22T18:15:59.272302+02:00",
+ "gh_beat": "2026-12-22T18:21:03.799410+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3243,8 +3243,8 @@
    "note": "208 постів"
   },
   "🔥 Тренди Google": {
-   "at": "22.12 15:21",
-   "ts": 1797945703,
+   "at": "22.12 18:22",
+   "ts": 1797956564,
    "ok": true,
    "note": "10 у RSS"
   },
@@ -31778,7 +31778,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "452e9af0495f",
+  "gs": "8dbc9f4ec434",
   "quiz_pool.json": "93782e4e3495",
   "fact.png": "3d41f00830fd",
   "sexed.json": "73d2137c2f12",
@@ -57824,7 +57824,7 @@
  "silpo_snap": "2026-12-16",
  "live_day": "2026-12-22",
  "silpo_week": "2026-51",
- "sbm_at": 1797956163.6666195,
+ "sbm_at": 1797956471.331748,
  "sbm_hist": [
   [
    "12:30",
@@ -58412,7 +58412,7 @@
   }
  },
  "sbm_grp": {},
- "net_at": 1797955567.4119613,
+ "net_at": 1797956471.331758,
  "net_asn": {
   "triolan": [
    "13188",
@@ -61507,7 +61507,7 @@
   "UCLDEqLXMGf7tATPhB_eF1dA": "2026-12-21"
  },
  "fest_fail": 1797932230.4482584,
- "gtr_at": 1797945666.8707345,
+ "gtr_at": 1797956473.2111113,
  "gq_at": 1797784014.6356251,
  "ideas_at": {
   "wife": 1797672732.2677393,
@@ -61567,10 +61567,10 @@
    ]
   },
   "🌐 Мережі провайдерів": {
-   "t": "22.12 18:06",
-   "ts": 1797955570,
+   "t": "22.12 18:21",
+   "ts": 1797956473,
    "ok": true,
-   "d": 2.9,
+   "d": 1.9,
    "l": [
     "Мережі: Triolan ok (AS13188), SunNet ok (AS47889), Київстар ok (AS15895), Воля ok (AS25229), Ланет ok (AS39608), Датагруп ok (AS3326), Укртелеком ok (AS6849), Vodafone ok (AS21497), lifecell ok (AS34058)"
    ]
@@ -61827,14 +61827,14 @@
    ]
   },
   "🔎 Тренди Google": {
-   "t": "22.12 15:21",
-   "ts": 1797945703,
+   "t": "22.12 18:22",
+   "ts": 1797956564,
    "ok": true,
-   "d": 36.4,
+   "d": 91.7,
    "l": [
-    "Gemini gemini-3.8-flash: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"",
-    "Gemini gemini-4-hydrogen: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE",
-    "🔥 Тренди Google: у RSS 10, нових 7 · за тиждень 444 · в архіві 1074 · сфера від ШІ 1074, за словами 0"
+    "Gemini gemini-flash-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILAB",
+    "Gemini gemini-flash-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILAB",
+    "🔥 Тренди Google: у RSS 10, нових 8 · за тиждень 444 · в архіві 1082 · сфера від ШІ 1074, за словами 8"
    ]
   },
   "🧵 Threads UA": {
@@ -62023,39 +62023,39 @@
  "net_good": {
   "Triolan": {
    "st": "ok",
-   "at": "22.12 18:06"
+   "at": "22.12 18:21"
   },
   "SunNet": {
    "st": "ok",
-   "at": "22.12 18:06"
+   "at": "22.12 18:21"
   },
   "Київстар": {
    "st": "ok",
-   "at": "22.12 18:06"
+   "at": "22.12 18:21"
   },
   "Воля": {
    "st": "ok",
-   "at": "22.12 18:06"
+   "at": "22.12 18:21"
   },
   "Ланет": {
    "st": "ok",
-   "at": "22.12 18:06"
+   "at": "22.12 18:21"
   },
   "Датагруп": {
    "st": "ok",
-   "at": "22.12 18:06"
+   "at": "22.12 18:21"
   },
   "Укртелеком": {
    "st": "ok",
-   "at": "22.12 18:06"
+   "at": "22.12 18:21"
   },
   "Vodafone": {
    "st": "ok",
-   "at": "22.12 18:06"
+   "at": "22.12 18:21"
   },
   "lifecell": {
    "st": "ok",
-   "at": "22.12 18:06"
+   "at": "22.12 18:21"
   }
  },
  "gq_tr_off": 1797091640.4635541,
@@ -62287,21 +62287,22 @@
   "n": {},
   "req": {
    "kino_pool_refresh": 43,
-   "gtr_build": 6,
+   "gtr_build": 13,
    "quiz_refresh": 3
   },
   "ok": {
    "kino_pool_refresh|gemini-flash-lite-latest": 10,
    "gtr_build|gemini-4-hydrogen": 2,
-   "quiz_refresh|gemini-flash-lite-latest": 2
+   "quiz_refresh|gemini-flash-lite-latest": 2,
+   "gtr_build|gemini-flash-lite-latest": 1
   },
   "err": [
-   "kino_pool_refresh|gemma-4-26b-a4b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "kino_pool_refresh|gemma-4-31b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "kino_pool_refresh|gemma-4-26b-a4b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a"
+   "gtr_build|gemini-3.8-flash: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "gtr_build|gemini-3.8-flash: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "gtr_build|gemini-4-hydrogen: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "gtr_build|gemini-4-hydrogen: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "gtr_build|gemini-flash-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "gtr_build|gemini-flash-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a"
   ],
   "q429": {
    "Nz9lkQ:gemini-flash-lite-latest": 0,
@@ -62309,7 +62310,8 @@
    "Nz9lkQ:gemma-4-26b-a4b-it": 0,
    "iDpywg:gemini-flash-lite-latest": 0,
    "Nz9lkQ:gemini-3.8-flash": 0,
-   "Nz9lkQ:gemini-4-hydrogen": 0
+   "Nz9lkQ:gemini-4-hydrogen": 0,
+   "Nz9lkQ:gemini-flash-latest": 0
   },
   "t": {
    "quiz_refresh": 2
