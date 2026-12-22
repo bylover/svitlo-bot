@@ -786,7 +786,7 @@
   "t157744",
   "t4598"
  ],
- "gh_beat": "2026-12-22T18:56:03.721976+02:00",
+ "gh_beat": "2026-12-22T19:01:25.833984+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3093,8 +3093,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "22.12 18:58",
-   "ts": 1797958689,
+   "at": "22.12 19:02",
+   "ts": 1797958978,
    "ok": true,
    "note": ""
   },
@@ -3219,20 +3219,20 @@
    "note": ""
   },
   "smm-інструменти": {
-   "at": "22.12 18:56",
-   "ts": 1797958612,
+   "at": "22.12 19:01",
+   "ts": 1797958897,
    "ok": true,
    "note": ""
   },
   "найкращі аромати й догляд": {
-   "at": "22.12 18:56",
-   "ts": 1797958612,
+   "at": "22.12 19:01",
+   "ts": 1797958898,
    "ok": true,
    "note": ""
   },
   "аромати": {
-   "at": "22.12 18:56",
-   "ts": 1797958612,
+   "at": "22.12 19:01",
+   "ts": 1797958897,
    "ok": true,
    "note": ""
   },
@@ -31796,7 +31796,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "fcfc85b2b87f",
+  "gs": "68876f7752c2",
   "quiz_pool.json": "93782e4e3495",
   "fact.png": "3d41f00830fd",
   "sexed.json": "73d2137c2f12",
@@ -57885,7 +57885,7 @@
  "silpo_snap": "2026-12-16",
  "live_day": "2026-12-22",
  "silpo_week": "2026-51",
- "sbm_at": 1797958568.48393,
+ "sbm_at": 1797958893.2601523,
  "sbm_hist": [
   [
    "12:30",
@@ -61659,14 +61659,14 @@
    ]
   },
   "🍿 Кіно: пули": {
-   "t": "22.12 18:58",
-   "ts": 1797958689,
+   "t": "22.12 19:02",
+   "ts": 1797958978,
    "ok": true,
-   "d": 76.5,
+   "d": 79.6,
    "l": [
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_2320'}",
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_2310'}",
-    "Кіно: пул «ser_crime» — 25 кандидатів"
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_2033'}",
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_2022'}",
+    "Кіно: пул «ser_comedy» — 25 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
@@ -62334,7 +62334,7 @@
   "ser_hot": "2026-12-22T18:45:58.941427+02:00",
   "ser_new": "2026-12-22T18:51:01.867038+02:00",
   "ser_crime": "2026-12-22T18:56:03.878060+02:00",
-  "ser_comedy": "2026-12-22T06:56:12.228370+02:00",
+  "ser_comedy": "2026-12-22T19:01:26.052537+02:00",
   "ser_drama": "2026-12-22T07:06:11.414025+02:00",
   "ser_scifi": "2026-12-22T07:11:20.343366+02:00",
   "ser_mystery": "2026-12-22T07:16:02.452521+02:00"
@@ -62347,12 +62347,12 @@
   "day": "2026-12-22",
   "n": {},
   "req": {
-   "kino_pool_refresh": 52,
+   "kino_pool_refresh": 53,
    "gtr_build": 13,
    "quiz_refresh": 3
   },
   "ok": {
-   "kino_pool_refresh|gemini-flash-lite-latest": 14,
+   "kino_pool_refresh|gemini-flash-lite-latest": 15,
    "gtr_build|gemini-4-hydrogen": 2,
    "quiz_refresh|gemini-flash-lite-latest": 2,
    "gtr_build|gemini-flash-lite-latest": 1,
