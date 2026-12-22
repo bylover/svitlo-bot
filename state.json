@@ -786,7 +786,7 @@
   "t157744",
   "t4598"
  ],
- "gh_beat": "2026-12-23T00:55:59.070793+02:00",
+ "gh_beat": "2026-12-23T01:01:02.108073+02:00",
  "source": "dtek",
  "addr": {
   "active": true,
@@ -856,7 +856,7 @@
    ]
   ]
  },
- "fact_png": "2026-12-23 00|9|2026-12-22T23:04:40+02:00",
+ "fact_png": "2026-12-23 01|9|2026-12-22T23:04:40+02:00",
  "fact_day": {
   "total": "0 хв",
   "list": [
@@ -3201,8 +3201,8 @@
    "note": ""
   },
   "prom.ua": {
-   "at": "23.12 00:58",
-   "ts": 1797980285,
+   "at": "23.12 01:01",
+   "ts": 1797980467,
    "ok": true,
    "note": ""
   },
@@ -3225,14 +3225,14 @@
    "note": ""
   },
   "youtube канали": {
-   "at": "22.12 23:56",
-   "ts": 1797976590,
+   "at": "23.12 01:01",
+   "ts": 1797980467,
    "ok": true,
    "note": ""
   },
   "живий english": {
-   "at": "22.12 23:56",
-   "ts": 1797976587,
+   "at": "23.12 01:04",
+   "ts": 1797980642,
    "ok": true,
    "note": ""
   },
@@ -28326,9 +28326,9 @@
   ]
  },
  "pushed_h": {
-  "gs": "8921915f3524",
+  "gs": "7f2378d9bd3f",
   "quiz_pool.json": "93782e4e3495",
-  "fact.png": "3daba553b59e",
+  "fact.png": "a3c30340ef4e",
   "sexed.json": "73d2137c2f12",
   "health.json": "f5a0682627fd",
   "silpo/1ed43e73-051b-6842-a111-a5ad042eb496@dl.json": "36054c4df575",
@@ -54429,9 +54429,9 @@
   "src": "Cosmopolitan"
  },
  "silpo_snap": "2026-12-16",
- "live_day": "2026-12-22",
+ "live_day": "2026-12-23",
  "silpo_week": "2026-51",
- "sbm_at": 1797980163.0447633,
+ "sbm_at": 1797980465.1725204,
  "sbm_hist": [
   [
    "12:30",
@@ -58537,14 +58537,14 @@
    ]
   },
   "🇬🇧 English": {
-   "t": "22.12 00:59",
-   "ts": 1797893963,
+   "t": "23.12 01:04",
+   "ts": 1797980642,
    "ok": true,
-   "d": 160.5,
+   "d": 175.5,
    "l": [
     "Gemini gemini-4-hydrogen: The read operation timed out",
-    "Gemini gemini-4-hydrogen: The read operation timed out",
-    "Живий English: +6 фраз · idiom 109, phr 197, slang 171, prov 140"
+    "Gemini gemini-flash-latest: The read operation timed out",
+    "Живий English: +23 фраз · idiom 128, phr 197, slang 175, prov 140"
    ]
   },
   "🛍 Знижки в ТЦ": {
@@ -58920,7 +58920,8 @@
   "req": {
    "kino_pool_refresh": 60,
    "gtr_build": 16,
-   "quiz_refresh": 3
+   "quiz_refresh": 3,
+   "en_live_fill": 11
   },
   "ok": {
    "kino_pool_refresh|gemini-flash-lite-latest": 21,
@@ -58928,15 +58929,17 @@
    "quiz_refresh|gemini-flash-lite-latest": 2,
    "gtr_build|gemini-flash-lite-latest": 1,
    "kino_pool_refresh|gemma-4-26b-a4b-it": 1,
-   "gtr_build|gemini-3.8-flash": 1
+   "gtr_build|gemini-3.8-flash": 1,
+   "en_live_fill|gemini-3.8-flash": 2,
+   "en_live_fill|gemini-flash-lite-latest": 1
   },
   "err": [
-   "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "kino_pool_refresh|gemma-4-31b-it: The read operation timed out",
-   "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "gtr_build|gemini-3.8-flash: The read operation timed out"
+   "en_live_fill|gemini-4-hydrogen: The read operation timed out",
+   "en_live_fill|gemini-flash-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "en_live_fill|gemini-flash-latest: The read operation timed out",
+   "en_live_fill|gemini-3.8-flash: The read operation timed out",
+   "en_live_fill|gemini-4-hydrogen: The read operation timed out",
+   "en_live_fill|gemini-flash-latest: The read operation timed out"
   ],
   "q429": {
    "Nz9lkQ:gemini-flash-lite-latest": 0,
