@@ -786,7 +786,7 @@
   "t157744",
   "t4598"
  ],
- "gh_beat": "2026-12-22T05:05:55.889547+02:00",
+ "gh_beat": "2026-12-22T05:11:14.168694+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3086,8 +3086,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "22.12 05:06",
-   "ts": 1797908807,
+   "at": "22.12 05:14",
+   "ts": 1797909255,
    "ok": true,
    "note": ""
   },
@@ -3218,8 +3218,8 @@
    "note": ""
   },
   "найкращі аромати й догляд": {
-   "at": "22.12 05:06",
-   "ts": 1797908765,
+   "at": "22.12 05:11",
+   "ts": 1797909080,
    "ok": true,
    "note": ""
   },
@@ -31889,7 +31889,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "66f797c44274",
+  "gs": "a08470bfe8ce",
   "quiz_pool.json": "6a7683b79bc0",
   "fact.png": "3d41f00830fd",
   "sexed.json": "73d2137c2f12",
@@ -57710,7 +57710,7 @@
  "silpo_snap": "2026-12-16",
  "live_day": "2026-12-22",
  "silpo_week": "2026-51",
- "sbm_at": 1797908759.2798462,
+ "sbm_at": 1797909077.2485232,
  "sbm_hist": [
   [
    "12:30",
@@ -61484,14 +61484,14 @@
    ]
   },
   "🍿 Кіно: пули": {
-   "t": "22.12 05:06",
-   "ts": 1797908807,
+   "t": "22.12 05:14",
+   "ts": 1797909255,
    "ok": true,
-   "d": 41.8,
+   "d": 175.3,
    "l": [
     "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
     "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
-    "Кіно: пул «romance» — 25 кандидатів"
+    "Кіно: пул «series» — 25 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
@@ -62146,7 +62146,7 @@
   "horror": "2026-12-22T01:05:59.748099+02:00",
   "scifi": "2026-12-22T04:56:08.380632+02:00",
   "romance": "2026-12-22T05:05:55.970530+02:00",
-  "series": "2026-12-21T17:05:58.395038+02:00",
+  "series": "2026-12-22T05:11:14.239079+02:00",
   "ua": "2026-12-21T17:11:17.312314+02:00",
   "now": "2026-12-21T17:16:00.703928+02:00",
   "gems": "2026-12-21T17:20:56.858910+02:00",
@@ -62171,7 +62171,7 @@
   },
   "req": {
    "ideas_build": 13,
-   "kino_pool_refresh": 121,
+   "kino_pool_refresh": 127,
    "gtr_build": 29,
    "quiz_refresh": 4,
    "en_live_fill": 10,
@@ -62179,7 +62179,7 @@
   },
   "ok": {
    "ideas_build|gemini-flash-lite-latest": 4,
-   "kino_pool_refresh|gemini-flash-lite-latest": 19,
+   "kino_pool_refresh|gemini-flash-lite-latest": 20,
    "gtr_build|gemini-flash-lite-latest": 4,
    "quiz_refresh|gemini-flash-lite-latest": 3,
    "kino_pool_refresh|gemma-4-26b-a4b-it": 3,
@@ -62204,12 +62204,12 @@
    "iDpywg:gemma-4-26b-a4b-it": 0
   },
   "err": [
-   "en_live_fill|gemini-3.8-flash: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "en_live_fill|gemini-3.8-flash: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "en_live_fill|gemini-4-hydrogen: The read operation timed out",
-   "en_live_fill|gemini-4-hydrogen: The read operation timed out",
-   "en_live_fill|gemini-4-hydrogen: The read operation timed out",
-   "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a"
+   "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "kino_pool_refresh|gemma-4-31b-it: The read operation timed out",
+   "kino_pool_refresh|gemma-4-26b-a4b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "kino_pool_refresh|gemma-4-26b-a4b-it: The read operation timed out"
   ],
   "e429": [
    "gemini-flash-latest: GenerateRequestsPerDayPerProjectPerModel-FreeTier",
