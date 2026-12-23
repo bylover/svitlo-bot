@@ -786,7 +786,7 @@
   "t157744",
   "t4598"
  ],
- "gh_beat": "2026-12-23T06:46:03.298203+02:00",
+ "gh_beat": "2026-12-23T06:50:58.468586+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3129,8 +3129,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "23.12 06:46",
-   "ts": 1798001215,
+   "at": "23.12 06:51",
+   "ts": 1798001491,
    "ok": true,
    "note": ""
   },
@@ -3261,14 +3261,14 @@
    "note": ""
   },
   "найкращі аромати й догляд": {
-   "at": "23.12 06:46",
-   "ts": 1798001173,
+   "at": "23.12 06:51",
+   "ts": 1798001467,
    "ok": true,
    "note": ""
   },
   "аромати": {
-   "at": "23.12 06:46",
-   "ts": 1798001172,
+   "at": "23.12 06:51",
+   "ts": 1798001465,
    "ok": true,
    "note": ""
   },
@@ -29916,7 +29916,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "f07ba3b082d3",
+  "gs": "3e3fe9ced3aa",
   "quiz_pool.json": "3ce9834aa18b",
   "fact.png": "f9c4ab2e1744",
   "sexed.json": "a7b00fcb1dee",
@@ -56057,7 +56057,7 @@
  "silpo_snap": "2026-12-16",
  "live_day": "2026-12-23",
  "silpo_week": "2026-51",
- "sbm_at": 1798001167.1576746,
+ "sbm_at": 1798001462.4773831,
  "sbm_hist": [
   [
    "12:30",
@@ -59831,14 +59831,13 @@
    ]
   },
   "🍿 Кіно: пули": {
-   "t": "23.12 06:46",
-   "ts": 1798001215,
+   "t": "23.12 06:51",
+   "ts": 1798001491,
    "ok": true,
-   "d": 42.1,
+   "d": 24.2,
    "l": [
     "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
-    "Кіно: пул «ser_gems» — 25 кандидатів"
+    "Кіно: пул «ser_hot» — 11 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
@@ -60529,7 +60528,7 @@
   "gems": "2026-12-23T05:36:06.714932+02:00",
   "ser_best": "2026-12-23T06:40:56.618092+02:00",
   "ser_gems": "2026-12-23T06:46:03.474193+02:00",
-  "ser_hot": "2026-12-22T18:45:58.941427+02:00",
+  "ser_hot": "2026-12-23T06:50:58.533310+02:00",
   "ser_new": "2026-12-22T18:51:01.867038+02:00",
   "ser_crime": "2026-12-22T18:56:03.878060+02:00",
   "ser_comedy": "2026-12-22T19:01:26.052537+02:00",
@@ -60547,14 +60546,14 @@
    "quiz_refresh": 1
   },
   "req": {
-   "kino_pool_refresh": 70,
+   "kino_pool_refresh": 71,
    "gtr_build": 20,
    "quiz_refresh": 4,
    "en_live_fill": 11,
    "sexed_refresh": 3
   },
   "ok": {
-   "kino_pool_refresh|gemini-flash-lite-latest": 31,
+   "kino_pool_refresh|gemini-flash-lite-latest": 32,
    "gtr_build|gemini-4-hydrogen": 5,
    "quiz_refresh|gemini-flash-lite-latest": 3,
    "gtr_build|gemini-flash-lite-latest": 1,
