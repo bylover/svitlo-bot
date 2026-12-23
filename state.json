@@ -788,7 +788,7 @@
   "t157744",
   "t4598"
  ],
- "gh_beat": "2026-12-23T19:01:03.303433+02:00",
+ "gh_beat": "2026-12-23T19:06:42.344700+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -803,7 +803,7 @@
   "emergency": false,
   "city_emergency": false,
   "city_text": "За наказом НЕК Укренерго введені екстрені відключення електроенергії. Графіки відключень при цьому не діють.  Будь ласка, розумно споживайте електроенергію, щоб допомогти стабілізувати енергосистему. Повідомити про аварійні ситуації",
-  "checked": "2026-12-23T18:53:22.337275+02:00",
+  "checked": "2026-12-23T19:03:48.869262+02:00",
   "street_vi": 0,
   "planned": false
  },
@@ -3142,8 +3142,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "23.12 19:01",
-   "ts": 1798045314,
+   "at": "23.12 19:08",
+   "ts": 1798045701,
    "ok": true,
    "note": ""
   },
@@ -3274,14 +3274,14 @@
    "note": ""
   },
   "найкращі аромати й догляд": {
-   "at": "23.12 19:01",
-   "ts": 1798045271,
+   "at": "23.12 19:06",
+   "ts": 1798045616,
    "ok": true,
    "note": ""
   },
   "аромати": {
-   "at": "23.12 19:01",
-   "ts": 1798045271,
+   "at": "23.12 19:06",
+   "ts": 1798045615,
    "ok": true,
    "note": ""
   },
@@ -31211,10 +31211,22 @@
    null,
    null,
    "2026-12-23"
+  ],
+  "tt4474344": [
+   7.3,
+   null,
+   null,
+   "2026-12-23"
+  ],
+  "tt0286486": [
+   8.7,
+   null,
+   null,
+   "2026-12-23"
   ]
  },
  "pushed_h": {
-  "gs": "3e6768c66392",
+  "gs": "ec6502e06281",
   "quiz_pool.json": "bd73134dfe3e",
   "fact.png": "f663f5ba376a",
   "sexed.json": "a7b00fcb1dee",
@@ -43112,7 +43124,7 @@
    "poster": "https://image.tmdb.org/t/p/w500/ujuF126dmYVUTVn6IgpdR3ymoMc.jpg"
   },
   "t1450": {
-   "title": "The Closer",
+   "title": "Шукачка",
    "year": "2005",
    "rating": 7.8,
    "genres": [
@@ -43125,7 +43137,7 @@
     18,
     9648
    ],
-   "ov": "Deputy Police Chief Brenda Leigh Johnson transfers from Atlanta to LA to head up a special unit of the LAPD that handles sensitive, high-profile murder cases. Johnson's quirky personality and hard-nosed approach often ru",
+   "ov": "Заступниця начальника поліції Бренда Лі Джонсон переводиться з Атланти до Лос-Анджелеса, щоб очолити спеціальний підрозділ, який розслідує делікатні й гучні вбивства. Її дивакуватість і жорсткий підхід часто дратують кол",
    "poster": "https://image.tmdb.org/t/p/w500/q6FhABXGf3TaYKoKNwzGAEzW7bt.jpg"
   },
   "t46648": {
@@ -45014,7 +45026,7 @@
   "t226637": {
    "title": "Високий потенціал",
    "year": "2024",
-   "rating": 7.6,
+   "rating": 7.5,
    "genres": [
     "Драма",
     "Кримінал",
@@ -57563,7 +57575,7 @@
  "silpo_snap": "2026-12-16",
  "live_day": "2026-12-23",
  "silpo_week": "2026-51",
- "sbm_at": 1798045267.502096,
+ "sbm_at": 1798045610.9155385,
  "sbm_hist": [
   [
    "12:30",
@@ -61106,7 +61118,7 @@
  "nmt_last": 1798044383.407016,
  "kino_v": 2,
  "yt_v": 4,
- "toycat_last": 1798044082.3390539,
+ "toycat_last": 1798045612.5609498,
  "toy_la": {
   "dildo": 1796981966.4757893,
   "kegel": 1796880357.7562332,
@@ -61339,14 +61351,14 @@
    ]
   },
   "🍿 Кіно: пули": {
-   "t": "23.12 19:01",
-   "ts": 1798045314,
+   "t": "23.12 19:08",
+   "ts": 1798045701,
    "ok": true,
-   "d": 42.4,
+   "d": 85.1,
    "l": [
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
-    "Кіно: пул «ser_new» — 25 кандидатів"
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_2180'}",
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_2169'}",
+    "Кіно: пул «ser_crime» — 25 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
@@ -62040,7 +62052,7 @@
   "ser_gems": "2026-12-23T18:51:04.732953+02:00",
   "ser_hot": "2026-12-23T18:55:57.629535+02:00",
   "ser_new": "2026-12-23T19:01:03.349421+02:00",
-  "ser_crime": "2026-12-23T07:01:06.343469+02:00",
+  "ser_crime": "2026-12-23T19:06:42.536842+02:00",
   "ser_comedy": "2026-12-23T07:06:11.771719+02:00",
   "ser_drama": "2026-12-23T07:11:19.517272+02:00",
   "ser_scifi": "2026-12-23T07:16:15.027982+02:00",
@@ -62054,13 +62066,13 @@
   "day": "2026-12-23",
   "n": {},
   "req": {
-   "kino_pool_refresh": 61,
+   "kino_pool_refresh": 62,
    "gtr_build": 11,
    "quiz_refresh": 1,
    "?": 12
   },
   "ok": {
-   "kino_pool_refresh|gemini-flash-lite-latest": 12,
+   "kino_pool_refresh|gemini-flash-lite-latest": 13,
    "gtr_build|gemini-4-hydrogen": 2,
    "quiz_refresh|gemini-flash-lite-latest": 1,
    "gtr_build|gemini-flash-latest": 1,
