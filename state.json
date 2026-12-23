@@ -788,7 +788,7 @@
   "t157744",
   "t4598"
  ],
- "gh_beat": "2026-12-23T18:55:57.539232+02:00",
+ "gh_beat": "2026-12-23T19:01:03.303433+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -862,7 +862,7 @@
    ]
   ]
  },
- "fact_png": "2026-12-23 18|10|2026-12-23T14:26:09+02:00",
+ "fact_png": "2026-12-23 19|10|2026-12-23T14:26:09+02:00",
  "fact_day": {
   "total": "0 хв",
   "list": [
@@ -3142,8 +3142,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "23.12 18:57",
-   "ts": 1798045020,
+   "at": "23.12 19:01",
+   "ts": 1798045314,
    "ok": true,
    "note": ""
   },
@@ -3268,20 +3268,20 @@
    "note": ""
   },
   "smm-інструменти": {
-   "at": "23.12 18:56",
-   "ts": 1798044999,
+   "at": "23.12 19:01",
+   "ts": 1798045271,
    "ok": true,
    "note": ""
   },
   "найкращі аромати й догляд": {
-   "at": "23.12 18:56",
-   "ts": 1798044999,
+   "at": "23.12 19:01",
+   "ts": 1798045271,
    "ok": true,
    "note": ""
   },
   "аромати": {
-   "at": "23.12 18:56",
-   "ts": 1798044999,
+   "at": "23.12 19:01",
+   "ts": 1798045271,
    "ok": true,
    "note": ""
   },
@@ -31214,9 +31214,9 @@
   ]
  },
  "pushed_h": {
-  "gs": "eea528981c38",
+  "gs": "3e6768c66392",
   "quiz_pool.json": "bd73134dfe3e",
-  "fact.png": "0d59320d9a37",
+  "fact.png": "f663f5ba376a",
   "sexed.json": "a7b00fcb1dee",
   "health.json": "f5a0682627fd",
   "silpo/1ed43e73-051b-6842-a111-a5ad042eb496@dl.json": "36054c4df575",
@@ -50833,7 +50833,7 @@
     18,
     80
    ],
-   "ov": "Seok, an eager yet genius neurosurgeon is reunited with Deokhee, the professor who ruined her life long ago. Once, the two surgeons cared for each other more than anyone else. But now with nothing but hatred toward each ",
+   "ov": "Геніальна й завзята нейрохірургиня знову зустрічає професора, який колись зруйнував їй життя. Колись ці двоє хірургів дбали одне про одного, як ніхто інший. Тепер між ними лишилася тільки ненависть. Розлючена його поверн",
    "poster": "https://image.tmdb.org/t/p/w500/ingSjWyEFuqojh3rvNV41FwDIHd.jpg"
   },
   "t7482": {
@@ -57563,7 +57563,7 @@
  "silpo_snap": "2026-12-16",
  "live_day": "2026-12-23",
  "silpo_week": "2026-51",
- "sbm_at": 1798044961.4515412,
+ "sbm_at": 1798045267.502096,
  "sbm_hist": [
   [
    "12:30",
@@ -61339,13 +61339,14 @@
    ]
   },
   "🍿 Кіно: пули": {
-   "t": "23.12 18:57",
-   "ts": 1798045020,
+   "t": "23.12 19:01",
+   "ts": 1798045314,
    "ok": true,
-   "d": 20.7,
+   "d": 42.4,
    "l": [
     "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
-    "Кіно: пул «ser_hot» — 12 кандидатів"
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
+    "Кіно: пул «ser_new» — 25 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
@@ -62038,7 +62039,7 @@
   "ser_best": "2026-12-23T18:41:10.873193+02:00",
   "ser_gems": "2026-12-23T18:51:04.732953+02:00",
   "ser_hot": "2026-12-23T18:55:57.629535+02:00",
-  "ser_new": "2026-12-23T06:56:00.443798+02:00",
+  "ser_new": "2026-12-23T19:01:03.349421+02:00",
   "ser_crime": "2026-12-23T07:01:06.343469+02:00",
   "ser_comedy": "2026-12-23T07:06:11.771719+02:00",
   "ser_drama": "2026-12-23T07:11:19.517272+02:00",
@@ -62053,13 +62054,13 @@
   "day": "2026-12-23",
   "n": {},
   "req": {
-   "kino_pool_refresh": 60,
+   "kino_pool_refresh": 61,
    "gtr_build": 11,
    "quiz_refresh": 1,
    "?": 12
   },
   "ok": {
-   "kino_pool_refresh|gemini-flash-lite-latest": 11,
+   "kino_pool_refresh|gemini-flash-lite-latest": 12,
    "gtr_build|gemini-4-hydrogen": 2,
    "quiz_refresh|gemini-flash-lite-latest": 1,
    "gtr_build|gemini-flash-latest": 1,
