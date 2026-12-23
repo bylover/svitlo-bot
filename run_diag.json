@@ -6442,16 +6442,12 @@
    ]
   },
   {
-   "t": "23.12 20:06",
-   "run": "51401171270",
+   "t": "23.12 20:10",
+   "run": "51402219293",
    "ev": "workflow_dispatch",
-   "sec": 316,
+   "sec": 222,
    "ok": true,
    "heavy": [
-    [
-     "кіномэтч",
-     0
-    ],
     [
      "пп-страви",
      0
@@ -6502,29 +6498,27 @@
     ],
     [
      "фільми 18+",
-     27
+     26
     ]
    ],
    "hot": {
-    "silpo_get": 250,
-    "silpo_snapshot": 250,
-    "silpo_products": 248,
-    "_fetch_deadline": 60,
-    "http_json": 54,
+    "silpo_snapshot": 168,
+    "silpo_get": 166,
+    "silpo_products": 166,
+    "_fetch_deadline": 54,
+    "http_json": 42,
     "x18_refresh": 26,
-    "stash_scenes": 16,
-    "stash_gql": 16,
-    "tpdb_enrich": 10,
-    "claim": 8,
-    "send_safe": 8,
-    "channel_posts": 6,
-    "emergency_channels": 6,
-    "http_text": 6,
-    "emergency_yasno": 6
+    "stash_scenes": 14,
+    "stash_gql": 14,
+    "http_text": 12,
+    "channel_posts": 12,
+    "emergency_channels": 10,
+    "emergency_yasno": 10,
+    "tpdb_enrich": 10
    },
    "self": {
-    "silpo_get": 250,
-    "_fetch_deadline": 60
+    "silpo_get": 166,
+    "_fetch_deadline": 54
    },
    "ph": [
     [
@@ -6533,71 +6527,67 @@
     ],
     [
      "pre-heavy",
-     21
-    ],
-    [
-     "heavy:кіномэтч",
-     21
+     23
     ],
     [
      "heavy:пп-страви",
-     21
+     23
     ],
     [
      "heavy:фантазія тижня",
-     21
+     23
     ],
     [
      "heavy:prom.ua",
-     21
+     23
     ],
     [
      "heavy:youtube канали",
-     21
+     23
     ],
     [
      "heavy:живий english",
-     21
+     23
     ],
     [
      "heavy:кіно-категорії",
-     21
+     23
     ],
     [
      "heavy:youtube для вас",
-     21
+     23
     ],
     [
      "heavy:режисери",
-     21
+     23
     ],
     [
      "heavy:smm-інструменти",
-     21
+     23
     ],
     [
      "heavy:аромати",
-     21
+     23
     ],
     [
      "heavy:найкращі аромати й догляд",
-     21
+     23
     ],
     [
      "heavy:кіно, пули",
-     22
+     24
     ],
     [
      "heavy:фільми 18+",
-     22
+     24
     ],
     [
      "tail",
-     49
+     51
     ],
     [
      "save",
-     311
+     219
     ]
    ]
   }
