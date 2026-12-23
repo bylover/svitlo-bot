@@ -1,55 +1,6 @@
 {
  "runs": [
   {
-   "t": "23.12 21:47",
-   "run": "51422474488",
-   "ev": "workflow_dispatch",
-   "sec": 79,
-   "ok": true,
-   "heavy": [
-    [
-     "кіномэтч",
-     0
-    ]
-   ],
-   "hot": {
-    "_fetch_deadline": 78,
-    "http_json": 66,
-    "gtr_build": 50,
-    "_gemini_core": 48,
-    "gemini": 48,
-    "channel_posts": 12,
-    "http_text": 12,
-    "emergency_channels": 10,
-    "emergency_yasno": 10
-   },
-   "self": {
-    "_fetch_deadline": 78
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     75
-    ],
-    [
-     "heavy:кіномэтч",
-     75
-    ],
-    [
-     "tail",
-     75
-    ],
-    [
-     "save",
-     75
-    ]
-   ]
-  },
-  {
    "t": "23.12 21:51",
    "run": "51423455102",
    "ev": "workflow_dispatch",
@@ -6169,6 +6120,60 @@
     [
      "save",
      100
+    ]
+   ]
+  },
+  {
+   "t": "24.12 01:08",
+   "run": "51459819905",
+   "ev": "workflow_dispatch",
+   "sec": 172,
+   "ok": true,
+   "heavy": [
+    [
+     "youtube канали",
+     0
+    ],
+    [
+     "живий english",
+     160
+    ]
+   ],
+   "hot": {
+    "gemini": 160,
+    "_gemini_core": 160,
+    "en_live_fill": 160,
+    "_fetch_deadline": 156,
+    "http_json": 154
+   },
+   "self": {
+    "_fetch_deadline": 156,
+    "_gemini_core": 16
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     10
+    ],
+    [
+     "heavy:youtube канали",
+     10
+    ],
+    [
+     "heavy:живий english",
+     10
+    ],
+    [
+     "tail",
+     169
+    ],
+    [
+     "save",
+     169
     ]
    ]
   }
