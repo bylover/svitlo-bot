@@ -787,7 +787,7 @@
   "t157744",
   "t4598"
  ],
- "gh_beat": "2026-12-23T13:15:57.423927+02:00",
+ "gh_beat": "2026-12-23T13:21:02.859572+02:00",
  "source": "dtek",
  "addr": {
   "active": true,
@@ -3137,8 +3137,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "23.12 13:17",
-   "ts": 1798024620,
+   "at": "23.12 13:23",
+   "ts": 1798024981,
    "ok": true,
    "note": ""
   },
@@ -3233,50 +3233,50 @@
    "note": ""
   },
   "youtube канали": {
-   "at": "23.12 13:16",
-   "ts": 1798024569,
+   "at": "23.12 13:21",
+   "ts": 1798024870,
    "ok": true,
    "note": ""
   },
   "живий english": {
-   "at": "23.12 13:16",
-   "ts": 1798024569,
+   "at": "23.12 13:21",
+   "ts": 1798024870,
    "ok": true,
    "note": ""
   },
   "кіно-категорії": {
-   "at": "23.12 13:16",
-   "ts": 1798024569,
+   "at": "23.12 13:21",
+   "ts": 1798024870,
    "ok": true,
    "note": ""
   },
   "youtube для вас": {
-   "at": "23.12 13:16",
-   "ts": 1798024569,
+   "at": "23.12 13:21",
+   "ts": 1798024870,
    "ok": true,
    "note": ""
   },
   "режисери": {
-   "at": "23.12 13:16",
-   "ts": 1798024569,
+   "at": "23.12 13:21",
+   "ts": 1798024870,
    "ok": true,
    "note": ""
   },
   "smm-інструменти": {
-   "at": "23.12 13:16",
-   "ts": 1798024569,
+   "at": "23.12 13:21",
+   "ts": 1798024870,
    "ok": true,
    "note": ""
   },
   "найкращі аромати й догляд": {
-   "at": "23.12 13:16",
-   "ts": 1798024570,
+   "at": "23.12 13:21",
+   "ts": 1798024872,
    "ok": true,
    "note": ""
   },
   "аромати": {
-   "at": "23.12 13:16",
-   "ts": 1798024569,
+   "at": "23.12 13:21",
+   "ts": 1798024870,
    "ok": true,
    "note": ""
   },
@@ -15619,7 +15619,12 @@
   }
  },
  "subs": "iIja4nHufWu7m7s8iWBH5/nde81WrjQxl3xI+4YkXgowwmdQTz4ecF5Asb6X+ZmTwjjnsktRoz/OP53BRxHgFuAyp9aJs9ZVpHlVPZ4v3sdfCeOLPcUY6Ff6R4wwAWY7Em+ILVlvIP9aBLnWQZRuUhJPk7ngU7huCRT2FvztPo4a5MWkOzK8xe+P6oEwrxIu601ChyFX84K7O8hRcnKgpYE1GxSo3JUYpwQl1tU=",
- "gem_block": {},
+ "gem_block": {
+  "Nz9lkQ:gemma-4-31b-it": "2026-12-23T13:23:32.922012+02:00",
+  "Nz9lkQ:gemma-4-26b-a4b-it": "2026-12-23T13:23:36.564380+02:00",
+  "iDpywg:gemma-4-31b-it": "2026-12-23T13:23:57.268104+02:00",
+  "iDpywg:gemma-4-26b-a4b-it": "2026-12-23T13:24:00.856071+02:00"
+ },
  "omdb_cache": {
   "tt32916440": [
    7.5,
@@ -30740,10 +30745,40 @@
    81,
    66,
    "2026-12-23"
+  ],
+  "tt35050712": [
+   5.9,
+   73,
+   62,
+   "2026-12-23"
+  ],
+  "tt13778486": [
+   4.7,
+   null,
+   null,
+   "2026-12-23"
+  ],
+  "tt21807222": [
+   6.6,
+   81,
+   60,
+   "2026-12-23"
+  ],
+  "tt0330500": [
+   6.9,
+   43,
+   null,
+   "2026-12-23"
+  ],
+  "tt1727776": [
+   6.3,
+   44,
+   32,
+   "2026-12-23"
   ]
  },
  "pushed_h": {
-  "gs": "2f42dfcb25c7",
+  "gs": "8ad63d6e9ba1",
   "quiz_pool.json": "3ce9834aa18b",
   "fact.png": "b14961758904",
   "sexed.json": "a7b00fcb1dee",
@@ -56761,6 +56796,36 @@
    ],
    "ov": "Чи бути  новій війні на Близькому Сході? Військова і антивоєнна фракції у вищих ешелонах британської та американської політики намагаються повернути події в свою користь і від того, чи зустрінуться потрібні люди в тиші к",
    "poster": "https://image.tmdb.org/t/p/w500/wr0PYMXNXQCRdpj7r4WZBfPVlte.jpg"
+  },
+  "m46420": {
+   "title": "Кохані",
+   "year": "2010",
+   "rating": 6.6,
+   "genres": [
+    "Жахи"
+   ],
+   "g": [
+    27
+   ],
+   "ov": "Брент Мітчелл відмовився йти з Лолою на випускний. Дуже даремно, бо вона за допомогою свого татуся-психопата викрадає Брента і влаштовує свій власний випускний.",
+   "poster": "https://image.tmdb.org/t/p/w500/ydsLYdSiPSIL1LOWWYu7VCvDTT8.jpg"
+  },
+  "m184219": {
+   "title": "พี่มาก..พระโขนง",
+   "year": "2013",
+   "rating": 7.2,
+   "genres": [
+    "Комедія",
+    "Мелодрама",
+    "Жахи"
+   ],
+   "g": [
+    35,
+    10749,
+    27
+   ],
+   "ov": "Mak's friends just want to protect him, but his wife Nak won't let a small thing like her own death get in the way of true love.",
+   "poster": "https://image.tmdb.org/t/p/w500/yNQMj9KiKmxZxWeEIA5KvoRQ6lr.jpg"
   }
  },
  "cofid_pushed": "07.12.2026",
@@ -56897,7 +56962,7 @@
  "silpo_snap": "2026-12-16",
  "live_day": "2026-12-23",
  "silpo_week": "2026-51",
- "sbm_at": 1798024564.0023222,
+ "sbm_at": 1798024868.1743755,
  "sbm_hist": [
   [
    "12:30",
@@ -60440,7 +60505,7 @@
  "nmt_last": 1798024564.503918,
  "kino_v": 2,
  "yt_v": 4,
- "toycat_last": 1798023417.9082165,
+ "toycat_last": 1798024869.7309673,
  "toy_la": {
   "dildo": 1796981966.4757893,
   "kegel": 1796880357.7562332,
@@ -60671,14 +60736,14 @@
    ]
   },
   "🍿 Кіно: пули": {
-   "t": "23.12 13:17",
-   "ts": 1798024620,
+   "t": "23.12 13:23",
+   "ts": 1798024981,
    "ok": true,
-   "d": 50.5,
+   "d": 108.8,
    "l": [
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
-    "Кіно: пул «comedy» — 25 кандидатів"
+    "Запасна модель: The read operation timed out",
+    "Кіно: Gemini не підсумував відгуки",
+    "Кіно: пул «horror» — 25 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
@@ -61360,7 +61425,7 @@
   "drama": "2026-12-23T11:51:05.593404+02:00",
   "thriller": "2026-12-23T11:55:59.426753+02:00",
   "comedy": "2026-12-23T13:15:57.805196+02:00",
-  "horror": "2026-12-23T01:15:58.182874+02:00",
+  "horror": "2026-12-23T13:21:02.958769+02:00",
   "scifi": "2026-12-23T05:01:01.272977+02:00",
   "romance": "2026-12-23T05:06:02.859367+02:00",
   "series": "2026-12-23T05:21:11.088881+02:00",
@@ -61385,7 +61450,7 @@
   "day": "2026-12-23",
   "n": {},
   "req": {
-   "kino_pool_refresh": 8,
+   "kino_pool_refresh": 20,
    "gtr_build": 2
   },
   "ok": {
@@ -61393,14 +61458,20 @@
    "gtr_build|gemini-4-hydrogen": 1
   },
   "err": [
+   "kino_pool_refresh|gemma-4-31b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "kino_pool_refresh|gemma-4-26b-a4b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "gtr_build|gemini-3.8-flash: The read operation timed out",
-   "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a"
+   "kino_pool_refresh|gemma-4-31b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "kino_pool_refresh|gemma-4-26b-a4b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a"
   ],
   "q429": {
-   "Nz9lkQ:gemini-flash-lite-latest": 0
+   "Nz9lkQ:gemini-flash-lite-latest": 0,
+   "Nz9lkQ:gemma-4-31b-it": 0,
+   "Nz9lkQ:gemma-4-26b-a4b-it": 0,
+   "iDpywg:gemini-flash-lite-latest": 0,
+   "iDpywg:gemma-4-31b-it": 0,
+   "iDpywg:gemma-4-26b-a4b-it": 0
   }
  },
  "thr_note": "2026-12",
