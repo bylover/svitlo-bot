@@ -788,7 +788,7 @@
   "t157744",
   "t4598"
  ],
- "gh_beat": "2026-12-23T19:11:01.342853+02:00",
+ "gh_beat": "2026-12-23T19:16:00.708610+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -799,11 +799,11 @@
   "groups": [
    "GPV3.1"
   ],
-  "updated": "18:47 23.12.2026",
+  "updated": "19:05 23.12.2026",
   "emergency": false,
   "city_emergency": false,
   "city_text": "За наказом НЕК Укренерго введені екстрені відключення електроенергії. Графіки відключень при цьому не діють.  Будь ласка, розумно споживайте електроенергію, щоб допомогти стабілізувати енергосистему. Повідомити про аварійні ситуації",
-  "checked": "2026-12-23T19:03:48.869262+02:00",
+  "checked": "2026-12-23T19:13:12.676848+02:00",
   "street_vi": 0,
   "planned": false
  },
@@ -3142,8 +3142,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "23.12 19:15",
-   "ts": 1798046101,
+   "at": "23.12 19:17",
+   "ts": 1798046264,
    "ok": true,
    "note": ""
   },
@@ -31238,7 +31238,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "28d51b089713",
+  "gs": "86d4151f85b8",
   "quiz_pool.json": "bd73134dfe3e",
   "fact.png": "f663f5ba376a",
   "sexed.json": "a7b00fcb1dee",
@@ -43168,7 +43168,7 @@
    "poster": "https://image.tmdb.org/t/p/w500/yzbAnQp1pIhjLDEvIP1ZgAMVvrk.jpg"
   },
   "t2171": {
-   "title": "Cold Case",
+   "title": "Мертва справа",
    "year": "2003",
    "rating": 7.7,
    "genres": [
@@ -43181,7 +43181,7 @@
     18,
     9648
    ],
-   "ov": "The Philadelphia homicide squad's lone female detective finds her calling when she is assigned cases that have never been solved. Detective Lilly Rush combines her natural instincts with the updated technology available ",
+   "ov": "Єдина жінка-детектив у відділі вбивств Філадельфії знаходить своє покликання, коли їй доручають справи, які так і не розкрили. Ліллі Раш поєднує природне чуття із сучасними технологіями, щоб домогтися справедливості для ",
    "poster": "https://image.tmdb.org/t/p/w500/5dmiNE8UdAqIyjjwZZWsjMhhV0b.jpg"
   },
   "t124364": {
@@ -57587,7 +57587,7 @@
  "silpo_snap": "2026-12-16",
  "live_day": "2026-12-23",
  "silpo_week": "2026-51",
- "sbm_at": 1798045610.9155385,
+ "sbm_at": 1798046167.8874817,
  "sbm_hist": [
   [
    "12:30",
@@ -61127,7 +61127,7 @@
  "aro_sub_s": 5,
  "aro_sub_k": 4,
  "jobs_last": 1798044965.0094876,
- "nmt_last": 1798044383.407016,
+ "nmt_last": 1798046168.6742,
  "kino_v": 2,
  "yt_v": 4,
  "toycat_last": 1798045612.5609498,
@@ -61363,14 +61363,14 @@
    ]
   },
   "🍿 Кіно: пули": {
-   "t": "23.12 19:15",
-   "ts": 1798046101,
+   "t": "23.12 19:17",
+   "ts": 1798046264,
    "ok": true,
-   "d": 225.9,
+   "d": 87.3,
    "l": [
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_1780'}",
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_1769'}",
-    "Кіно: пул «ser_comedy» — 25 кандидатів"
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_1618'}",
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_1607'}",
+    "Кіно: пул «ser_drama» — 25 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
@@ -62066,7 +62066,7 @@
   "ser_new": "2026-12-23T19:01:03.349421+02:00",
   "ser_crime": "2026-12-23T19:06:42.536842+02:00",
   "ser_comedy": "2026-12-23T19:11:01.424931+02:00",
-  "ser_drama": "2026-12-23T07:11:19.517272+02:00",
+  "ser_drama": "2026-12-23T19:16:00.808580+02:00",
   "ser_scifi": "2026-12-23T07:16:15.027982+02:00",
   "ser_mystery": "2026-12-23T07:21:18.161545+02:00"
  },
@@ -62078,13 +62078,13 @@
   "day": "2026-12-23",
   "n": {},
   "req": {
-   "kino_pool_refresh": 70,
+   "kino_pool_refresh": 71,
    "gtr_build": 11,
    "quiz_refresh": 1,
    "?": 12
   },
   "ok": {
-   "kino_pool_refresh|gemini-flash-lite-latest": 13,
+   "kino_pool_refresh|gemini-flash-lite-latest": 14,
    "gtr_build|gemini-4-hydrogen": 2,
    "quiz_refresh|gemini-flash-lite-latest": 1,
    "gtr_build|gemini-flash-latest": 1,
