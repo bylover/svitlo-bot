@@ -786,7 +786,7 @@
   "t157744",
   "t4598"
  ],
- "gh_beat": "2026-12-23T03:26:02.754666+02:00",
+ "gh_beat": "2026-12-23T03:31:01.386574+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3129,8 +3129,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "23.12 03:26",
-   "ts": 1797989177,
+   "at": "23.12 03:32",
+   "ts": 1797989522,
    "ok": true,
    "note": ""
   },
@@ -3279,8 +3279,8 @@
    "note": "208 постів"
   },
   "🔥 Тренди Google": {
-   "at": "23.12 00:27",
-   "ts": 1797978450,
+   "at": "23.12 03:31",
+   "ts": 1797989516,
    "ok": true,
    "note": "10 у RSS"
   },
@@ -28662,7 +28662,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "d538e8ecef5a",
+  "gs": "20c93bb0c7a2",
   "quiz_pool.json": "3ce9834aa18b",
   "fact.png": "4ad59f2e128b",
   "sexed.json": "a7b00fcb1dee",
@@ -54784,7 +54784,7 @@
  "silpo_snap": "2026-12-16",
  "live_day": "2026-12-23",
  "silpo_week": "2026-51",
- "sbm_at": 1797989167.5392828,
+ "sbm_at": 1797989466.340857,
  "sbm_hist": [
   [
    "12:30",
@@ -58467,7 +58467,7 @@
   "UCLDEqLXMGf7tATPhB_eF1dA": "2026-12-21"
  },
  "fest_fail": 1797975455.8465278,
- "gtr_at": 1797978398.9578161,
+ "gtr_at": 1797989466.340913,
  "gq_at": 1797957071.1167347,
  "ideas_at": {
   "wife": 1797672732.2677393,
@@ -58787,13 +58787,13 @@
    ]
   },
   "🔎 Тренди Google": {
-   "t": "23.12 00:27",
-   "ts": 1797978450,
+   "t": "23.12 03:31",
+   "ts": 1797989516,
    "ok": true,
-   "d": 51.4,
+   "d": 50.6,
    "l": [
     "Gemini gemini-3.8-flash: The read operation timed out",
-    "🔥 Тренди Google: у RSS 10, нових 8 · за тиждень 452 · в архіві 1098 · сфера від ШІ 1098, за словами 0"
+    "🔥 Тренди Google: у RSS 10, нових 2 · за тиждень 447 · в архіві 1100 · сфера від ШІ 1100, за словами 0"
    ]
   },
   "🧵 Threads UA": {
@@ -59275,14 +59275,14 @@
   },
   "req": {
    "kino_pool_refresh": 62,
-   "gtr_build": 16,
+   "gtr_build": 18,
    "quiz_refresh": 4,
    "en_live_fill": 11,
    "sexed_refresh": 3
   },
   "ok": {
    "kino_pool_refresh|gemini-flash-lite-latest": 23,
-   "gtr_build|gemini-4-hydrogen": 3,
+   "gtr_build|gemini-4-hydrogen": 4,
    "quiz_refresh|gemini-flash-lite-latest": 3,
    "gtr_build|gemini-flash-lite-latest": 1,
    "kino_pool_refresh|gemma-4-26b-a4b-it": 1,
@@ -59292,12 +59292,12 @@
    "sexed_refresh|gemini-4-hydrogen": 1
   },
   "err": [
-   "en_live_fill|gemini-flash-latest: The read operation timed out",
    "en_live_fill|gemini-3.8-flash: The read operation timed out",
    "en_live_fill|gemini-4-hydrogen: The read operation timed out",
    "en_live_fill|gemini-flash-latest: The read operation timed out",
    "sexed_refresh|gemini-3.8-flash: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "sexed_refresh|gemini-3.8-flash: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a"
+   "sexed_refresh|gemini-3.8-flash: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "gtr_build|gemini-3.8-flash: The read operation timed out"
   ],
   "q429": {
    "Nz9lkQ:gemini-flash-lite-latest": 0,
