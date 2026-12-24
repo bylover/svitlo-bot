@@ -788,7 +788,7 @@
   "t157744",
   "t4598"
  ],
- "gh_beat": "2026-12-24T11:56:00.184139+02:00",
+ "gh_beat": "2026-12-24T12:01:11.685583+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -861,7 +861,7 @@
    ]
   ]
  },
- "fact_png": "2026-12-24 11|10|2026-12-23T14:26:09+02:00",
+ "fact_png": "2026-12-24 12|10|2026-12-23T14:26:09+02:00",
  "fact_day": {
   "total": "0 хв",
   "list": []
@@ -3136,8 +3136,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "24.12 11:56",
-   "ts": 1798106208,
+   "at": "24.12 12:04",
+   "ts": 1798106664,
    "ok": true,
    "note": ""
   },
@@ -3262,20 +3262,20 @@
    "note": ""
   },
   "smm-інструменти": {
-   "at": "24.12 11:56",
-   "ts": 1798106165,
+   "at": "24.12 12:01",
+   "ts": 1798106489,
    "ok": true,
    "note": ""
   },
   "найкращі аромати й догляд": {
-   "at": "24.12 11:56",
-   "ts": 1798106165,
+   "at": "24.12 12:01",
+   "ts": 1798106490,
    "ok": true,
    "note": ""
   },
   "аромати": {
-   "at": "24.12 11:56",
-   "ts": 1798106165,
+   "at": "24.12 12:01",
+   "ts": 1798106489,
    "ok": true,
    "note": ""
   },
@@ -15495,7 +15495,9 @@
  "fav_sent": {
   "160603556": "2026-12-17"
  },
- "imp_sent": {},
+ "imp_sent": {
+  "396425365": "2026-12-24"
+ },
  "ero_sent": {},
  "pend": {
   "kino": {
@@ -30061,12 +30063,72 @@
    96,
    94,
    "2026-12-24"
+  ],
+  "tt5729348": [
+   7.2,
+   null,
+   null,
+   "2026-12-24"
+  ],
+  "tt8290698": [
+   7.4,
+   100,
+   69,
+   "2026-12-24"
+  ],
+  "tt31189814": [
+   6.3,
+   72,
+   60,
+   "2026-12-24"
+  ],
+  "tt14846026": [
+   6.9,
+   94,
+   70,
+   "2026-12-24"
+  ],
+  "tt4160708": [
+   7.1,
+   88,
+   71,
+   "2026-12-24"
+  ],
+  "tt7468056": [
+   7.2,
+   92,
+   null,
+   "2026-12-24"
+  ],
+  "tt0405094": [
+   8.4,
+   92,
+   89,
+   "2026-12-24"
+  ],
+  "tt1194238": [
+   7.2,
+   88,
+   63,
+   "2026-12-24"
+  ],
+  "tt1230385": [
+   7.3,
+   88,
+   70,
+   "2026-12-24"
+  ],
+  "tt0480669": [
+   7.1,
+   90,
+   68,
+   "2026-12-24"
   ]
  },
  "pushed_h": {
-  "gs": "a25937a63744",
+  "gs": "7ed49658be74",
   "quiz_pool.json": "8658b41eb21f",
-  "fact.png": "a25dcae65140",
+  "fact.png": "7513281e25d1",
   "sexed.json": "cd4df0b3bf9d",
   "health.json": "f5a0682627fd",
   "silpo/1ed43e73-051b-6842-a111-a5ad042eb496@dl.json": "36054c4df575",
@@ -56463,6 +56525,36 @@
    ],
    "ov": "Через 10 років після того, як Декстер пропав безвісти в епіцентрі урагану \"Лаура\", ми знаходимо його живуть під вигаданим ім’ям в маленькому містечку Айрон-Лейк, штат Нью-Йорк. Декстер, можливо, і починає нове життя, але",
    "poster": "https://image.tmdb.org/t/p/w500/zVpSgAdS84B8FfFmJTnOOY8fzRs.jpg"
+  },
+  "m517991": {
+   "title": "공작",
+   "year": "2018",
+   "rating": 7.4,
+   "genres": [
+    "Драма",
+    "Трилер"
+   ],
+   "g": [
+    18,
+    53
+   ],
+   "ov": "South Korea, 1993. An agent of the National Intelligence Service is sent to Beijing to infiltrate a group of North Korean officials with the ultimate goal of obtaining information about their nuclear program.",
+   "poster": "https://image.tmdb.org/t/p/w500/cka09Z2W9YSSLaovYbXd7rhbRY.jpg"
+  },
+  "m140212": {
+   "title": "Сповідь вбивці",
+   "year": "2012",
+   "rating": 7.0,
+   "genres": [
+    "Бойовик",
+    "Трилер"
+   ],
+   "g": [
+    28,
+    53
+   ],
+   "ov": "15 років тому поліція не змогла зловити серійного вбивцю та не отримала жодних зачіпок. Довгі роки маніяк не давав про себе знати, але коли минув термін позовної давності його злочинів, раптом якийсь Лі Дусок видає книгу",
+   "poster": "https://image.tmdb.org/t/p/w500/5s6B5o36cUSmmpc8UWseJ9zaQye.jpg"
   }
  },
  "cofid_pushed": "07.12.2026",
@@ -56601,7 +56693,7 @@
  "silpo_snap": "2026-12-23",
  "live_day": "2026-12-24",
  "silpo_week": "2026-52",
- "sbm_at": 1798106163.1152039,
+ "sbm_at": 1798106474.6635869,
  "sbm_hist": [
   [
    "12:30",
@@ -57189,7 +57281,7 @@
   }
  },
  "sbm_grp": {},
- "net_at": 1798105563.8872457,
+ "net_at": 1798106474.663597,
  "net_asn": {
   "triolan": [
    "13188",
@@ -57232,7 +57324,7 @@
   "Triolan": "ok",
   "Київстар": "ok",
   "Воля": "ok",
-  "Ланет": "warn",
+  "Ланет": "ok",
   "Датагруп": "ok",
   "Укртелеком": "ok",
   "Vodafone": "ok",
@@ -60344,12 +60436,12 @@
    ]
   },
   "🌐 Мережі провайдерів": {
-   "t": "24.12 11:46",
-   "ts": 1798105566,
+   "t": "24.12 12:01",
+   "ts": 1798106487,
    "ok": true,
-   "d": 2.4,
+   "d": 12.5,
    "l": [
-    "Мережі: Triolan ok (AS13188), SunNet ok (AS47889), Київстар ok (AS15895), Воля ok (AS25229), Ланет warn (AS39608), Датагруп ok (AS3326), Укртелеком ok (AS6849), Vodafone ok (AS21497), lifecell ok (AS34058)"
+    "Мережі: Triolan ok (AS13188), SunNet ok (AS47889), Київстар ok (AS15895), Воля ok (AS25229), Ланет ok (AS39608), Датагруп ok (AS3326), Укртелеком ok (AS6849), Vodafone ok (AS21497), lifecell ok (AS34058)"
    ]
   },
   "🛒 Сільпо": {
@@ -60375,14 +60467,14 @@
    ]
   },
   "🍿 Кіно: пули": {
-   "t": "24.12 11:56",
-   "ts": 1798106208,
+   "t": "24.12 12:04",
+   "ts": 1798106664,
    "ok": true,
-   "d": 42.9,
+   "d": 174.6,
    "l": [
     "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
     "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
-    "Кіно: пул «drama» — 25 кандидатів"
+    "Кіно: пул «thriller» — 25 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
@@ -60799,39 +60891,39 @@
  "net_good": {
   "Triolan": {
    "st": "ok",
-   "at": "24.12 11:46"
+   "at": "24.12 12:01"
   },
   "SunNet": {
    "st": "ok",
-   "at": "24.12 11:46"
+   "at": "24.12 12:01"
   },
   "Київстар": {
    "st": "ok",
-   "at": "24.12 11:46"
+   "at": "24.12 12:01"
   },
   "Воля": {
    "st": "ok",
-   "at": "24.12 11:46"
+   "at": "24.12 12:01"
   },
   "Ланет": {
-   "st": "warn",
-   "at": "24.12 11:46"
+   "st": "ok",
+   "at": "24.12 12:01"
   },
   "Датагруп": {
    "st": "ok",
-   "at": "24.12 11:46"
+   "at": "24.12 12:01"
   },
   "Укртелеком": {
    "st": "ok",
-   "at": "24.12 11:46"
+   "at": "24.12 12:01"
   },
   "Vodafone": {
    "st": "ok",
-   "at": "24.12 11:46"
+   "at": "24.12 12:01"
   },
   "lifecell": {
    "st": "ok",
-   "at": "24.12 11:46"
+   "at": "24.12 12:01"
   }
  },
  "gq_tr_off": 1797091640.4635541,
@@ -61089,7 +61181,7 @@
  "kp_at": {
   "mix": "2026-12-24T11:51:04.002620+02:00",
   "drama": "2026-12-24T11:56:00.252675+02:00",
-  "thriller": "2026-12-24T00:00:59.963787+02:00",
+  "thriller": "2026-12-24T12:01:11.734405+02:00",
   "comedy": "2026-12-24T01:15:58.525823+02:00",
   "horror": "2026-12-24T01:21:36.674466+02:00",
   "scifi": "2026-12-24T05:06:15.884645+02:00",
@@ -61116,18 +61208,18 @@
   "day": "2026-12-24",
   "n": {},
   "req": {
-   "kino_pool_refresh": 10
+   "kino_pool_refresh": 17
   },
   "ok": {
-   "kino_pool_refresh|gemini-flash-lite-latest": 2
+   "kino_pool_refresh|gemini-flash-lite-latest": 3
   },
   "err": [
    "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "kino_pool_refresh|gemma-4-31b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "kino_pool_refresh|gemma-4-31b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "kino_pool_refresh|gemma-4-26b-a4b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a"
+   "kino_pool_refresh|gemma-4-26b-a4b-it: The read operation timed out"
   ],
   "q429": {
    "Nz9lkQ:gemini-flash-lite-latest": 0,
