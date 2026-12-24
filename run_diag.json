@@ -6917,22 +6917,21 @@
    ]
   },
   {
-   "t": "25.12 00:41",
-   "run": "51679376640",
+   "t": "25.12 00:44",
+   "run": "51680020217",
    "ev": "workflow_dispatch",
-   "sec": 327,
+   "sec": 161,
    "ok": true,
    "heavy": [],
    "hot": {
-    "collect_content": 312,
-    "_fetch_deadline": 252,
-    "http_text": 154,
-    "http_json": 106
+    "collect_content": 148,
+    "_fetch_deadline": 98,
+    "http_text": 88,
+    "http_json": 14
    },
    "self": {
-    "_fetch_deadline": 252,
-    "collect_content": 66,
-    "http_text": 6
+    "_fetch_deadline": 98,
+    "collect_content": 58
    },
    "ph": [
     [
@@ -6941,15 +6940,15 @@
     ],
     [
      "pre-heavy",
-     323
+     158
     ],
     [
      "tail",
-     323
+     158
     ],
     [
      "save",
-     323
+     158
     ]
    ]
   }
