@@ -788,7 +788,7 @@
   "t157744",
   "t4598"
  ],
- "gh_beat": "2026-12-24T06:46:12.200190+02:00",
+ "gh_beat": "2026-12-24T06:51:04.830463+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3129,8 +3129,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "24.12 06:46",
-   "ts": 1798087586,
+   "at": "24.12 06:51",
+   "ts": 1798087910,
    "ok": true,
    "note": ""
   },
@@ -3261,14 +3261,14 @@
    "note": ""
   },
   "найкращі аромати й догляд": {
-   "at": "24.12 06:46",
-   "ts": 1798087586,
+   "at": "24.12 06:51",
+   "ts": 1798087875,
    "ok": true,
    "note": ""
   },
   "аромати": {
-   "at": "24.12 06:46",
-   "ts": 1798087584,
+   "at": "24.12 06:51",
+   "ts": 1798087874,
    "ok": true,
    "note": ""
   },
@@ -3279,8 +3279,8 @@
    "note": "208 постів"
   },
   "🔥 Тренди Google": {
-   "at": "24.12 03:51",
-   "ts": 1798077071,
+   "at": "24.12 06:51",
+   "ts": 1798087872,
    "ok": true,
    "note": "10 у RSS"
   },
@@ -29712,10 +29712,40 @@
    null,
    null,
    "2026-12-24"
+  ],
+  "tt4655480": [
+   7.6,
+   null,
+   null,
+   "2026-12-24"
+  ],
+  "tt0972412": [
+   6.8,
+   null,
+   null,
+   "2026-12-24"
+  ],
+  "tt2660806": [
+   7.4,
+   null,
+   null,
+   "2026-12-24"
+  ],
+  "tt1416765": [
+   8.3,
+   null,
+   null,
+   "2026-12-24"
+  ],
+  "tt7817340": [
+   7.9,
+   null,
+   null,
+   "2026-12-24"
   ]
  },
  "pushed_h": {
-  "gs": "6b8142fd7ed9",
+  "gs": "41c7ae56f8c1",
   "quiz_pool.json": "8658b41eb21f",
   "fact.png": "043115a9bb90",
   "sexed.json": "cd4df0b3bf9d",
@@ -56235,7 +56265,7 @@
  "silpo_snap": "2026-12-23",
  "live_day": "2026-12-24",
  "silpo_week": "2026-51",
- "sbm_at": 1798087577.632773,
+ "sbm_at": 1798087869.3713536,
  "sbm_hist": [
   [
    "12:30",
@@ -59918,7 +59948,7 @@
   "UCLDEqLXMGf7tATPhB_eF1dA": "2026-12-21"
  },
  "fest_fail": 1798062448.9255033,
- "gtr_at": 1798077065.5443847,
+ "gtr_at": 1798087869.3714015,
  "gq_at": 1797957071.1167347,
  "ideas_at": {
   "wife": 1797672732.2677393,
@@ -60011,14 +60041,14 @@
    ]
   },
   "🍿 Кіно: пули": {
-   "t": "24.12 06:42",
-   "ts": 1798087321,
+   "t": "24.12 06:51",
+   "ts": 1798087910,
    "ok": true,
-   "d": 36.6,
+   "d": 35.1,
    "l": [
     "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
     "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
-    "Кіно: пул «ser_best» — 25 кандидатів"
+    "Кіно: пул «ser_gems» — 25 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
@@ -60241,12 +60271,12 @@
    ]
   },
   "🔎 Тренди Google": {
-   "t": "24.12 03:51",
-   "ts": 1798077071,
+   "t": "24.12 06:51",
+   "ts": 1798087872,
    "ok": true,
-   "d": 6.0,
+   "d": 3.1,
    "l": [
-    "🔥 Тренди Google: у RSS 10, нових 1 · за тиждень 435 · в архіві 1142 · сфера від ШІ 1142, за словами 0"
+    "🔥 Тренди Google: у RSS 10, нових 5 · за тиждень 436 · в архіві 1147 · сфера від ШІ 1147, за словами 0"
    ]
   },
   "🧵 Threads UA": {
@@ -60735,7 +60765,7 @@
   "now": "2026-12-24T05:40:57.358135+02:00",
   "gems": "2026-12-24T05:46:00.835597+02:00",
   "ser_best": "2026-12-24T06:41:18.547632+02:00",
-  "ser_gems": "2026-12-23T18:51:04.732953+02:00",
+  "ser_gems": "2026-12-24T06:51:04.877042+02:00",
   "ser_hot": "2026-12-23T18:55:57.629535+02:00",
   "ser_new": "2026-12-23T19:01:03.349421+02:00",
   "ser_crime": "2026-12-23T19:06:42.536842+02:00",
@@ -60754,8 +60784,8 @@
    "quiz_refresh": 1
   },
   "req": {
-   "kino_pool_refresh": 88,
-   "gtr_build": 15,
+   "kino_pool_refresh": 89,
+   "gtr_build": 16,
    "quiz_refresh": 4,
    "?": 12,
    "nmt_build": 6,
@@ -60763,7 +60793,7 @@
    "sexed_refresh": 5
   },
   "ok": {
-   "kino_pool_refresh|gemini-flash-lite-latest": 28,
+   "kino_pool_refresh|gemini-flash-lite-latest": 29,
    "gtr_build|gemini-4-hydrogen": 3,
    "quiz_refresh|gemini-flash-lite-latest": 3,
    "gtr_build|gemini-flash-latest": 1,
@@ -60774,7 +60804,7 @@
    "en_live_fill|gemini-4-hydrogen": 3,
    "en_live_fill|gemini-flash-lite-latest": 1,
    "sexed_refresh|gemini-flash-lite-latest": 1,
-   "gtr_build|gemini-flash-lite-latest": 1
+   "gtr_build|gemini-flash-lite-latest": 2
   },
   "err": [
    "en_live_fill|gemini-4-hydrogen: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
