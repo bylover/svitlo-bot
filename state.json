@@ -788,7 +788,7 @@
   "t157744",
   "t4598"
  ],
- "gh_beat": "2026-12-24T19:06:14.438011+02:00",
+ "gh_beat": "2026-12-24T19:10:59.506357+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3136,8 +3136,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "24.12 19:01",
-   "ts": 1798131690,
+   "at": "24.12 19:11",
+   "ts": 1798132312,
    "ok": true,
    "note": ""
   },
@@ -3268,8 +3268,8 @@
    "note": ""
   },
   "найкращі аромати й догляд": {
-   "at": "24.12 19:01",
-   "ts": 1798131671,
+   "at": "24.12 19:11",
+   "ts": 1798132267,
    "ok": true,
    "note": ""
   },
@@ -30610,10 +30610,22 @@
    null,
    null,
    "2026-12-24"
+  ],
+  "tt33546863": [
+   7.8,
+   null,
+   null,
+   "2026-12-24"
+  ],
+  "tt32499943": [
+   7.8,
+   null,
+   null,
+   "2026-12-24"
   ]
  },
  "pushed_h": {
-  "gs": "49fb22aabe3c",
+  "gs": "d9e528eb37f9",
   "quiz_pool.json": "b9297f6cd712",
   "fact.png": "1c805f56b029",
   "sexed.json": "cd4df0b3bf9d",
@@ -57223,6 +57235,21 @@
    ],
    "ov": "Нові захоплення. Нова мода. Нова Емілі? Відважна американська маркетологиня розправляє крила, отримавши роботу мрії в Парижі.",
    "poster": "https://image.tmdb.org/t/p/w500/9n0sh7f4VRws2sUr3ZOCe6j9Diu.jpg"
+  },
+  "t233686": {
+   "title": "Карма",
+   "year": "2025",
+   "rating": 7.6,
+   "genres": [
+    "Кримінал",
+    "Драма"
+   ],
+   "g": [
+    80,
+    18
+   ],
+   "ov": "Через доленосний випадок шість життів переплітаються в захопливій історії про карму й злочини, де кожному доведеться поглянути у вічі жорстокій правді.",
+   "poster": "https://image.tmdb.org/t/p/w500/kFx0FD0Cgns9OThcSkAmWYcnYzu.jpg"
   }
  },
  "cofid_pushed": "07.12.2026",
@@ -57361,7 +57388,7 @@
  "silpo_snap": "2026-12-23",
  "live_day": "2026-12-24",
  "silpo_week": "2026-52",
- "sbm_at": 1798131979.6465142,
+ "sbm_at": 1798132263.5744438,
  "sbm_hist": [
   [
    "12:30",
@@ -61135,13 +61162,14 @@
    ]
   },
   "🍿 Кіно: пули": {
-   "t": "24.12 19:01",
-   "ts": 1798131690,
+   "t": "24.12 19:11",
+   "ts": 1798132312,
    "ok": true,
-   "d": 19.1,
+   "d": 46.0,
    "l": [
-    "Gemini gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAV",
-    "Кіно: пул «ser_hot» — 10 кандидатів"
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
+    "Кіно: пул «ser_new» — 25 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
@@ -61861,7 +61889,7 @@
   "ser_best": "2026-12-24T18:45:59.700340+02:00",
   "ser_gems": "2026-12-24T18:55:57.841212+02:00",
   "ser_hot": "2026-12-24T19:00:59.650649+02:00",
-  "ser_new": "2026-12-24T07:01:09.145382+02:00",
+  "ser_new": "2026-12-24T19:10:59.693057+02:00",
   "ser_crime": "2026-12-24T07:10:57.616963+02:00",
   "ser_comedy": "2026-12-24T07:16:04.785582+02:00",
   "ser_drama": "2026-12-24T07:21:03.015623+02:00",
@@ -61876,23 +61904,23 @@
   "day": "2026-12-24",
   "n": {},
   "req": {
-   "kino_pool_refresh": 30,
+   "kino_pool_refresh": 32,
    "gtr_build": 5,
    "quiz_refresh": 1
   },
   "ok": {
-   "kino_pool_refresh|gemini-flash-lite-latest": 14,
+   "kino_pool_refresh|gemini-flash-lite-latest": 15,
    "gtr_build|gemini-3.8-flash": 1,
    "quiz_refresh|gemini-flash-lite-latest": 1,
    "gtr_build|gemini-4-hydrogen": 2
   },
   "err": [
-   "kino_pool_refresh|gemma-4-26b-a4b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "kino_pool_refresh|gemma-4-26b-a4b-it: The read operation timed out",
    "gtr_build|gemini-3.8-flash: The read operation timed out",
    "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "gtr_build|gemini-3.8-flash: The read operation timed out"
+   "gtr_build|gemini-3.8-flash: The read operation timed out",
+   "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a"
   ],
   "q429": {
    "Nz9lkQ:gemini-flash-lite-latest": 0,
