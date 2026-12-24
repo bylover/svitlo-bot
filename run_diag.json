@@ -1,92 +1,6 @@
 {
  "runs": [
   {
-   "t": "24.12 20:41",
-   "run": "51645776539",
-   "ev": "workflow_dispatch",
-   "sec": 36,
-   "ok": true,
-   "heavy": [
-    [
-     "режисери",
-     0
-    ],
-    [
-     "smm-інструменти",
-     0
-    ],
-    [
-     "аромати",
-     0
-    ],
-    [
-     "найкращі аромати й догляд",
-     1
-    ],
-    [
-     "кіно, пули",
-     0
-    ],
-    [
-     "фільми 18+",
-     22
-    ]
-   ],
-   "hot": {
-    "_fetch_deadline": 36,
-    "http_json": 34,
-    "x18_refresh": 22,
-    "stash_scenes": 16,
-    "stash_gql": 16,
-    "tpdb_enrich": 6
-   },
-   "self": {
-    "_fetch_deadline": 36
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     11
-    ],
-    [
-     "heavy:режисери",
-     11
-    ],
-    [
-     "heavy:smm-інструменти",
-     11
-    ],
-    [
-     "heavy:аромати",
-     11
-    ],
-    [
-     "heavy:найкращі аромати й догляд",
-     11
-    ],
-    [
-     "heavy:кіно, пули",
-     12
-    ],
-    [
-     "heavy:фільми 18+",
-     12
-    ],
-    [
-     "tail",
-     33
-    ],
-    [
-     "save",
-     33
-    ]
-   ]
-  },
-  {
    "t": "24.12 20:46",
    "run": "51646535957",
    "ev": "workflow_dispatch",
@@ -7562,6 +7476,73 @@
     [
      "save",
      57
+    ]
+   ]
+  },
+  {
+   "t": "25.12 00:02",
+   "run": "51674533770",
+   "ev": "workflow_dispatch",
+   "sec": 96,
+   "ok": true,
+   "heavy": [
+    [
+     "кіно, пули",
+     0
+    ],
+    [
+     "фільми 18+",
+     0
+    ],
+    [
+     "секс-освіта",
+     61
+    ]
+   ],
+   "hot": {
+    "sexed_refresh": 60,
+    "_fetch_deadline": 56,
+    "http_json": 44,
+    "sx_bsp_watch": 38,
+    "sx_sio_watch": 22,
+    "http_text": 12,
+    "_ytapi": 8,
+    "yt_fit_build": 8,
+    "push_to_worker": 8
+   },
+   "self": {
+    "_fetch_deadline": 56,
+    "sx_bsp_watch": 30,
+    "sx_sio_watch": 6
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     28
+    ],
+    [
+     "heavy:кіно, пули",
+     28
+    ],
+    [
+     "heavy:фільми 18+",
+     28
+    ],
+    [
+     "heavy:секс-освіта",
+     28
+    ],
+    [
+     "tail",
+     89
+    ],
+    [
+     "save",
+     89
     ]
    ]
   }
