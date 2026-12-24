@@ -1,73 +1,6 @@
 {
  "runs": [
   {
-   "t": "24.12 17:21",
-   "run": "51613536824",
-   "ev": "workflow_dispatch",
-   "sec": 56,
-   "ok": true,
-   "heavy": [
-    [
-     "аромати",
-     0
-    ],
-    [
-     "найкращі аромати й догляд",
-     1
-    ],
-    [
-     "кіно, пули",
-     42
-    ]
-   ],
-   "hot": {
-    "kino_pool_refresh": 42,
-    "_fetch_deadline": 34,
-    "http_json": 30,
-    "telegraph_page": 28,
-    "kino_page": 28,
-    "_telegraph_core": 28,
-    "pick_titles": 6,
-    "fill": 6,
-    "kino_candidates": 6
-   },
-   "self": {
-    "_fetch_deadline": 34,
-    "_telegraph_core": 16,
-    "pick_titles": 6
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     11
-    ],
-    [
-     "heavy:аромати",
-     11
-    ],
-    [
-     "heavy:найкращі аромати й догляд",
-     11
-    ],
-    [
-     "heavy:кіно, пули",
-     12
-    ],
-    [
-     "tail",
-     53
-    ],
-    [
-     "save",
-     53
-    ]
-   ]
-  },
-  {
    "t": "24.12 17:26",
    "run": "51614398580",
    "ev": "workflow_dispatch",
@@ -6972,6 +6905,92 @@
     [
      "save",
      28
+    ]
+   ]
+  },
+  {
+   "t": "24.12 20:41",
+   "run": "51645776539",
+   "ev": "workflow_dispatch",
+   "sec": 36,
+   "ok": true,
+   "heavy": [
+    [
+     "режисери",
+     0
+    ],
+    [
+     "smm-інструменти",
+     0
+    ],
+    [
+     "аромати",
+     0
+    ],
+    [
+     "найкращі аромати й догляд",
+     1
+    ],
+    [
+     "кіно, пули",
+     0
+    ],
+    [
+     "фільми 18+",
+     22
+    ]
+   ],
+   "hot": {
+    "_fetch_deadline": 36,
+    "http_json": 34,
+    "x18_refresh": 22,
+    "stash_scenes": 16,
+    "stash_gql": 16,
+    "tpdb_enrich": 6
+   },
+   "self": {
+    "_fetch_deadline": 36
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     11
+    ],
+    [
+     "heavy:режисери",
+     11
+    ],
+    [
+     "heavy:smm-інструменти",
+     11
+    ],
+    [
+     "heavy:аромати",
+     11
+    ],
+    [
+     "heavy:найкращі аромати й догляд",
+     11
+    ],
+    [
+     "heavy:кіно, пули",
+     12
+    ],
+    [
+     "heavy:фільми 18+",
+     12
+    ],
+    [
+     "tail",
+     33
+    ],
+    [
+     "save",
+     33
     ]
    ]
   }
