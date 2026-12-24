@@ -788,7 +788,7 @@
   "t157744",
   "t4598"
  ],
- "gh_beat": "2026-12-24T11:46:00.769166+02:00",
+ "gh_beat": "2026-12-24T11:51:03.891836+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3136,8 +3136,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "24.12 11:46",
-   "ts": 1798105571,
+   "at": "24.12 11:52",
+   "ts": 1798105933,
    "ok": true,
    "note": ""
   },
@@ -3250,32 +3250,32 @@
    "note": ""
   },
   "youtube для вас": {
-   "at": "24.12 11:46",
-   "ts": 1798105570,
+   "at": "24.12 11:51",
+   "ts": 1798105871,
    "ok": true,
    "note": ""
   },
   "режисери": {
-   "at": "24.12 11:46",
-   "ts": 1798105570,
+   "at": "24.12 11:51",
+   "ts": 1798105871,
    "ok": true,
    "note": ""
   },
   "smm-інструменти": {
-   "at": "24.12 11:46",
-   "ts": 1798105570,
+   "at": "24.12 11:51",
+   "ts": 1798105871,
    "ok": true,
    "note": ""
   },
   "найкращі аромати й догляд": {
-   "at": "24.12 11:46",
-   "ts": 1798105571,
+   "at": "24.12 11:51",
+   "ts": 1798105873,
    "ok": true,
    "note": ""
   },
   "аромати": {
-   "at": "24.12 11:46",
-   "ts": 1798105570,
+   "at": "24.12 11:51",
+   "ts": 1798105871,
    "ok": true,
    "note": ""
   },
@@ -15576,7 +15576,10 @@
   }
  },
  "subs": "iIja4nHufWu7m7s8iWBH5/nde81WrjQxl3xI+4YkXgowwmdQTz4ecF5Asb6X+ZmTwjjnsktRoz/OP53BRxHgFuAyp9aJs9ZVpHlVPZ4v3sdfCeOLPcUY6Ff6R4wwAWY7Em+ILVlvIP9aBLnWQZRuUhJPk7ngU7huCRT2FvztPo4a5MWkOzK8xe+P6oEwrxIu601ChyFX84K7O8hRcnKgpYE1GxSo3JUYpwQl1tU=",
- "gem_block": {},
+ "gem_block": {
+  "Nz9lkQ:gemma-4-31b-it": "2026-12-24T11:53:39.671439+02:00",
+  "Nz9lkQ:gemma-4-26b-a4b-it": "2026-12-24T11:53:43.415904+02:00"
+ },
  "omdb_cache": {
   "tt0887912": [
    7.5,
@@ -29887,10 +29890,76 @@
    null,
    null,
    "2026-12-24"
+  ],
+  "tt11389872": [
+   6.8,
+   80,
+   66,
+   "2026-12-24"
+  ],
+  "tt6262770": [
+   7.7,
+   97,
+   67,
+   "2026-12-24"
+  ],
+  "tt8613070": [
+   8.0,
+   98,
+   95,
+   "2026-12-24"
+  ],
+  "tt11564570": [
+   7.1,
+   91,
+   81,
+   "2026-12-24"
+  ],
+  "tt4481414": [
+   7.6,
+   73,
+   60,
+   "2026-12-24"
+  ],
+  "tt0245844": [
+   7.7,
+   74,
+   61,
+   "2026-12-24"
+  ],
+  "tt0338751": [
+   7.5,
+   87,
+   77,
+   "2026-12-24"
+  ],
+  "tt0281358": [
+   7.3,
+   31,
+   35,
+   "2026-12-24"
+  ],
+  "tt0353969": [
+   8.1,
+   null,
+   82,
+   "2026-12-24"
+  ],
+  "tt0266308": [
+   7.5,
+   92,
+   81,
+   "2026-12-24"
+  ],
+  "tt0796264": [
+   7.9,
+   null,
+   null,
+   "2026-12-24"
   ]
  },
  "pushed_h": {
-  "gs": "13cb0278d397",
+  "gs": "c81d114aef65",
   "quiz_pool.json": "8658b41eb21f",
   "fact.png": "a25dcae65140",
   "sexed.json": "cd4df0b3bf9d",
@@ -56427,7 +56496,7 @@
  "silpo_snap": "2026-12-23",
  "live_day": "2026-12-24",
  "silpo_week": "2026-52",
- "sbm_at": 1798105563.887236,
+ "sbm_at": 1798105869.0330136,
  "sbm_hist": [
   [
    "12:30",
@@ -60109,7 +60178,7 @@
   "UCIPo71fWinq_bSt617iPzxw": "2026-12-21",
   "UCLDEqLXMGf7tATPhB_eF1dA": "2026-12-21"
  },
- "fest_fail": 1798062448.9255033,
+ "fest_fail": 1798105873.5549366,
  "gtr_at": 1798098964.964604,
  "gq_at": 1797957071.1167347,
  "ideas_at": {
@@ -60201,14 +60270,14 @@
    ]
   },
   "🍿 Кіно: пули": {
-   "t": "24.12 07:32",
-   "ts": 1798090366,
+   "t": "24.12 11:52",
+   "ts": 1798105933,
    "ok": true,
-   "d": 78.5,
+   "d": 59.9,
    "l": [
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_548'}",
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_537'}",
-    "Кіно: пул «ser_mystery» — 25 кандидатів"
+    "Gemini gemma-4-26b-a4b-it: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.go",
+    "Gemini gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAV",
+    "Кіно: пул «mix» — 20 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
@@ -60913,7 +60982,7 @@
  },
  "smm_prev": "📈 <b>SMM І ТАРГЕТ · ДАЙДЖЕСТ ЗА ТИЖДЕНЬ</b> · 30.11–07.12\n<blockquote>🆕 <b>1.</b> <a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE9MNlpTX3dxd3JpbURWc0FNbjhyZ183VkJNNXZTT1JZNzFUWTljQVA4MHhWbE5hU0laZjFqcXRzb25HNkpDSTNfVktQRDI4ODJN?oc=5\">Реклама в TikTok у 2027 році: стратегія, витрати та найкращі практики – Shopify</a>\n<i>TikTok Ads in 2027: Strategy, Costs &amp; Best Practices - Shopify</i> · 🔤</blockquote>\n<blockquote>🆕 <b>2.</b> <a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxORkpMOWlIbU1YX25fTktJZENfakZaMWJzOXlkT2JnR1dBazBmanhrYlRZcFlzY3R4MnlodUtjTDZSOXg3T3lQa3ZvS0oySnFFR1hieUZtZTZQakJVNnpPQXFvMDljZUFWdFFXdFJVYVlocFZnVUxSNjhpWU9MeW9KWTFKcGpGRFJRckNod3RRRFIyR0ZRT3ZzS3Z0ZTAyME0tQ2lxa3NNdGFuNlFXMThUdjZScFlKS3FleHlGOGV1TQ?oc=5\">ШІ TikTok розширює формати пошуку, креативів і реклами для продавців 06.10.2026 – MediaPost</a>\n<i>TikTok AI Expands Search, Creative, Merchant Ad Formats 10/06/2026 - MediaPost</i> · 🔤</blockquote>\n<blockquote>🆕 <b>3.</b> <a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE4tU2xhQVVIUHZBTVJ3ZEhBazBPSWY1WFJaSWtGXy1jYW9rY1VVOXVZYWptOXc5blZWMmdfTDFMc09EM0pCeXljMXdOUVI4cVNDbjdTWGxJLUJkWkpR?oc=5\">Маркетинг у TikTok у 2026 році: стратегія, поради та приклади – Shopify</a>\n<i>TikTok Marketing in 2026: Strategy, Tips, and Examples - Shopify</i> · 🔤</blockquote>\n<blockquote>🆕 <b>4.</b> <a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE5hUnhiMklaUkhqTW1tQmpJUDlWVGxLWmk4U2QtTWRlU1JVRDNGT01rR1FXUUM1SUJ4TEJxQmc4SExqTFI4ZThEQS1pSzVrV0VKZmtzZS1qZ0xlM0Nk?oc=5\">TikTok для електронної комерції: посібник, поради та приклади (2026) – Shopify</a>\n<i>TikTok for Ecommerce: Guide, Tips, and Examples (2026) - Shopify</i> · 🔤</blockquote>\n<blockquote>🆕 <b>5.</b> <a href=\"https://about.fb.com/news/2026/12/how-to-make-your-posts-go-further-on-threads/\">Дізнайтеся, як зробити так, щоб ваші дописи в Threads мали більший охоплення</a>\n<i>Learn How to Make Your Posts Go Further on Threads</i> · 🔤</blockquote>\n<blockquote>🆕 <b>6.</b> <a href=\"https://www.marketingdive.com/news/advertisers-undervalued-creator-media-by-50b-in-2026-comscore/876519/\">Рекламодавці недооцінили медіаконтент авторів на 50 млрд дол. США у 2026 році: Comscore</a>\n<i>Advertisers undervalued creator media by $50B in 2026: Comscore</i> · 🔤</blockquote>\n<blockquote>🆕 <b>7.</b> <a href=\"https://www.marketingdive.com/news/why-ro-gave-mindy-kaling-creative-control-on-a-glp-1-ad-campaign/876299/\">Чоми компанія Ro надала Мінді Калінг творчий контроль над рекламною кампанією ГПП-1</a>\n<i>Why Ro gave Mindy Kaling creative control on a GLP-1 ad campaign</i> · 🔤</blockquote>\n<blockquote>🆕 <b>8.</b> <a href=\"https://www.marketingdive.com/news/sociable-snapchat-expands-ai-powered-bot-assistance-to-all-advertisers/876292/\">Sociable: Snapchat розширює допомогу ботів на основі ШІ для всіх рекламодавців</a>\n<i>Sociable: Snapchat expands AI-powered bot assistance to all advertisers</i> · 🔤</blockquote>\n<blockquote>🆕 <b>9.</b> <a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxPSzEtR2dqTG44Z2Y5c3BtTGpMU2dnNHpvSlpGSndFR0Q4Mm5lTnhFNzk2cFZxeFRNczVLeUhIWmthbXNoLVQxOXR2cG5JSk9VRWdSVGZEa1AzTlBEWlBHdF9qcC04Sk1JSF9xeEJlam1jY01KRklsWmRxdEdZVkNtLVR6T2JtdkdWN2dJa0hKRFdlMThkdy1UMmgybTd3MGdqSUNxS2JtWG43MnlrN1RLbjVoNGpBbnk0QW9QVmxrWUNXOHpK?oc=5\">Facebook активніше просуває онлайн-знайомства за допомогою ШІ та оновлень Instagram – Bloomberg.com</a>\n<i>Facebook Pushes Deeper Into Online Dating With AI, Instagram Updates - Bloomberg.com</i> · 🔤</blockquote>\n<blockquote>🆕 <b>10.</b> <a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE44VUY2XzFaVXhURUtGeElia3pUWnFKTnlYMmdRMjdLT3R6VjY4OGV0SDQtMHYzcDFQNm5Ua0Q1WFgxLXpVLXBIX0ttNDZEQTZhYWFKa3d6MkYxMUluRHQ2ZUNZN1JUc3V3?oc=5\">Instagram розширює функції шопінгу, щоб конкурувати з Amazon – Mashable</a>\n<i>Instagram expands shopping features to take on Amazon - Mashable</i> · 🔤</blockquote>\n\n<i>🆕 нова функція · 🎯 реклама · 📊 алгоритми · 👀 тести й чутки</i>\n<i>🔤 ШІ недоступний — заголовки перекладено автоматично (MyMemory / Google), без пояснень; 🇬🇧 — не вдалося перекласти</i>\n§RT:smm:202650\n§§\n💬 <b>ФІШКИ ВІД ПРАКТИКІВ</b> · за тиждень\n<blockquote>💬 <b>1. Не робіть висновків про наміри на основі дій у Meta Ads</b> · Jon Loomer · 🔤 автопереклад\n<a href=\"https://www.jonloomer.com/assume-intent-meta-ads/\">джерело</a></blockquote>\n<blockquote>💬 <b>2. Просувайте до 5 дописів в одному оголошенні</b> · Jon Loomer · 🔤 автопереклад\n<a href=\"https://www.jonloomer.com/qvt/promote-up-to-5-posts/\">джерело</a></blockquote>\n<blockquote>💬 <b>3. Оновлення звітності про атрибуцію кліків, що набуває чинності 5 листопада</b> · Jon Loomer · 🔤 автопереклад\n<a href=\"https://www.jonloomer.com/qvt/click-attribution-reporting-update/\">джерело</a></blockquote>\n<blockquote>💬 <b>4. Як розвивати свій бізнес за допомогою реклами на Facebook та Instagram за 5 доларів на день</b> · Social Media Examiner · 🔤 автопереклад\n<a href=\"https://www.socialmediaexaminer.com/how-to-grow-your-business-with-5-a-day-facebook-and-instagram-ads/\">джерело</a></blockquote>\n<blockquote>💬 <b>5. Управління навичками ШІ, агенти Grok Bot Chief of Staff та новини галузі</b> · Social Media Examiner · 🔤 автопереклад\n<a href=\"https://www.socialmediaexaminer.com/ai-skills-management-grok-bot-chief-of-staff-agents-and-industry-news/\">джерело</a></blockquote>\n<blockquote>💬 <b>6. Як створити мозок ШІ: ніколи не пояснюйте, не повторюйте та не завантажуйте повторно</b> · Social Media Examiner · 🔤 автопереклад\n<a href=\"https://www.socialmediaexaminer.com/how-to-build-an-ai-brain-never-re-explain-repeat-or-re-upload-again/\">джерело</a></blockquote>\n<blockquote>💬 <b>7. Редагування рілсів, функції конвертації для TikTok та новини галузі</b> · Social Media Examiner · 🔤 автопереклад\n<a href=\"https://www.socialmediaexaminer.com/reels-edits-tiktok-conversion-features-and-industry-news/\">джерело</a></blockquote>\n<blockquote>💬 <b>8. Як використовувати нові функції коментування в TikTok для пришвидшення конверсії</b> · Social Media Examiner · 🔤 автопереклад\n<a href=\"https://www.socialmediaexaminer.com/how-to-use-new-tiktok-comment-features-to-speed-up-conversion/\">джерело</a></blockquote>\n<blockquote>💬 <b>9. Виправлення результатів роботи ШІ, централізовані робочі простори ШІ та новини галузі</b> · Social Media Examiner · 🔤 автопереклад\n<a href=\"https://www.socialmediaexaminer.com/fixing-ai-output-centralized-ai-workspaces-and-industry-news/\">джерело</a></blockquote>\n<blockquote>💬 <b>10. Найкращий час для публікації в Instagram [дані за 2027 рік]</b> · Hootsuite · 🔤 автопереклад\n<a href=\"https://blog.hootsuite.com/best-time-to-post-on-instagram/\">джерело</a></blockquote>\n§RT:smm:202650p",
  "kp_at": {
-  "mix": "2026-12-23T23:46:17.617683+02:00",
+  "mix": "2026-12-24T11:51:04.002620+02:00",
   "drama": "2026-12-23T23:55:57.974428+02:00",
   "thriller": "2026-12-24T00:00:59.963787+02:00",
   "comedy": "2026-12-24T01:15:58.525823+02:00",
@@ -60939,60 +61008,27 @@
  "smm_last": "📈 <b>SMM І ТАРГЕТ · ДАЙДЖЕСТ ЗА ТИЖДЕНЬ</b> · 14.12–21.12\n<blockquote>🎯 <b>1. Рекордний штраф TikTok у ЄС</b>\nЄврокомісія оштрафувала TikTok на 1,91 млрд євро через дизайн та функції, що викликають залежність у користувачів.\n💡 Зважайте на посилення регуляції платформи щодо алгоритмів утримання уваги під час планування кампаній у ЄС.\n🔗 <a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxOb0lnM3NQdjFaSGFNdzFQUEU3MTFzOENsRGpLOEhmdEdXYV9rZ3REck5KSm5abng5QTE3SXZzV29MUWgtczVDX1pLTUpIZWJST3dENmRXYXNGZ015U1JmUF9CaEhUSVNwSzFwNWZxY3Y0YnZOTjVyMkVaaEZyOFRZSkRXNkhfbWdBY1JpQXVlRE40R1VnRXJfSlVCZ1JOQdIBowFBVV95cUxQNHRxbjhUMWdSR2N6ZEIwaExlS2NrcjQzd21wOGs1d2tqRXZSbHEwTlRlVEZyeU0zMndFM3Z2ZUszcVdIWmdCMWFGX0QwcjJPelpialFJYkxuM3ZFSkJTVEhEUjdPQVc0Wl9BMDZoM1piSlNMZzVkR2xjWUxIdlBQN0s2NkJmZGduY3YwX19PejZEWUlYOU5LWWVhNkxESVZEQXF3?oc=5\">Главком</a></blockquote>\n<blockquote>📊 <b>2. Threads покращує охоплення дописів із посиланнями</b>\nПлатформа працює над тим, щоб збільшити видимість та охоплення публікацій, які містять зовнішні посилання.\n💡 Тестуйте публікацію контенту з лінками безпосередньо у стрічці Threads для генерації додаткового трафіку на сайт.\n🔗 <a href=\"https://www.socialmediatoday.com/news/threads-wants-to-improve-the-reach-of-link-posts/886390/\">Social Media Today</a></blockquote>\n<blockquote>🆕 <b>3. Функція Friends у Threads</b>\nУ мережі з'явилася аналогія «близьких друзів», що дозволяє ділитися контентом із лімітованим колом до 50 осіб.\n💡 Використовуйте цей інструмент для створення ексклюзивного ком'юнити або закритих анонсів для лояльних клієнтів.\n🔗 <a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxQRTl3S05GeDcyRnl0SkNNWlRhNjBnanlIYmc1Mm9VZVZXOGRpZ2pJRGFjaEpjazNTZEVac1Y3SlBtUXM2aDZXZFhDU0pxQTJsY1VEblFnX0Z2U2NrSTh2NlFHb3g2dXBlUHEwbUJIb1Nfd2gzTUh1S25QRERWRTFMcklnVnFYUGFHUHRfdHF5MjRUYUVZTGxaSGVn0gGfAUFVX3lxTE9uSGN0Y3RZTWRSZ1hBWFlCanVxWmFBQUlRcmdsMVRvQjhXaGlRUkJEMTFkSGkwREljajZkMnFvZXRqUDdRaVVaQUFqNEo4aWhXb1c2NE5JR3U4Rjk0LVlwTFBsdFFZaDJCT2NfZTNfWF9TTHpBX09HYWJnMXB2SHlDSzFWM3VIaldBSmYxbktpVTZuS3BlbklHMjQwbzhZUQ?oc=5\">РБК-Україна</a></blockquote>\n<blockquote>🆕 <b>4. ШІ-ефекти для YouTube Shorts</b>\nYouTube додав нові інструменти на базі штучного інтелекту для створення унікальних ефектів у коротких відео.\n💡 Застосовуйте нові ШІ-формати у Shorts, щоб підвищити візуальну залученість та отримати органічний буст від платформи.\n🔗 <a href=\"https://www.socialmediatoday.com/news/youtube-adds-ai-assisted-effects-creation-for-shorts/886395/\">Social Media Today</a></blockquote>\n<blockquote>🎯 <b>5. ШІ-агент промоції в TikTok</b>\n💡 Протестуйте нового ШІ-агента для швидкого створення та налаштування рекламних оголошень усередині платформи.\n🔗 <a href=\"https://www.marketingdive.com/news/sociable-tiktok-adds-ai-powered-promotions-agent/886179/\">Marketing Dive</a></blockquote>\n<blockquote>🆕 <b>6. Розділ Influences у LinkedIn</b>\nУ профілях користувачів з'явилася можливість вказувати людей або компанії, які справили на них найбільший вплив.\n💡 Оновіть особисті та брендові профілі, щоб підкреслити експертність і професійні орієнтири в мережі.\n🔗 <a href=\"https://www.socialmediatoday.com/news/linkedin-is-letting-members-list-their-influences/886270/\">Social Media Today</a></blockquote>\n<blockquote>🎯 <b>7. Грудневі оновлення Google Marketing Platform</b>\nGoogle випустив черговий пакет оновлень платформи для підвищення рентабельності інвестицій у рекламу.\n💡 Перевірте нові інструменти оптимізації рекламного бюджету та атрибуції для покращення ROI кампаній.\n🔗 <a href=\"https://blog.google/products/marketingplatform/360/google-marketing-platform-drop-december-2026/\">The Keyword (Google)</a></blockquote>\n§§\n<blockquote>📊 <b>8. Вплив посилань у біо на охоплення Instagram</b>\nКерівник Instagram офіційно підтвердив, що наявність посилання в описі профілю не знижує охоплення публікацій.\n💡 Сміливо додавайте актуальні лінки на сайти або лід-магнити в шапку профілю без побоювань щодо порізання охоплень.\n🔗 <a href=\"https://www.socialmediatoday.com/news/instagram-chief-says-adding-link-in-bio-wont-impact-reach/886394/\">Social Media Today</a></blockquote>\n<blockquote>🆕 <b>9. Запуск платежів X Money</b>\nПлатіжний сервіс X Money став доступним для всіх користувачів платформи X (колишній Twitter) у США.\n💡 Слідкуйте за розвитком екосистеми соцмережі як потенційного каналу для соціальної комерції та транзакцій.\n🔗 <a href=\"https://www.socialmediatoday.com/news/x-money-is-now-available-to-all-us-users/886271/\">Social Media Today</a></blockquote>\n<blockquote>🎯 <b>10. Баланс лідів у Google Ads</b>\nGoogle опублікував рекомендації щодо налаштування кампаній для досягнення оптимального співвідношення кількості та якості лідів.\n💡 Перегляньте стратегії смарт-бідінгу, щоб фільтрувати неякісні заявки без втрати загального обсягу лідогенерації.\n🔗 <a href=\"https://blog.google/products/ads-commerce/ads-decoded-podcast-lead-gen/\">The Keyword (Google)</a></blockquote>\n\n<i>🆕 нова функція · 🎯 реклама · 📊 алгоритми · 👀 тести й чутки</i>\n§RT:smm:202652\n§§\n💬 <b>ФІШКИ ВІД ПРАКТИКІВ</b> · за тиждень\n<blockquote>💬 <b>1. Автоматичні події від Meta: чи варто вмикати</b> · Jon Loomer\nMeta використовує штучний інтелект для пошуку та додавання стандартних подій на ваш сайт у межах функції Automatic Events. Автор аналізує нові сповіщення в Events Manager та радить, як це впливає на оптимізацію кампаній і витрату бюджету.\n💡 Звертайте увагу на сповіщення в Events Manager про пропущені події та протестуйте роботу AI-додавання, перш ніж сліпо довіряти автоматизації.\n<a href=\"https://www.jonloomer.com/should-you-turn-off-meta-automatic-events/\">джерело</a></blockquote>\n<blockquote>💬 <b>2. Зміни у правила виставлення ставок для плейсментів Meta</b> · Jon Loomer\nMeta оновила функціонал зниження ставок для проблемних плейсментів через правила вартості (Value Rules). Максимальний відсоток зниження ставки тепер обмежений 50% замість колишніх 90%.\n💡 Пам'ятайте про нове обмеження в 50% для зниження ставок на нерелевантних плейсментах у кампаніях на конверсії та ліди.\n<a href=\"https://www.jonloomer.com/qvt/value-rules-placements-lowering-bids/\">джерело</a></blockquote>\n<blockquote>💬 <b>3. Налаштування пріоритету якості лідів у Meta Ads</b> · Jon Loomer\nУ рекламному кабінеті з'явилася нова опція Lead Quality Preference при оптимізації на кваліфіковані ліди через миттєві форми. Це дозволяє гнучкіше керувати балансом між кількістю та якістю зібраних контактів.\n💡 Використовуйте п'ять доступних режимів (від Максимуму об'єму до Максимуму якості), щоб знайти оптимальний баланс під KPIs вашого клієнта.\n<a href=\"https://www.jonloomer.com/qvt/lead-quality-preference/\">джерело</a></blockquote>\n<blockquote>💬 <b>4. Найкращий час для публікацій у TikTok на основі аналізу 1 млн постів</b> · Hootsuite\nДослідження понад мільйона публікацій у соцмережах показує специфіку алгоритму TikTok щодо свіжості контенту. Оскільки стрічка рекомендацій пріоритезує недавні відео у регіоні, час публікації критично важливий для раннього охоплення.\n💡 Плануйте пости на ранок четверга (6:00–9:00) та серединну частину суботи (10:00–18:00), адаптуючи під часові пояси вашої аудиторії.\n<a href=\"https://blog.hootsuite.com/best-time-to-post-on-tiktok/\">джерело</a></blockquote>\n<blockquote>💬 <b>5. Головні тренди соцмереж для побудови стратегії</b> · Hootsuite\nОгляд ключових тенденцій у цифровім маркетингу вказує на перенасичення стрічок AI-контентом та падіння довіри до нього. Платформи починають знижувати в охопленнях низькоякісні автоматичні креативи.\n💡 Робіть ставку на людську неідеальність, експертність реальних співробітників у кадрі та розвивайте пошукову оптимізацію коротких відео.\n<a href=\"https://blog.hootsuite.com/social-media-trends/\">джерело</a></blockquote>\n<blockquote>💬 <b>6. Бенчмарки соцмереж для фінансової сфери</b> · Hootsuite\nАналіз показників залученості, темпів зростання аудиторії та частоти публікацій для фінансових брендів у різних соцмережах. Виявлено, що каруселі лідирують в Instagram, а відео — у TikTok.\n💡 Використовуйте каруселі для Instagram (де залученість сягає 3.8%) та адаптуйте суворі цикли комплаєнсу під регулярний постинґ.\n<a href=\"https://blog.hootsuite.com/social-media-benchmarks-for-financial-services/\">джерело</a></blockquote>\n<blockquote>💬 <b>7. Найкращий час для публікацій на Facebook: свіже дослідження</b> · Hootsuite\nМасштабний аналіз понад мільйона постів спільно з дослідницьким агентством визначає оптимальні години для взаємодії з аудиторією на Facebook.\n💡 Публікуйтеся рано вранці між 5:00 та 8:00 за місцевим часом, зокрема у вівторок о 5:00 ранку, для максимізації показників engagement.\n<a href=\"https://blog.hootsuite.com/best-time-to-post-on-facebook/\">джерело</a></blockquote>\n§§\n<blockquote>💬 <b>8. Коли публікувати на LinkedIn для максимального охоплення</b> · Hootsuite\nДослідження ефективності контенту на LinkedIn показує залежність показників залученості від дня тижня та часу доби для B2B-сегмента.\n💡 Плануйте публікації на ранкові години (з 4:00 до 6:00 ранку) у вівторок та середу, уникаючи вихідних днів.\n<a href=\"https://blog.hootsuite.com/best-time-to-post-on-linkedin/\">джерело</a></blockquote>\n<blockquote>💬 <b>9. Як налаштувати відкладений постинг на платформі X (Twitter)</b> · Buffer\nОгляд вбудованого функціоналу відкладених публікацій у соцмережі X через вебверсію та мобільний додаток, а також обмежень для тредів.\n💡 Використовуйте безплатний внутрішній планувальник у вебверсії для створення постів на термін до 18 місяців наперед, щоб забезпечити регулярність.\n<a href=\"https://buffer.com/resources/how-to-schedule-tweets/\">джерело</a></blockquote>\n<blockquote>💬 <b>10. Оновлення API Buffer: пряме завантаження медіафайлів</b> · Buffer\nСервіс Buffer оновив свій API, дозволивши надсилати файలి (зображення, відео, PDF) напряму через систему із застаріванням завантаження за публічними URL.\n💡 Перенесіть свої інтеграції на пряму передачу файлів через asset ID, оскільки застарілий метод прив'язки через зовнішні URL буде повністю вимкнений.\n<a href=\"https://buffer.com/resources/api-media-uploads/\">джерело</a></blockquote>\n§RT:smm:202652p",
  "rad_note": "2026-12",
  "gem_used": {
-  "day": "2026-12-23",
-  "n": {
-   "quiz_refresh": 1
-  },
+  "day": "2026-12-24",
+  "n": {},
   "req": {
-   "kino_pool_refresh": 96,
-   "gtr_build": 17,
-   "quiz_refresh": 4,
-   "?": 12,
-   "nmt_build": 6,
-   "en_live_fill": 12,
-   "sexed_refresh": 5
+   "kino_pool_refresh": 8
   },
   "ok": {
-   "kino_pool_refresh|gemini-flash-lite-latest": 36,
-   "gtr_build|gemini-4-hydrogen": 3,
-   "quiz_refresh|gemini-flash-lite-latest": 3,
-   "gtr_build|gemini-flash-latest": 1,
-   "?|gemini-flash-lite-latest": 1,
-   "?|gemini-4-hydrogen": 1,
-   "nmt_build|gemini-4-hydrogen": 1,
-   "gtr_build|gemini-3.8-flash": 1,
-   "en_live_fill|gemini-4-hydrogen": 3,
-   "en_live_fill|gemini-flash-lite-latest": 1,
-   "sexed_refresh|gemini-flash-lite-latest": 1,
-   "gtr_build|gemini-flash-lite-latest": 3
+   "kino_pool_refresh|gemini-flash-lite-latest": 1
   },
   "err": [
-   "en_live_fill|gemini-4-hydrogen: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "en_live_fill|gemini-flash-latest: The read operation timed out",
-   "sexed_refresh|gemini-4-hydrogen: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "sexed_refresh|gemini-flash-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "quiz_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "kino_pool_refresh|gemma-4-31b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "kino_pool_refresh|gemma-4-26b-a4b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a"
   ],
   "q429": {
    "Nz9lkQ:gemini-flash-lite-latest": 0,
    "Nz9lkQ:gemma-4-31b-it": 0,
    "Nz9lkQ:gemma-4-26b-a4b-it": 0,
-   "iDpywg:gemini-flash-lite-latest": 0,
-   "iDpywg:gemma-4-31b-it": 0,
-   "iDpywg:gemma-4-26b-a4b-it": 0,
-   "Nz9lkQ:gemini-3.8-flash": 1,
-   "Nz9lkQ:gemini-4-hydrogen": 1,
-   "Nz9lkQ:gemini-flash-latest": 1
-  },
-  "t": {
-   "quiz_refresh": 4
-  },
-  "e429": [
-   "gemini-3.8-flash: GenerateRequestsPerDayPerProjectPerModel-FreeTier",
-   "gemini-4-hydrogen: GenerateRequestsPerDayPerProjectPerModel-FreeTier",
-   "gemini-flash-latest: GenerateRequestsPerDayPerProjectPerModel-FreeTier"
-  ]
+   "iDpywg:gemini-flash-lite-latest": 0
+  }
  },
  "thr_note": "2026-12",
  "ps_fail": 8,
