@@ -790,7 +790,7 @@
   "t250670",
   "t61662"
  ],
- "gh_beat": "2026-12-26T00:46:12.441613+02:00",
+ "gh_beat": "2026-12-26T00:50:58.956191+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3086,8 +3086,8 @@
    "note": ""
   },
   "пп-страви": {
-   "at": "26.12 00:46",
-   "ts": 1798238784,
+   "at": "26.12 00:51",
+   "ts": 1798239064,
    "ok": true,
    "note": ""
   },
@@ -3182,14 +3182,14 @@
    "note": ""
   },
   "prom.ua": {
-   "at": "26.12 00:47",
-   "ts": 1798238873,
+   "at": "26.12 00:51",
+   "ts": 1798239064,
    "ok": true,
    "note": ""
   },
   "фантазія тижня": {
-   "at": "26.12 00:46",
-   "ts": 1798238784,
+   "at": "26.12 00:51",
+   "ts": 1798239064,
    "ok": true,
    "note": ""
   },
@@ -3206,14 +3206,14 @@
    "note": ""
   },
   "youtube канали": {
-   "at": "25.12 23:51",
-   "ts": 1798235466,
+   "at": "26.12 00:51",
+   "ts": 1798239064,
    "ok": true,
    "note": ""
   },
   "живий english": {
-   "at": "25.12 23:56",
-   "ts": 1798235783,
+   "at": "26.12 00:54",
+   "ts": 1798239244,
    "ok": true,
    "note": ""
   },
@@ -29110,7 +29110,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "8168894645f0",
+  "gs": "d3802148ec11",
   "quiz_pool.json": "814a640ffe3e",
   "fact.png": "c6028c1dd07b",
   "sexed.json": "9a993134a7a7",
@@ -56197,9 +56197,9 @@
   "src": "Medium"
  },
  "silpo_snap": "2026-12-23",
- "live_day": "2026-12-25",
+ "live_day": "2026-12-26",
  "silpo_week": "2026-52",
- "sbm_at": 1798238777.4492295,
+ "sbm_at": 1798239062.795965,
  "sbm_hist": [
   [
    "12:30",
@@ -60307,14 +60307,14 @@
    ]
   },
   "🇬🇧 English": {
-   "t": "25.12 01:08",
-   "ts": 1798153730,
+   "t": "26.12 00:54",
+   "ts": 1798239244,
    "ok": true,
-   "d": 147.3,
+   "d": 179.8,
    "l": [
-    "Gemini gemini-3.8-flash: The read operation timed out",
-    "Gemini gemini-4-hydrogen: The read operation timed out",
-    "Живий English: +47 фраз · idiom 167, phr 200, slang 182, prov 160"
+    "Gemini gemma-4-31b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n ",
+    "Gemini gemma-4-31b-it: The read operation timed out",
+    "Живий English: +12 фраз · idiom 178, phr 200, slang 183, prov 160"
    ]
   },
   "🛍 Знижки в ТЦ": {
@@ -60717,7 +60717,8 @@
    "gtr_build": 18,
    "kino_pool_refresh": 29,
    "quiz_refresh": 1,
-   "ideas_build": 16
+   "ideas_build": 16,
+   "en_live_fill": 10
   },
   "ok": {
    "gtr_build|gemini-3.8-flash": 1,
@@ -60727,15 +60728,17 @@
    "quiz_refresh|gemini-flash-lite-latest": 1,
    "?|gemini-flash-lite-latest": 1,
    "ideas_build|gemini-flash-lite-latest": 6,
-   "gtr_build|gemini-4-hydrogen": 1
+   "gtr_build|gemini-4-hydrogen": 1,
+   "en_live_fill|gemini-4-hydrogen": 1,
+   "en_live_fill|gemini-3.8-flash": 1
   },
   "err": [
-   "ideas_build|gemini-flash-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "gtr_build|gemini-3.8-flash: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "gtr_build|gemini-3.8-flash: The read operation timed out",
-   "ideas_build|gemini-flash-latest: The read operation timed out",
-   "ideas_build|gemini-flash-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "ideas_build|gemini-flash-latest: The read operation timed out"
+   "en_live_fill|gemini-4-hydrogen: The read operation timed out",
+   "en_live_fill|gemini-flash-latest: The read operation timed out",
+   "en_live_fill|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "en_live_fill|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "en_live_fill|gemma-4-31b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "en_live_fill|gemma-4-31b-it: The read operation timed out"
   ],
   "q429": {
    "Nz9lkQ:gemini-3.8-flash": 0,
