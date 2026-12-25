@@ -790,7 +790,7 @@
   "t250670",
   "t61662"
  ],
- "gh_beat": "2026-12-25T17:55:58.988016+02:00",
+ "gh_beat": "2026-12-25T18:00:58.862135+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -839,7 +839,7 @@
    ]
   ]
  },
- "fact_png": "2026-12-25 17|4|2026-12-25T02:51:26+02:00",
+ "fact_png": "2026-12-25 18|4|2026-12-25T02:51:26+02:00",
  "fact_day": {
   "total": "32 хв",
   "list": [
@@ -3092,8 +3092,8 @@
    "note": ""
   },
   "пп-страви": {
-   "at": "25.12 17:56",
-   "ts": 1798214167,
+   "at": "25.12 18:01",
+   "ts": 1798214471,
    "ok": true,
    "note": ""
   },
@@ -3110,14 +3110,14 @@
    "note": ""
   },
   "ігри PS5": {
-   "at": "25.12 17:56",
-   "ts": 1798214167,
+   "at": "25.12 18:01",
+   "ts": 1798214471,
    "ok": true,
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "25.12 17:56",
-   "ts": 1798214168,
+   "at": "25.12 18:02",
+   "ts": 1798214553,
    "ok": true,
    "note": ""
   },
@@ -3128,8 +3128,8 @@
    "note": ""
   },
   "❤️ Здоровʼя": {
-   "at": "25.12 17:56",
-   "ts": 1798214167,
+   "at": "25.12 18:01",
+   "ts": 1798214470,
    "ok": true,
    "note": ""
   },
@@ -3140,8 +3140,8 @@
    "note": ""
   },
   "аудіокниги": {
-   "at": "25.12 17:56",
-   "ts": 1798214167,
+   "at": "25.12 18:01",
+   "ts": 1798214471,
    "ok": true,
    "note": ""
   },
@@ -3170,8 +3170,8 @@
    "note": ""
   },
   "кіномэтч": {
-   "at": "25.12 17:56",
-   "ts": 1798214167,
+   "at": "25.12 18:01",
+   "ts": 1798214471,
    "ok": true,
    "note": ""
   },
@@ -3188,14 +3188,14 @@
    "note": ""
   },
   "prom.ua": {
-   "at": "25.12 17:56",
-   "ts": 1798214167,
+   "at": "25.12 18:01",
+   "ts": 1798214471,
    "ok": true,
    "note": ""
   },
   "фантазія тижня": {
-   "at": "25.12 17:56",
-   "ts": 1798214167,
+   "at": "25.12 18:01",
+   "ts": 1798214471,
    "ok": true,
    "note": ""
   },
@@ -3212,50 +3212,50 @@
    "note": ""
   },
   "youtube канали": {
-   "at": "25.12 17:56",
-   "ts": 1798214167,
+   "at": "25.12 18:01",
+   "ts": 1798214471,
    "ok": true,
    "note": ""
   },
   "живий english": {
-   "at": "25.12 17:56",
-   "ts": 1798214167,
+   "at": "25.12 18:01",
+   "ts": 1798214471,
    "ok": true,
    "note": ""
   },
   "кіно-категорії": {
-   "at": "25.12 17:56",
-   "ts": 1798214167,
+   "at": "25.12 18:01",
+   "ts": 1798214471,
    "ok": true,
    "note": ""
   },
   "youtube для вас": {
-   "at": "25.12 17:56",
-   "ts": 1798214167,
+   "at": "25.12 18:01",
+   "ts": 1798214471,
    "ok": true,
    "note": ""
   },
   "режисери": {
-   "at": "25.12 17:56",
-   "ts": 1798214167,
+   "at": "25.12 18:01",
+   "ts": 1798214471,
    "ok": true,
    "note": ""
   },
   "smm-інструменти": {
-   "at": "25.12 17:56",
-   "ts": 1798214167,
+   "at": "25.12 18:01",
+   "ts": 1798214471,
    "ok": true,
    "note": ""
   },
   "найкращі аромати й догляд": {
-   "at": "25.12 17:56",
-   "ts": 1798214168,
+   "at": "25.12 18:01",
+   "ts": 1798214471,
    "ok": true,
    "note": ""
   },
   "аромати": {
-   "at": "25.12 17:56",
-   "ts": 1798214167,
+   "at": "25.12 18:01",
+   "ts": 1798214471,
    "ok": true,
    "note": ""
   },
@@ -29925,12 +29925,24 @@
    null,
    null,
    "2026-12-25"
+  ],
+  "tt8574252": [
+   7.2,
+   89,
+   null,
+   "2026-12-25"
+  ],
+  "tt0286112": [
+   7.3,
+   89,
+   68,
+   "2026-12-25"
   ]
  },
  "pushed_h": {
-  "gs": "ac0d437c2485",
+  "gs": "01adfea774e9",
   "quiz_pool.json": "814a640ffe3e",
-  "fact.png": "52dc336c25f5",
+  "fact.png": "ed9d1cb8c7ef",
   "sexed.json": "9a993134a7a7",
   "health.json": "f5a0682627fd",
   "silpo/1ed43e73-051b-6842-a111-a5ad042eb496@dl.json": "36054c4df575",
@@ -56908,7 +56920,7 @@
  "morning_sent": "2026-12-25T11:00:59.886468+02:00",
  "prom_v": 8,
  "prom_last_n": 1284,
- "para_i": 18,
+ "para_i": 19,
  "para_titles": [
   "Експеримент із позою «Сяюча троянда»",
   "Секрет гармонії з вібратором для пари",
@@ -56927,10 +56939,11 @@
   "Секрети ритму та сили дотиків",
   "Міст кохання для глибшого єднання",
   "Подовження прелюдії для справжнього задоволення",
-  "Мистецтво звабливих дотиків губами"
+  "Мистецтво звабливих дотиків губами",
+  "Спільна подорож у світ нових іграшок"
  ],
  "para_bag": [],
- "para_sent": "2026-12-23",
+ "para_sent": "2026-12-25",
  "fan_wk": "2026-52",
  "weather": "2026-12-24",
  "prom_i": 5,
@@ -56946,7 +56959,7 @@
  "silpo_snap": "2026-12-23",
  "live_day": "2026-12-25",
  "silpo_week": "2026-52",
- "sbm_at": 1798214161.943499,
+ "sbm_at": 1798214463.0052466,
  "sbm_hist": [
   [
    "12:30",
@@ -57534,7 +57547,7 @@
   }
  },
  "sbm_grp": {},
- "net_at": 1798213564.3820257,
+ "net_at": 1798214463.0052571,
  "net_asn": {
   "triolan": [
    "13188",
@@ -60486,7 +60499,7 @@
  "nmt_last": 1798213567.755318,
  "kino_v": 2,
  "yt_v": 4,
- "toycat_last": 1798212975.918592,
+ "toycat_last": 1798214467.1055832,
  "toy_la": {
   "dildo": 1796981966.4757893,
   "kegel": 1796880357.7562332,
@@ -60529,7 +60542,9 @@
  "toys_idle": 1798195867.785211,
  "toy_seed2": 1,
  "toy_bmsg": "2026-12-13 20",
- "pa_got": {},
+ "pa_got": {
+  "160603556": "2026-12-25"
+ },
  "jobs_nv": 1795429854566,
  "yt_polch": {
   "UCthfjHehYgSyhf8ONjzJMUw": "2026-11-30",
@@ -60686,10 +60701,10 @@
    ]
   },
   "🌐 Мережі провайдерів": {
-   "t": "25.12 17:46",
-   "ts": 1798213567,
+   "t": "25.12 18:01",
+   "ts": 1798214465,
    "ok": true,
-   "d": 2.8,
+   "d": 2.6,
    "l": [
     "Мережі: Triolan ok (AS13188), SunNet ok (AS47889), Київстар ok (AS15895), Воля ok (AS25229), Ланет ok (AS39608), Датагруп ok (AS3326), Укртелеком ok (AS6849), Vodafone ok (AS21497), lifecell ok (AS34058)"
    ]
@@ -60717,14 +60732,14 @@
    ]
   },
   "🍿 Кіно: пули": {
-   "t": "25.12 17:52",
-   "ts": 1798213970,
+   "t": "25.12 18:02",
+   "ts": 1798214553,
    "ok": true,
-   "d": 82.9,
+   "d": 81.3,
    "l": [
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_1437'}",
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_1426'}",
-    "Кіно: пул «now» — 20 кандидатів"
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_853'}",
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_842'}",
+    "Кіно: пул «gems» — 25 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
@@ -61141,39 +61156,39 @@
  "net_good": {
   "Triolan": {
    "st": "ok",
-   "at": "25.12 17:45"
+   "at": "25.12 18:00"
   },
   "SunNet": {
    "st": "ok",
-   "at": "25.12 17:45"
+   "at": "25.12 18:00"
   },
   "Київстар": {
    "st": "ok",
-   "at": "25.12 17:45"
+   "at": "25.12 18:00"
   },
   "Воля": {
    "st": "ok",
-   "at": "25.12 17:45"
+   "at": "25.12 18:00"
   },
   "Ланет": {
    "st": "ok",
-   "at": "25.12 17:45"
+   "at": "25.12 18:00"
   },
   "Датагруп": {
    "st": "ok",
-   "at": "25.12 17:45"
+   "at": "25.12 18:00"
   },
   "Укртелеком": {
    "st": "ok",
-   "at": "25.12 17:45"
+   "at": "25.12 18:00"
   },
   "Vodafone": {
    "st": "ok",
-   "at": "25.12 17:45"
+   "at": "25.12 18:00"
   },
   "lifecell": {
    "st": "ok",
-   "at": "25.12 17:45"
+   "at": "25.12 18:00"
   }
  },
  "gq_tr_off": 1797091640.4635541,
@@ -61440,7 +61455,7 @@
   "series": "2026-12-25T17:36:09.162901+02:00",
   "ua": "2026-12-25T17:41:04.406901+02:00",
   "now": "2026-12-25T17:51:14.952054+02:00",
-  "gems": "2026-12-25T05:56:08.652991+02:00",
+  "gems": "2026-12-25T18:00:59.093422+02:00",
   "ser_best": "2026-12-25T06:51:03.623804+02:00",
   "ser_gems": "2026-12-25T06:56:11.963835+02:00",
   "ser_hot": "2026-12-25T07:01:08.470947+02:00",
@@ -61460,29 +61475,33 @@
   "n": {},
   "req": {
    "gtr_build": 10,
-   "kino_pool_refresh": 16,
-   "quiz_refresh": 1
+   "kino_pool_refresh": 17,
+   "quiz_refresh": 1,
+   "?": 11
   },
   "ok": {
    "gtr_build|gemini-3.8-flash": 1,
    "kino_pool_refresh|gemma-4-26b-a4b-it": 1,
-   "kino_pool_refresh|gemini-flash-lite-latest": 9,
+   "kino_pool_refresh|gemini-flash-lite-latest": 10,
    "gtr_build|gemini-flash-lite-latest": 2,
-   "quiz_refresh|gemini-flash-lite-latest": 1
+   "quiz_refresh|gemini-flash-lite-latest": 1,
+   "?|gemini-flash-lite-latest": 1
   },
   "err": [
-   "gtr_build|gemini-4-hydrogen: The read operation timed out",
-   "gtr_build|gemini-flash-latest: The read operation timed out",
-   "gtr_build|gemini-3.8-flash: The read operation timed out",
-   "gtr_build|gemini-4-hydrogen: The read operation timed out",
-   "gtr_build|gemini-flash-latest: The read operation timed out",
-   "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a"
+   "|gemini-flash-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "|gemini-flash-latest: The read operation timed out",
+   "|gemini-3.8-flash: The read operation timed out",
+   "|gemini-4-hydrogen: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "|gemini-4-hydrogen: The read operation timed out",
+   "|gemini-flash-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a"
   ],
   "q429": {
    "Nz9lkQ:gemini-3.8-flash": 0,
    "Nz9lkQ:gemini-flash-lite-latest": 0,
    "Nz9lkQ:gemma-4-31b-it": 0,
-   "Nz9lkQ:gemma-4-26b-a4b-it": 0
+   "Nz9lkQ:gemma-4-26b-a4b-it": 0,
+   "Nz9lkQ:gemini-4-hydrogen": 0,
+   "Nz9lkQ:gemini-flash-latest": 0
   },
   "t": {
    "quiz_refresh": 1
