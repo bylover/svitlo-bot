@@ -790,7 +790,7 @@
   "t250670",
   "t61662"
  ],
- "gh_beat": "2026-12-26T01:41:00.111096+02:00",
+ "gh_beat": "2026-12-26T01:46:00.267271+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -805,7 +805,7 @@
   "emergency": false,
   "city_emergency": false,
   "city_text": "За наказом НЕК Укренерго введені екстрені відключення електроенергії. Графіки відключень при цьому не діють.  Будь ласка, розумно споживайте електроенергію, щоб допомогти стабілізувати енергосистему. Повідомити про аварійні ситуації",
-  "checked": "2026-12-26T01:33:28.958421+02:00",
+  "checked": "2026-12-26T01:43:22.014787+02:00",
   "street_vi": 0,
   "planned": false
  },
@@ -3110,8 +3110,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "26.12 01:36",
-   "ts": 1798241770,
+   "at": "26.12 01:46",
+   "ts": 1798242417,
    "ok": true,
    "note": ""
   },
@@ -29278,10 +29278,40 @@
    31,
    44,
    "2026-12-26"
+  ],
+  "tt6535880": [
+   6.3,
+   71,
+   69,
+   "2026-12-26"
+  ],
+  "tt28015403": [
+   7.0,
+   89,
+   71,
+   "2026-12-26"
+  ],
+  "tt27911000": [
+   6.2,
+   78,
+   62,
+   "2026-12-26"
+  ],
+  "tt9271672": [
+   5.4,
+   15,
+   38,
+   "2026-12-26"
+  ],
+  "tt27431598": [
+   7.7,
+   null,
+   null,
+   "2026-12-26"
   ]
  },
  "pushed_h": {
-  "gs": "7a5a3eb6fc14",
+  "gs": "d88a29e71580",
   "quiz_pool.json": "814a640ffe3e",
   "fact.png": "7504b5928f9a",
   "sexed.json": "9a993134a7a7",
@@ -56370,7 +56400,7 @@
  "silpo_snap": "2026-12-23",
  "live_day": "2026-12-26",
  "silpo_week": "2026-52",
- "sbm_at": 1798242063.9545262,
+ "sbm_at": 1798242364.7766185,
  "sbm_hist": [
   [
    "12:30",
@@ -59907,7 +59937,7 @@
  "aro_sub_s": 5,
  "aro_sub_k": 4,
  "jobs_last": 1798239363.5572715,
- "nmt_last": 1798240570.415657,
+ "nmt_last": 1798242365.5712287,
  "kino_v": 2,
  "yt_v": 4,
  "toycat_last": 1798242118.426277,
@@ -60141,13 +60171,14 @@
    ]
   },
   "🍿 Кіно: пули": {
-   "t": "26.12 01:32",
-   "ts": 1798241521,
+   "t": "26.12 01:46",
+   "ts": 1798242417,
    "ok": true,
    "d": 46.5,
    "l": [
-    "Gemini gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAV",
-    "Кіно: пул «comedy» — 25 кандидатів"
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
+    "Кіно: пул «horror» — 25 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
@@ -60858,7 +60889,7 @@
   "drama": "2026-12-26T00:01:01.877599+02:00",
   "thriller": "2026-12-26T01:26:15.507400+02:00",
   "comedy": "2026-12-26T01:31:05.327845+02:00",
-  "horror": "2026-12-25T13:36:01.736344+02:00",
+  "horror": "2026-12-26T01:46:00.767413+02:00",
   "scifi": "2026-12-25T17:15:56.407003+02:00",
   "romance": "2026-12-25T17:25:58.739609+02:00",
   "series": "2026-12-25T17:36:09.162901+02:00",
@@ -60884,7 +60915,7 @@
   "n": {},
   "req": {
    "gtr_build": 22,
-   "kino_pool_refresh": 32,
+   "kino_pool_refresh": 33,
    "quiz_refresh": 1,
    "ideas_build": 16,
    "en_live_fill": 10
@@ -60892,7 +60923,7 @@
   "ok": {
    "gtr_build|gemini-3.8-flash": 1,
    "kino_pool_refresh|gemma-4-26b-a4b-it": 1,
-   "kino_pool_refresh|gemini-flash-lite-latest": 23,
+   "kino_pool_refresh|gemini-flash-lite-latest": 24,
    "gtr_build|gemini-flash-lite-latest": 4,
    "quiz_refresh|gemini-flash-lite-latest": 1,
    "?|gemini-flash-lite-latest": 1,
