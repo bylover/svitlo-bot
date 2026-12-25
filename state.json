@@ -790,7 +790,7 @@
   "t250670",
   "t61662"
  ],
- "gh_beat": "2026-12-26T01:36:01.614051+02:00",
+ "gh_beat": "2026-12-26T01:41:00.111096+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3242,8 +3242,8 @@
    "note": ""
   },
   "найкращі аромати й догляд": {
-   "at": "26.12 01:36",
-   "ts": 1798241770,
+   "at": "26.12 01:41",
+   "ts": 1798242119,
    "ok": true,
    "note": ""
   },
@@ -3260,8 +3260,8 @@
    "note": "208 постів"
   },
   "🔥 Тренди Google": {
-   "at": "25.12 22:37",
-   "ts": 1798231033,
+   "at": "26.12 01:41",
+   "ts": 1798242116,
    "ok": true,
    "note": "10 у RSS"
   },
@@ -15588,7 +15588,10 @@
   }
  },
  "subs": "iIja4nHufWu7m7s8iWBH5/nde81WrjQxl3xI+4YkXgowwmdQTz4ecF5Asb6X+ZmTwjjnsktRoz/OP53BRxHgFuAyp9aJs9ZVpHlVPZ4v3sdfCeOLPcUY6Ff6R4wwAWY7Em+ILVlvIP9aBLnWQZRuUhJPk7ngU7huCRT2FvztPo4a5MWkOzK8xe+P6oEwrxIu601ChyFX84K7O8hRcnKgpYE1GxSo3JUYpwQl1tU=",
- "gem_block": {},
+ "gem_block": {
+  "Nz9lkQ:gemini-3.8-flash": "2026-12-26T10:05:00+02:00",
+  "Nz9lkQ:gemini-flash-latest": "2026-12-26T10:05:00+02:00"
+ },
  "omdb_cache": {
   "tt31260386": [
    6.0,
@@ -29278,7 +29281,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "0e5262d16a95",
+  "gs": "7a5a3eb6fc14",
   "quiz_pool.json": "814a640ffe3e",
   "fact.png": "7504b5928f9a",
   "sexed.json": "9a993134a7a7",
@@ -56367,7 +56370,7 @@
  "silpo_snap": "2026-12-23",
  "live_day": "2026-12-26",
  "silpo_week": "2026-52",
- "sbm_at": 1798241766.5685856,
+ "sbm_at": 1798242063.9545262,
  "sbm_hist": [
   [
    "12:30",
@@ -56955,7 +56958,7 @@
   }
  },
  "sbm_grp": {},
- "net_at": 1798241178.8564172,
+ "net_at": 1798242063.9545379,
  "net_asn": {
   "triolan": [
    "13188",
@@ -59907,7 +59910,7 @@
  "nmt_last": 1798240570.415657,
  "kino_v": 2,
  "yt_v": 4,
- "toycat_last": 1798240874.383272,
+ "toycat_last": 1798242118.426277,
  "toy_la": {
   "dildo": 1796981966.4757893,
   "kegel": 1796880357.7562332,
@@ -60047,7 +60050,7 @@
   "UCLDEqLXMGf7tATPhB_eF1dA": "2026-12-21"
  },
  "fest_fail": 1798235844.1946151,
- "gtr_at": 1798230979.1609275,
+ "gtr_at": 1798242066.2045135,
  "gq_at": 1798129882.303058,
  "ideas_at": {
   "wife": 1797672732.2677393,
@@ -60107,10 +60110,10 @@
    ]
   },
   "🌐 Мережі провайдерів": {
-   "t": "26.12 01:26",
-   "ts": 1798241180,
+   "t": "26.12 01:41",
+   "ts": 1798242066,
    "ok": true,
-   "d": 2.1,
+   "d": 2.2,
    "l": [
     "Мережі: Triolan ok (AS13188), SunNet ok (AS47889), Київстар ok (AS15895), Воля ok (AS25229), Ланет ok (AS39608), Датагруп ok (AS3326), Укртелеком ok (AS6849), Vodafone ok (AS21497), lifecell ok (AS34058)"
    ]
@@ -60367,14 +60370,14 @@
    ]
   },
   "🔎 Тренди Google": {
-   "t": "25.12 22:37",
-   "ts": 1798231033,
+   "t": "26.12 01:41",
+   "ts": 1798242116,
    "ok": true,
-   "d": 54.6,
+   "d": 50.7,
    "l": [
-    "Gemini gemini-3.8-flash: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"",
-    "Gemini gemini-3.8-flash: The read operation timed out",
-    "🔥 Тренди Google: у RSS 10, нових 6 · за тиждень 434 · в архіві 1222 · сфера від ШІ 1222, за словами 0"
+    "Gemini gemini-4-hydrogen: The read operation timed out",
+    "Gemini gemini-flash-latest: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+    "🔥 Тренди Google: у RSS 10, нових 4 · за тиждень 435 · в архіві 1226 · сфера від ШІ 1226, за словами 0"
    ]
   },
   "🧵 Threads UA": {
@@ -60562,39 +60565,39 @@
  "net_good": {
   "Triolan": {
    "st": "ok",
-   "at": "26.12 01:26"
+   "at": "26.12 01:41"
   },
   "SunNet": {
    "st": "ok",
-   "at": "26.12 01:26"
+   "at": "26.12 01:41"
   },
   "Київстар": {
    "st": "ok",
-   "at": "26.12 01:26"
+   "at": "26.12 01:41"
   },
   "Воля": {
    "st": "ok",
-   "at": "26.12 01:26"
+   "at": "26.12 01:41"
   },
   "Ланет": {
    "st": "ok",
-   "at": "26.12 01:26"
+   "at": "26.12 01:41"
   },
   "Датагруп": {
    "st": "ok",
-   "at": "26.12 01:26"
+   "at": "26.12 01:41"
   },
   "Укртелеком": {
    "st": "ok",
-   "at": "26.12 01:26"
+   "at": "26.12 01:41"
   },
   "Vodafone": {
    "st": "ok",
-   "at": "26.12 01:26"
+   "at": "26.12 01:41"
   },
   "lifecell": {
    "st": "ok",
-   "at": "26.12 01:26"
+   "at": "26.12 01:41"
   }
  },
  "gq_tr_off": 1797091640.4635541,
@@ -60880,7 +60883,7 @@
   "day": "2026-12-25",
   "n": {},
   "req": {
-   "gtr_build": 18,
+   "gtr_build": 22,
    "kino_pool_refresh": 32,
    "quiz_refresh": 1,
    "ideas_build": 16,
@@ -60890,7 +60893,7 @@
    "gtr_build|gemini-3.8-flash": 1,
    "kino_pool_refresh|gemma-4-26b-a4b-it": 1,
    "kino_pool_refresh|gemini-flash-lite-latest": 23,
-   "gtr_build|gemini-flash-lite-latest": 3,
+   "gtr_build|gemini-flash-lite-latest": 4,
    "quiz_refresh|gemini-flash-lite-latest": 1,
    "?|gemini-flash-lite-latest": 1,
    "ideas_build|gemini-flash-lite-latest": 6,
@@ -60899,26 +60902,30 @@
    "en_live_fill|gemini-3.8-flash": 1
   },
   "err": [
-   "en_live_fill|gemini-flash-latest: The read operation timed out",
    "en_live_fill|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "en_live_fill|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "en_live_fill|gemma-4-31b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "en_live_fill|gemma-4-31b-it: The read operation timed out",
-   "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a"
+   "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "gtr_build|gemini-4-hydrogen: The read operation timed out"
   ],
   "q429": {
-   "Nz9lkQ:gemini-3.8-flash": 0,
+   "Nz9lkQ:gemini-3.8-flash": 1,
    "Nz9lkQ:gemini-flash-lite-latest": 0,
    "Nz9lkQ:gemma-4-31b-it": 0,
    "Nz9lkQ:gemma-4-26b-a4b-it": 0,
    "Nz9lkQ:gemini-4-hydrogen": 0,
-   "Nz9lkQ:gemini-flash-latest": 0
+   "Nz9lkQ:gemini-flash-latest": 1
   },
   "t": {
    "quiz_refresh": 1,
    "ideas_build": 6
   },
-  "nosearch": 1
+  "nosearch": 1,
+  "e429": [
+   "gemini-3.8-flash: GenerateRequestsPerDayPerProjectPerModel-FreeTier",
+   "gemini-flash-latest: GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  ]
  },
  "thr_note": "2026-12",
  "ps_fail": 8,
