@@ -1,60 +1,6 @@
 {
  "runs": [
   {
-   "t": "25.12 19:16",
-   "run": "51820383623",
-   "ev": "workflow_dispatch",
-   "sec": 64,
-   "ok": true,
-   "heavy": [
-    [
-     "кіно, пули",
-     42
-    ]
-   ],
-   "hot": {
-    "_fetch_deadline": 42,
-    "kino_pool_refresh": 42,
-    "http_json": 34,
-    "kino_page": 28,
-    "_telegraph_core": 28,
-    "telegraph_page": 28,
-    "http_text": 8,
-    "channel_posts": 8,
-    "emergency_channels": 6,
-    "emergency_yasno": 6,
-    "review_summaries": 6,
-    "gemini": 6,
-    "_gemini_core": 6
-   },
-   "self": {
-    "_fetch_deadline": 42,
-    "_telegraph_core": 18
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     19
-    ],
-    [
-     "heavy:кіно, пули",
-     19
-    ],
-    [
-     "tail",
-     60
-    ],
-    [
-     "save",
-     60
-    ]
-   ]
-  },
-  {
    "t": "25.12 19:22",
    "run": "51821000811",
    "ev": "workflow_dispatch",
@@ -7245,6 +7191,53 @@
     [
      "save",
      57
+    ]
+   ]
+  },
+  {
+   "t": "25.12 22:37",
+   "run": "51844433835",
+   "ev": "workflow_dispatch",
+   "sec": 73,
+   "ok": true,
+   "heavy": [
+    [
+     "аромати",
+     0
+    ]
+   ],
+   "hot": {
+    "_fetch_deadline": 68,
+    "http_json": 62,
+    "gtr_build": 54,
+    "_gemini_core": 50,
+    "gemini": 50,
+    "channel_posts": 6,
+    "http_text": 6
+   },
+   "self": {
+    "_fetch_deadline": 68
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     69
+    ],
+    [
+     "heavy:аромати",
+     69
+    ],
+    [
+     "tail",
+     69
+    ],
+    [
+     "save",
+     69
     ]
    ]
   }
