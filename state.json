@@ -790,7 +790,7 @@
   "t250670",
   "t61662"
  ],
- "gh_beat": "2026-12-25T23:15:57.153745+02:00",
+ "gh_beat": "2026-12-25T23:21:04.268313+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3119,8 +3119,8 @@
    "note": ""
   },
   "ігри PS5": {
-   "at": "25.12 23:16",
-   "ts": 1798233364,
+   "at": "25.12 23:22",
+   "ts": 1798233733,
    "ok": true,
    "note": ""
   },
@@ -3305,10 +3305,10 @@
    "note": "зависло понад 300 с — перервано, пауза 6 год"
   },
   "✨ Ідеї": {
-   "at": "25.12 22:57",
-   "ts": 1798232231,
+   "at": "25.12 23:22",
+   "ts": 1798233729,
    "ok": true,
-   "note": "🧸 Дитині 4–7"
+   "note": "🧒 Дитині 8–12"
   }
  },
  "kino_ver": 2,
@@ -30125,7 +30125,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "5d00250c2e92",
+  "gs": "75260e49bc37",
   "quiz_pool.json": "814a640ffe3e",
   "fact.png": "723243d36a5a",
   "sexed.json": "9a993134a7a7",
@@ -57214,7 +57214,7 @@
  "silpo_snap": "2026-12-23",
  "live_day": "2026-12-25",
  "silpo_week": "2026-52",
- "sbm_at": 1798233360.0114903,
+ "sbm_at": 1798233669.1434083,
  "sbm_hist": [
   [
    "12:30",
@@ -60754,7 +60754,7 @@
  "nmt_last": 1798233360.462789,
  "kino_v": 2,
  "yt_v": 4,
- "toycat_last": 1798232485.2879708,
+ "toycat_last": 1798233731.3002827,
  "toy_la": {
   "dildo": 1796981966.4757893,
   "kegel": 1796880357.7562332,
@@ -60905,7 +60905,7 @@
   "dad": 1798229242.4347167,
   "k03": 1798230705.7540984,
   "k47": 1798232231.8551326,
-  "k812": 1797628380.4408736,
+  "k812": 1798233729.1309326,
   "teen": 1797674223.835953,
   "gf": 1797675411.8156586,
   "fr": 1797676924.7458906,
@@ -60922,7 +60922,7 @@
   "souv": 1797670030.2032504,
   "blk": 1797758524.8439343
  },
- "ideas_t": 1798232171.0695024,
+ "ideas_t": 1798233669.1435792,
  "rz_off": 1798226192.980815,
  "content_at": 1798217477.7971253,
  "ideas_lim_note": "2026-12-09",
@@ -61246,13 +61246,14 @@
    ]
   },
   "✨ Подарунки й покупки": {
-   "t": "25.12 22:57",
-   "ts": 1798232231,
+   "t": "25.12 23:22",
+   "ts": 1798233729,
    "ok": true,
-   "d": 60.8,
+   "d": 60.0,
    "l": [
+    "Gemini gemini-flash-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILAB",
     "Gemini gemini-flash-latest: The read operation timed out",
-    "✨ Ідеї «🧸 Дитині 4–7»: свіжих 24 (нових 12), в архіві 12 · джерел пошуку 0 · хітів Rozetka 0 · Google-запитів 20 · Gemini (фоновий ключ)"
+    "✨ Ідеї «🧒 Дитині 8–12»: свіжих 25 (нових 16), в архіві 16 · джерел пошуку 0 · хітів Rozetka 0 · Google-запитів 19 · Gemini (фоновий ключ)"
    ]
   },
   "📏 Розміри брендів": {
@@ -61732,7 +61733,7 @@
    "gtr_build": 18,
    "kino_pool_refresh": 27,
    "quiz_refresh": 1,
-   "ideas_build": 13
+   "ideas_build": 16
   },
   "ok": {
    "gtr_build|gemini-3.8-flash": 1,
@@ -61741,15 +61742,15 @@
    "gtr_build|gemini-flash-lite-latest": 3,
    "quiz_refresh|gemini-flash-lite-latest": 1,
    "?|gemini-flash-lite-latest": 1,
-   "ideas_build|gemini-flash-lite-latest": 5,
+   "ideas_build|gemini-flash-lite-latest": 6,
    "gtr_build|gemini-4-hydrogen": 1
   },
   "err": [
-   "ideas_build|gemini-flash-latest: The read operation timed out",
-   "ideas_build|gemini-flash-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "ideas_build|gemini-flash-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "gtr_build|gemini-3.8-flash: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "gtr_build|gemini-3.8-flash: The read operation timed out",
+   "ideas_build|gemini-flash-latest: The read operation timed out",
+   "ideas_build|gemini-flash-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "ideas_build|gemini-flash-latest: The read operation timed out"
   ],
   "q429": {
@@ -61762,7 +61763,7 @@
   },
   "t": {
    "quiz_refresh": 1,
-   "ideas_build": 5
+   "ideas_build": 6
   },
   "nosearch": 1
  },
