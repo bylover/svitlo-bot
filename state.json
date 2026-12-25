@@ -790,7 +790,7 @@
   "t250670",
   "t61662"
  ],
- "gh_beat": "2026-12-26T01:26:15.383882+02:00",
+ "gh_beat": "2026-12-26T01:31:02.959809+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3110,8 +3110,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "26.12 01:27",
-   "ts": 1798241226,
+   "at": "26.12 01:32",
+   "ts": 1798241521,
    "ok": true,
    "note": ""
   },
@@ -3236,20 +3236,20 @@
    "note": ""
   },
   "smm-інструменти": {
-   "at": "26.12 01:26",
-   "ts": 1798241183,
+   "at": "26.12 01:31",
+   "ts": 1798241473,
    "ok": true,
    "note": ""
   },
   "найкращі аромати й догляд": {
-   "at": "26.12 01:26",
-   "ts": 1798241184,
+   "at": "26.12 01:31",
+   "ts": 1798241475,
    "ok": true,
    "note": ""
   },
   "аромати": {
-   "at": "26.12 01:26",
-   "ts": 1798241183,
+   "at": "26.12 01:31",
+   "ts": 1798241473,
    "ok": true,
    "note": ""
   },
@@ -29227,10 +29227,58 @@
    96,
    83,
    "2026-12-26"
+  ],
+  "tt4919268": [
+   6.5,
+   65,
+   54,
+   "2026-12-26"
+  ],
+  "tt36408401": [
+   7.7,
+   77,
+   68,
+   "2026-12-26"
+  ],
+  "tt4513678": [
+   7.0,
+   63,
+   45,
+   "2026-12-26"
+  ],
+  "tt31322753": [
+   7.3,
+   97,
+   79,
+   "2026-12-26"
+  ],
+  "tt2883512": [
+   7.3,
+   87,
+   68,
+   "2026-12-26"
+  ],
+  "tt3011894": [
+   8.1,
+   94,
+   77,
+   "2026-12-26"
+  ],
+  "tt5148864": [
+   6.9,
+   null,
+   null,
+   "2026-12-26"
+  ],
+  "tt1638002": [
+   7.1,
+   31,
+   44,
+   "2026-12-26"
   ]
  },
  "pushed_h": {
-  "gs": "e5c077d0cecd",
+  "gs": "cf605521ff9a",
   "quiz_pool.json": "814a640ffe3e",
   "fact.png": "7504b5928f9a",
   "sexed.json": "9a993134a7a7",
@@ -54369,7 +54417,7 @@
   "m1457866": {
    "title": "Нові злощасні пригоди Кліффа Бута",
    "year": "2026",
-   "rating": 7.4,
+   "rating": 7.7,
    "genres": [
     "Комедія",
     "Драма",
@@ -56319,7 +56367,7 @@
  "silpo_snap": "2026-12-23",
  "live_day": "2026-12-26",
  "silpo_week": "2026-52",
- "sbm_at": 1798241178.8564065,
+ "sbm_at": 1798241469.4699574,
  "sbm_hist": [
   [
    "12:30",
@@ -60090,14 +60138,13 @@
    ]
   },
   "🍿 Кіно: пули": {
-   "t": "26.12 01:27",
-   "ts": 1798241226,
+   "t": "26.12 01:32",
+   "ts": 1798241521,
    "ok": true,
-   "d": 41.8,
+   "d": 46.5,
    "l": [
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
-    "Кіно: пул «thriller» — 25 кандидатів"
+    "Gemini gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAV",
+    "Кіно: пул «comedy» — 25 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
@@ -60807,7 +60854,7 @@
   "mix": "2026-12-25T23:56:15.611982+02:00",
   "drama": "2026-12-26T00:01:01.877599+02:00",
   "thriller": "2026-12-26T01:26:15.507400+02:00",
-  "comedy": "2026-12-25T13:31:03.325805+02:00",
+  "comedy": "2026-12-26T01:31:05.327845+02:00",
   "horror": "2026-12-25T13:36:01.736344+02:00",
   "scifi": "2026-12-25T17:15:56.407003+02:00",
   "romance": "2026-12-25T17:25:58.739609+02:00",
@@ -60834,7 +60881,7 @@
   "n": {},
   "req": {
    "gtr_build": 18,
-   "kino_pool_refresh": 30,
+   "kino_pool_refresh": 32,
    "quiz_refresh": 1,
    "ideas_build": 16,
    "en_live_fill": 10
@@ -60842,7 +60889,7 @@
   "ok": {
    "gtr_build|gemini-3.8-flash": 1,
    "kino_pool_refresh|gemma-4-26b-a4b-it": 1,
-   "kino_pool_refresh|gemini-flash-lite-latest": 22,
+   "kino_pool_refresh|gemini-flash-lite-latest": 23,
    "gtr_build|gemini-flash-lite-latest": 3,
    "quiz_refresh|gemini-flash-lite-latest": 1,
    "?|gemini-flash-lite-latest": 1,
@@ -60852,12 +60899,12 @@
    "en_live_fill|gemini-3.8-flash": 1
   },
   "err": [
-   "en_live_fill|gemini-4-hydrogen: The read operation timed out",
    "en_live_fill|gemini-flash-latest: The read operation timed out",
    "en_live_fill|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "en_live_fill|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "en_live_fill|gemma-4-31b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "en_live_fill|gemma-4-31b-it: The read operation timed out"
+   "en_live_fill|gemma-4-31b-it: The read operation timed out",
+   "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a"
   ],
   "q429": {
    "Nz9lkQ:gemini-3.8-flash": 0,
