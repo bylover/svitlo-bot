@@ -2,9 +2,9 @@
  "to_delete": [],
  "group": "3.1",
  "fp": {
-  "2026-12-24": "{\"s\": \"ScheduleApplies\", \"slots\": [{\"end\": 300, \"start\": 0, \"type\": \"Definite\"}, {\"end\": 870, \"start\": 390, \"type\": \"Definite\"}, {\"end\": 1440, \"start\": 990, \"type\": \"Definite\"}]}",
   "2026-12-25": "{\"s\": \"ScheduleApplies\", \"slots\": [{\"end\": 120, \"start\": 0, \"type\": \"Definite\"}, {\"end\": 690, \"start\": 210, \"type\": \"Definite\"}, {\"end\": 1380, \"start\": 810, \"type\": \"Definite\"}]}",
-  "2026-12-26": "{\"s\": \"ScheduleApplies\", \"slots\": [{\"end\": 480, \"start\": 90, \"type\": \"Definite\"}, {\"end\": 1170, \"start\": 660, \"type\": \"Definite\"}, {\"end\": 1440, \"start\": 1290, \"type\": \"Definite\"}]}"
+  "2026-12-26": "{\"s\": \"ScheduleApplies\", \"slots\": [{\"end\": 480, \"start\": 90, \"type\": \"Definite\"}, {\"end\": 1170, \"start\": 660, \"type\": \"Definite\"}, {\"end\": 1440, \"start\": 1290, \"type\": \"Definite\"}]}",
+  "2026-12-27": "{\"s\": \"WaitingForSchedule\", \"slots\": []}"
  },
  "reminded": [],
  "taste": {
@@ -790,7 +790,7 @@
   "t250670",
   "t61662"
  ],
- "gh_beat": "2026-12-25T23:56:15.557073+02:00",
+ "gh_beat": "2026-12-26T00:01:01.824497+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -839,7 +839,7 @@
    ]
   ]
  },
- "fact_png": "2026-12-25 23|4|2026-12-25T02:51:26+02:00",
+ "fact_png": "2026-12-26 00|4|2026-12-25T02:51:26+02:00",
  "fact_day": {
   "total": "32 хв",
   "list": [
@@ -847,15 +847,8 @@
    "02:19–02:51 · 32 хв"
   ]
  },
- "mo_sent": {
-  "160603556": "2026-12-25",
-  "368433217": "2026-12-25",
-  "936688574": "2026-12-25",
-  "8283670046": "2026-12-25",
-  "396425365": "2026-12-25"
- },
+ "mo_sent": {},
  "log": [
-  "08.12 07:18 Завтра 2026-12-09 WaitingForSchedule: без відключень",
   "08.12 21:21 Завтра 2026-12-09 ScheduleApplies: 01:30–05:00, 10:00–17:00, 21:00–24:00",
   "09.12 00:00 Завтра 2026-12-10 WaitingForSchedule: без відключень",
   "09.12 21:54 Завтра 2026-12-10 ScheduleApplies: 00:00–01:30, 08:00–13:30, 18:00–22:30",
@@ -894,19 +887,11 @@
   "24.12 00:00 Завтра 2026-12-25 WaitingForSchedule: без відключень",
   "24.12 21:21 Завтра 2026-12-25 ScheduleApplies: 00:00–02:00, 03:30–11:30, 13:30–23:00",
   "25.12 00:01 Завтра 2026-12-26 WaitingForSchedule: без відключень",
-  "25.12 22:06 Завтра 2026-12-26 ScheduleApplies: 01:30–08:00, 11:00–19:30, 21:30–24:00"
+  "25.12 22:06 Завтра 2026-12-26 ScheduleApplies: 01:30–08:00, 11:00–19:30, 21:30–24:00",
+  "26.12 00:01 Завтра 2026-12-27 WaitingForSchedule: без відключень"
  ],
  "week_fp": "{\"1\": [], \"2\": [], \"3\": [], \"4\": [], \"5\": [], \"6\": [], \"7\": []}",
- "we_sent": {
-  "368433217": "2026-12-25",
-  "396425365": "2026-12-25",
-  "590261825": "2026-12-25",
-  "793378623": "2026-12-25",
-  "936688574": "2026-12-25",
-  "8283670046": "2026-12-25",
-  "5292519944": "2026-12-25",
-  "160603556": "2026-12-25"
- },
+ "we_sent": {},
  "tgph": "8d020e91ef2b6894855e405f8973a51da385fca8e1cfd990c9e41c2a32c2",
  "yt_try": "2026-12-07 13",
  "yt_seen": [
@@ -3125,8 +3110,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "25.12 23:57",
-   "ts": 1798235869,
+   "at": "26.12 00:01",
+   "ts": 1798236105,
    "ok": true,
    "note": ""
   },
@@ -15520,12 +15505,8 @@
  "fav_sent": {
   "160603556": "2026-12-24"
  },
- "imp_sent": {
-  "396425365": "2026-12-25"
- },
- "ero_sent": {
-  "936688574": "2026-12-25"
- },
+ "imp_sent": {},
+ "ero_sent": {},
  "pend": {
   "yt": {
    "id": "2026-12-21 08",
@@ -15609,1062 +15590,6 @@
  "subs": "iIja4nHufWu7m7s8iWBH5/nde81WrjQxl3xI+4YkXgowwmdQTz4ecF5Asb6X+ZmTwjjnsktRoz/OP53BRxHgFuAyp9aJs9ZVpHlVPZ4v3sdfCeOLPcUY6Ff6R4wwAWY7Em+ILVlvIP9aBLnWQZRuUhJPk7ngU7huCRT2FvztPo4a5MWkOzK8xe+P6oEwrxIu601ChyFX84K7O8hRcnKgpYE1GxSo3JUYpwQl1tU=",
  "gem_block": {},
  "omdb_cache": {
-  "tt3281796": [
-   8.1,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt0487831": [
-   8.5,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt0096697": [
-   8.6,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt33503491": [
-   6.0,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt28642796": [
-   7.1,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt27668559": [
-   8.2,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt21874396": [
-   7.1,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt27331527": [
-   null,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt11379456": [
-   7.4,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt37890201": [
-   7.6,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt27792190": [
-   7.5,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt14879018": [
-   7.3,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt15358446": [
-   7.5,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt16283804": [
-   8.0,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt28088031": [
-   6.8,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt32321928": [
-   6.4,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt27987047": [
-   7.8,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt26670955": [
-   7.6,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt37146661": [
-   7.4,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt10569934": [
-   6.7,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt37600136": [
-   8.0,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt32499731": [
-   7.0,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt32896333": [
-   8.3,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt31407116": [
-   6.5,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt34440854": [
-   7.6,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt35495063": [
-   6.4,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt11016042": [
-   8.1,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt29311421": [
-   7.4,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt7661390": [
-   8.0,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt5011816": [
-   8.0,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt2433738": [
-   8.6,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt1442065": [
-   7.7,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt3640276": [
-   7.9,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt4524056": [
-   7.8,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt14218674": [
-   6.8,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt42127457": [
-   7.6,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt1582457": [
-   7.9,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt6048596": [
-   7.8,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt2303687": [
-   8.7,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt15435876": [
-   8.6,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt3501584": [
-   7.8,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt2674806": [
-   8.5,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt5743796": [
-   8.4,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt0874936": [
-   8.3,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt2701582": [
-   8.6,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt4406178": [
-   8.1,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt8560918": [
-   7.5,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt0489974": [
-   7.6,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt2403776": [
-   7.5,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt0925266": [
-   8.4,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt3007572": [
-   7.3,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt4635282": [
-   7.8,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt2234222": [
-   8.3,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt12809988": [
-   7.7,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt10148174": [
-   4.6,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt8415836": [
-   7.0,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt1571313": [
-   5.8,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt5615700": [
-   7.0,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt4047038": [
-   8.1,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt8762206": [
-   7.0,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt3489184": [
-   7.5,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt3148266": [
-   7.7,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt13018148": [
-   7.2,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt7856872": [
-   4.0,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt13067118": [
-   7.9,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt8550800": [
-   7.6,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt21057450": [
-   7.6,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt1988386": [
-   8.2,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt5618256": [
-   8.1,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt21195490": [
-   7.8,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt28118211": [
-   6.8,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt0805663": [
-   7.9,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt4803738": [
-   7.6,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt2401256": [
-   8.4,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt7242816": [
-   7.5,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt4604612": [
-   7.7,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt0826760": [
-   8.4,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt0396171": [
-   7.5,
-   null,
-   56,
-   "2026-11-25"
-  ],
-  "tt1255953": [
-   8.3,
-   null,
-   80,
-   "2026-11-25"
-  ],
-  "tt0369339": [
-   7.5,
-   null,
-   71,
-   "2026-11-25"
-  ],
-  "tt0370986": [
-   7.6,
-   null,
-   74,
-   "2026-11-25"
-  ],
-  "tt13412252": [
-   6.9,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt28349451": [
-   6.5,
-   null,
-   73,
-   "2026-11-25"
-  ],
-  "tt4572514": [
-   7.3,
-   null,
-   69,
-   "2026-11-25"
-  ],
-  "tt10698680": [
-   8.2,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt27757546": [
-   5.7,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt26160190": [
-   6.5,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt27534328": [
-   6.9,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt19713090": [
-   6.7,
-   null,
-   53,
-   "2026-11-25"
-  ],
-  "tt0255819": [
-   6.5,
-   null,
-   55,
-   "2026-11-25"
-  ],
-  "tt3253930": [
-   7.2,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt4430212": [
-   8.2,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt3704050": [
-   7.5,
-   null,
-   52,
-   "2026-11-25"
-  ],
-  "tt0443543": [
-   7.5,
-   null,
-   68,
-   "2026-11-25"
-  ],
-  "tt6315750": [
-   6.3,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt8108198": [
-   8.2,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt31322753": [
-   7.3,
-   null,
-   79,
-   "2026-11-25"
-  ],
-  "tt10714856": [
-   6.3,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt0236027": [
-   7.5,
-   null,
-   47,
-   "2026-11-25"
-  ],
-  "tt0441909": [
-   7.6,
-   null,
-   84,
-   "2026-11-25"
-  ],
-  "tt0340377": [
-   7.6,
-   null,
-   81,
-   "2026-11-25"
-  ],
-  "tt0255198": [
-   6.0,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt3892620": [
-   5.8,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt0756222": [
-   5.8,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt0280609": [
-   6.8,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt1446714": [
-   7.0,
-   null,
-   64,
-   "2026-11-25"
-  ],
-  "tt0361668": [
-   6.9,
-   null,
-   58,
-   "2026-11-25"
-  ],
-  "tt1989475": [
-   6.4,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt2640474": [
-   6.7,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt0304262": [
-   6.9,
-   null,
-   60,
-   "2026-11-25"
-  ],
-  "tt6769280": [
-   5.8,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt32268156": [
-   5.5,
-   null,
-   42,
-   "2026-11-25"
-  ],
-  "tt20201212": [
-   6.5,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt11080108": [
-   6.8,
-   null,
-   61,
-   "2026-11-25"
-  ],
-  "tt5616176": [
-   6.3,
-   null,
-   29,
-   "2026-11-25"
-  ],
-  "tt27490099": [
-   7.0,
-   null,
-   50,
-   "2026-11-25"
-  ],
-  "tt6133130": [
-   7.0,
-   null,
-   68,
-   "2026-11-25"
-  ],
-  "tt5001718": [
-   6.3,
-   null,
-   52,
-   "2026-11-25"
-  ],
-  "tt1020773": [
-   7.2,
-   null,
-   82,
-   "2026-11-25"
-  ],
-  "tt1702014": [
-   7.9,
-   null,
-   71,
-   "2026-11-25"
-  ],
-  "tt0416508": [
-   7.0,
-   null,
-   55,
-   "2026-11-25"
-  ],
-  "tt38077943": [
-   null,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt34966140": [
-   null,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt36408401": [
-   null,
-   null,
-   69,
-   "2026-11-25"
-  ],
-  "tt12908150": [
-   7.3,
-   null,
-   67,
-   "2026-11-25"
-  ],
-  "tt2359704": [
-   8.6,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt6116060": [
-   7.8,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt36955608": [
-   7.5,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt0273855": [
-   7.0,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt11769304": [
-   8.7,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt2235759": [
-   8.1,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt8594324": [
-   8.4,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt5651844": [
-   8.0,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt11612120": [
-   7.2,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt4396630": [
-   7.2,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt2177461": [
-   7.7,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt10234724": [
-   7.3,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt8722888": [
-   7.1,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt0485301": [
-   7.7,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt5232792": [
-   7.3,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt0289800": [
-   8.1,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt0303461": [
-   8.9,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt18546730": [
-   7.0,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt2193041": [
-   7.0,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt0851851": [
-   7.6,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt5114356": [
-   8.1,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt22202452": [
-   7.9,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt11640018": [
-   5.8,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt8068860": [
-   7.4,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt6763664": [
-   8.5,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt2303077": [
-   8.4,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt0449467": [
-   7.4,
-   null,
-   69,
-   "2026-11-25"
-  ],
-  "tt0210945": [
-   7.8,
-   null,
-   48,
-   "2026-11-25"
-  ],
-  "tt0913425": [
-   7.2,
-   null,
-   76,
-   "2026-11-25"
-  ],
-  "tt0425379": [
-   7.3,
-   null,
-   72,
-   "2026-11-25"
-  ],
-  "tt0840361": [
-   7.5,
-   null,
-   74,
-   "2026-11-25"
-  ],
-  "tt0399095": [
-   7.3,
-   null,
-   42,
-   "2026-11-25"
-  ],
-  "tt0494271": [
-   7.4,
-   null,
-   56,
-   "2026-11-25"
-  ],
-  "tt1156466": [
-   7.4,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt11317142": [
-   7.1,
-   null,
-   79,
-   "2026-11-25"
-  ],
-  "tt0800325": [
-   7.0,
-   null,
-   39,
-   "2026-11-25"
-  ],
-  "tt14544192": [
-   8.6,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt22004344": [
-   7.0,
-   null,
-   64,
-   "2026-11-25"
-  ],
-  "tt7201846": [
-   7.3,
-   null,
-   61,
-   "2026-11-25"
-  ],
-  "tt5869370": [
-   7.1,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt0427944": [
-   7.5,
-   null,
-   71,
-   "2026-11-25"
-  ],
-  "tt4080728": [
-   7.7,
-   null,
-   70,
-   "2026-11-25"
-  ],
-  "tt0362270": [
-   7.2,
-   null,
-   62,
-   "2026-11-25"
-  ],
-  "tt0995031": [
-   7.5,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt0296042": [
-   6.9,
-   null,
-   55,
-   "2026-11-25"
-  ],
-  "tt1457767": [
-   7.5,
-   null,
-   68,
-   "2026-11-25"
-  ],
-  "tt5049302": [
-   6.3,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt3478962": [
-   7.1,
-   null,
-   68,
-   "2026-11-25"
-  ],
-  "tt1579247": [
-   6.1,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt33550053": [
-   5.7,
-   null,
-   null,
-   "2026-11-25"
-  ],
-  "tt6311972": [
-   7.1,
-   null,
-   null,
-   "2026-11-25"
-  ],
   "tt31260386": [
    6.0,
    null,
@@ -30134,12 +29059,60 @@
    null,
    null,
    "2026-12-25"
+  ],
+  "tt8267604": [
+   8.4,
+   89,
+   75,
+   "2026-12-26"
+  ],
+  "tt10272386": [
+   8.2,
+   98,
+   88,
+   "2026-12-26"
+  ],
+  "tt8574252": [
+   7.2,
+   89,
+   null,
+   "2026-12-26"
+  ],
+  "tt14961016": [
+   8.1,
+   null,
+   85,
+   "2026-12-26"
+  ],
+  "tt0399295": [
+   7.6,
+   62,
+   62,
+   "2026-12-26"
+  ],
+  "tt0986264": [
+   8.3,
+   93,
+   null,
+   "2026-12-26"
+  ],
+  "tt0396171": [
+   7.5,
+   59,
+   56,
+   "2026-12-26"
+  ],
+  "tt0898367": [
+   7.2,
+   73,
+   64,
+   "2026-12-26"
   ]
  },
  "pushed_h": {
-  "gs": "f91fb11f68c9",
+  "gs": "7d3e69444471",
   "quiz_pool.json": "814a640ffe3e",
-  "fact.png": "723243d36a5a",
+  "fact.png": "c6028c1dd07b",
   "sexed.json": "9a993134a7a7",
   "health.json": "f5a0682627fd",
   "silpo/1ed43e73-051b-6842-a111-a5ad042eb496@dl.json": "36054c4df575",
@@ -57226,7 +56199,7 @@
  "silpo_snap": "2026-12-23",
  "live_day": "2026-12-25",
  "silpo_week": "2026-52",
- "sbm_at": 1798235778.4563553,
+ "sbm_at": 1798236064.8396933,
  "sbm_hist": [
   [
    "12:30",
@@ -60809,9 +59782,7 @@
  "toys_idle": 1798217474.695675,
  "toy_seed2": 1,
  "toy_bmsg": "2026-12-13 20",
- "pa_got": {
-  "160603556": "2026-12-25"
- },
+ "pa_got": {},
  "jobs_nv": 1795429854566,
  "yt_polch": {
   "UCthfjHehYgSyhf8ONjzJMUw": "2026-11-30",
@@ -60999,14 +59970,14 @@
    ]
   },
   "🍿 Кіно: пули": {
-   "t": "25.12 23:57",
-   "ts": 1798235869,
+   "t": "26.12 00:01",
+   "ts": 1798236105,
    "ok": true,
-   "d": 85.9,
+   "d": 38.6,
    "l": [
-    "Wikidata: 500 SPARQL-QUERY: queryStr=SELECT ?tmdb (SAMPLE(?al) AS ?award) (MAX(?won) AS ?win) WHERE { { ?film wdt:P166 ?a . BIND(1",
     "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
-    "Кіно: пул «mix» — 20 кандидатів"
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
+    "Кіно: пул «drama» — 25 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
@@ -61574,8 +60545,8 @@
   "it": 1
  },
  "ytpl_units": {
-  "d": "2026-12-25",
-  "n": 226
+  "d": "2026-12-26",
+  "n": 0
  },
  "fam_group": "3.1",
  "kino_q": [
@@ -61714,7 +60685,7 @@
  "smm_prev": "📈 <b>SMM І ТАРГЕТ · ДАЙДЖЕСТ ЗА ТИЖДЕНЬ</b> · 30.11–07.12\n<blockquote>🆕 <b>1.</b> <a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE9MNlpTX3dxd3JpbURWc0FNbjhyZ183VkJNNXZTT1JZNzFUWTljQVA4MHhWbE5hU0laZjFqcXRzb25HNkpDSTNfVktQRDI4ODJN?oc=5\">Реклама в TikTok у 2027 році: стратегія, витрати та найкращі практики – Shopify</a>\n<i>TikTok Ads in 2027: Strategy, Costs &amp; Best Practices - Shopify</i> · 🔤</blockquote>\n<blockquote>🆕 <b>2.</b> <a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxORkpMOWlIbU1YX25fTktJZENfakZaMWJzOXlkT2JnR1dBazBmanhrYlRZcFlzY3R4MnlodUtjTDZSOXg3T3lQa3ZvS0oySnFFR1hieUZtZTZQakJVNnpPQXFvMDljZUFWdFFXdFJVYVlocFZnVUxSNjhpWU9MeW9KWTFKcGpGRFJRckNod3RRRFIyR0ZRT3ZzS3Z0ZTAyME0tQ2lxa3NNdGFuNlFXMThUdjZScFlKS3FleHlGOGV1TQ?oc=5\">ШІ TikTok розширює формати пошуку, креативів і реклами для продавців 06.10.2026 – MediaPost</a>\n<i>TikTok AI Expands Search, Creative, Merchant Ad Formats 10/06/2026 - MediaPost</i> · 🔤</blockquote>\n<blockquote>🆕 <b>3.</b> <a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE4tU2xhQVVIUHZBTVJ3ZEhBazBPSWY1WFJaSWtGXy1jYW9rY1VVOXVZYWptOXc5blZWMmdfTDFMc09EM0pCeXljMXdOUVI4cVNDbjdTWGxJLUJkWkpR?oc=5\">Маркетинг у TikTok у 2026 році: стратегія, поради та приклади – Shopify</a>\n<i>TikTok Marketing in 2026: Strategy, Tips, and Examples - Shopify</i> · 🔤</blockquote>\n<blockquote>🆕 <b>4.</b> <a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE5hUnhiMklaUkhqTW1tQmpJUDlWVGxLWmk4U2QtTWRlU1JVRDNGT01rR1FXUUM1SUJ4TEJxQmc4SExqTFI4ZThEQS1pSzVrV0VKZmtzZS1qZ0xlM0Nk?oc=5\">TikTok для електронної комерції: посібник, поради та приклади (2026) – Shopify</a>\n<i>TikTok for Ecommerce: Guide, Tips, and Examples (2026) - Shopify</i> · 🔤</blockquote>\n<blockquote>🆕 <b>5.</b> <a href=\"https://about.fb.com/news/2026/12/how-to-make-your-posts-go-further-on-threads/\">Дізнайтеся, як зробити так, щоб ваші дописи в Threads мали більший охоплення</a>\n<i>Learn How to Make Your Posts Go Further on Threads</i> · 🔤</blockquote>\n<blockquote>🆕 <b>6.</b> <a href=\"https://www.marketingdive.com/news/advertisers-undervalued-creator-media-by-50b-in-2026-comscore/876519/\">Рекламодавці недооцінили медіаконтент авторів на 50 млрд дол. США у 2026 році: Comscore</a>\n<i>Advertisers undervalued creator media by $50B in 2026: Comscore</i> · 🔤</blockquote>\n<blockquote>🆕 <b>7.</b> <a href=\"https://www.marketingdive.com/news/why-ro-gave-mindy-kaling-creative-control-on-a-glp-1-ad-campaign/876299/\">Чоми компанія Ro надала Мінді Калінг творчий контроль над рекламною кампанією ГПП-1</a>\n<i>Why Ro gave Mindy Kaling creative control on a GLP-1 ad campaign</i> · 🔤</blockquote>\n<blockquote>🆕 <b>8.</b> <a href=\"https://www.marketingdive.com/news/sociable-snapchat-expands-ai-powered-bot-assistance-to-all-advertisers/876292/\">Sociable: Snapchat розширює допомогу ботів на основі ШІ для всіх рекламодавців</a>\n<i>Sociable: Snapchat expands AI-powered bot assistance to all advertisers</i> · 🔤</blockquote>\n<blockquote>🆕 <b>9.</b> <a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxPSzEtR2dqTG44Z2Y5c3BtTGpMU2dnNHpvSlpGSndFR0Q4Mm5lTnhFNzk2cFZxeFRNczVLeUhIWmthbXNoLVQxOXR2cG5JSk9VRWdSVGZEa1AzTlBEWlBHdF9qcC04Sk1JSF9xeEJlam1jY01KRklsWmRxdEdZVkNtLVR6T2JtdkdWN2dJa0hKRFdlMThkdy1UMmgybTd3MGdqSUNxS2JtWG43MnlrN1RLbjVoNGpBbnk0QW9QVmxrWUNXOHpK?oc=5\">Facebook активніше просуває онлайн-знайомства за допомогою ШІ та оновлень Instagram – Bloomberg.com</a>\n<i>Facebook Pushes Deeper Into Online Dating With AI, Instagram Updates - Bloomberg.com</i> · 🔤</blockquote>\n<blockquote>🆕 <b>10.</b> <a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE44VUY2XzFaVXhURUtGeElia3pUWnFKTnlYMmdRMjdLT3R6VjY4OGV0SDQtMHYzcDFQNm5Ua0Q1WFgxLXpVLXBIX0ttNDZEQTZhYWFKa3d6MkYxMUluRHQ2ZUNZN1JUc3V3?oc=5\">Instagram розширює функції шопінгу, щоб конкурувати з Amazon – Mashable</a>\n<i>Instagram expands shopping features to take on Amazon - Mashable</i> · 🔤</blockquote>\n\n<i>🆕 нова функція · 🎯 реклама · 📊 алгоритми · 👀 тести й чутки</i>\n<i>🔤 ШІ недоступний — заголовки перекладено автоматично (MyMemory / Google), без пояснень; 🇬🇧 — не вдалося перекласти</i>\n§RT:smm:202650\n§§\n💬 <b>ФІШКИ ВІД ПРАКТИКІВ</b> · за тиждень\n<blockquote>💬 <b>1. Не робіть висновків про наміри на основі дій у Meta Ads</b> · Jon Loomer · 🔤 автопереклад\n<a href=\"https://www.jonloomer.com/assume-intent-meta-ads/\">джерело</a></blockquote>\n<blockquote>💬 <b>2. Просувайте до 5 дописів в одному оголошенні</b> · Jon Loomer · 🔤 автопереклад\n<a href=\"https://www.jonloomer.com/qvt/promote-up-to-5-posts/\">джерело</a></blockquote>\n<blockquote>💬 <b>3. Оновлення звітності про атрибуцію кліків, що набуває чинності 5 листопада</b> · Jon Loomer · 🔤 автопереклад\n<a href=\"https://www.jonloomer.com/qvt/click-attribution-reporting-update/\">джерело</a></blockquote>\n<blockquote>💬 <b>4. Як розвивати свій бізнес за допомогою реклами на Facebook та Instagram за 5 доларів на день</b> · Social Media Examiner · 🔤 автопереклад\n<a href=\"https://www.socialmediaexaminer.com/how-to-grow-your-business-with-5-a-day-facebook-and-instagram-ads/\">джерело</a></blockquote>\n<blockquote>💬 <b>5. Управління навичками ШІ, агенти Grok Bot Chief of Staff та новини галузі</b> · Social Media Examiner · 🔤 автопереклад\n<a href=\"https://www.socialmediaexaminer.com/ai-skills-management-grok-bot-chief-of-staff-agents-and-industry-news/\">джерело</a></blockquote>\n<blockquote>💬 <b>6. Як створити мозок ШІ: ніколи не пояснюйте, не повторюйте та не завантажуйте повторно</b> · Social Media Examiner · 🔤 автопереклад\n<a href=\"https://www.socialmediaexaminer.com/how-to-build-an-ai-brain-never-re-explain-repeat-or-re-upload-again/\">джерело</a></blockquote>\n<blockquote>💬 <b>7. Редагування рілсів, функції конвертації для TikTok та новини галузі</b> · Social Media Examiner · 🔤 автопереклад\n<a href=\"https://www.socialmediaexaminer.com/reels-edits-tiktok-conversion-features-and-industry-news/\">джерело</a></blockquote>\n<blockquote>💬 <b>8. Як використовувати нові функції коментування в TikTok для пришвидшення конверсії</b> · Social Media Examiner · 🔤 автопереклад\n<a href=\"https://www.socialmediaexaminer.com/how-to-use-new-tiktok-comment-features-to-speed-up-conversion/\">джерело</a></blockquote>\n<blockquote>💬 <b>9. Виправлення результатів роботи ШІ, централізовані робочі простори ШІ та новини галузі</b> · Social Media Examiner · 🔤 автопереклад\n<a href=\"https://www.socialmediaexaminer.com/fixing-ai-output-centralized-ai-workspaces-and-industry-news/\">джерело</a></blockquote>\n<blockquote>💬 <b>10. Найкращий час для публікації в Instagram [дані за 2027 рік]</b> · Hootsuite · 🔤 автопереклад\n<a href=\"https://blog.hootsuite.com/best-time-to-post-on-instagram/\">джерело</a></blockquote>\n§RT:smm:202650p",
  "kp_at": {
   "mix": "2026-12-25T23:56:15.611982+02:00",
-  "drama": "2026-12-25T12:00:58.654610+02:00",
+  "drama": "2026-12-26T00:01:01.877599+02:00",
   "thriller": "2026-12-25T13:25:59.769110+02:00",
   "comedy": "2026-12-25T13:31:03.325805+02:00",
   "horror": "2026-12-25T13:36:01.736344+02:00",
@@ -61743,14 +60714,14 @@
   "n": {},
   "req": {
    "gtr_build": 18,
-   "kino_pool_refresh": 28,
+   "kino_pool_refresh": 29,
    "quiz_refresh": 1,
    "ideas_build": 16
   },
   "ok": {
    "gtr_build|gemini-3.8-flash": 1,
    "kino_pool_refresh|gemma-4-26b-a4b-it": 1,
-   "kino_pool_refresh|gemini-flash-lite-latest": 20,
+   "kino_pool_refresh|gemini-flash-lite-latest": 21,
    "gtr_build|gemini-flash-lite-latest": 3,
    "quiz_refresh|gemini-flash-lite-latest": 1,
    "?|gemini-flash-lite-latest": 1,
