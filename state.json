@@ -4,7 +4,7 @@
  "fp": {
   "2026-12-24": "{\"s\": \"ScheduleApplies\", \"slots\": [{\"end\": 300, \"start\": 0, \"type\": \"Definite\"}, {\"end\": 870, \"start\": 390, \"type\": \"Definite\"}, {\"end\": 1440, \"start\": 990, \"type\": \"Definite\"}]}",
   "2026-12-25": "{\"s\": \"ScheduleApplies\", \"slots\": [{\"end\": 120, \"start\": 0, \"type\": \"Definite\"}, {\"end\": 690, \"start\": 210, \"type\": \"Definite\"}, {\"end\": 1380, \"start\": 810, \"type\": \"Definite\"}]}",
-  "2026-12-26": "{\"s\": \"WaitingForSchedule\", \"slots\": []}"
+  "2026-12-26": "{\"s\": \"ScheduleApplies\", \"slots\": [{\"end\": 480, \"start\": 90, \"type\": \"Definite\"}, {\"end\": 1170, \"start\": 660, \"type\": \"Definite\"}, {\"end\": 1440, \"start\": 1290, \"type\": \"Definite\"}]}"
  },
  "reminded": [],
  "taste": {
@@ -790,7 +790,7 @@
   "t250670",
   "t61662"
  ],
- "gh_beat": "2026-12-25T22:00:58.710179+02:00",
+ "gh_beat": "2026-12-25T22:06:21.277117+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -805,7 +805,7 @@
   "emergency": false,
   "city_emergency": false,
   "city_text": "За наказом НЕК Укренерго введені екстрені відключення електроенергії. Графіки відключень при цьому не діють.  Будь ласка, розумно споживайте електроенергію, щоб допомогти стабілізувати енергосистему. Повідомити про аварійні ситуації",
-  "checked": "2026-12-25T21:53:08.699299+02:00",
+  "checked": "2026-12-25T22:03:07.597265+02:00",
   "street_vi": 0,
   "planned": false
  },
@@ -855,7 +855,6 @@
   "396425365": "2026-12-25"
  },
  "log": [
-  "08.12 07:18 Сьогодні 2026-12-08 ScheduleApplies: 04:30–08:30, 13:30–20:00",
   "08.12 07:18 Завтра 2026-12-09 WaitingForSchedule: без відключень",
   "08.12 21:21 Завтра 2026-12-09 ScheduleApplies: 01:30–05:00, 10:00–17:00, 21:00–24:00",
   "09.12 00:00 Завтра 2026-12-10 WaitingForSchedule: без відключень",
@@ -894,7 +893,8 @@
   "23.12 22:00 Завтра 2026-12-24 ScheduleApplies: 00:00–05:00, 06:30–14:30, 16:30–24:00",
   "24.12 00:00 Завтра 2026-12-25 WaitingForSchedule: без відключень",
   "24.12 21:21 Завтра 2026-12-25 ScheduleApplies: 00:00–02:00, 03:30–11:30, 13:30–23:00",
-  "25.12 00:01 Завтра 2026-12-26 WaitingForSchedule: без відключень"
+  "25.12 00:01 Завтра 2026-12-26 WaitingForSchedule: без відключень",
+  "25.12 22:06 Завтра 2026-12-26 ScheduleApplies: 01:30–08:00, 11:00–19:30, 21:30–24:00"
  ],
  "week_fp": "{\"1\": [], \"2\": [], \"3\": [], \"4\": [], \"5\": [], \"6\": [], \"7\": []}",
  "we_sent": {
@@ -3221,8 +3221,8 @@
    "note": ""
   },
   "youtube канали": {
-   "at": "25.12 22:01",
-   "ts": 1798228864,
+   "at": "25.12 22:07",
+   "ts": 1798229246,
    "ok": true,
    "note": ""
   },
@@ -3305,10 +3305,10 @@
    "note": "зависло понад 300 с — перервано, пауза 6 год"
   },
   "✨ Ідеї": {
-   "at": "25.12 21:42",
-   "ts": 1798227727,
+   "at": "25.12 22:07",
+   "ts": 1798229242,
    "ok": true,
-   "note": "👵 Мамі / бабусі"
+   "note": "👴 Татові / дідусеві"
   }
  },
  "kino_ver": 2,
@@ -30125,7 +30125,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "b0dd1c030cdc",
+  "gs": "a7b7020b7855",
   "quiz_pool.json": "814a640ffe3e",
   "fact.png": "3644dbdee489",
   "sexed.json": "9a993134a7a7",
@@ -57214,7 +57214,7 @@
  "silpo_snap": "2026-12-23",
  "live_day": "2026-12-25",
  "silpo_week": "2026-52",
- "sbm_at": 1798228861.849893,
+ "sbm_at": 1798229187.1423426,
  "sbm_hist": [
   [
    "12:30",
@@ -60902,7 +60902,7 @@
   "wife": 1797672732.2677393,
   "husb": 1798226204.2054446,
   "mom": 1798227727.733127,
-  "dad": 1797623542.5276873,
+  "dad": 1798229242.4347167,
   "k03": 1797625293.716307,
   "k47": 1797627137.1639812,
   "k812": 1797628380.4408736,
@@ -60922,7 +60922,7 @@
   "souv": 1797670030.2032504,
   "blk": 1797758524.8439343
  },
- "ideas_t": 1798227667.3876932,
+ "ideas_t": 1798229187.1424665,
  "rz_off": 1798226192.980815,
  "content_at": 1798217477.7971253,
  "ideas_lim_note": "2026-12-09",
@@ -61246,14 +61246,13 @@
    ]
   },
   "✨ Подарунки й покупки": {
-   "t": "25.12 21:42",
-   "ts": 1798227727,
+   "t": "25.12 22:07",
+   "ts": 1798229242,
    "ok": true,
-   "d": 60.3,
+   "d": 55.3,
    "l": [
-    "Gemini gemini-flash-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILAB",
     "Gemini gemini-flash-latest: The read operation timed out",
-    "✨ Ідеї «👵 Мамі / бабусі»: свіжих 25 (нових 10), в архіві 10 · джерел пошуку 0 · хітів Rozetka 0 · Google-запитів 20 · Gemini (фоновий ключ)"
+    "✨ Ідеї «👴 Татові / дідусеві»: свіжих 25 (нових 14), в архіві 14 · джерел пошуку 0 · хітів Rozetka 0 · Google-запитів 20 · Gemini (фоновий ключ)"
    ]
   },
   "📏 Розміри брендів": {
@@ -61733,7 +61732,7 @@
    "gtr_build": 15,
    "kino_pool_refresh": 27,
    "quiz_refresh": 1,
-   "ideas_build": 6
+   "ideas_build": 8
   },
   "ok": {
    "gtr_build|gemini-3.8-flash": 1,
@@ -61742,14 +61741,14 @@
    "gtr_build|gemini-flash-lite-latest": 3,
    "quiz_refresh|gemini-flash-lite-latest": 1,
    "?|gemini-flash-lite-latest": 1,
-   "ideas_build|gemini-flash-lite-latest": 2
+   "ideas_build|gemini-flash-lite-latest": 3
   },
   "err": [
-   "gtr_build|gemini-flash-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "gtr_build|gemini-flash-latest: The read operation timed out",
    "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "ideas_build|gemini-flash-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "ideas_build|gemini-flash-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "ideas_build|gemini-flash-latest: The read operation timed out",
    "ideas_build|gemini-flash-latest: The read operation timed out"
   ],
   "q429": {
@@ -61762,7 +61761,7 @@
   },
   "t": {
    "quiz_refresh": 1,
-   "ideas_build": 2
+   "ideas_build": 3
   },
   "nosearch": 1
  },
