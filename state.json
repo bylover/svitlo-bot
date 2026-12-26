@@ -790,7 +790,7 @@
   "t250670",
   "t61662"
  ],
- "gh_beat": "2026-12-26T10:46:14.069795+02:00",
+ "gh_beat": "2026-12-26T10:50:59.429006+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -819,7 +819,7 @@
   "сайт ДТЕК": false
  },
  "fact": {
-  "last": 3149,
+  "last": 3150,
   "events": [
    [
     "2026-12-25T02:19:02+02:00",
@@ -3154,8 +3154,8 @@
    "note": ""
   },
   "🌅 Імпульс / 🕯 класика": {
-   "at": "26.12 10:41",
-   "ts": 1798274466,
+   "at": "26.12 10:52",
+   "ts": 1798275122,
    "ok": true,
    "note": ""
   },
@@ -3292,10 +3292,10 @@
    "note": "зависло понад 300 с — перервано, пауза 6 год"
   },
   "✨ Ідеї": {
-   "at": "26.12 10:26",
-   "ts": 1798273573,
+   "at": "26.12 10:51",
+   "ts": 1798275118,
    "ok": true,
-   "note": "🚗 Авто й подорожі"
+   "note": "🎁 Сувеніри й дрібниці"
   }
  },
  "kino_ver": 2,
@@ -29784,7 +29784,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "d9a702a073a3",
+  "gs": "47ea24307010",
   "quiz_pool.json": "f03abf49831f",
   "fact.png": "ec09543c26b8",
   "sexed.json": "2349d0e3a391",
@@ -57121,7 +57121,7 @@
  "silpo_snap": "2026-12-23",
  "live_day": "2026-12-26",
  "silpo_week": "2026-52",
- "sbm_at": 1798274779.2949226,
+ "sbm_at": 1798275062.4130535,
  "sbm_hist": [
   [
    "12:30",
@@ -60658,7 +60658,7 @@
  "aro_sub_s": 5,
  "aro_sub_k": 4,
  "jobs_last": 1798268162.7327206,
- "nmt_last": 1798272965.3550103,
+ "nmt_last": 1798275118.4427354,
  "kino_v": 2,
  "yt_v": 4,
  "toycat_last": 1798274921.677202,
@@ -60824,10 +60824,10 @@
   "kids": 1797755224.3738039,
   "sport": 1797756983.5045915,
   "car": 1798273573.091666,
-  "souv": 1797670030.2032504,
+  "souv": 1798275118.0151777,
   "blk": 1797758524.8439343
  },
- "ideas_t": 1798273560.5162728,
+ "ideas_t": 1798275062.413213,
  "rz_off": 1798226192.980815,
  "content_at": 1798261026.140115,
  "ideas_lim_note": "2026-12-09",
@@ -61150,14 +61150,13 @@
    ]
   },
   "✨ Подарунки й покупки": {
-   "t": "26.12 10:26",
-   "ts": 1798273573,
+   "t": "26.12 10:51",
+   "ts": 1798275118,
    "ok": true,
-   "d": 12.6,
+   "d": 55.6,
    "l": [
-    "Gemini gemini-flash-latest: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
-    "Gemini gemini-flash-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILAB",
-    "✨ Ідеї «🚗 Авто й подорожі»: свіжих 25 (нових 11), в архіві 11 · джерел пошуку 0 · хітів Rozetka 0 · Google-запитів 0 · Gemini (фоновий ключ)"
+    "Gemini gemini-flash-latest: The read operation timed out",
+    "✨ Ідеї «🎁 Сувеніри й дрібниці»: свіжих 25 (нових 25), в архіві 25 · джерел пошуку 0 · хітів Rozetka 0 · Google-запитів 0 · Gemini (фоновий ключ)"
    ]
   },
   "📏 Розміри брендів": {
@@ -61634,15 +61633,15 @@
   "day": "2026-12-26",
   "n": {},
   "req": {
-   "ideas_build": 3,
+   "ideas_build": 5,
    "gtr_build": 4
   },
   "ok": {
-   "ideas_build|gemini-flash-lite-latest": 1,
+   "ideas_build|gemini-flash-lite-latest": 2,
    "gtr_build|gemini-flash-lite-latest": 1
   },
   "t": {
-   "ideas_build": 1
+   "ideas_build": 2
   },
   "nosearch": 1,
   "q429": {
@@ -61652,7 +61651,8 @@
    "ideas_build|gemini-flash-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "gtr_build|gemini-3.8-flash: The read operation timed out",
    "gtr_build|gemini-4-hydrogen: The read operation timed out",
-   "gtr_build|gemini-flash-latest: The read operation timed out"
+   "gtr_build|gemini-flash-latest: The read operation timed out",
+   "ideas_build|gemini-flash-latest: The read operation timed out"
   ]
  },
  "thr_note": "2026-12",
