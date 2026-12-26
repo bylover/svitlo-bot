@@ -790,7 +790,7 @@
   "t250670",
   "t61662"
  ],
- "gh_beat": "2026-12-26T16:45:58.434505+02:00",
+ "gh_beat": "2026-12-26T16:51:18.452135+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3263,8 +3263,8 @@
    "note": "208 постів"
   },
   "🔥 Тренди Google": {
-   "at": "26.12 13:53",
-   "ts": 1798286012,
+   "at": "26.12 16:53",
+   "ts": 1798296802,
    "ok": true,
    "note": "10 у RSS"
   },
@@ -30007,7 +30007,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "15d30cb2f814",
+  "gs": "a7f1cad67cb9",
   "quiz_pool.json": "cad6e635ee3b",
   "fact.png": "f4bced49898b",
   "sexed.json": "2349d0e3a391",
@@ -57448,7 +57448,7 @@
  "silpo_snap": "2026-12-23",
  "live_day": "2026-12-26",
  "silpo_week": "2026-52",
- "sbm_at": 1798296362.3056595,
+ "sbm_at": 1798296683.5168486,
  "sbm_hist": [
   [
    "12:30",
@@ -60988,7 +60988,7 @@
  "nmt_last": 1798295178.5676754,
  "kino_v": 2,
  "yt_v": 4,
- "toycat_last": 1798295182.5005302,
+ "toycat_last": 1798296804.332525,
  "toy_la": {
   "dildo": 1796981966.4757893,
   "kegel": 1796880357.7562332,
@@ -61128,7 +61128,7 @@
   "UCLDEqLXMGf7tATPhB_eF1dA": "2026-12-21"
  },
  "fest_fail": 1798279636.0436687,
- "gtr_at": 1798285875.3063576,
+ "gtr_at": 1798296683.5169065,
  "gq_at": 1798129882.303058,
  "ideas_at": {
   "wife": 1798288902.2689142,
@@ -61448,14 +61448,14 @@
    ]
   },
   "🔎 Тренди Google": {
-   "t": "26.12 13:53",
-   "ts": 1798286012,
+   "t": "26.12 16:53",
+   "ts": 1798296802,
    "ok": true,
-   "d": 137.1,
+   "d": 118.8,
    "l": [
-    "Gemini gemini-4-hydrogen: The read operation timed out",
-    "Gemini gemini-flash-latest: The read operation timed out",
-    "🔥 Тренди Google: у RSS 10, нових 7 · за тиждень 430 · в архіві 1251 · сфера від ШІ 1226, за словами 25"
+    "Gemini gemini-flash-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILAB",
+    "Gemini gemini-flash-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILAB",
+    "🔥 Тренди Google: у RSS 10, нових 8 · за тиждень 431 · в архіві 1259 · сфера від ШІ 1259, за словами 0"
    ]
   },
   "🧵 Threads UA": {
@@ -61962,13 +61962,13 @@
   "n": {},
   "req": {
    "ideas_build": 35,
-   "gtr_build": 8,
+   "gtr_build": 13,
    "kino_pool_refresh": 13,
    "quiz_refresh": 1
   },
   "ok": {
    "ideas_build|gemini-flash-lite-latest": 6,
-   "gtr_build|gemini-flash-lite-latest": 2,
+   "gtr_build|gemini-flash-lite-latest": 3,
    "kino_pool_refresh|gemini-flash-lite-latest": 5,
    "quiz_refresh|gemini-flash-lite-latest": 1
   },
@@ -61986,12 +61986,12 @@
    "iDpywg:gemini-flash-latest": 0
   },
   "err": [
-   "ideas_build|gemini-flash-latest: The read operation timed out",
+   "ideas_build|gemini-flash-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "ideas_build|gemini-flash-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "gtr_build|gemini-3.8-flash: The read operation timed out",
    "gtr_build|gemini-4-hydrogen: The read operation timed out",
-   "gtr_build|gemini-flash-latest: The read operation timed out",
-   "ideas_build|gemini-flash-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "ideas_build|gemini-flash-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a"
+   "gtr_build|gemini-flash-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "gtr_build|gemini-flash-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a"
   ]
  },
  "thr_note": "2026-12",
