@@ -790,7 +790,7 @@
   "t250670",
   "t61662"
  ],
- "gh_beat": "2026-12-26T13:51:12.680179+02:00",
+ "gh_beat": "2026-12-26T13:55:55.783773+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -801,11 +801,11 @@
   "groups": [
    "GPV1.1"
   ],
-  "updated": "13:34 26.12.2026",
+  "updated": "13:49 26.12.2026",
   "emergency": false,
   "city_emergency": false,
   "city_text": "За наказом НЕК Укренерго введені екстрені відключення електроенергії. Графіки відключень при цьому не діють.  Будь ласка, розумно споживайте електроенергію, щоб допомогти стабілізувати енергосистему. Повідомити про аварійні ситуації",
-  "checked": "2026-12-26T13:43:10.221062+02:00",
+  "checked": "2026-12-26T13:53:02.952316+02:00",
   "street_vi": 0,
   "planned": false
  },
@@ -3113,8 +3113,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "26.12 13:46",
-   "ts": 1798285569,
+   "at": "26.12 13:56",
+   "ts": 1798286212,
    "ok": true,
    "note": ""
   },
@@ -3245,8 +3245,8 @@
    "note": ""
   },
   "найкращі аромати й догляд": {
-   "at": "26.12 13:46",
-   "ts": 1798285569,
+   "at": "26.12 13:56",
+   "ts": 1798286166,
    "ok": true,
    "note": ""
   },
@@ -29964,10 +29964,64 @@
    76,
    65,
    "2026-12-26"
+  ],
+  "tt32273171": [
+   6.0,
+   69,
+   61,
+   "2026-12-26"
+  ],
+  "tt35222590": [
+   6.5,
+   92,
+   71,
+   "2026-12-26"
+  ],
+  "tt27564844": [
+   5.7,
+   63,
+   54,
+   "2026-12-26"
+  ],
+  "tt35669009": [
+   4.9,
+   77,
+   null,
+   "2026-12-26"
+  ],
+  "tt29644189": [
+   6.0,
+   72,
+   61,
+   "2026-12-26"
+  ],
+  "tt2640474": [
+   6.7,
+   null,
+   null,
+   "2026-12-26"
+  ],
+  "tt2226417": [
+   6.6,
+   38,
+   40,
+   "2026-12-26"
+  ],
+  "tt0756222": [
+   5.8,
+   null,
+   null,
+   "2026-12-26"
+  ],
+  "tt0286751": [
+   6.6,
+   75,
+   68,
+   "2026-12-26"
   ]
  },
  "pushed_h": {
-  "gs": "d0bdb573e667",
+  "gs": "8057e2e09136",
   "quiz_pool.json": "f03abf49831f",
   "fact.png": "a120840e0014",
   "sexed.json": "2349d0e3a391",
@@ -57234,6 +57288,39 @@
    ],
    "ov": "In Japan, gonzo filmmakers hatch a three-pronged plan to save an actress's career, end a yakuza war and make a hit movie.",
    "poster": "https://image.tmdb.org/t/p/w500/nmPZn55tpVbYRAQy7RyUuARigJu.jpg"
+  },
+  "m1408208": {
+   "title": "Вихід 8",
+   "year": "2025",
+   "rating": 6.5,
+   "genres": [
+    "Жахи",
+    "Детектив"
+   ],
+   "g": [
+    27,
+    9648
+   ],
+   "ov": "Чоловік не може вийти з підземного переходу метро, і це починає зводити його з розуму. Єдина можливість вибратися — не проґавити жодної аномалії та знайти вихід № 8.",
+   "poster": "https://image.tmdb.org/t/p/w500/arJL7YPQAtAGQ02nVVELkRA71LH.jpg"
+  },
+  "m68341": {
+   "title": "冷たい熱帯魚",
+   "year": "2011",
+   "rating": 7.1,
+   "genres": [
+    "Драма",
+    "Трилер",
+    "Кримінал"
+   ],
+   "g": [
+    18,
+    53,
+    80,
+    27
+   ],
+   "ov": "When fish shop owner Shamoto's teenage daughter Mitsuko is caught stealing, a generous middle-aged man named Murata helps resolve the situation. The man and his wife offer to have Mitsuko work at their opposing fish stor",
+   "poster": "https://image.tmdb.org/t/p/w500/8jzXKuuSMNYU0jSakJkdkzQcZbL.jpg"
   }
  },
  "cofid_pushed": "07.12.2026",
@@ -57375,7 +57462,7 @@
  "silpo_snap": "2026-12-23",
  "live_day": "2026-12-26",
  "silpo_week": "2026-52",
- "sbm_at": 1798285875.3062997,
+ "sbm_at": 1798286159.7253304,
  "sbm_hist": [
   [
    "12:30",
@@ -60912,7 +60999,7 @@
  "aro_sub_s": 5,
  "aro_sub_k": 4,
  "jobs_last": 1798282566.869814,
- "nmt_last": 1798284069.5803132,
+ "nmt_last": 1798286160.4956064,
  "kino_v": 2,
  "yt_v": 4,
  "toycat_last": 1798285567.4543254,
@@ -61146,14 +61233,14 @@
    ]
   },
   "🍿 Кіно: пули": {
-   "t": "26.12 13:37",
-   "ts": 1798285029,
+   "t": "26.12 13:56",
+   "ts": 1798286212,
    "ok": true,
-   "d": 42.1,
+   "d": 46.1,
    "l": [
     "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
     "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
-    "Кіно: пул «comedy» — 25 кандидатів"
+    "Кіно: пул «horror» — 25 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
@@ -61863,7 +61950,7 @@
   "drama": "2026-12-26T12:11:00.148246+02:00",
   "thriller": "2026-12-26T13:30:59.949259+02:00",
   "comedy": "2026-12-26T13:36:18.959230+02:00",
-  "horror": "2026-12-26T01:46:00.767413+02:00",
+  "horror": "2026-12-26T13:55:55.893455+02:00",
   "scifi": "2026-12-26T05:15:58.499921+02:00",
   "romance": "2026-12-26T05:26:01.174077+02:00",
   "series": "2026-12-26T05:40:59.891657+02:00",
@@ -61890,12 +61977,12 @@
   "req": {
    "ideas_build": 32,
    "gtr_build": 8,
-   "kino_pool_refresh": 12
+   "kino_pool_refresh": 13
   },
   "ok": {
    "ideas_build|gemini-flash-lite-latest": 5,
    "gtr_build|gemini-flash-lite-latest": 2,
-   "kino_pool_refresh|gemini-flash-lite-latest": 4
+   "kino_pool_refresh|gemini-flash-lite-latest": 5
   },
   "t": {
    "ideas_build": 6
