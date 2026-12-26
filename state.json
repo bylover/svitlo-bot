@@ -790,7 +790,7 @@
   "t250670",
   "t61662"
  ],
- "gh_beat": "2026-12-26T07:46:13.688935+02:00",
+ "gh_beat": "2026-12-26T07:50:59.790429+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3083,8 +3083,8 @@
    "note": ""
   },
   "пп-страви": {
-   "at": "26.12 07:46",
-   "ts": 1798263987,
+   "at": "26.12 07:51",
+   "ts": 1798264267,
    "ok": true,
    "note": ""
   },
@@ -3107,8 +3107,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "26.12 07:47",
-   "ts": 1798264065,
+   "at": "26.12 07:52",
+   "ts": 1798264346,
    "ok": true,
    "note": ""
   },
@@ -3179,14 +3179,14 @@
    "note": ""
   },
   "prom.ua": {
-   "at": "26.12 07:46",
-   "ts": 1798263987,
+   "at": "26.12 07:51",
+   "ts": 1798264267,
    "ok": true,
    "note": ""
   },
   "фантазія тижня": {
-   "at": "26.12 07:46",
-   "ts": 1798263987,
+   "at": "26.12 07:51",
+   "ts": 1798264267,
    "ok": true,
    "note": ""
   },
@@ -3203,50 +3203,50 @@
    "note": ""
   },
   "youtube канали": {
-   "at": "26.12 07:46",
-   "ts": 1798263987,
+   "at": "26.12 07:51",
+   "ts": 1798264267,
    "ok": true,
    "note": ""
   },
   "живий english": {
-   "at": "26.12 07:46",
-   "ts": 1798263987,
+   "at": "26.12 07:51",
+   "ts": 1798264267,
    "ok": true,
    "note": ""
   },
   "кіно-категорії": {
-   "at": "26.12 07:46",
-   "ts": 1798263987,
+   "at": "26.12 07:51",
+   "ts": 1798264267,
    "ok": true,
    "note": ""
   },
   "youtube для вас": {
-   "at": "26.12 07:46",
-   "ts": 1798263987,
+   "at": "26.12 07:51",
+   "ts": 1798264267,
    "ok": true,
    "note": ""
   },
   "режисери": {
-   "at": "26.12 07:46",
-   "ts": 1798263987,
+   "at": "26.12 07:51",
+   "ts": 1798264267,
    "ok": true,
    "note": ""
   },
   "smm-інструменти": {
-   "at": "26.12 07:46",
-   "ts": 1798263987,
+   "at": "26.12 07:51",
+   "ts": 1798264267,
    "ok": true,
    "note": ""
   },
   "найкращі аромати й догляд": {
-   "at": "26.12 07:46",
-   "ts": 1798263988,
+   "at": "26.12 07:51",
+   "ts": 1798264269,
    "ok": true,
    "note": ""
   },
   "аромати": {
-   "at": "26.12 07:46",
-   "ts": 1798263987,
+   "at": "26.12 07:51",
+   "ts": 1798264267,
    "ok": true,
    "note": ""
   },
@@ -29650,7 +29650,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "6ae9ed81a8aa",
+  "gs": "d302cc7364db",
   "quiz_pool.json": "f03abf49831f",
   "fact.png": "d981f1d62641",
   "sexed.json": "2349d0e3a391",
@@ -56816,6 +56816,19 @@
    ],
    "ov": "A high school girl’s world turns upside-down after she learns her grandfather promised her hand in marriage to the nation’s crown prince!",
    "poster": "https://image.tmdb.org/t/p/w500/6igzmvshVazvXuUXzRhAqdiLTrk.jpg"
+  },
+  "t333": {
+   "title": "대장금",
+   "year": "2003",
+   "rating": 8.4,
+   "genres": [
+    "Драма"
+   ],
+   "g": [
+    18
+   ],
+   "ov": "Orphaned Jang-geum becomes the first female physician in the Joseon Dynasty and her determination is tested when people around her start showing their true faces.",
+   "poster": "https://image.tmdb.org/t/p/w500/wTiBK9Fj0qIXgkgYiPHZ0HoXfnh.jpg"
   }
  },
  "cofid_pushed": "07.12.2026",
@@ -56957,7 +56970,7 @@
  "silpo_snap": "2026-12-23",
  "live_day": "2026-12-26",
  "silpo_week": "2026-52",
- "sbm_at": 1798263980.4396322,
+ "sbm_at": 1798264263.9266107,
  "sbm_hist": [
   [
    "12:30",
@@ -60728,14 +60741,14 @@
    ]
   },
   "🍿 Кіно: пули": {
-   "t": "26.12 07:47",
-   "ts": 1798264065,
+   "t": "26.12 07:52",
+   "ts": 1798264346,
    "ok": true,
-   "d": 77.5,
+   "d": 77.6,
    "l": [
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_852'}",
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_841'}",
-    "Кіно: пул «ser_comedy» — 25 кандидатів"
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_570'}",
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_559'}",
+    "Кіно: пул «ser_drama» — 25 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
@@ -61457,7 +61470,7 @@
   "ser_new": "2026-12-26T07:16:02.039902+02:00",
   "ser_crime": "2026-12-26T07:26:07.850906+02:00",
   "ser_comedy": "2026-12-26T07:46:13.737890+02:00",
-  "ser_drama": "2026-12-25T19:41:02.004664+02:00",
+  "ser_drama": "2026-12-26T07:50:59.949612+02:00",
   "ser_scifi": "2026-12-25T19:46:15.435850+02:00",
   "ser_mystery": "2026-12-25T19:51:00.992605+02:00"
  },
@@ -61470,7 +61483,7 @@
   "n": {},
   "req": {
    "gtr_build": 26,
-   "kino_pool_refresh": 54,
+   "kino_pool_refresh": 55,
    "quiz_refresh": 2,
    "ideas_build": 16,
    "en_live_fill": 10,
@@ -61479,7 +61492,7 @@
   "ok": {
    "gtr_build|gemini-3.8-flash": 1,
    "kino_pool_refresh|gemma-4-26b-a4b-it": 1,
-   "kino_pool_refresh|gemini-flash-lite-latest": 36,
+   "kino_pool_refresh|gemini-flash-lite-latest": 37,
    "gtr_build|gemini-flash-lite-latest": 6,
    "quiz_refresh|gemini-flash-lite-latest": 2,
    "?|gemini-flash-lite-latest": 1,
