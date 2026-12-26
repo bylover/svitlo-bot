@@ -790,7 +790,7 @@
   "t250670",
   "t61662"
  ],
- "gh_beat": "2026-12-26T20:00:58.229200+02:00",
+ "gh_beat": "2026-12-26T20:05:59.152388+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -804,8 +804,8 @@
   "updated": "19:48 26.12.2026",
   "emergency": false,
   "city_emergency": false,
-  "city_text": "",
-  "checked": "2026-12-26T19:53:12.998812+02:00",
+  "city_text": "За наказом НЕК Укренерго введені екстрені відключення електроенергії. Графіки відключень при цьому не діють.  Будь ласка, розумно споживайте електроенергію, щоб допомогти стабілізувати енергосистему. Повідомити про аварійні ситуації",
+  "checked": "2026-12-26T20:03:11.322085+02:00",
   "street_vi": 0,
   "planned": false
  },
@@ -3097,8 +3097,8 @@
    "note": ""
   },
   "пп-страви": {
-   "at": "26.12 20:01",
-   "ts": 1798308073,
+   "at": "26.12 20:06",
+   "ts": 1798308367,
    "ok": true,
    "note": ""
   },
@@ -3121,8 +3121,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "26.12 20:02",
-   "ts": 1798308154,
+   "at": "26.12 20:06",
+   "ts": 1798308411,
    "ok": true,
    "note": ""
   },
@@ -3193,14 +3193,14 @@
    "note": ""
   },
   "prom.ua": {
-   "at": "26.12 20:01",
-   "ts": 1798308073,
+   "at": "26.12 20:06",
+   "ts": 1798308367,
    "ok": true,
    "note": ""
   },
   "фантазія тижня": {
-   "at": "26.12 20:01",
-   "ts": 1798308073,
+   "at": "26.12 20:06",
+   "ts": 1798308367,
    "ok": true,
    "note": ""
   },
@@ -3217,50 +3217,50 @@
    "note": ""
   },
   "youtube канали": {
-   "at": "26.12 20:01",
-   "ts": 1798308073,
+   "at": "26.12 20:06",
+   "ts": 1798308367,
    "ok": true,
    "note": ""
   },
   "живий english": {
-   "at": "26.12 20:01",
-   "ts": 1798308073,
+   "at": "26.12 20:06",
+   "ts": 1798308367,
    "ok": true,
    "note": ""
   },
   "кіно-категорії": {
-   "at": "26.12 20:01",
-   "ts": 1798308073,
+   "at": "26.12 20:06",
+   "ts": 1798308367,
    "ok": true,
    "note": ""
   },
   "youtube для вас": {
-   "at": "26.12 20:01",
-   "ts": 1798308073,
+   "at": "26.12 20:06",
+   "ts": 1798308367,
    "ok": true,
    "note": ""
   },
   "режисери": {
-   "at": "26.12 20:01",
-   "ts": 1798308073,
+   "at": "26.12 20:06",
+   "ts": 1798308367,
    "ok": true,
    "note": ""
   },
   "smm-інструменти": {
-   "at": "26.12 20:01",
-   "ts": 1798308073,
+   "at": "26.12 20:06",
+   "ts": 1798308367,
    "ok": true,
    "note": ""
   },
   "найкращі аромати й догляд": {
-   "at": "26.12 20:01",
-   "ts": 1798308074,
+   "at": "26.12 20:06",
+   "ts": 1798308368,
    "ok": true,
    "note": ""
   },
   "аромати": {
-   "at": "26.12 20:01",
-   "ts": 1798308073,
+   "at": "26.12 20:06",
+   "ts": 1798308367,
    "ok": true,
    "note": ""
   },
@@ -30221,7 +30221,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "4e4fd45b80fd",
+  "gs": "dae267bc30e1",
   "quiz_pool.json": "cad6e635ee3b",
   "fact.png": "246674ed4e49",
   "sexed.json": "2349d0e3a391",
@@ -57859,7 +57859,7 @@
  "silpo_snap": "2026-12-23",
  "live_day": "2026-12-26",
  "silpo_week": "2026-52",
- "sbm_at": 1798308065.1091018,
+ "sbm_at": 1798308364.3137634,
  "sbm_hist": [
   [
    "12:30",
@@ -61630,14 +61630,13 @@
    ]
   },
   "🍿 Кіно: пули": {
-   "t": "26.12 20:02",
-   "ts": 1798308154,
+   "t": "26.12 20:06",
+   "ts": 1798308411,
    "ok": true,
-   "d": 80.2,
+   "d": 43.2,
    "l": [
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_248'}",
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_237'}",
-    "Кіно: пул «ser_scifi» — 25 кандидатів"
+    "Gemini gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAV",
+    "Кіно: пул «ser_mystery» — 25 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
@@ -62362,7 +62361,7 @@
   "ser_comedy": "2026-12-26T19:46:15.246560+02:00",
   "ser_drama": "2026-12-26T19:51:03.410840+02:00",
   "ser_scifi": "2026-12-26T20:00:58.329589+02:00",
-  "ser_mystery": "2026-12-26T08:01:01.900793+02:00"
+  "ser_mystery": "2026-12-26T20:05:59.271975+02:00"
  },
  "kb_probe2": "2026-52",
  "sx_img_runs": 0,
@@ -62374,13 +62373,13 @@
   "req": {
    "ideas_build": 35,
    "gtr_build": 17,
-   "kino_pool_refresh": 25,
+   "kino_pool_refresh": 27,
    "quiz_refresh": 1
   },
   "ok": {
    "ideas_build|gemini-flash-lite-latest": 6,
    "gtr_build|gemini-flash-lite-latest": 4,
-   "kino_pool_refresh|gemini-flash-lite-latest": 17,
+   "kino_pool_refresh|gemini-flash-lite-latest": 18,
    "quiz_refresh|gemini-flash-lite-latest": 1
   },
   "t": {
@@ -62397,12 +62396,12 @@
    "iDpywg:gemini-flash-latest": 0
   },
   "err": [
-   "gtr_build|gemini-4-hydrogen: The read operation timed out",
    "gtr_build|gemini-flash-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "gtr_build|gemini-flash-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "gtr_build|gemini-3.8-flash: The read operation timed out",
    "gtr_build|gemini-4-hydrogen: The read operation timed out",
-   "gtr_build|gemini-flash-latest: The read operation timed out"
+   "gtr_build|gemini-flash-latest: The read operation timed out",
+   "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a"
   ]
  },
  "thr_note": "2026-12",
