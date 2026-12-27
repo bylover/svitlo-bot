@@ -6123,32 +6123,21 @@
    ]
   },
   {
-   "t": "28.12 01:00",
-   "run": "52184373970",
+   "t": "28.12 01:03",
+   "run": "52184926489",
    "ev": "workflow_dispatch",
-   "sec": 245,
+   "sec": 128,
    "ok": true,
-   "heavy": [
-    [
-     "фантазія тижня",
-     158
-    ]
-   ],
+   "heavy": [],
    "hot": {
-    "_fetch_deadline": 234,
-    "http_json": 194,
-    "_gemini_core": 158,
-    "fantasy_refresh": 158,
-    "gemini": 158,
-    "jobs_build": 52,
-    "http_text": 40,
-    "_job_rss": 36,
-    "jobs_dirs_build": 30,
-    "pl_build": 14,
-    "_dz": 8
+    "pl_build": 112,
+    "_fetch_deadline": 24,
+    "http_json": 20,
+    "_dz": 14
    },
    "self": {
-    "_fetch_deadline": 234,
+    "pl_build": 94,
+    "_fetch_deadline": 24,
     "_dz": 6
    },
    "ph": [
@@ -6158,19 +6147,15 @@
     ],
     [
      "pre-heavy",
-     82
-    ],
-    [
-     "heavy:фантазія тижня",
-     82
+     124
     ],
     [
      "tail",
-     240
+     124
     ],
     [
      "save",
-     240
+     124
     ]
    ]
   }
