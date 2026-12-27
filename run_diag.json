@@ -1,125 +1,6 @@
 {
  "runs": [
   {
-   "t": "27.12 00:17",
-   "run": "52016691779",
-   "ev": "workflow_dispatch",
-   "sec": 106,
-   "ok": true,
-   "heavy": [
-    [
-     "вікторина",
-     0
-    ],
-    [
-     "ранковий імпульс",
-     0
-    ],
-    [
-     "музика",
-     4
-    ],
-    [
-     "здоров'я",
-     0
-    ],
-    [
-     "ігри PS5",
-     0
-    ],
-    [
-     "аудіокниги",
-     0
-    ],
-    [
-     "кіномэтч",
-     0
-    ],
-    [
-     "пп-страви",
-     0
-    ],
-    [
-     "фантазія тижня",
-     0
-    ],
-    [
-     "prom.ua",
-     87
-    ]
-   ],
-   "hot": {
-    "prom_top": 88,
-    "prom_offers": 86,
-    "prom_page": 70,
-    "_fetch_deadline": 14,
-    "http_json": 12
-   },
-   "self": {
-    "prom_page": 70,
-    "_fetch_deadline": 14,
-    "prom_offers": 14
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     12
-    ],
-    [
-     "heavy:вікторина",
-     12
-    ],
-    [
-     "heavy:ранковий імпульс",
-     12
-    ],
-    [
-     "heavy:музика",
-     12
-    ],
-    [
-     "heavy:здоров'я",
-     16
-    ],
-    [
-     "heavy:ігри PS5",
-     16
-    ],
-    [
-     "heavy:аудіокниги",
-     16
-    ],
-    [
-     "heavy:кіномэтч",
-     16
-    ],
-    [
-     "heavy:пп-страви",
-     16
-    ],
-    [
-     "heavy:фантазія тижня",
-     16
-    ],
-    [
-     "heavy:prom.ua",
-     16
-    ],
-    [
-     "tail",
-     103
-    ],
-    [
-     "save",
-     103
-    ]
-   ]
-  },
-  {
    "t": "27.12 00:22",
    "run": "52017279564",
    "ev": "workflow_dispatch",
@@ -6124,6 +6005,37 @@
      29
     ]
    ]
+  },
+  {
+   "t": "27.12 03:36",
+   "run": "52038865151",
+   "ev": "workflow_dispatch",
+   "sec": 27,
+   "ok": false,
+   "heavy": [],
+   "hot": {
+    "get_group": 22,
+    "fetch_dtek": 22,
+    "http_json": 10
+   },
+   "self": {
+    "fetch_dtek": 16,
+    "http_json": 6
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ]
+   ],
+   "stopped": {
+    "t": "27.12 03:35:53",
+    "run": "52038865151",
+    "phase": "start",
+    "task": "",
+    "sec": 0,
+    "stack": null
+   }
   }
  ],
  "hangs": [
@@ -6398,6 +6310,14 @@
     "check.py:1054 telegraph_page | return _telegraph_core(st, title, nodes)",
     "check.py:1073 _telegraph_core | _time.sleep(min(int(m_.group(1)) + 1, 5) if m_ else 1)"
    ]
+  },
+  {
+   "t": "27.12 03:36",
+   "task": "",
+   "phase": "start",
+   "sec": 27,
+   "stack": null,
+   "killed": 1
   }
  ],
  "cur": null
