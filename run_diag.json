@@ -1,42 +1,6 @@
 {
  "runs": [
   {
-   "t": "27.12 07:14",
-   "run": "52061035388",
-   "ev": "workflow_dispatch",
-   "sec": 192,
-   "ok": true,
-   "heavy": [],
-   "hot": {
-    "collect_content": 176,
-    "_fetch_deadline": 102,
-    "http_text": 90,
-    "http_json": 16
-   },
-   "self": {
-    "_fetch_deadline": 102,
-    "collect_content": 84
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     189
-    ],
-    [
-     "tail",
-     189
-    ],
-    [
-     "save",
-     189
-    ]
-   ]
-  },
-  {
    "t": "27.12 07:16",
    "run": "52061560435",
    "ev": "workflow_dispatch",
@@ -7086,6 +7050,51 @@
     [
      "save",
      14
+    ]
+   ]
+  },
+  {
+   "t": "27.12 10:32",
+   "run": "52081719694",
+   "ev": "workflow_dispatch",
+   "sec": 66,
+   "ok": true,
+   "heavy": [
+    [
+     "кіно, пули",
+     0
+    ]
+   ],
+   "hot": {
+    "_fetch_deadline": 64,
+    "http_json": 62,
+    "ideas_build": 52,
+    "gemini": 50,
+    "_gemini_core": 50
+   },
+   "self": {
+    "_fetch_deadline": 64
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     63
+    ],
+    [
+     "heavy:кіно, пули",
+     63
+    ],
+    [
+     "tail",
+     63
+    ],
+    [
+     "save",
+     63
     ]
    ]
   }
