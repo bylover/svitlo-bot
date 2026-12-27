@@ -7256,9 +7256,15 @@ def tennis_build(st: dict, now: datetime) -> None:
     if not WORKER_MODE:
         return
     tn = st.setdefault("tn", {})
-    if _time.time() - float(tn.get("t") or 0) < 3300:   # раз на годину
+    soon = any(abs(float(u.get("ts") or 0) - _time.time()) < 6 * 3600 for u in tn.get("up") or [])
+    if _time.time() - float(tn.get("t") or 0) < (1100 if soon else 3300):   # раз на годину; у день матчів наших — раз на 20 хв (результати)
         return
     tn["t"] = _time.time()
+    try:
+        cfg = {**TN_CFG0, **(http_json(f"{SYNC_URL}/fileget?key={urllib.parse.quote(SYNC_KEY)}&name=tennis_cfg.json") or {})}
+    except Exception:
+        cfg = {**TN_CFG0, **(tn.get("cfg") or {})}
+    tn["cfg"] = cfg
     out = {"upd": now.strftime("%d.%m %H:%M"), "matches": [], "rk": {}, "links": {}}
     try:
         out["cal"] = json.loads(TN_CAL_FILE.read_text("utf-8"))
@@ -7324,27 +7330,85 @@ def tennis_build(st: dict, now: datetime) -> None:
     # 🔔 сповіщення адміну: рейтинг оновився — рух наших і зміни в топ-20 (раз на оновлення)
     rk_key = "|".join(f"{t_}:{(out['rk'].get(t_) or {}).get('upd')}" for t_ in ("wta", "atp"))
     if out["rk"] and tn.get("rk_sent") != rk_key and any((out["rk"].get(t_) or {}).get("upd") for t_ in ("wta", "atp")):
-        txt_ = tn_rank_text(out["rk"])
-        if tn.get("rk_sent") and txt_:                 # перший запуск — без повідомлення (лише запам'ятати)
+        txt_ = tn_rank_text(out["rk"], cfg.get("who") or [])
+        if tn.get("rk_sent") and txt_ and cfg.get("rk"):  # перший запуск — без повідомлення (лише запам'ятати)
             try:
-                send(CHAT_IDS[0], txt_)
+                tn_send(txt_, cfg, now)
             except Exception as e:
                 print(f"🎾 сповіщення рейтингу: {e}")
         tn["rk_sent"] = rk_key
     # 🔔 щовечора 20:00–22:59: хто з наших грає завтра
     tmr = (now + timedelta(days=1)).date()
-    tm = [m for m in out["matches"] if m.get("st") == "pre" and m.get("t") and datetime.fromisoformat(m["t"].replace("Z", "+00:00")).astimezone(ZoneInfo("Europe/Kyiv")).date() == tmr]
-    if tm and 20 <= now.hour < 23 and tn.get("day_sent") != str(tmr):
+    mine = [m for m in out["matches"] if tn_mine(m, cfg.get("who") or [])]
+    tm = [m for m in mine if m.get("st") == "pre" and m.get("t") and tn_dt(m).date() == tmr]
+    if tm and cfg.get("day") and int(cfg.get("hr") or 20) <= now.hour and tn.get("day_sent") != str(tmr):
         try:
-            send(CHAT_IDS[0], tn_day_text(tm, out["links"], f"{tmr:%d.%m}"))
+            tn_send(tn_day_text(tm, out["links"], f"{tmr:%d.%m}"), cfg, now)
             tn["day_sent"] = str(tmr)
         except Exception as e:
             print(f"🎾 сповіщення матчів: {e}")
+    # 🔔 результат після матчу (раз на матч) і з ким далі
+    done = [m for m in mine if m.get("st") == "post" and m.get("id")]
+    if "res" not in tn:
+        tn["res"] = [m["id"] for m in done]              # перший запуск — старі результати не шлемо
+    for m in done:
+        if m["id"] in tn["res"]:
+            continue
+        tn["res"] = (tn["res"] + [m["id"]])[-200:]
+        if not cfg.get("res"):
+            continue
+        ua_ = [x[0] for x in m["sides"] if x[1]]; won = any(x[1] and x[2] for x in m["sides"])
+        nxt = [n for n in mine if n.get("st") == "pre" and set(ua_) & {x[0] for x in n["sides"] if x[1]}]
+        txt_ = (f"🎾 {'✅ Перемога' if won else '❌ Поразка'}: <b>{esc(' / '.join(ua_))}</b>\n{esc(m.get('ev') or '')}, {esc(m.get('rnd') or '')}\n{esc(m.get('note') or m.get('det') or '')}")
+        if nxt:
+            n0 = nxt[0]; op_ = " / ".join(x[0] for x in n0["sides"] if not x[1]) or "суперниця визначається"
+            txt_ += f"\n\nДалі: {esc(n0.get('rnd') or '')} vs {esc(op_)}" + (f", {tn_dt(n0):%d.%m %H:%M}" if n0.get("tv") else "")
+        try:
+            tn_send(txt_, cfg, now)
+        except Exception as e:
+            print(f"🎾 результат: {e}")
+    tn["up"] = [{"id": m["id"], "ts": tn_dt(m).timestamp(), "tv": m.get("tv"), "txt": tn_day_text([m], out["links"], "")} for m in mine if m.get("st") == "pre" and m.get("t")][:30]
     try:
         http_json(f"{SYNC_URL}/filepush?key={urllib.parse.quote(SYNC_KEY)}", {"name": "tennis.json", "json": out})
         print(f"🎾 Теніс: матчів наших {len(out['matches'])}, рейтинги {','.join(out['rk'])}")
     except Exception as e:
         print(f"🎾 Теніс → бот: {err_text(e)[:100]}")
+
+
+TN_CFG0 = {"day": 1, "hr": 20, "rk": 1, "pre": 1, "res": 1, "q": 1, "who": []}
+
+
+def tn_dt(m: dict) -> datetime:
+    return datetime.fromisoformat(m["t"].replace("Z", "+00:00")).astimezone(ZoneInfo("Europe/Kyiv"))
+
+
+def tn_mine(m: dict, who: list) -> bool:
+    return not who or any(x[1] and any(w in x[0] or x[0] in w for w in who) for x in m.get("sides") or [])
+
+
+def tn_send(text: str, cfg: dict, now: datetime) -> None:
+    payload = {"chat_id": CHAT_IDS[0], "text": text, "parse_mode": "HTML", "disable_web_page_preview": True}
+    if cfg.get("q") and (now.hour >= 23 or now.hour < 8):
+        payload["disable_notification"] = True        # 🌙 тихі години тенісу — без звуку
+    http_json(f"https://api.telegram.org/bot{BOT_TOKEN}/sendMessage", payload)
+
+
+def tennis_tick(st: dict, now: datetime) -> None:
+    """Кожен запуск (без мережі): нагадування за 30 хв до матчу наших, коли час уже точний."""
+    tn = st.get("tn") or {}
+    cfg = tn.get("cfg") or TN_CFG0
+    if not cfg.get("pre"):
+        return
+    sent = tn.setdefault("pre_sent", [])
+    for u in tn.get("up") or []:
+        left = float(u.get("ts") or 0) - _time.time()
+        if u.get("tv") and 0 < left <= 35 * 60 and u["id"] not in sent:
+            try:
+                tn_send("⏰ <b>Через ~30 хв</b>\n" + u["txt"].split("\n", 1)[1].rsplit("\n\n", 1)[0], cfg, now)
+            except Exception as e:
+                print(f"🎾 нагадування: {e}")
+            tn["pre_sent"] = (sent + [u["id"]])[-100:]
+            sent = tn["pre_sent"]
 
 
 def tn_mv(cur, prev) -> str:
@@ -7353,13 +7417,13 @@ def tn_mv(cur, prev) -> str:
     return f"↑{prev - cur}" if cur < prev else f"↓{cur - prev}"
 
 
-def tn_rank_text(rk: dict) -> str:
+def tn_rank_text(rk: dict, who: list | None = None) -> str:
     out_ = []
     for tour, lbl in (("wta", "👩 WTA"), ("atp", "👨 ATP")):
         r = rk.get(tour) or {}
         if not r:
             continue
-        moved = [f"{n} — {a} ({tn_mv(a, b)})" for a, b, n, p in r.get("ua") or [] if a != b]
+        moved = [f"{n} — {a} ({tn_mv(a, b)})" for a, b, n, p in r.get("ua") or [] if a != b and (not who or any(w in n or n in w for w in who))]
         top_mv = [f"{a}. {n} ({tn_mv(a, b)})" for a, b, n, cc, p in r.get("top") or [] if a != b]
         if not (moved or top_mv or r.get("in") or r.get("out")):
             continue
@@ -12642,6 +12706,7 @@ def main() -> None:
     if budget_ok(200):
         try:
             tennis_build(st, now)                     # 🎾 теніс — раз на годину, легке (кілька запитів)
+            tennis_tick(st, now)                      # 🎾 нагадування за 30 хв — кожен запуск, без мережі
         except Exception as e:
             print(f"🎾 Теніс: {err_text(e)[:120]}")
     if budget_ok(240):
