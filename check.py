@@ -7220,6 +7220,172 @@ def recipes_refresh(st: dict, now: datetime) -> None:
     mark_upd(st, "🥗 ПП-страви", True)
 
 
+# ---------- 🎾 Теніс (Хобі, лише адмін): календар українок (BTU, оновлює Claude у tennis_cal.json), матчі й рейтинги — ESPN ----------
+TN_CAL_FILE = Path("tennis_cal.json")
+TN_UA = {"Svitolina": "Еліна Світоліна", "Kostyuk": "Марта Костюк", "Snigur": "Дарія Снігур", "Starodubtseva": "Юлія Стародубцева",
+         "Kalinina": "Ангеліна Калініна", "Oliynykova": "Олександра Олійникова", "Yastremska": "Даяна Ястремська", "Podrez": "Вероніка Подрез",
+         "Soboleva": "Анастасія Соболєва", "Zavatska": "Катаріна Завацька", "Kotliar": "Єлизавета Котляр", "Yesypchuk": "Дар’я Єсипчук",
+         "Firman": "Анастасія Фірман", "Lopatetska": "Дарія Лопатецька", "Tsurenko": "Леся Цуренко", "Baindl": "Катерина Байндль",
+         "Lazarenko": "Лазаренко", "Sagdieva": "Аніта Сагдієва", "Sushkova": "Антоніна Сушкова", "Sklyar": "Поліна Скляр", "Dyatlova": "Катерина Дятлова",
+         "Rakhimova": "", "Sachko": "Віталій Сачко", "Kravchenko": "Микита Кравченко", "Marchenko": "Ілля Марченко", "Stakhovsky": "Сергій Стаховський"}
+TN_LINKS = {"maincast": ("Maincast Sport / Maincast.tv", "https://maincast.tv/"), "megogo": ("Eurosport / HBO Max на MEGOGO", "https://megogo.net/ua/sport"),
+            "kyivstar": ("Київстар ТБ. Спорт 1", "https://tv.kyivstar.ua/"), "itf": ("ITF World Tennis TV (платно, онлайн)", "https://www.itftennis.com/en/itf-world-tennis-tv/"),
+            "wta": ("Розклад і рахунок — сайт WTA", "https://www.wtatennis.com/scores"), "espn": ("Live-рахунок — ESPN", "https://www.espn.com/tennis/scoreboard")}
+
+
+def tn_name(n: str) -> str:
+    for k, v in TN_UA.items():
+        if k.lower() in (n or "").lower() and v:
+            return v
+    return n
+
+
+def tn_bc(ev: str, major: bool, date_: str) -> list[str]:
+    """Де дивитися в Україні за категорією турніру (ключі TN_LINKS); порожній — в Україні офіційної трансляції немає."""
+    e = (ev or "").lower()
+    if "australian open" in e or "roland" in e or "french open" in e:
+        return ["megogo"]
+    if "wimbledon" in e or "us open" in e:
+        return []                                     # 2027: права в Україні ще не оголошені
+    if " 125" in e or "itf" in e or e.startswith("w15") or e.startswith("w35") or e.startswith("w50") or e.startswith("w75") or e.startswith("w100"):
+        return []
+    return ["maincast"] if (date_ or "") >= "2027" else ["kyivstar"]
+
+
+def tennis_build(st: dict, now: datetime) -> None:
+    if not WORKER_MODE:
+        return
+    tn = st.setdefault("tn", {})
+    if _time.time() - float(tn.get("t") or 0) < 3300:   # раз на годину
+        return
+    tn["t"] = _time.time()
+    out = {"upd": now.strftime("%d.%m %H:%M"), "matches": [], "rk": {}, "links": {}}
+    try:
+        out["cal"] = json.loads(TN_CAL_FILE.read_text("utf-8"))
+    except Exception:
+        out["cal"] = None
+    # ✅ посилання на трансляції — перевіряємо раз на день, у меню й сповіщеннях лише робочі
+    lk = tn.setdefault("lk", {})
+    if lk.get("d") != now.strftime("%Y-%m-%d"):
+        ok_ = {}
+        for k_, (nm_, url_) in TN_LINKS.items():
+            try:
+                _fetch_deadline(urllib.request.Request(url_, headers={"User-Agent": "Mozilla/5.0"}), 15)
+                ok_[k_] = 1
+            except Exception as e:
+                code_ = getattr(e, "code", 0)
+                ok_[k_] = 1 if code_ in (401, 403, 405, 429) else 0   # сайт живий, просто не пускає роботів
+        lk.clear(); lk.update({"d": now.strftime("%Y-%m-%d"), "ok": ok_})
+    out["links"] = {k_: [nm_, url_, (lk.get("ok") or {}).get(k_, 1)] for k_, (nm_, url_) in TN_LINKS.items()}
+    # 🎾 матчі українок: учора … післязавтра
+    seen = set()
+    for dd in (-1, 0, 1, 2):
+        day = (now + timedelta(days=dd)).strftime("%Y%m%d")
+        try:
+            sb = http_json(f"https://site.api.espn.com/apis/site/v2/sports/tennis/wta/scoreboard?dates={day}", timeout=20)
+        except Exception as e:
+            print(f"🎾 ESPN {day}: {err_text(e)[:80]}")
+            continue
+        for ev in sb.get("events") or []:
+            for g in ev.get("groupings") or []:
+                draw = ((g.get("grouping") or {}).get("displayName") or "")
+                for c in g.get("competitions") or []:
+                    if c.get("id") in seen:
+                        continue
+                    sides, ua = [], []
+                    for cp in c.get("competitors") or []:
+                        ath = [cp["athlete"]] if cp.get("athlete") else ((cp.get("roster") or {}).get("athletes") or [])
+                        nm = " / ".join(tn_name(a.get("displayName") or "") for a in ath) or ((cp.get("team") or {}).get("displayName") or "?")
+                        is_ua = "ukraine" in json.dumps(ath).lower()
+                        sides.append([nm, 1 if is_ua else 0, 1 if cp.get("winner") else 0])
+                        ua += [nm] if is_ua else []
+                    if not ua:
+                        continue
+                    seen.add(c.get("id"))
+                    stt = (c.get("status") or {}).get("type") or {}
+                    out["matches"].append({"id": c.get("id"), "t": c.get("date"), "tv": bool(c.get("timeValid")), "ev": ev.get("name"), "major": bool(ev.get("major")),
+                                           "rnd": (c.get("round") or {}).get("displayName"), "draw": draw, "city": (c.get("venue") or {}).get("fullName"),
+                                           "court": (c.get("venue") or {}).get("court"), "st": stt.get("state"), "det": stt.get("shortDetail"),
+                                           "note": ((c.get("notes") or [{}])[0] or {}).get("text"), "sides": sides,
+                                           "bc": tn_bc(ev.get("name"), bool(ev.get("major")), c.get("date") or "")})
+    out["matches"].sort(key=lambda m: m.get("t") or "")
+    # 🏆 рейтинги WTA / ATP: топ-20 + наші, з рухом за тиждень (current vs previous)
+    for tour in ("wta", "atp"):
+        try:
+            r = (http_json(f"https://site.api.espn.com/apis/site/v2/sports/tennis/{tour}/rankings", timeout=20).get("rankings") or [{}])[0]
+        except Exception as e:
+            print(f"🎾 рейтинг {tour}: {err_text(e)[:80]}")
+            continue
+        rows = [[x.get("current"), x.get("previous"), tn_name((x.get("athlete") or {}).get("displayName") or ""), (x.get("athlete") or {}).get("citizenshipCountry"), x.get("points")]
+                for x in r.get("ranks") or []]
+        top_now = [x[2] for x in rows if (x[0] or 99) <= 20]
+        out["rk"][tour] = {"upd": (r.get("update") or "")[:10], "top": rows[:20], "ua": [[a, b, tn_name(n), p] for a, b, n, cc, p in rows if cc == "UKR"],
+                           "in": [x[2] for x in rows if (x[0] or 99) <= 20 and (x[1] or 999) > 20], "out": [x[2] for x in rows if (x[1] or 999) <= 20 and (x[0] or 999) > 20]}
+    # 🔔 сповіщення адміну: рейтинг оновився — рух наших і зміни в топ-20 (раз на оновлення)
+    rk_key = "|".join(f"{t_}:{(out['rk'].get(t_) or {}).get('upd')}" for t_ in ("wta", "atp"))
+    if out["rk"] and tn.get("rk_sent") != rk_key and any((out["rk"].get(t_) or {}).get("upd") for t_ in ("wta", "atp")):
+        txt_ = tn_rank_text(out["rk"])
+        if tn.get("rk_sent") and txt_:                 # перший запуск — без повідомлення (лише запам'ятати)
+            try:
+                send(CHAT_IDS[0], txt_)
+            except Exception as e:
+                print(f"🎾 сповіщення рейтингу: {e}")
+        tn["rk_sent"] = rk_key
+    # 🔔 щовечора 20:00–22:59: хто з наших грає завтра
+    tmr = (now + timedelta(days=1)).date()
+    tm = [m for m in out["matches"] if m.get("st") == "pre" and m.get("t") and datetime.fromisoformat(m["t"].replace("Z", "+00:00")).astimezone(ZoneInfo("Europe/Kyiv")).date() == tmr]
+    if tm and 20 <= now.hour < 23 and tn.get("day_sent") != str(tmr):
+        try:
+            send(CHAT_IDS[0], tn_day_text(tm, out["links"], f"{tmr:%d.%m}"))
+            tn["day_sent"] = str(tmr)
+        except Exception as e:
+            print(f"🎾 сповіщення матчів: {e}")
+    try:
+        http_json(f"{SYNC_URL}/filepush?key={urllib.parse.quote(SYNC_KEY)}", {"name": "tennis.json", "json": out})
+        print(f"🎾 Теніс: матчів наших {len(out['matches'])}, рейтинги {','.join(out['rk'])}")
+    except Exception as e:
+        print(f"🎾 Теніс → бот: {err_text(e)[:100]}")
+
+
+def tn_mv(cur, prev) -> str:
+    if not prev or not cur or cur == prev:
+        return "="
+    return f"↑{prev - cur}" if cur < prev else f"↓{cur - prev}"
+
+
+def tn_rank_text(rk: dict) -> str:
+    out_ = []
+    for tour, lbl in (("wta", "👩 WTA"), ("atp", "👨 ATP")):
+        r = rk.get(tour) or {}
+        if not r:
+            continue
+        moved = [f"{n} — {a} ({tn_mv(a, b)})" for a, b, n, p in r.get("ua") or [] if a != b]
+        top_mv = [f"{a}. {n} ({tn_mv(a, b)})" for a, b, n, cc, p in r.get("top") or [] if a != b]
+        if not (moved or top_mv or r.get("in") or r.get("out")):
+            continue
+        out_.append(f"<b>{lbl}</b> · {'.'.join(reversed(str(r.get('upd') or '').split('-')))}")
+        if moved:
+            out_.append("🇺🇦 " + "; ".join(esc(x) for x in moved))
+        if r.get("in"):
+            out_.append("⬆️ У топ-20: " + ", ".join(esc(x) for x in r["in"]))
+        if r.get("out"):
+            out_.append("⬇️ Вибули з топ-20: " + ", ".join(esc(x) for x in r["out"]))
+        if top_mv:
+            out_.append("Топ-20: " + "; ".join(esc(x) for x in top_mv[:10]))
+    return ("🏆 <b>Рейтинг оновлено</b>\n" + "\n".join(out_) + "\n\nУвесь список: 🎯 Хобі → 🎾 Теніс → 🏆 Рейтинг") if out_ else ""
+
+
+def tn_day_text(ms: list, links: dict, day: str) -> str:
+    ls_ = [f"🎾 <b>Завтра ({day}) грають наші</b>"]
+    for m in ms:
+        tt = datetime.fromisoformat(m["t"].replace("Z", "+00:00")).astimezone(ZoneInfo("Europe/Kyiv")).strftime("%H:%M") if m.get("tv") else "час уточнюється"
+        ua_ = [s_[0] for s_ in m["sides"] if s_[1]]; op_ = [s_[0] for s_ in m["sides"] if not s_[1]]
+        bc_ = [links[k_][0] for k_ in m.get("bc") or [] if (links.get(k_) or [0, 0, 0])[2]]
+        ls_.append(f"• {tt} — <b>{esc(' / '.join(ua_))}</b> vs {esc(' / '.join(op_) or '?')}\n   {esc(m.get('ev') or '')}, {esc(m.get('rnd') or '')}"
+                   + (" (пара)" if "double" in (m.get("draw") or "").lower() else "") + "\n   📺 " + (", ".join(esc(x) for x in bc_) or "в Україні трансляції немає — див. «📺 Де дивитися»"))
+    return "\n".join(ls_) + "\n\nЧас може зміститися через попередні матчі. Деталі: 🎯 Хобі → 🎾 Теніс"
+
+
 def sexed_refresh(st: dict, now: datetime) -> None:
     """Дослідження й опитування: старт ~20+20, далі раз на місяць нові; раз на 6 міс — «що нового» для статей. → Cloudflare."""
     if not WORKER_MODE:
@@ -12473,6 +12639,11 @@ def main() -> None:
     pa_cand = [c for c in audience("para") if _pa_due(c)]
     pa_to = [c for c in pa_cand if f"pa:{c}:{today_key}" in claim([f"pa:{c}:{today_key}" for c in pa_cand], 6 * 3600)] if pa_cand else []
     para_due = bool(pa_to)
+    if budget_ok(200):
+        try:
+            tennis_build(st, now)                     # 🎾 теніс — раз на годину, легке (кілька запитів)
+        except Exception as e:
+            print(f"🎾 Теніс: {err_text(e)[:120]}")
     if budget_ok(240):
         collect_content(st, now)                      # раз на день — пул свіжих матеріалів 18+ із журналів і сайтів
     # ВАЖКЕ — по одній задачі за запуск по черзі й лише якщо є час (ліміт запуску GitHub — 12 хв, ціль — до 4 хв)
@@ -12944,7 +13115,7 @@ BJ_NAMES = {   # функція → назва в журналі (порядок
     "sb_map": "🗺 Мапа світла", "net_status": "🌐 Мережі провайдерів", "build_silpo": "🛒 Сільпо", "build_kino": "🍿 Кіно: підбірка й розсилка", "kino_pool_refresh": "🍿 Кіно: пули",
     "kino_cats": "🍿 Кіно: категорії", "match_refresh": "🍿💞 Кіномэтч", "directors_build": "🎬 Режисери", "x18_refresh": "🔥 Фільми 18+", "build_youtube": "▶️ YouTube тижня",
     "yt_foryou": "▶️ YouTube для вас", "yt_channels": "▶️ YouTube: канали", "music_refresh": "🎵 Музика", "pl_build": "🎧 Плейлисти Deezer", "audiobooks_refresh": "🎧 Аудіокниги",
-    "games_refresh": "🎮 Ігри PS5", "ps_deals_refresh": "🔥 Знижки PS Store", "collect_content": "💞 Матеріали 18+", "sexed_refresh": "🎓 Секс-освіта", "fantasy_refresh": "🔥 Фантазія тижня",
+    "games_refresh": "🎮 Ігри PS5", "ps_deals_refresh": "🔥 Знижки PS Store", "collect_content": "💞 Матеріали 18+", "sexed_refresh": "🎓 Секс-освіта", "tennis_build": "🎾 Теніс", "fantasy_refresh": "🔥 Фантазія тижня",
     "toys_build": "🧸 Іграшки 18+", "quiz_refresh": "🎯 Вікторини", "impulse_refresh": "🌅 Імпульс / 🕯 класика", "health_refresh": "❤️ Здоровʼя", "recipes_refresh": "🥗 ПП-страви",
     "build_smm": "📈 SMM: підбірка тижня", "smm_tools": "📈 SMM-інструменти", "rad_build": "🎯 Радар болів бʼюті", "gtr_build": "🔎 Тренди Google", "thr_build": "🧵 Threads UA",
     "gq_build": "📈 Запити Google (подарунки)", "ideas_build": "✨ Подарунки й покупки", "sizes_build": "📏 Розміри брендів", "aroma_monthly": "🧴 Аромати: розділи",
