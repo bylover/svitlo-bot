@@ -2,9 +2,9 @@
  "to_delete": [],
  "group": "3.1",
  "fp": {
-  "2026-12-26": "{\"s\": \"ScheduleApplies\", \"slots\": [{\"end\": 480, \"start\": 90, \"type\": \"Definite\"}, {\"end\": 1170, \"start\": 660, \"type\": \"Definite\"}, {\"end\": 1440, \"start\": 1290, \"type\": \"Definite\"}]}",
   "2026-12-27": "{\"s\": \"ScheduleApplies\", \"slots\": [{\"end\": 270, \"start\": 0, \"type\": \"Definite\"}, {\"end\": 990, \"start\": 510, \"type\": \"Definite\"}, {\"end\": 1440, \"start\": 1140, \"type\": \"Definite\"}]}",
-  "2026-12-28": "{\"s\": \"ScheduleApplies\", \"slots\": [{\"end\": 120, \"start\": 0, \"type\": \"Definite\"}, {\"end\": 780, \"start\": 360, \"type\": \"Definite\"}, {\"end\": 1320, \"start\": 930, \"type\": \"Definite\"}]}"
+  "2026-12-28": "{\"s\": \"ScheduleApplies\", \"slots\": [{\"end\": 120, \"start\": 0, \"type\": \"Definite\"}, {\"end\": 780, \"start\": 360, \"type\": \"Definite\"}, {\"end\": 1320, \"start\": 930, \"type\": \"Definite\"}]}",
+  "2026-12-29": "{\"s\": \"WaitingForSchedule\", \"slots\": []}"
  },
  "reminded": [],
  "taste": {
@@ -791,7 +791,7 @@
   "t250670",
   "t61662"
  ],
- "gh_beat": "2026-12-27T23:56:02.378460+02:00",
+ "gh_beat": "2026-12-28T00:01:10.416066+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -821,7 +821,7 @@
   "канал ЖК «Яскравий»": false
  },
  "fact": {
-  "last": 3166,
+  "last": 3171,
   "events": [
    [
     "2026-12-27T22:20:55+02:00",
@@ -842,27 +842,38 @@
    [
     "2026-12-27T23:42:11+02:00",
     "off"
+   ],
+   [
+    "2026-12-27T23:57:36+02:00",
+    "on"
+   ],
+   [
+    "2026-12-27T23:57:46+02:00",
+    "off"
+   ],
+   [
+    "2026-12-27T23:58:12+02:00",
+    "on"
+   ],
+   [
+    "2026-12-27T23:58:13+02:00",
+    "off"
    ]
   ]
  },
- "fact_png": "2026-12-27 23|5|2026-12-27T23:42:11+02:00",
+ "fact_png": "2026-12-28 00|9|2026-12-27T23:58:13+02:00",
  "fact_day": {
-  "total": "1 год 25 хв",
+  "total": "1 год 39 хв",
   "list": [
    "22:20–22:21 · 0 хв",
    "22:21–23:42 · 1 год 20 хв",
-   "23:42–23:46 · 5 хв"
+   "23:42–23:57 · 15 хв",
+   "23:57–23:58 · 0 хв",
+   "23:58–00:01 · 3 хв"
   ]
  },
- "mo_sent": {
-  "160603556": "2026-12-27",
-  "368433217": "2026-12-27",
-  "936688574": "2026-12-27",
-  "8283670046": "2026-12-27",
-  "396425365": "2026-12-27"
- },
+ "mo_sent": {},
  "log": [
-  "10.12 22:00 Завтра 2026-12-11 ScheduleApplies: 06:00–11:00, 15:00–21:00",
   "11.12 00:15 Завтра 2026-12-12 WaitingForSchedule: без відключень",
   "11.12 22:16 Завтра 2026-12-12 ScheduleApplies: 03:00–07:30, 12:30–18:00, 23:00–24:00",
   "12.12 00:00 Завтра 2026-12-13 WaitingForSchedule: без відключень",
@@ -901,19 +912,11 @@
   "26.12 22:16 Завтра 2026-12-27 ScheduleApplies: 00:00–04:30, 08:30–16:30, 19:00–24:00",
   "27.12 00:01 Завтра 2026-12-28 WaitingForSchedule: без відключень",
   "27.12 22:31 Завтра 2026-12-28 ScheduleApplies: 07:00–13:00, 15:30–22:00",
-  "27.12 23:35 Завтра 2026-12-28 ScheduleApplies: 00:00–02:00, 06:00–13:00, 15:30–22:00"
+  "27.12 23:35 Завтра 2026-12-28 ScheduleApplies: 00:00–02:00, 06:00–13:00, 15:30–22:00",
+  "28.12 00:01 Завтра 2026-12-29 WaitingForSchedule: без відключень"
  ],
  "week_fp": "{\"1\": [], \"2\": [], \"3\": [], \"4\": [], \"5\": [], \"6\": [], \"7\": []}",
- "we_sent": {
-  "368433217": "2026-12-27",
-  "396425365": "2026-12-27",
-  "590261825": "2026-12-27",
-  "793378623": "2026-12-27",
-  "936688574": "2026-12-27",
-  "8283670046": "2026-12-27",
-  "5292519944": "2026-12-27",
-  "160603556": "2026-12-27"
- },
+ "we_sent": {},
  "tgph": "8d020e91ef2b6894855e405f8973a51da385fca8e1cfd990c9e41c2a32c2",
  "yt_try": "2026-12-07 13",
  "yt_seen": [
@@ -13236,7 +13239,7 @@
  },
  "silpo_last": "🛒 <b>АКЦІЇ СІЛЬПО</b> · актуально на 27.12 15:01 (оновлюється двічі на день)\n<i>🚚 Ціни — для доставки (як на сайті Сільпо). 🌐 «лише онлайн-замовлення» — ціна тільки при замовленні на сайті чи в застосунку. Великі знижки (від 50%) показуємо лише після підтвердження 2 дні поспіль.</i>\n<i>Сільпо · 🔥 — «Ціна тижня»</i>\n<i>Реальна вигода — порівняно з мінімальною ціною за останні тижні</i>\n🔥 <b>Топ-10 найвигідніших тижня</b>\n<blockquote>1. 🛒 📦 від 3 шт — 0.19 ₴/шт <code>Корм для котів Club 4 Paws кролик-індичка в соусі</code> <a href=\"https://silpo.ua/product/korm-dlia-kotiv-club-4-paws-krolyk-indychka-v-sousi-768746\">🔗</a> — <b>0.19 ₴</b> <s>22.49 ₴</s> · −99%\n2. 🛒 📦 від 3 шт — 0.19 ₴/шт <code>Корм для котів Club 4 Paws Premium Selection курка та телятина в соусі</code> <a href=\"https://silpo.ua/product/korm-dlia-kotiv-club-4-paws-premium-selection-kurka-ta-teliatyna-v-sousi-920989\">🔗</a> — <b>0.19 ₴</b> <s>19.69 ₴</s> · −99%\n3. 🛒 📦 від 3 шт — 0.19 ₴/шт <code>Корм для собак Club 4 Paws Premium Selection з лососем і макреллю</code> <a href=\"https://silpo.ua/product/korm-dlia-sobak-club-4-paws-premium-selection-z-lososem-i-makrelliu-913953\">🔗</a> — <b>0.19 ₴</b> <s>21.49 ₴</s> · −99%\n4. 🛒 <code>Засіб для прання Perwoll Догляд та освіжаючий ефект</code> <a href=\"https://silpo.ua/product/zasib-dlia-prannia-perwoll-dogliad-ta-osvizhaiuchyi-efekt-949301\">🔗</a> — <b>379 ₴</b> <s>1099 ₴</s> · −66%\n5. 🛒 <code>Засіб для прання Perwoll для кольорових речей</code> <a href=\"https://silpo.ua/product/zasib-dlia-prannia-perwoll-dlia-kolorovykh-rechei-948334\">🔗</a> — <b>379 ₴</b> <s>1099 ₴</s> · −66%\n6. 🛒 <code>Засіб для прання Perwoll для темних та чорних речей</code> <a href=\"https://silpo.ua/product/zasib-dlia-prannia-perwoll-dlia-temnykh-ta-chornykh-rechei-948335\">🔗</a> — <b>379 ₴</b> <s>1099 ₴</s> · −66%\n7. 🥩 <code>Ковбаса Алан Ностальгія с/в в/ґ</code> <a href=\"https://silpo.ua/product/kovbasa-alan-nostalgiia-s-v-v-g-955034\">🔗</a> — <b>199 ₴</b> <s>414 ₴</s> · −53%\n8. 🥫 <code>Макаронні вироби Garofalo «Спагеті»</code> <a href=\"https://silpo.ua/product/makaronni-vyroby-garofalo-spageti-315234\">🔗</a> — <b>59.99 ₴</b> <s>129 ₴</s> · −53%\n9. 🥫 <code>Айвар Ніжин стерилізований</code> <a href=\"https://silpo.ua/product/aivar-nizhyn-sterylizovanyi-1059988\">🔗</a> — <b>59.99 ₴</b> <s>149 ₴</s> · −62%\n10. 🛒 <code>Приправа «Премія»® до фаршу</code> <a href=\"https://silpo.ua/product/pryprava-premiia-do-farshu-320509\">🔗</a> — <b>12.99 ₴</b> <s>30.99 ₴</s> · −60%</blockquote>\n👇 <i>Оберіть категорію — покажу топ-5, далі «➕ ще 5»</i>\n§SN:m",
  "silpo_stores": {
-  "week": "2026-52",
+  "week": "2026-53",
   "v": 3,
   "kyiv": [
    [
@@ -14308,8 +14311,8 @@
    [
     "1f1f2236-603f-6b78-8eea-29ed9484a1e1",
     "вул. Набережна Перемоги, 7",
-    48.4034,
-    35.01026
+    48.44935,
+    35.07677
    ],
    [
     "1edb733f-29f8-6dec-976c-0f7f0c3d0cd0",
@@ -15448,8 +15451,8 @@
    [
     "1f1f2236-603f-6b78-8eea-29ed9484a1e1",
     "вул. Набережна Перемоги, 7",
-    48.4034,
-    35.01026
+    48.44935,
+    35.07677
    ],
    [
     "1edb733f-29f8-6dec-976c-0f7f0c3d0cd0",
@@ -15536,12 +15539,8 @@
  "fav_sent": {
   "160603556": "2026-12-24"
  },
- "imp_sent": {
-  "396425365": "2026-12-27"
- },
- "ero_sent": {
-  "936688574": "2026-12-27"
- },
+ "imp_sent": {},
+ "ero_sent": {},
  "pend": {
   "yt": {
    "id": "2026-12-21 08",
@@ -15625,468 +15624,6 @@
  "subs": "iIja4nHufWu7m7s8iWBH5/nde81WrjQxl3xI+4YkXgowwmdQTz4ecF5Asb6X+ZmTwjjnsktRoz/OP53BRxHgFuAyp9aJs9ZVpHlVPZ4v3sdfCeOLPcUY6Ff6R4wwAWY7Em+ILVlvIP9aBLnWQZRuUhJPk7ngU7huCRT2FvztPo4a5MWkOzK8xe+P6oEwrxIu601ChyFX84K7O8hRcnKgpYE1GxSo3JUYpwQl1tU=",
  "gem_block": {},
  "omdb_cache": {
-  "tt11218290": [
-   7.2,
-   null,
-   null,
-   "2026-11-27"
-  ],
-  "tt0121955": [
-   8.7,
-   null,
-   null,
-   "2026-11-27"
-  ],
-  "tt27135274": [
-   7.5,
-   null,
-   null,
-   "2026-11-27"
-  ],
-  "tt38353551": [
-   7.4,
-   null,
-   null,
-   "2026-11-27"
-  ],
-  "tt26443935": [
-   6.3,
-   null,
-   null,
-   "2026-11-27"
-  ],
-  "tt35683421": [
-   7.6,
-   null,
-   null,
-   "2026-11-27"
-  ],
-  "tt32767294": [
-   null,
-   null,
-   null,
-   "2026-11-27"
-  ],
-  "tt31806037": [
-   8.1,
-   null,
-   null,
-   "2026-11-27"
-  ],
-  "tt36303968": [
-   null,
-   null,
-   null,
-   "2026-11-27"
-  ],
-  "tt29494111": [
-   7.3,
-   null,
-   null,
-   "2026-11-27"
-  ],
-  "tt0922037": [
-   7.6,
-   null,
-   null,
-   "2026-11-27"
-  ],
-  "tt0401933": [
-   6.5,
-   null,
-   null,
-   "2026-11-27"
-  ],
-  "tt1480684": [
-   8.2,
-   null,
-   null,
-   "2026-11-27"
-  ],
-  "tt28996126": [
-   6.3,
-   null,
-   59,
-   "2026-11-27"
-  ],
-  "tt8036976": [
-   6.7,
-   null,
-   75,
-   "2026-11-27"
-  ],
-  "tt6334354": [
-   7.2,
-   null,
-   72,
-   "2026-11-27"
-  ],
-  "tt7784604": [
-   7.3,
-   null,
-   87,
-   "2026-11-27"
-  ],
-  "tt1745960": [
-   8.2,
-   null,
-   78,
-   "2026-11-27"
-  ],
-  "tt0215750": [
-   7.5,
-   null,
-   53,
-   "2026-11-27"
-  ],
-  "tt0780536": [
-   7.9,
-   null,
-   67,
-   "2026-11-27"
-  ],
-  "tt0190590": [
-   7.7,
-   null,
-   69,
-   "2026-11-27"
-  ],
-  "tt0408664": [
-   8.0,
-   null,
-   88,
-   "2026-11-27"
-  ],
-  "tt1306980": [
-   7.6,
-   null,
-   72,
-   "2026-11-27"
-  ],
-  "tt0369060": [
-   7.2,
-   null,
-   null,
-   "2026-11-27"
-  ],
-  "tt1921149": [
-   7.1,
-   null,
-   50,
-   "2026-11-27"
-  ],
-  "tt1131748": [
-   7.9,
-   null,
-   null,
-   "2026-11-27"
-  ],
-  "tt1954470": [
-   8.2,
-   null,
-   89,
-   "2026-11-27"
-  ],
-  "tt0475276": [
-   7.6,
-   null,
-   90,
-   "2026-11-27"
-  ],
-  "tt33095251": [
-   7.6,
-   null,
-   75,
-   "2026-11-27"
-  ],
-  "tt0271383": [
-   8.6,
-   null,
-   null,
-   "2026-11-27"
-  ],
-  "tt3169706": [
-   7.8,
-   null,
-   79,
-   "2026-11-27"
-  ],
-  "tt0375063": [
-   7.5,
-   null,
-   94,
-   "2026-11-27"
-  ],
-  "tt1465522": [
-   7.5,
-   null,
-   65,
-   "2026-11-27"
-  ],
-  "tt1646959": [
-   7.2,
-   null,
-   null,
-   "2026-11-27"
-  ],
-  "tt10676052": [
-   6.8,
-   null,
-   65,
-   "2026-11-27"
-  ],
-  "tt10731256": [
-   6.3,
-   null,
-   48,
-   "2026-11-27"
-  ],
-  "tt14379088": [
-   6.1,
-   null,
-   null,
-   "2026-11-27"
-  ],
-  "tt17097088": [
-   7.6,
-   null,
-   79,
-   "2026-11-27"
-  ],
-  "tt4073790": [
-   5.7,
-   null,
-   39,
-   "2026-11-27"
-  ],
-  "tt1129423": [
-   6.5,
-   null,
-   28,
-   "2026-11-27"
-  ],
-  "tt1972779": [
-   6.7,
-   null,
-   29,
-   "2026-11-27"
-  ],
-  "tt0318292": [
-   6.7,
-   null,
-   null,
-   "2026-11-27"
-  ],
-  "tt0431308": [
-   7.0,
-   null,
-   39,
-   "2026-11-27"
-  ],
-  "tt32981987": [
-   7.5,
-   null,
-   null,
-   "2026-11-27"
-  ],
-  "tt28298539": [
-   6.6,
-   null,
-   null,
-   "2026-11-27"
-  ],
-  "tt33253070": [
-   6.5,
-   null,
-   null,
-   "2026-11-27"
-  ],
-  "tt33145195": [
-   6.4,
-   null,
-   null,
-   "2026-11-27"
-  ],
-  "tt30645193": [
-   6.2,
-   null,
-   null,
-   "2026-11-27"
-  ],
-  "tt35149250": [
-   7.3,
-   null,
-   null,
-   "2026-11-27"
-  ],
-  "tt36104233": [
-   null,
-   null,
-   null,
-   "2026-11-27"
-  ],
-  "tt13649112": [
-   7.7,
-   null,
-   null,
-   "2026-11-27"
-  ],
-  "tt33265765": [
-   7.8,
-   null,
-   null,
-   "2026-11-27"
-  ],
-  "tt33484460": [
-   6.8,
-   null,
-   null,
-   "2026-11-27"
-  ],
-  "tt29650530": [
-   7.5,
-   null,
-   null,
-   "2026-11-27"
-  ],
-  "tt24069848": [
-   8.0,
-   null,
-   null,
-   "2026-11-27"
-  ],
-  "tt2640044": [
-   7.8,
-   null,
-   null,
-   "2026-11-27"
-  ],
-  "tt32199328": [
-   6.6,
-   null,
-   null,
-   "2026-11-27"
-  ],
-  "tt10752770": [
-   5.7,
-   null,
-   null,
-   "2026-11-27"
-  ],
-  "tt0408381": [
-   8.4,
-   null,
-   null,
-   "2026-11-27"
-  ],
-  "tt0415463": [
-   6.3,
-   null,
-   null,
-   "2026-11-27"
-  ],
-  "tt5766194": [
-   8.1,
-   null,
-   null,
-   "2026-11-27"
-  ],
-  "tt2699128": [
-   8.3,
-   null,
-   null,
-   "2026-11-27"
-  ],
-  "tt7612548": [
-   6.6,
-   null,
-   null,
-   "2026-11-27"
-  ],
-  "tt13273826": [
-   8.0,
-   null,
-   null,
-   "2026-11-27"
-  ],
-  "tt1159993": [
-   6.4,
-   null,
-   null,
-   "2026-11-27"
-  ],
-  "tt0446059": [
-   7.5,
-   null,
-   70,
-   "2026-11-27"
-  ],
-  "tt0363226": [
-   7.4,
-   null,
-   75,
-   "2026-11-27"
-  ],
-  "tt1188996": [
-   7.9,
-   null,
-   50,
-   "2026-11-27"
-  ],
-  "tt32178949": [
-   7.5,
-   null,
-   84,
-   "2026-11-27"
-  ],
-  "tt0765443": [
-   7.6,
-   null,
-   83,
-   "2026-11-27"
-  ],
-  "tt2969522": [
-   7.4,
-   null,
-   null,
-   "2026-11-27"
-  ],
-  "tt8265928": [
-   6.9,
-   null,
-   null,
-   "2026-11-27"
-  ],
-  "tt0203166": [
-   7.4,
-   null,
-   84,
-   "2026-11-27"
-  ],
-  "tt0430651": [
-   7.4,
-   null,
-   null,
-   "2026-11-27"
-  ],
-  "tt1081935": [
-   6.9,
-   null,
-   null,
-   "2026-11-27"
-  ],
-  "tt7946836": [
-   6.4,
-   null,
-   null,
-   "2026-11-27"
-  ],
-  "tt7529298": [
-   6.8,
-   null,
-   null,
-   "2026-11-27"
-  ],
   "tt0844330": [
    7.4,
    null,
@@ -30585,9 +30122,9 @@
   ]
  },
  "pushed_h": {
-  "gs": "cf0f00fa3599",
+  "gs": "df85346eaa7c",
   "quiz_pool.json": "5ebc4e42a409",
-  "fact.png": "6c37c758ddeb",
+  "fact.png": "e03d5af5ff4d",
   "sexed.json": "8275a81a8715",
   "health.json": "f5a0682627fd",
   "silpo/1ed43e73-051b-6842-a111-a5ad042eb496@dl.json": "36054c4df575",
@@ -58567,7 +58104,7 @@
  "silpo_snap": "2026-12-23",
  "live_day": "2026-12-27",
  "silpo_week": "2026-52",
- "sbm_at": 1798408565.478243,
+ "sbm_at": 1798408874.4985726,
  "sbm_hist": [
   [
    "12:30",
@@ -61973,120 +61510,10 @@
  "aro_full": true,
  "aro_month": "2026-12",
  "pl_done": {
-  "_wk": "202652",
+  "_wk": "202653",
   "uafit": 1,
   "sport": 1,
-  "run": 1,
-  "fit_hiit": 1,
-  "fit_box": 1,
-  "fit_dance": 1,
-  "fit_cycle": 1,
-  "fit_stretch": 1,
-  "fit_phonk": 1,
-  "fit_rap": 1,
-  "fit_rock": 1,
-  "fit_edm": 1,
-  "fit_pop": 1,
-  "fit_retro": 1,
-  "motiv": 1,
-  "uanew": 1,
-  "ua90": 1,
-  "uarap": 1,
-  "uarock": 1,
-  "uafolk": 1,
-  "uapatr": 1,
-  "ualove": 1,
-  "uaedm": 1,
-  "uaindie": 1,
-  "uaradio": 1,
-  "uapop": 1,
-  "uachill": 1,
-  "uaparty": 1,
-  "x_mood": 1,
-  "x_fore": 1,
-  "x_sex": 1,
-  "x_after": 1,
-  "x_bdsm": 1,
-  "x_lovers": 1,
-  "x_massage": 1,
-  "x_rnb": 1,
-  "x_strip": 1,
-  "x_tantra": 1,
-  "x_sexy": 1,
-  "new": 1,
-  "work": 1,
-  "party": 1,
-  "love": 1,
-  "chill": 1,
-  "sleep": 1,
-  "road": 1,
-  "morning": 1,
-  "yoga": 1,
-  "study": 1,
-  "cook": 1,
-  "sad": 1,
-  "dance": 1,
-  "gaming": 1,
-  "e60": 1,
-  "e80": 1,
-  "e90": 1,
-  "e00": 1,
-  "e10": 1,
-  "e20": 1,
-  "rap": 1,
-  "pop": 1,
-  "rock": 1,
-  "edm": 1,
-  "classic": 1,
-  "jazz": 1,
-  "metal": 1,
-  "house": 1,
-  "latin": 1,
-  "indie": 1,
-  "ost": 1,
-  "kpop": 1,
-  "wedding": 1,
-  "bday": 1,
-  "xmas": 1,
-  "summer": 1,
-  "kids": 1,
-  "us": 1,
-  "gb": 1,
-  "code": 1,
-  "read": 1,
-  "rain": 1,
-  "happy": 1,
-  "night": 1,
-  "walk": 1,
-  "clean": 1,
-  "lofi": 1,
-  "phonk": 1,
-  "synth": 1,
-  "deep": 1,
-  "dnb": 1,
-  "trance": 1,
-  "ifolk": 1,
-  "acoustic": 1,
-  "rnb": 1,
-  "neosoul": 1,
-  "jazzhop": 1,
-  "alt": 1,
-  "punk": 1,
-  "mcore": 1,
-  "ambient": 1,
-  "piano": 1,
-  "epic": 1,
-  "reggae": 1,
-  "cntry": 1,
-  "afro": 1,
-  "disco": 1,
-  "pl": 1,
-  "de": 1,
-  "es": 1,
-  "tr": 1,
-  "jp": 1,
-  "fr": 1,
-  "it": 1
+  "run": 1
  },
  "aro_now_seen": "1794821583626",
  "arob_fail": {},
@@ -62095,7 +61522,7 @@
  "aro_last": 1794821754.013367,
  "aro_fill_t": 1796646550.242888,
  "warned": "2026-11-13",
- "toyn_week": "202652",
+ "toyn_week": "202653",
  "toys_v": 3,
  "toys_last": 1797631265.3431706,
  "toy_ban": [],
@@ -62427,14 +61854,14 @@
    ]
   },
   "🎧 Плейлисти Deezer": {
-   "t": "21.12 04:27",
-   "ts": 1797820075,
+   "t": "28.12 00:03",
+   "ts": 1798408995,
    "ok": true,
-   "d": 101.8,
+   "d": 121.1,
    "l": [
-    "🎧 Плейлисти «🇯🇵 Японія»: кандидатів 142, пройшли якість 52, у топі 25 (від слухачів 22)",
-    "🎧 Плейлисти «🇫🇷 Франція»: кандидатів 126, пройшли якість 24, у топі 14 (від слухачів 11)",
-    "🎧 Плейлисти «🇮🇹 Італія»: кандидатів 97, пройшли якість 12, у топі 12 (від слухачів 11)"
+    "🎧 Плейлисти «🇺🇦 Українське для тренувань»: кандидатів 0, пройшли якість 0, у топі 0 (від слухачів 0)",
+    "🎧 Плейлисти «💪 Силові й зал»: кандидатів 356, пройшли якість 63, у топі 25 (від слухачів 22)",
+    "🎧 Плейлисти «🏃 Біг»: кандидатів 226, пройшли якість 45, у топі 25 (від слухачів 22)"
    ]
   },
   "🎧 Аудіокниги": {
@@ -62715,12 +62142,14 @@
    ]
   },
   "🧩 yt_fit_build": {
-   "t": "25.12 00:01",
-   "ts": 1798149683,
+   "t": "28.12 00:03",
+   "ts": 1798409013,
    "ok": true,
-   "d": 8.9,
+   "d": 17.6,
    "l": [
-    "🔴 YouTube-плейлисти «🇮🇹 Італія»: кандидатів 47, перевірено 20, у топі 10"
+    "🔴 YouTube-плейлисти «🇺🇦 Українське для тренувань»: кандидатів 47, перевірено 20, у топі 10",
+    "🔴 YouTube-плейлисти «💪 Силові й зал»: кандидатів 42, перевірено 20, у топі 10",
+    "🔴 YouTube-плейлисти «🏃 Біг»: кандидатів 43, перевірено 20, у топі 10"
    ]
   },
   "🎾 Теніс": {
@@ -62807,120 +62236,14 @@
  "gq_tr_off": 1797091640.4635541,
  "pl_fitv": 2,
  "ytpl_done": {
-  "_wk": "202652",
+  "_wk": "202653",
   "uafit": 1,
   "sport": 1,
-  "run": 1,
-  "fit_hiit": 1,
-  "fit_box": 1,
-  "fit_dance": 1,
-  "fit_cycle": 1,
-  "fit_stretch": 1,
-  "fit_phonk": 1,
-  "fit_rap": 1,
-  "fit_rock": 1,
-  "fit_edm": 1,
-  "fit_pop": 1,
-  "fit_retro": 1,
-  "motiv": 1,
-  "x_mood": 1,
-  "x_fore": 1,
-  "x_sex": 1,
-  "x_after": 1,
-  "x_bdsm": 1,
-  "x_massage": 1,
-  "x_tantra": 1,
-  "uanew": 1,
-  "ua90": 1,
-  "uarap": 1,
-  "uarock": 1,
-  "uafolk": 1,
-  "uapatr": 1,
-  "ualove": 1,
-  "uaedm": 1,
-  "uaindie": 1,
-  "uaradio": 1,
-  "uapop": 1,
-  "uachill": 1,
-  "uaparty": 1,
-  "new": 1,
-  "work": 1,
-  "party": 1,
-  "love": 1,
-  "chill": 1,
-  "sleep": 1,
-  "road": 1,
-  "morning": 1,
-  "yoga": 1,
-  "study": 1,
-  "cook": 1,
-  "sad": 1,
-  "dance": 1,
-  "gaming": 1,
-  "e60": 1,
-  "e80": 1,
-  "e90": 1,
-  "e00": 1,
-  "e10": 1,
-  "e20": 1,
-  "rap": 1,
-  "pop": 1,
-  "rock": 1,
-  "edm": 1,
-  "classic": 1,
-  "jazz": 1,
-  "metal": 1,
-  "house": 1,
-  "latin": 1,
-  "indie": 1,
-  "ost": 1,
-  "kpop": 1,
-  "wedding": 1,
-  "bday": 1,
-  "xmas": 1,
-  "summer": 1,
-  "kids": 1,
-  "us": 1,
-  "gb": 1,
-  "code": 1,
-  "read": 1,
-  "rain": 1,
-  "happy": 1,
-  "night": 1,
-  "walk": 1,
-  "clean": 1,
-  "lofi": 1,
-  "phonk": 1,
-  "synth": 1,
-  "deep": 1,
-  "dnb": 1,
-  "trance": 1,
-  "ifolk": 1,
-  "acoustic": 1,
-  "rnb": 1,
-  "neosoul": 1,
-  "jazzhop": 1,
-  "alt": 1,
-  "punk": 1,
-  "mcore": 1,
-  "ambient": 1,
-  "piano": 1,
-  "epic": 1,
-  "reggae": 1,
-  "cntry": 1,
-  "afro": 1,
-  "disco": 1,
-  "pl": 1,
-  "de": 1,
-  "es": 1,
-  "tr": 1,
-  "jp": 1,
-  "fr": 1,
-  "it": 1
+  "run": 1
  },
  "ytpl_units": {
-  "d": "2026-12-27",
-  "n": 0
+  "d": "2026-12-28",
+  "n": 678
  },
  "fam_group": "3.1",
  "kino_q": [
@@ -63090,7 +62413,8 @@
    "ideas_build": 17,
    "gtr_build": 16,
    "kino_pool_refresh": 34,
-   "quiz_refresh": 2
+   "quiz_refresh": 2,
+   "?": 4
   },
   "ok": {
    "ideas_build|gemini-flash-lite-latest": 6,
@@ -63099,7 +62423,8 @@
    "gtr_build|gemini-flash-lite-latest": 2,
    "quiz_refresh|gemini-flash-lite-latest": 2,
    "gtr_build|gemini-4-hydrogen": 2,
-   "kino_pool_refresh|gemma-4-26b-a4b-it": 1
+   "kino_pool_refresh|gemma-4-26b-a4b-it": 1,
+   "?|gemini-flash-lite-latest": 1
   },
   "t": {
    "ideas_build": 6,
@@ -63115,12 +62440,12 @@
    "Nz9lkQ:gemini-3.8-flash": 0
   },
   "err": [
-   "kino_pool_refresh|gemma-4-26b-a4b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "gtr_build|gemini-3.8-flash: The read operation timed out",
    "gtr_build|gemini-3.8-flash: The read operation timed out",
    "gtr_build|gemini-4-hydrogen: The read operation timed out",
-   "gtr_build|gemini-flash-latest: The read operation timed out"
+   "gtr_build|gemini-flash-latest: The read operation timed out",
+   "|gemini-3.8-flash: The read operation timed out",
+   "|gemini-4-hydrogen: The read operation timed out",
+   "|gemini-flash-latest: The read operation timed out"
   ]
  },
  "thr_note": "2026-12",
@@ -63140,9 +62465,10 @@
   "s": 300
  },
  "yt_sq": {
-  "day": "2026-12-24",
+  "day": "2026-12-27",
   "n": {
-   "yt_fit_build": 2
+   "yt_fit_build": 6,
+   "?": 12
   },
   "dead": 0
  },
