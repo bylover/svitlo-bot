@@ -1,77 +1,6 @@
 {
  "runs": [
   {
-   "t": "27.12 08:57",
-   "run": "52071728010",
-   "ev": "workflow_dispatch",
-   "sec": 65,
-   "ok": true,
-   "heavy": [
-    [
-     "секс-освіта",
-     0
-    ],
-    [
-     "вікторина",
-     0
-    ],
-    [
-     "ранковий імпульс",
-     0
-    ],
-    [
-     "музика",
-     4
-    ]
-   ],
-   "hot": {
-    "_fetch_deadline": 62,
-    "jobs_build": 44,
-    "http_text": 36,
-    "_job_rss": 30,
-    "http_json": 26,
-    "jobs_dirs_build": 26,
-    "channel_posts": 6
-   },
-   "self": {
-    "_fetch_deadline": 62
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     58
-    ],
-    [
-     "heavy:секс-освіта",
-     58
-    ],
-    [
-     "heavy:вікторина",
-     58
-    ],
-    [
-     "heavy:ранковий імпульс",
-     58
-    ],
-    [
-     "heavy:музика",
-     58
-    ],
-    [
-     "tail",
-     62
-    ],
-    [
-     "save",
-     62
-    ]
-   ]
-  },
-  {
    "t": "27.12 09:01",
    "run": "52072211219",
    "ev": "workflow_dispatch",
@@ -7210,6 +7139,37 @@
      65
     ]
    ]
+  },
+  {
+   "t": "27.12 12:16",
+   "run": "52093490897",
+   "ev": "workflow_dispatch",
+   "sec": 27,
+   "ok": false,
+   "heavy": [],
+   "hot": {
+    "get_group": 22,
+    "fetch_dtek": 22,
+    "http_json": 10
+   },
+   "self": {
+    "fetch_dtek": 16,
+    "http_json": 6
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ]
+   ],
+   "stopped": {
+    "t": "27.12 12:15:59",
+    "run": "52093490897",
+    "phase": "start",
+    "task": "",
+    "sec": 0,
+    "stack": null
+   }
   }
  ],
  "hangs": [
@@ -7487,6 +7447,14 @@
   },
   {
    "t": "27.12 03:36",
+   "task": "",
+   "phase": "start",
+   "sec": 27,
+   "stack": null,
+   "killed": 1
+  },
+  {
+   "t": "27.12 12:16",
    "task": "",
    "phase": "start",
    "sec": 27,
