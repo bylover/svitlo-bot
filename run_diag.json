@@ -1,63 +1,6 @@
 {
  "runs": [
   {
-   "t": "27.12 14:02",
-   "run": "52105287833",
-   "ev": "workflow_dispatch",
-   "sec": 86,
-   "ok": true,
-   "heavy": [
-    [
-     "кіно, пули",
-     60
-    ]
-   ],
-   "hot": {
-    "kino_pool_refresh": 60,
-    "_fetch_deadline": 54,
-    "http_json": 52,
-    "review_summaries": 26,
-    "_gemini_core": 26,
-    "gemini": 26,
-    "kino_page": 22,
-    "_telegraph_core": 22,
-    "telegraph_page": 22,
-    "fetch_dtek": 10,
-    "get_group": 10,
-    "kino_candidates": 6,
-    "pick_titles": 6,
-    "fill": 6
-   },
-   "self": {
-    "_fetch_deadline": 54,
-    "_telegraph_core": 10,
-    "_gemini_core": 8,
-    "fetch_dtek": 6
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     22
-    ],
-    [
-     "heavy:кіно, пули",
-     22
-    ],
-    [
-     "tail",
-     81
-    ],
-    [
-     "save",
-     81
-    ]
-   ]
-  },
-  {
    "t": "27.12 14:06",
    "run": "52105878178",
    "ev": "workflow_dispatch",
@@ -7832,6 +7775,72 @@
     [
      "save",
      20
+    ]
+   ]
+  },
+  {
+   "t": "27.12 17:22",
+   "run": "52129262680",
+   "ev": "workflow_dispatch",
+   "sec": 69,
+   "ok": true,
+   "heavy": [
+    [
+     "аромати",
+     0
+    ],
+    [
+     "найкращі аромати й догляд",
+     1
+    ],
+    [
+     "кіно, пули",
+     51
+    ]
+   ],
+   "hot": {
+    "_fetch_deadline": 54,
+    "http_json": 50,
+    "kino_pool_refresh": 50,
+    "kino_page": 28,
+    "telegraph_page": 28,
+    "_telegraph_core": 28,
+    "_gemini_core": 14,
+    "review_summaries": 14,
+    "gemini": 14
+   },
+   "self": {
+    "_fetch_deadline": 54,
+    "_telegraph_core": 12
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     13
+    ],
+    [
+     "heavy:аромати",
+     13
+    ],
+    [
+     "heavy:найкращі аромати й догляд",
+     13
+    ],
+    [
+     "heavy:кіно, пули",
+     14
+    ],
+    [
+     "tail",
+     65
+    ],
+    [
+     "save",
+     66
     ]
    ]
   }
