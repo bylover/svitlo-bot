@@ -1,0 +1,28 @@
+name: probe tennis
+on: workflow_dispatch
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          UA="Mozilla/5.0"
+          curl -sL -A "$UA" "https://btu.org.ua/ua/tour/15595-kalendar-turniriv-ukrayinskih-tenisistok-wta-itf.html" -o btu.html; wc -c btu.html
+          python3 - <<'P'
+          import re
+          h=open('btu.html',encoding='utf-8',errors='replace').read()
+          i=h.find('Світоліна'); print(h[i-3000:i+4000])
+          P
+          for t in wta atp; do curl -s "https://site.api.espn.com/apis/site/v2/sports/tennis/$t/scoreboard" -o s_$t.json; curl -s "https://site.api.espn.com/apis/site/v2/sports/tennis/$t/rankings" -o r_$t.json; done
+          curl -s "https://site.api.espn.com/apis/site/v2/sports/tennis/wta/scoreboard?dates=20260105" -o s_jan.json
+          python3 - <<'P'
+          import json
+          for f in ['s_wta.json','s_jan.json','r_wta.json','r_atp.json']:
+              d=json.load(open(f)); print('=====',f,list(d.keys()))
+              print(json.dumps(d)[:2500])
+          d=json.load(open('s_jan.json'))
+          for e in d.get('events',[])[:2]:
+              print('EVENT',e.get('name'),e.get('date'),len(e.get('groupings',[])))
+              for g in e.get('groupings',[])[:1]:
+                  print('GROUP',g.get('grouping',{}).get('displayName'))
+                  for c in g.get('competitions',[])[:2]: print(json.dumps(c)[:2500])
+          P
