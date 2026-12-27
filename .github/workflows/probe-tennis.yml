@@ -14,7 +14,9 @@ jobs:
           print('RKEYS',list(r.keys()), r.get('date'), r.get('lastUpdated'))
           rk=r.get('ranks') or []
           print('N',len(rk)); print(json.dumps(rk[0])[:1500])
-          print([ (x.get('current'),x['athlete'].get('displayName'),(x['athlete'].get('flag') or {}).get('alt')) for x in rk if 'Ukraine' in json.dumps(x)])
+          a=rk[0]['athlete']; print('AKEYS',list(a.keys()), {k:a[k] for k in a if k not in ('links',)} )
+          print('UKR',[ (x.get('current'),x.get('previous'),x['athlete'].get('displayName')) for x in rk if 'ukr' in json.dumps(x).lower()])
+          print('UPD',r.get('update'))
           ra=json.load(open('r_atp.json'))['rankings'][0]['ranks']
           print('ATP UA',[ (x.get('current'),x['athlete'].get('displayName')) for x in ra if 'Ukraine' in json.dumps(x)])
           for f in ['s27.json','s_aoq.json']:
