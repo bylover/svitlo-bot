@@ -64,6 +64,8 @@ def diag_push() -> None:
         return
     at_ = datetime.now(ZoneInfo("Europe/Kyiv")).strftime("%d.%m %H:%M")
     for t_, ls_ in DIAG.items():
+        if not isinstance(ls_, list):                 # службові ключі (ok, hang, hang_stack…) — не теми логів
+            continue
         try:
             http_json(f"{SYNC_URL}/filepush?key={urllib.parse.quote(SYNC_KEY)}&name=diag_{t_}.json", {"at": at_, "lines": ls_[-40:]})
         except Exception as e:
@@ -485,7 +487,22 @@ def fetch_dtek() -> dict:
         except Exception as e:
             print(f"ДТЕК спроба {attempt}: {e}")
             _time.sleep(5)
-    sys.exit("❌ Дані ДТЕК недоступні — повторимо наступного запуску")
+    # недоступність ДТЕК (503 тощо) — не збій бота: зелений запуск (state.json зберігається), повтор через 5 хв; після години — одне сповіщення в Telegram
+    st_ = load_state()
+    now_ = datetime.now(ZoneInfo("Europe/Kyiv"))
+    since_ = st_.get("dtek_fail_since") or now_.isoformat()
+    st_["dtek_fail_since"] = since_
+    mins_ = int((now_ - datetime.fromisoformat(since_)).total_seconds() // 60)
+    if mins_ >= 60 and not st_.get("dtek_alerted"):
+        try:
+            send(CHAT_IDS[0], f"⚠️ ДТЕК недоступний уже {mins_} хв — графіки не оновлюються, бот повторює кожні 5 хв.")
+            st_["dtek_alerted"] = now_.isoformat()
+        except Exception as e:
+            print(f"Сповіщення ДТЕК: {e}")
+    STATE_FILE.write_text(json.dumps(st_, ensure_ascii=False, indent=1), "utf-8")
+    print(f"⏸ Дані ДТЕК недоступні ({mins_} хв) — повторимо наступного запуску")
+    DIAG["ok"] = True                                 # пропуск, а не збій — монітор не рахує «не завершився»
+    sys.exit(0)
 
 
 def dtek_to_days(doc: dict, group: str, now: datetime) -> dict | None:
@@ -12884,6 +12901,8 @@ def main() -> None:
 
     st["gem_block"] = {m: t for m, t in GEMINI_BLOCK.items() if t > now.isoformat()}
     st["gem_used"] = GEM_USED
+    if DTEK_DOC:                                      # ДТЕК знову відповів — скидаємо лічильник недоступності
+        st.pop("dtek_fail_since", None); st.pop("dtek_alerted", None)
     st["yt_sq"] = YT_SQ
     st["omdb_cache"] = dict(list({k: v for k, v in OMDB_CACHE.items() if isinstance(v, list)}.items())[-4000:])
     keep_from = (now.date() - timedelta(days=1)).isoformat()
