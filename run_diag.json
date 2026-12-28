@@ -1,44 +1,6 @@
 {
  "runs": [
   {
-   "t": "28.12 00:28",
-   "run": "52180928097",
-   "ev": "workflow_dispatch",
-   "sec": 140,
-   "ok": true,
-   "heavy": [],
-   "hot": {
-    "pl_build": 108,
-    "_fetch_deadline": 38,
-    "http_json": 34,
-    "yt_fit_build": 18,
-    "_ytapi": 16,
-    "_dz": 8
-   },
-   "self": {
-    "pl_build": 100,
-    "_fetch_deadline": 38
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     137
-    ],
-    [
-     "tail",
-     137
-    ],
-    [
-     "save",
-     137
-    ]
-   ]
-  },
-  {
    "t": "28.12 00:33",
    "run": "52181486566",
    "ev": "workflow_dispatch",
@@ -1586,6 +1548,99 @@
     [
      "save",
      111
+    ]
+   ]
+  },
+  {
+   "t": "28.12 03:56",
+   "run": "52205663922",
+   "ev": "workflow_dispatch",
+   "sec": 45,
+   "ok": true,
+   "heavy": [
+    [
+     "музика",
+     4
+    ],
+    [
+     "здоров'я",
+     0
+    ],
+    [
+     "ігри PS5",
+     0
+    ],
+    [
+     "аудіокниги",
+     0
+    ],
+    [
+     "кіномэтч",
+     0
+    ],
+    [
+     "пп-страви",
+     0
+    ],
+    [
+     "фантазія тижня",
+     28
+    ]
+   ],
+   "hot": {
+    "_fetch_deadline": 42,
+    "http_json": 40,
+    "fantasy_refresh": 28,
+    "_gemini_core": 28,
+    "gemini": 28
+   },
+   "self": {
+    "_fetch_deadline": 42
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     10
+    ],
+    [
+     "heavy:музика",
+     10
+    ],
+    [
+     "heavy:здоров'я",
+     14
+    ],
+    [
+     "heavy:ігри PS5",
+     14
+    ],
+    [
+     "heavy:аудіокниги",
+     14
+    ],
+    [
+     "heavy:кіномэтч",
+     14
+    ],
+    [
+     "heavy:пп-страви",
+     14
+    ],
+    [
+     "heavy:фантазія тижня",
+     14
+    ],
+    [
+     "tail",
+     42
+    ],
+    [
+     "save",
+     42
     ]
    ]
   }
