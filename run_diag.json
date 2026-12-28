@@ -1,47 +1,6 @@
 {
  "runs": [
   {
-   "t": "28.12 00:43",
-   "run": "52182659645",
-   "ev": "workflow_dispatch",
-   "sec": 153,
-   "ok": true,
-   "heavy": [],
-   "hot": {
-    "pl_build": 118,
-    "_fetch_deadline": 48,
-    "http_json": 42,
-    "_dz": 20,
-    "yt_fit_build": 16,
-    "_ytapi": 14,
-    "http_text": 6,
-    "channel_posts": 6
-   },
-   "self": {
-    "pl_build": 94,
-    "_fetch_deadline": 48,
-    "_dz": 10
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     149
-    ],
-    [
-     "tail",
-     149
-    ],
-    [
-     "save",
-     149
-    ]
-   ]
-  },
-  {
    "t": "28.12 00:48",
    "run": "52183239082",
    "ev": "workflow_dispatch",
@@ -1746,6 +1705,85 @@
     [
      "save",
      107
+    ]
+   ]
+  },
+  {
+   "t": "28.12 04:12",
+   "run": "52207496500",
+   "ev": "workflow_dispatch",
+   "sec": 106,
+   "ok": true,
+   "heavy": [
+    [
+     "аудіокниги",
+     0
+    ],
+    [
+     "кіномэтч",
+     0
+    ],
+    [
+     "пп-страви",
+     0
+    ],
+    [
+     "фантазія тижня",
+     0
+    ],
+    [
+     "prom.ua",
+     87
+    ]
+   ],
+   "hot": {
+    "prom_top": 86,
+    "prom_offers": 84,
+    "prom_page": 72,
+    "_fetch_deadline": 20,
+    "http_json": 16
+   },
+   "self": {
+    "prom_page": 72,
+    "_fetch_deadline": 20,
+    "prom_offers": 12
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     16
+    ],
+    [
+     "heavy:аудіокниги",
+     16
+    ],
+    [
+     "heavy:кіномэтч",
+     16
+    ],
+    [
+     "heavy:пп-страви",
+     16
+    ],
+    [
+     "heavy:фантазія тижня",
+     16
+    ],
+    [
+     "heavy:prom.ua",
+     16
+    ],
+    [
+     "tail",
+     102
+    ],
+    [
+     "save",
+     102
     ]
    ]
   }
