@@ -791,7 +791,7 @@
   "t250670",
   "t61662"
  ],
- "gh_beat": "2026-12-28T17:56:02.960456+02:00",
+ "gh_beat": "2026-12-28T18:01:02.990187+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -865,7 +865,7 @@
    ]
   ]
  },
- "fact_png": "2026-12-28 17|10|2026-12-28T00:01:11+02:00",
+ "fact_png": "2026-12-28 18|10|2026-12-28T00:01:11+02:00",
  "fact_day": {
   "total": "1 год 39 хв",
   "list": [
@@ -3309,8 +3309,8 @@
    "note": ""
   },
   "🔥 Тренди Google": {
-   "at": "28.12 14:57",
-   "ts": 1798462672,
+   "at": "28.12 18:03",
+   "ts": 1798473807,
    "ok": true,
    "note": "10 у RSS"
   },
@@ -30655,9 +30655,9 @@
   ]
  },
  "pushed_h": {
-  "gs": "0796494437ae",
+  "gs": "85edd4382971",
   "quiz_pool.json": "e5337b580779",
-  "fact.png": "d52fe7425e21",
+  "fact.png": "473352a963a8",
   "sexed.json": "d94168c5cc1f",
   "health.json": "f5a0682627fd",
   "silpo/1ed43e73-051b-6842-a111-a5ad042eb496@dl.json": "36054c4df575",
@@ -58876,7 +58876,7 @@
  "silpo_snap": "2026-12-23",
  "live_day": "2026-12-28",
  "silpo_week": "2026-52",
- "sbm_at": 1798473367.9184644,
+ "sbm_at": 1798473667.2318215,
  "sbm_hist": [
   [
    "12:30",
@@ -62416,7 +62416,7 @@
  "nmt_last": 1798472463.306637,
  "kino_v": 2,
  "yt_v": 4,
- "toycat_last": 1798472230.7084582,
+ "toycat_last": 1798473809.028927,
  "toy_la": {
   "dildo": 1796981966.4757893,
   "kegel": 1796880357.7562332,
@@ -62558,7 +62558,7 @@
   "UCN-ayQFoafqrEEc884ucqfQ": "2026-12-28"
  },
  "fest_fail": 1798468876.9693177,
- "gtr_at": 1798462568.638534,
+ "gtr_at": 1798473667.2318556,
  "gq_at": 1798302966.2216346,
  "ideas_at": {
   "wife": 1798288902.2689142,
@@ -62873,14 +62873,14 @@
    ]
   },
   "🔎 Тренди Google": {
-   "t": "28.12 14:57",
-   "ts": 1798462672,
+   "t": "28.12 18:03",
+   "ts": 1798473807,
    "ok": true,
-   "d": 103.4,
+   "d": 140.6,
    "l": [
-    "Gemini gemini-4-hydrogen: The read operation timed out",
+    "Gemini gemini-flash-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILAB",
     "Gemini gemini-flash-latest: The read operation timed out",
-    "🔥 Тренди Google: у RSS 10, нових 7 · за тиждень 434 · в архіві 1343 · сфера від ШІ 1336, за словами 7"
+    "🔥 Тренди Google: у RSS 10, нових 7 · за тиждень 425 · в архіві 1350 · сфера від ШІ 1336, за словами 14"
    ]
   },
   "🧵 Threads UA": {
@@ -63316,14 +63316,14 @@
   "n": {},
   "req": {
    "ideas_build": 12,
-   "gtr_build": 8,
+   "gtr_build": 13,
    "quiz_refresh": 1,
    "kino_pool_refresh": 8
   },
   "ok": {
    "ideas_build|gemini-flash-lite-latest": 4,
    "gtr_build|gemini-4-hydrogen": 1,
-   "gtr_build|gemini-flash-lite-latest": 1,
+   "gtr_build|gemini-flash-lite-latest": 2,
    "quiz_refresh|gemini-flash-lite-latest": 1,
    "kino_pool_refresh|gemini-flash-lite-latest": 8
   },
@@ -63338,11 +63338,11 @@
    "Nz9lkQ:gemini-flash-lite-latest": 0
   },
   "err": [
-   "ideas_build|gemini-flash-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "ideas_build|gemini-flash-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "gtr_build|gemini-3.8-flash: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "gtr_build|gemini-3.8-flash: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "gtr_build|gemini-4-hydrogen: The read operation timed out",
+   "gtr_build|gemini-flash-latest: The read operation timed out",
+   "gtr_build|gemini-3.8-flash: The read operation timed out",
+   "gtr_build|gemini-4-hydrogen: The read operation timed out",
+   "gtr_build|gemini-flash-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "gtr_build|gemini-flash-latest: The read operation timed out"
   ]
  },
