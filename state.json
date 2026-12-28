@@ -791,7 +791,7 @@
   "t250670",
   "t61662"
  ],
- "gh_beat": "2026-12-28T16:35:57.927266+02:00",
+ "gh_beat": "2026-12-28T16:41:06.755868+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3165,8 +3165,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "28.12 16:36",
-   "ts": 1798468568,
+   "at": "28.12 16:42",
+   "ts": 1798468922,
    "ok": true,
    "note": ""
   },
@@ -3237,14 +3237,14 @@
    "note": ""
   },
   "prom.ua": {
-   "at": "28.12 16:36",
-   "ts": 1798468568,
+   "at": "28.12 16:41",
+   "ts": 1798468875,
    "ok": true,
    "note": ""
   },
   "фантазія тижня": {
-   "at": "28.12 16:36",
-   "ts": 1798468568,
+   "at": "28.12 16:41",
+   "ts": 1798468875,
    "ok": true,
    "note": ""
   },
@@ -3261,50 +3261,50 @@
    "note": ""
   },
   "youtube канали": {
-   "at": "28.12 16:36",
-   "ts": 1798468568,
+   "at": "28.12 16:41",
+   "ts": 1798468875,
    "ok": true,
    "note": ""
   },
   "живий english": {
-   "at": "28.12 16:36",
-   "ts": 1798468568,
+   "at": "28.12 16:41",
+   "ts": 1798468875,
    "ok": true,
    "note": ""
   },
   "кіно-категорії": {
-   "at": "28.12 16:36",
-   "ts": 1798468568,
+   "at": "28.12 16:41",
+   "ts": 1798468875,
    "ok": true,
    "note": ""
   },
   "youtube для вас": {
-   "at": "28.12 16:36",
-   "ts": 1798468568,
+   "at": "28.12 16:41",
+   "ts": 1798468875,
    "ok": true,
    "note": ""
   },
   "режисери": {
-   "at": "28.12 16:36",
-   "ts": 1798468568,
+   "at": "28.12 16:41",
+   "ts": 1798468875,
    "ok": true,
    "note": ""
   },
   "smm-інструменти": {
-   "at": "28.12 16:36",
-   "ts": 1798468568,
+   "at": "28.12 16:41",
+   "ts": 1798468875,
    "ok": true,
    "note": ""
   },
   "найкращі аромати й догляд": {
-   "at": "28.12 16:36",
-   "ts": 1798468568,
+   "at": "28.12 16:41",
+   "ts": 1798468876,
    "ok": true,
    "note": ""
   },
   "аромати": {
-   "at": "28.12 16:36",
-   "ts": 1798468568,
+   "at": "28.12 16:41",
+   "ts": 1798468875,
    "ok": true,
    "note": ""
   },
@@ -30502,10 +30502,16 @@
    null,
    null,
    "2026-12-28"
+  ],
+  "tt0215750": [
+   7.5,
+   53,
+   53,
+   "2026-12-28"
   ]
  },
  "pushed_h": {
-  "gs": "5c611754ac00",
+  "gs": "f2e58faed7cd",
   "quiz_pool.json": "e5337b580779",
   "fact.png": "ac9cec5a1652",
   "sexed.json": "d94168c5cc1f",
@@ -58542,6 +58548,19 @@
    ],
    "ov": "K2, Кім Чже Ха (Чжі Чан Ук), колишній агент спецслужби, зраджений  власними колегами. Елітний солдат, спортивний, володіє навичками бойових  мистецтв, холодним розумом і сталевими нервами. Він отримує роботу  охоронця Чх",
    "poster": "https://image.tmdb.org/t/p/w500/qz0hRqKlNNOS15tqdqB1qUyMQMl.jpg"
+  },
+  "m81481": {
+   "title": "도가니",
+   "year": "2011",
+   "rating": 8.0,
+   "genres": [
+    "Драма"
+   ],
+   "g": [
+    18
+   ],
+   "ov": "Based on actual events that took place at Gwangju Inhwa School for the hearing-impaired, where young deaf students were the victims of repeated sexual assaults by faculty members over a period of five years in the early ",
+   "poster": "https://image.tmdb.org/t/p/w500/pUfuy7mSXw0dohRPeWnrhoIJdOU.jpg"
   }
  },
  "cofid_pushed": "07.12.2026",
@@ -58685,7 +58704,7 @@
  "silpo_snap": "2026-12-23",
  "live_day": "2026-12-28",
  "silpo_week": "2026-52",
- "sbm_at": 1798468562.9439094,
+ "sbm_at": 1798468870.0495548,
  "sbm_hist": [
   [
    "12:30",
@@ -62222,7 +62241,7 @@
  "aro_sub_s": 5,
  "aro_sub_k": 4,
  "jobs_last": 1798464966.7495553,
- "nmt_last": 1798467084.178545,
+ "nmt_last": 1798468870.7001743,
  "kino_v": 2,
  "yt_v": 4,
  "toycat_last": 1798468270.2337196,
@@ -62366,7 +62385,7 @@
   "UCQP30VjYeZegVheV1kDilGg": "2026-12-28",
   "UCN-ayQFoafqrEEc884ucqfQ": "2026-12-28"
  },
- "fest_fail": 1798425681.57686,
+ "fest_fail": 1798468876.9693177,
  "gtr_at": 1798462568.638534,
  "gq_at": 1798302966.2216346,
  "ideas_at": {
@@ -62458,14 +62477,13 @@
    ]
   },
   "🍿 Кіно: пули": {
-   "t": "28.12 08:17",
-   "ts": 1798438638,
+   "t": "28.12 16:42",
+   "ts": 1798468922,
    "ok": true,
-   "d": 74.6,
+   "d": 45.2,
    "l": [
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_869'}",
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_859'}",
-    "Кіно: пул «ser_mystery» — 25 кандидатів"
+    "Wikidata: ліміт запитів (429) — повтор через 6 год, поки минулий пул",
+    "Кіно: пул «mix» — 20 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
@@ -63097,7 +63115,7 @@
  },
  "smm_prev": "📈 <b>SMM І ТАРГЕТ · ДАЙДЖЕСТ ЗА ТИЖДЕНЬ</b> · 30.11–07.12\n<blockquote>🆕 <b>1.</b> <a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE9MNlpTX3dxd3JpbURWc0FNbjhyZ183VkJNNXZTT1JZNzFUWTljQVA4MHhWbE5hU0laZjFqcXRzb25HNkpDSTNfVktQRDI4ODJN?oc=5\">Реклама в TikTok у 2027 році: стратегія, витрати та найкращі практики – Shopify</a>\n<i>TikTok Ads in 2027: Strategy, Costs &amp; Best Practices - Shopify</i> · 🔤</blockquote>\n<blockquote>🆕 <b>2.</b> <a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxORkpMOWlIbU1YX25fTktJZENfakZaMWJzOXlkT2JnR1dBazBmanhrYlRZcFlzY3R4MnlodUtjTDZSOXg3T3lQa3ZvS0oySnFFR1hieUZtZTZQakJVNnpPQXFvMDljZUFWdFFXdFJVYVlocFZnVUxSNjhpWU9MeW9KWTFKcGpGRFJRckNod3RRRFIyR0ZRT3ZzS3Z0ZTAyME0tQ2lxa3NNdGFuNlFXMThUdjZScFlKS3FleHlGOGV1TQ?oc=5\">ШІ TikTok розширює формати пошуку, креативів і реклами для продавців 06.10.2026 – MediaPost</a>\n<i>TikTok AI Expands Search, Creative, Merchant Ad Formats 10/06/2026 - MediaPost</i> · 🔤</blockquote>\n<blockquote>🆕 <b>3.</b> <a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE4tU2xhQVVIUHZBTVJ3ZEhBazBPSWY1WFJaSWtGXy1jYW9rY1VVOXVZYWptOXc5blZWMmdfTDFMc09EM0pCeXljMXdOUVI4cVNDbjdTWGxJLUJkWkpR?oc=5\">Маркетинг у TikTok у 2026 році: стратегія, поради та приклади – Shopify</a>\n<i>TikTok Marketing in 2026: Strategy, Tips, and Examples - Shopify</i> · 🔤</blockquote>\n<blockquote>🆕 <b>4.</b> <a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE5hUnhiMklaUkhqTW1tQmpJUDlWVGxLWmk4U2QtTWRlU1JVRDNGT01rR1FXUUM1SUJ4TEJxQmc4SExqTFI4ZThEQS1pSzVrV0VKZmtzZS1qZ0xlM0Nk?oc=5\">TikTok для електронної комерції: посібник, поради та приклади (2026) – Shopify</a>\n<i>TikTok for Ecommerce: Guide, Tips, and Examples (2026) - Shopify</i> · 🔤</blockquote>\n<blockquote>🆕 <b>5.</b> <a href=\"https://about.fb.com/news/2026/12/how-to-make-your-posts-go-further-on-threads/\">Дізнайтеся, як зробити так, щоб ваші дописи в Threads мали більший охоплення</a>\n<i>Learn How to Make Your Posts Go Further on Threads</i> · 🔤</blockquote>\n<blockquote>🆕 <b>6.</b> <a href=\"https://www.marketingdive.com/news/advertisers-undervalued-creator-media-by-50b-in-2026-comscore/876519/\">Рекламодавці недооцінили медіаконтент авторів на 50 млрд дол. США у 2026 році: Comscore</a>\n<i>Advertisers undervalued creator media by $50B in 2026: Comscore</i> · 🔤</blockquote>\n<blockquote>🆕 <b>7.</b> <a href=\"https://www.marketingdive.com/news/why-ro-gave-mindy-kaling-creative-control-on-a-glp-1-ad-campaign/876299/\">Чоми компанія Ro надала Мінді Калінг творчий контроль над рекламною кампанією ГПП-1</a>\n<i>Why Ro gave Mindy Kaling creative control on a GLP-1 ad campaign</i> · 🔤</blockquote>\n<blockquote>🆕 <b>8.</b> <a href=\"https://www.marketingdive.com/news/sociable-snapchat-expands-ai-powered-bot-assistance-to-all-advertisers/876292/\">Sociable: Snapchat розширює допомогу ботів на основі ШІ для всіх рекламодавців</a>\n<i>Sociable: Snapchat expands AI-powered bot assistance to all advertisers</i> · 🔤</blockquote>\n<blockquote>🆕 <b>9.</b> <a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxPSzEtR2dqTG44Z2Y5c3BtTGpMU2dnNHpvSlpGSndFR0Q4Mm5lTnhFNzk2cFZxeFRNczVLeUhIWmthbXNoLVQxOXR2cG5JSk9VRWdSVGZEa1AzTlBEWlBHdF9qcC04Sk1JSF9xeEJlam1jY01KRklsWmRxdEdZVkNtLVR6T2JtdkdWN2dJa0hKRFdlMThkdy1UMmgybTd3MGdqSUNxS2JtWG43MnlrN1RLbjVoNGpBbnk0QW9QVmxrWUNXOHpK?oc=5\">Facebook активніше просуває онлайн-знайомства за допомогою ШІ та оновлень Instagram – Bloomberg.com</a>\n<i>Facebook Pushes Deeper Into Online Dating With AI, Instagram Updates - Bloomberg.com</i> · 🔤</blockquote>\n<blockquote>🆕 <b>10.</b> <a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE44VUY2XzFaVXhURUtGeElia3pUWnFKTnlYMmdRMjdLT3R6VjY4OGV0SDQtMHYzcDFQNm5Ua0Q1WFgxLXpVLXBIX0ttNDZEQTZhYWFKa3d6MkYxMUluRHQ2ZUNZN1JUc3V3?oc=5\">Instagram розширює функції шопінгу, щоб конкурувати з Amazon – Mashable</a>\n<i>Instagram expands shopping features to take on Amazon - Mashable</i> · 🔤</blockquote>\n\n<i>🆕 нова функція · 🎯 реклама · 📊 алгоритми · 👀 тести й чутки</i>\n<i>🔤 ШІ недоступний — заголовки перекладено автоматично (MyMemory / Google), без пояснень; 🇬🇧 — не вдалося перекласти</i>\n§RT:smm:202650\n§§\n💬 <b>ФІШКИ ВІД ПРАКТИКІВ</b> · за тиждень\n<blockquote>💬 <b>1. Не робіть висновків про наміри на основі дій у Meta Ads</b> · Jon Loomer · 🔤 автопереклад\n<a href=\"https://www.jonloomer.com/assume-intent-meta-ads/\">джерело</a></blockquote>\n<blockquote>💬 <b>2. Просувайте до 5 дописів в одному оголошенні</b> · Jon Loomer · 🔤 автопереклад\n<a href=\"https://www.jonloomer.com/qvt/promote-up-to-5-posts/\">джерело</a></blockquote>\n<blockquote>💬 <b>3. Оновлення звітності про атрибуцію кліків, що набуває чинності 5 листопада</b> · Jon Loomer · 🔤 автопереклад\n<a href=\"https://www.jonloomer.com/qvt/click-attribution-reporting-update/\">джерело</a></blockquote>\n<blockquote>💬 <b>4. Як розвивати свій бізнес за допомогою реклами на Facebook та Instagram за 5 доларів на день</b> · Social Media Examiner · 🔤 автопереклад\n<a href=\"https://www.socialmediaexaminer.com/how-to-grow-your-business-with-5-a-day-facebook-and-instagram-ads/\">джерело</a></blockquote>\n<blockquote>💬 <b>5. Управління навичками ШІ, агенти Grok Bot Chief of Staff та новини галузі</b> · Social Media Examiner · 🔤 автопереклад\n<a href=\"https://www.socialmediaexaminer.com/ai-skills-management-grok-bot-chief-of-staff-agents-and-industry-news/\">джерело</a></blockquote>\n<blockquote>💬 <b>6. Як створити мозок ШІ: ніколи не пояснюйте, не повторюйте та не завантажуйте повторно</b> · Social Media Examiner · 🔤 автопереклад\n<a href=\"https://www.socialmediaexaminer.com/how-to-build-an-ai-brain-never-re-explain-repeat-or-re-upload-again/\">джерело</a></blockquote>\n<blockquote>💬 <b>7. Редагування рілсів, функції конвертації для TikTok та новини галузі</b> · Social Media Examiner · 🔤 автопереклад\n<a href=\"https://www.socialmediaexaminer.com/reels-edits-tiktok-conversion-features-and-industry-news/\">джерело</a></blockquote>\n<blockquote>💬 <b>8. Як використовувати нові функції коментування в TikTok для пришвидшення конверсії</b> · Social Media Examiner · 🔤 автопереклад\n<a href=\"https://www.socialmediaexaminer.com/how-to-use-new-tiktok-comment-features-to-speed-up-conversion/\">джерело</a></blockquote>\n<blockquote>💬 <b>9. Виправлення результатів роботи ШІ, централізовані робочі простори ШІ та новини галузі</b> · Social Media Examiner · 🔤 автопереклад\n<a href=\"https://www.socialmediaexaminer.com/fixing-ai-output-centralized-ai-workspaces-and-industry-news/\">джерело</a></blockquote>\n<blockquote>💬 <b>10. Найкращий час для публікації в Instagram [дані за 2027 рік]</b> · Hootsuite · 🔤 автопереклад\n<a href=\"https://blog.hootsuite.com/best-time-to-post-on-instagram/\">джерело</a></blockquote>\n§RT:smm:202650p",
  "kp_at": {
-  "mix": "2026-12-28T04:41:01.134227+02:00",
+  "mix": "2026-12-28T16:41:06.811093+02:00",
   "drama": "2026-12-28T04:46:00.542877+02:00",
   "thriller": "2026-12-28T04:51:03.291768+02:00",
   "comedy": "2026-12-28T04:55:58.349330+02:00",
@@ -63128,13 +63146,15 @@
   "req": {
    "ideas_build": 12,
    "gtr_build": 8,
-   "quiz_refresh": 1
+   "quiz_refresh": 1,
+   "kino_pool_refresh": 1
   },
   "ok": {
    "ideas_build|gemini-flash-lite-latest": 4,
    "gtr_build|gemini-4-hydrogen": 1,
    "gtr_build|gemini-flash-lite-latest": 1,
-   "quiz_refresh|gemini-flash-lite-latest": 1
+   "quiz_refresh|gemini-flash-lite-latest": 1,
+   "kino_pool_refresh|gemini-flash-lite-latest": 1
   },
   "t": {
    "ideas_build": 4,
