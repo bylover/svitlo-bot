@@ -1,42 +1,6 @@
 {
  "runs": [
   {
-   "t": "28.12 02:22",
-   "run": "52194166578",
-   "ev": "workflow_dispatch",
-   "sec": 121,
-   "ok": true,
-   "heavy": [],
-   "hot": {
-    "pl_build": 100,
-    "_fetch_deadline": 28,
-    "http_json": 24,
-    "_dz": 8
-   },
-   "self": {
-    "pl_build": 88,
-    "_fetch_deadline": 28
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     117
-    ],
-    [
-     "tail",
-     117
-    ],
-    [
-     "save",
-     117
-    ]
-   ]
-  },
-  {
    "t": "28.12 02:27",
    "run": "52194777927",
    "ev": "workflow_dispatch",
@@ -2920,6 +2884,51 @@
     [
      "save",
      57
+    ]
+   ]
+  },
+  {
+   "t": "28.12 05:42",
+   "run": "52218590222",
+   "ev": "workflow_dispatch",
+   "sec": 74,
+   "ok": true,
+   "heavy": [
+    [
+     "музика",
+     5
+    ]
+   ],
+   "hot": {
+    "_fetch_deadline": 70,
+    "http_json": 68,
+    "gtr_build": 56,
+    "_gemini_core": 52,
+    "gemini": 52
+   },
+   "self": {
+    "_fetch_deadline": 70
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     67
+    ],
+    [
+     "heavy:музика",
+     67
+    ],
+    [
+     "tail",
+     72
+    ],
+    [
+     "save",
+     72
     ]
    ]
   }

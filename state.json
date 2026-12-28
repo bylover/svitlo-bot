@@ -791,7 +791,7 @@
   "t250670",
   "t61662"
  ],
- "gh_beat": "2026-12-28T05:36:11.117760+02:00",
+ "gh_beat": "2026-12-28T05:41:01.095935+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3145,8 +3145,8 @@
    "note": ""
   },
   "🎵 Музика": {
-   "at": "28.12 05:36",
-   "ts": 1798429012,
+   "at": "28.12 05:42",
+   "ts": 1798429328,
    "ok": true,
    "note": ""
   },
@@ -3283,8 +3283,8 @@
    "note": ""
   },
   "🔥 Тренди Google": {
-   "at": "28.12 02:38",
-   "ts": 1798418312,
+   "at": "28.12 05:41",
+   "ts": 1798429319,
    "ok": true,
    "note": "10 у RSS"
   },
@@ -30381,7 +30381,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "4474e3a740e6",
+  "gs": "8dcc556bc02e",
   "quiz_pool.json": "bdb64c9e897f",
   "fact.png": "3a1d24a9aa58",
   "sexed.json": "d94168c5cc1f",
@@ -58492,7 +58492,7 @@
  "silpo_snap": "2026-12-23",
  "live_day": "2026-12-28",
  "silpo_week": "2026-52",
- "sbm_at": 1798428973.810847,
+ "sbm_at": 1798429264.1345372,
  "sbm_hist": [
   [
    "12:30",
@@ -62029,10 +62029,10 @@
  "aro_sub_s": 5,
  "aro_sub_k": 4,
  "jobs_last": 1798428976.5441277,
- "nmt_last": 1798427473.2874358,
+ "nmt_last": 1798429320.0114217,
  "kino_v": 2,
  "yt_v": 4,
- "toycat_last": 1798428093.3248389,
+ "toycat_last": 1798429323.0874028,
  "toy_la": {
   "dildo": 1796981966.4757893,
   "kegel": 1796880357.7562332,
@@ -62172,7 +62172,7 @@
   "UCLDEqLXMGf7tATPhB_eF1dA": "2026-12-21"
  },
  "fest_fail": 1798425681.57686,
- "gtr_at": 1798418264.0292652,
+ "gtr_at": 1798429264.1345935,
  "gq_at": 1798302966.2216346,
  "ideas_at": {
   "wife": 1798288902.2689142,
@@ -62341,13 +62341,13 @@
    ]
   },
   "🎵 Музика": {
-   "t": "28.12 05:36",
-   "ts": 1798429012,
+   "t": "28.12 05:42",
+   "ts": 1798429328,
    "ok": true,
-   "d": 3.8,
+   "d": 4.6,
    "l": [
-    "Last.fm (punk): 403 ",
-    "Музика: жанрів зі знімком сьогодні 21, треків 9495"
+    "Last.fm (folk): 403 ",
+    "Музика: жанрів зі знімком сьогодні 24, треків 9534"
    ]
   },
   "🎧 Плейлисти Deezer": {
@@ -62488,14 +62488,14 @@
    ]
   },
   "🔎 Тренди Google": {
-   "t": "28.12 02:38",
-   "ts": 1798418312,
+   "t": "28.12 05:41",
+   "ts": 1798429319,
    "ok": true,
-   "d": 48.9,
+   "d": 55.5,
    "l": [
-    "Gemini gemini-3.8-flash: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.goog",
+    "Gemini gemini-4-hydrogen: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE",
     "Gemini gemini-4-hydrogen: The read operation timed out",
-    "🔥 Тренди Google: у RSS 10, нових 4 · за тиждень 431 · в архіві 1323 · сфера від ШІ 1314, за словами 9"
+    "🔥 Тренди Google: у RSS 10, нових 1 · за тиждень 433 · в архіві 1324 · сфера від ШІ 1314, за словами 10"
    ]
   },
   "🧵 Threads UA": {
@@ -62931,7 +62931,7 @@
   "n": {},
   "req": {
    "ideas_build": 17,
-   "gtr_build": 19,
+   "gtr_build": 22,
    "kino_pool_refresh": 40,
    "quiz_refresh": 3,
    "?": 4,
@@ -62944,7 +62944,7 @@
    "ideas_build|gemini-flash-lite-latest": 6,
    "gtr_build|gemini-flash-latest": 1,
    "kino_pool_refresh|gemini-flash-lite-latest": 25,
-   "gtr_build|gemini-flash-lite-latest": 3,
+   "gtr_build|gemini-flash-lite-latest": 4,
    "quiz_refresh|gemini-flash-lite-latest": 3,
    "gtr_build|gemini-4-hydrogen": 2,
    "kino_pool_refresh|gemma-4-26b-a4b-it": 1,
@@ -62966,15 +62966,16 @@
    "Nz9lkQ:gemma-4-31b-it": 0,
    "Nz9lkQ:gemma-4-26b-a4b-it": 0,
    "iDpywg:gemini-flash-lite-latest": 0,
-   "Nz9lkQ:gemini-3.8-flash": 1
+   "Nz9lkQ:gemini-3.8-flash": 1,
+   "Nz9lkQ:gemini-4-hydrogen": 0
   },
   "err": [
-   "gtr_build|gemini-4-hydrogen: The read operation timed out",
-   "impulse_refresh|gemini-4-hydrogen: The read operation timed out",
    "fantasy_refresh|gemini-4-hydrogen: empty SAFETY",
    "en_live_fill|gemini-4-hydrogen: The read operation timed out",
    "en_live_fill|gemini-4-hydrogen: The read operation timed out",
-   "en_live_fill|gemini-4-hydrogen: The read operation timed out"
+   "en_live_fill|gemini-4-hydrogen: The read operation timed out",
+   "gtr_build|gemini-4-hydrogen: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "gtr_build|gemini-4-hydrogen: The read operation timed out"
   ],
   "e429": [
    "gemini-flash-latest: GenerateRequestsPerDayPerProjectPerModel-FreeTier",
