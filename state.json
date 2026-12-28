@@ -792,7 +792,7 @@
   "t250670",
   "t61662"
  ],
- "gh_beat": "2026-12-28T20:55:57.042775+02:00",
+ "gh_beat": "2026-12-28T21:01:01.548773+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -866,7 +866,7 @@
    ]
   ]
  },
- "fact_png": "2026-12-28 20|10|2026-12-28T00:01:11+02:00",
+ "fact_png": "2026-12-28 21|10|2026-12-28T00:01:11+02:00",
  "fact_day": {
   "total": "1 год 39 хв",
   "list": [
@@ -934,7 +934,8 @@
   "793378623": "2026-12-28",
   "936688574": "2026-12-28",
   "8283670046": "2026-12-28",
-  "5292519944": "2026-12-28"
+  "5292519944": "2026-12-28",
+  "160603556": "2026-12-28"
  },
  "tgph": "8d020e91ef2b6894855e405f8973a51da385fca8e1cfd990c9e41c2a32c2",
  "yt_try": "2026-12-07 13",
@@ -3174,8 +3175,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "28.12 20:56",
-   "ts": 1798484164,
+   "at": "28.12 21:02",
+   "ts": 1798484550,
    "ok": true,
    "note": ""
   },
@@ -3318,8 +3319,8 @@
    "note": ""
   },
   "🔥 Тренди Google": {
-   "at": "28.12 18:03",
-   "ts": 1798473807,
+   "at": "28.12 21:02",
+   "ts": 1798484547,
    "ok": true,
    "note": "10 у RSS"
   },
@@ -30756,9 +30757,9 @@
   ]
  },
  "pushed_h": {
-  "gs": "2d42daa42e9b",
+  "gs": "d6ec4061b4e2",
   "quiz_pool.json": "e5337b580779",
-  "fact.png": "143fa2e52b27",
+  "fact.png": "86b775c222d7",
   "sexed.json": "d94168c5cc1f",
   "health.json": "f5a0682627fd",
   "silpo/1ed43e73-051b-6842-a111-a5ad042eb496@dl.json": "36054c4df575",
@@ -59057,7 +59058,7 @@
  "silpo_snap": "2026-12-23",
  "live_day": "2026-12-28",
  "silpo_week": "2026-52",
- "sbm_at": 1798484160.2847633,
+ "sbm_at": 1798484467.7912745,
  "sbm_hist": [
   [
    "12:30",
@@ -62597,7 +62598,7 @@
  "nmt_last": 1798483266.681642,
  "kino_v": 2,
  "yt_v": 4,
- "toycat_last": 1798482968.9111266,
+ "toycat_last": 1798484549.6082952,
  "toy_la": {
   "dildo": 1796981966.4757893,
   "kegel": 1796880357.7562332,
@@ -62739,7 +62740,7 @@
   "UCN-ayQFoafqrEEc884ucqfQ": "2026-12-28"
  },
  "fest_fail": 1798468876.9693177,
- "gtr_at": 1798473667.2318556,
+ "gtr_at": 1798484467.791334,
  "gq_at": 1798476065.8535066,
  "ideas_at": {
   "wife": 1798288902.2689142,
@@ -63056,14 +63057,14 @@
    ]
   },
   "🔎 Тренди Google": {
-   "t": "28.12 18:03",
-   "ts": 1798473807,
+   "t": "28.12 21:02",
+   "ts": 1798484547,
    "ok": true,
-   "d": 140.6,
+   "d": 79.8,
    "l": [
-    "Gemini gemini-flash-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILAB",
-    "Gemini gemini-flash-latest: The read operation timed out",
-    "🔥 Тренди Google: у RSS 10, нових 7 · за тиждень 425 · в архіві 1350 · сфера від ШІ 1336, за словами 14"
+    "Gemini gemini-3.8-flash: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"",
+    "Gemini gemini-3.8-flash: The read operation timed out",
+    "🔥 Тренди Google: у RSS 10, нових 6 · за тиждень 432 · в архіві 1356 · сфера від ШІ 1356, за словами 0"
    ]
   },
   "🧵 Threads UA": {
@@ -63499,13 +63500,13 @@
   "n": {},
   "req": {
    "ideas_build": 12,
-   "gtr_build": 13,
+   "gtr_build": 16,
    "quiz_refresh": 1,
    "kino_pool_refresh": 33
   },
   "ok": {
    "ideas_build|gemini-flash-lite-latest": 4,
-   "gtr_build|gemini-4-hydrogen": 1,
+   "gtr_build|gemini-4-hydrogen": 2,
    "gtr_build|gemini-flash-lite-latest": 2,
    "quiz_refresh|gemini-flash-lite-latest": 1,
    "kino_pool_refresh|gemini-flash-lite-latest": 19
@@ -63526,12 +63527,12 @@
    "iDpywg:gemma-4-26b-a4b-it": 0
   },
   "err": [
-   "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "kino_pool_refresh|gemma-4-31b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "kino_pool_refresh|gemma-4-26b-a4b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a"
+   "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "gtr_build|gemini-3.8-flash: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "gtr_build|gemini-3.8-flash: The read operation timed out"
   ]
  },
  "thr_note": "2026-12",
