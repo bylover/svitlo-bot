@@ -1,44 +1,6 @@
 {
  "runs": [
   {
-   "t": "28.12 00:14",
-   "run": "52179128865",
-   "ev": "workflow_dispatch",
-   "sec": 139,
-   "ok": true,
-   "heavy": [],
-   "hot": {
-    "pl_build": 102,
-    "_fetch_deadline": 42,
-    "http_json": 40,
-    "yt_fit_build": 14,
-    "_ytapi": 12,
-    "_dz": 8
-   },
-   "self": {
-    "pl_build": 90,
-    "_fetch_deadline": 42
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     135
-    ],
-    [
-     "tail",
-     135
-    ],
-    [
-     "save",
-     135
-    ]
-   ]
-  },
-  {
    "t": "28.12 00:18",
    "run": "52179736349",
    "ev": "workflow_dispatch",
@@ -1487,6 +1449,55 @@
     [
      "save",
      146
+    ]
+   ]
+  },
+  {
+   "t": "28.12 03:42",
+   "run": "52203895753",
+   "ev": "workflow_dispatch",
+   "sec": 96,
+   "ok": true,
+   "heavy": [
+    [
+     "секс-освіта",
+     14
+    ]
+   ],
+   "hot": {
+    "pl_build": 66,
+    "_fetch_deadline": 34,
+    "http_json": 30,
+    "_gemini_core": 14,
+    "sx_positions_catalog": 14,
+    "sexed_refresh": 14,
+    "gemini": 14,
+    "_dz": 6
+   },
+   "self": {
+    "pl_build": 58,
+    "_fetch_deadline": 34
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     77
+    ],
+    [
+     "heavy:секс-освіта",
+     77
+    ],
+    [
+     "tail",
+     91
+    ],
+    [
+     "save",
+     91
     ]
    ]
   }

@@ -791,7 +791,7 @@
   "t250670",
   "t61662"
  ],
- "gh_beat": "2026-12-28T03:35:56.233361+02:00",
+ "gh_beat": "2026-12-28T03:41:07.883369+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3169,8 +3169,8 @@
    "note": ""
   },
   "🎓 Секс-освіта": {
-   "at": "27.12 23:56",
-   "ts": 1798408568,
+   "at": "28.12 03:42",
+   "ts": 1798422154,
    "ok": true,
    "note": ""
   },
@@ -30129,10 +30129,10 @@
   ]
  },
  "pushed_h": {
-  "gs": "cc6cee246354",
+  "gs": "5ba5ed212add",
   "quiz_pool.json": "5ebc4e42a409",
   "fact.png": "20a7933f0ca6",
-  "sexed.json": "8275a81a8715",
+  "sexed.json": "d94168c5cc1f",
   "health.json": "f5a0682627fd",
   "silpo/1ed43e73-051b-6842-a111-a5ad042eb496@dl.json": "36054c4df575",
   "silpo/1edb6b29-bf5c-6046-b60c-c3cf7b8c82cf.json": "b99a8f257f4c",
@@ -58111,7 +58111,7 @@
  "silpo_snap": "2026-12-23",
  "live_day": "2026-12-27",
  "silpo_week": "2026-52",
- "sbm_at": 1798421760.112897,
+ "sbm_at": 1798422071.658911,
  "sbm_hist": [
   [
    "12:30",
@@ -61628,7 +61628,9 @@
   "de": 1,
   "es": 1,
   "tr": 1,
-  "jp": 1
+  "jp": 1,
+  "fr": 1,
+  "it": 1
  },
  "aro_now_seen": "1794821583626",
  "arob_fail": {},
@@ -61969,13 +61971,13 @@
    ]
   },
   "🎧 Плейлисти Deezer": {
-   "t": "28.12 03:37",
-   "ts": 1798421855,
+   "t": "28.12 03:42",
+   "ts": 1798422137,
    "ok": true,
-   "d": 92.8,
+   "d": 66.3,
    "l": [
-    "🎧 Плейлисти «🇹🇷 Туреччина»: кандидатів 232, пройшли якість 8, у топі 7 (від слухачів 7)",
-    "🎧 Плейлисти «🇯🇵 Японія»: кандидатів 149, пройшли якість 50, у топі 25 (від слухачів 22)"
+    "🎧 Плейлисти «🇫🇷 Франція»: кандидатів 133, пройшли якість 22, у топі 12 (від слухачів 9)",
+    "🎧 Плейлисти «🇮🇹 Італія»: кандидатів 103, пройшли якість 12, у топі 11 (від слухачів 10)"
    ]
   },
   "🎧 Аудіокниги": {
@@ -62554,7 +62556,8 @@
    "kino_pool_refresh": 34,
    "quiz_refresh": 2,
    "?": 4,
-   "fantasy_refresh": 9
+   "fantasy_refresh": 9,
+   "sexed_refresh": 1
   },
   "ok": {
    "ideas_build|gemini-flash-lite-latest": 6,
@@ -62564,7 +62567,8 @@
    "quiz_refresh|gemini-flash-lite-latest": 2,
    "gtr_build|gemini-4-hydrogen": 2,
    "kino_pool_refresh|gemma-4-26b-a4b-it": 1,
-   "?|gemini-flash-lite-latest": 1
+   "?|gemini-flash-lite-latest": 1,
+   "sexed_refresh|gemini-4-hydrogen": 1
   },
   "t": {
    "ideas_build": 6,
