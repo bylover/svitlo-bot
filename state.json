@@ -791,7 +791,7 @@
   "t250670",
   "t61662"
  ],
- "gh_beat": "2026-12-28T04:55:58.298315+02:00",
+ "gh_beat": "2026-12-28T05:01:03.362592+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -865,7 +865,7 @@
    ]
   ]
  },
- "fact_png": "2026-12-28 04|10|2026-12-28T00:01:11+02:00",
+ "fact_png": "2026-12-28 05|10|2026-12-28T00:01:11+02:00",
  "fact_day": {
   "total": "1 год 39 хв",
   "list": [
@@ -3139,8 +3139,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "28.12 04:56",
-   "ts": 1798426610,
+   "at": "28.12 05:02",
+   "ts": 1798426956,
    "ok": true,
    "note": ""
   },
@@ -3265,20 +3265,20 @@
    "note": ""
   },
   "smm-інструменти": {
-   "at": "28.12 04:56",
-   "ts": 1798426565,
+   "at": "28.12 05:01",
+   "ts": 1798426872,
    "ok": true,
    "note": ""
   },
   "найкращі аромати й догляд": {
-   "at": "28.12 04:56",
-   "ts": 1798426566,
+   "at": "28.12 05:01",
+   "ts": 1798426873,
    "ok": true,
    "note": ""
   },
   "аромати": {
-   "at": "28.12 04:56",
-   "ts": 1798426565,
+   "at": "28.12 05:01",
+   "ts": 1798426872,
    "ok": true,
    "note": ""
   },
@@ -30336,12 +30336,54 @@
    87,
    73,
    "2026-12-28"
+  ],
+  "tt6079516": [
+   6.8,
+   73,
+   65,
+   "2026-12-28"
+  ],
+  "tt1764551": [
+   4.8,
+   9,
+   26,
+   "2026-12-28"
+  ],
+  "tt9000302": [
+   6.6,
+   92,
+   null,
+   "2026-12-28"
+  ],
+  "tt0237534": [
+   7.0,
+   74,
+   57,
+   "2026-12-28"
+  ],
+  "tt0843302": [
+   6.4,
+   null,
+   null,
+   "2026-12-28"
+  ],
+  "tt0280609": [
+   6.8,
+   83,
+   null,
+   "2026-12-28"
+  ],
+  "tt1020530": [
+   6.7,
+   76,
+   65,
+   "2026-12-28"
   ]
  },
  "pushed_h": {
-  "gs": "2f598d59a451",
+  "gs": "cf5499544cce",
   "quiz_pool.json": "bdb64c9e897f",
-  "fact.png": "4a2ad3e3b921",
+  "fact.png": "3a1d24a9aa58",
   "sexed.json": "d94168c5cc1f",
   "health.json": "f5a0682627fd",
   "silpo/1ed43e73-051b-6842-a111-a5ad042eb496@dl.json": "36054c4df575",
@@ -38045,7 +38087,7 @@
     878
    ],
    "ov": "Професорка біотехнології приїжджає на наукову конференцію — і стає мимовільною свідкою катастрофи: невідомий вірус наздоганяє всіх і кожного. Люди починають еволюціонувати в непередбачувані форми, об’єднуючись у нову стр",
-   "poster": "https://image.tmdb.org/t/p/w500/l3tWIFYpumlE6Gi5K5LSvXHvFRY.jpg"
+   "poster": "https://image.tmdb.org/t/p/w500/rGj2IeAIfFwfVWWAoR9Gu8pie2h.jpg"
   },
   "m539892": {
    "title": "Почвари",
@@ -51000,7 +51042,7 @@
   "m1496696": {
    "title": "Заводчиця",
    "year": "2026",
-   "rating": 7.1,
+   "rating": 7.0,
    "genres": [
     "Жахи",
     "Трилер"
@@ -53694,7 +53736,8 @@
    "g": [
     27,
     35,
-    14
+    14,
+    9648
    ],
    "ov": "Діти, які не мають спогадів про інше життя, живуть разом із веселим плюшевим єдинорогом у чарівному світі дитячого телешоу. Одного дня єдиноріг починає вбивати неслухняних і провинилих дітей, а в наступних випусках їх за",
    "poster": "https://image.tmdb.org/t/p/w500/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg"
@@ -55873,12 +55916,12 @@
    "year": "2024",
    "rating": 7.0,
    "genres": [
-    "Трилер",
-    "Жахи"
+    "Жахи",
+    "Трилер"
    ],
    "g": [
-    53,
-    27
+    27,
+    53
    ],
    "ov": "Двоє юних місіонерок змушені доводити свою віру, коли постукавши не в ті двері, їх зустрічає диявольський містер Рід, і вони потрапляють в пастку його смертоносної гри в кішки-мишки.",
    "poster": "https://image.tmdb.org/t/p/w500/lPiZIfGu0xjRXYit0FI0YAkNu90.jpg"
@@ -58255,6 +58298,57 @@
    ],
    "ov": "Two twenty-somethings, both reeling from bad break-ups, connect over the course of an eventful day in South London – helping each other deal with their nightmare exes, and potentially restoring their faith in romance.",
    "poster": "https://image.tmdb.org/t/p/w500/int5eEKNc8g0V5i3XYaPeaC6paD.jpg"
+  },
+  "m6312": {
+   "title": "Братство вовка",
+   "year": "2001",
+   "rating": 7.0,
+   "genres": [
+    "Пригоди",
+    "Жахи",
+    "Історичний"
+   ],
+   "g": [
+    12,
+    27,
+    36
+   ],
+   "ov": "Стрічка базується на реальній історії величезного вовка-мутанта, що тероризував Францію в середині XVIII століття. Потвора декілька місяців нападала на жінок і дітей, і ніхто з тих, хто вижив, не зміг ані завдати йому шк",
+   "poster": "https://image.tmdb.org/t/p/w500/udJtsOyo5XBWtnVpHKpwQYPD0UN.jpg"
+  },
+  "m207686": {
+   "title": "La casa del fin de los tiempos",
+   "year": "2013",
+   "rating": 6.7,
+   "genres": [
+    "Жахи",
+    "Драма",
+    "Фентезі"
+   ],
+   "g": [
+    27,
+    18,
+    14
+   ],
+   "ov": "The story of Dulce, a mother who has encounters with apparitions inside her old house. She must decipher a mystery that could trigger a prophecy: the death of her family.",
+   "poster": "https://image.tmdb.org/t/p/w500/weNI3TFmC2JGYwEX4YKvYIKbGme.jpg"
+  },
+  "m11880": {
+   "title": "Пси-воїни",
+   "year": "2002",
+   "rating": 6.8,
+   "genres": [
+    "Жахи",
+    "Бойовик",
+    "Трилер"
+   ],
+   "g": [
+    27,
+    28,
+    53
+   ],
+   "ov": "Підрозділ англійських солдатів з 6 чоловік під командуванням сержанта Веллса рушив на бойове завдання в дикі ліси гірської Шотландії. Але те, що почалося як звичайні військові навчання, перевтілилося в капітальний жах. П",
+   "poster": "https://image.tmdb.org/t/p/w500/s5UoQGEquArWnhIGwsinmwmwyO6.jpg"
   }
  },
  "cofid_pushed": "07.12.2026",
@@ -58398,7 +58492,7 @@
  "silpo_snap": "2026-12-23",
  "live_day": "2026-12-28",
  "silpo_week": "2026-52",
- "sbm_at": 1798426561.6509428,
+ "sbm_at": 1798426868.3091712,
  "sbm_hist": [
   [
    "12:30",
@@ -61938,7 +62032,7 @@
  "nmt_last": 1798425664.554375,
  "kino_v": 2,
  "yt_v": 4,
- "toycat_last": 1798425383.7321103,
+ "toycat_last": 1798426870.8606982,
  "toy_la": {
   "dildo": 1796981966.4757893,
   "kegel": 1796880357.7562332,
@@ -62169,14 +62263,14 @@
    ]
   },
   "🍿 Кіно: пули": {
-   "t": "28.12 04:56",
-   "ts": 1798426610,
+   "t": "28.12 05:02",
+   "ts": 1798426956,
    "ok": true,
-   "d": 43.9,
+   "d": 83.4,
    "l": [
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
-    "Кіно: пул «comedy» — 25 кандидатів"
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_2355'}",
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_2344'}",
+    "Кіно: пул «horror» — 25 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
@@ -62813,7 +62907,7 @@
   "drama": "2026-12-28T04:46:00.542877+02:00",
   "thriller": "2026-12-28T04:51:03.291768+02:00",
   "comedy": "2026-12-28T04:55:58.349330+02:00",
-  "horror": "2026-12-27T14:01:25.689183+02:00",
+  "horror": "2026-12-28T05:01:03.696506+02:00",
   "scifi": "2026-12-27T17:21:00.888662+02:00",
   "romance": "2026-12-27T17:36:36.754940+02:00",
   "series": "2026-12-27T17:51:00.844392+02:00",
@@ -62840,7 +62934,7 @@
   "req": {
    "ideas_build": 17,
    "gtr_build": 19,
-   "kino_pool_refresh": 38,
+   "kino_pool_refresh": 39,
    "quiz_refresh": 3,
    "?": 4,
    "fantasy_refresh": 12,
@@ -62851,7 +62945,7 @@
   "ok": {
    "ideas_build|gemini-flash-lite-latest": 6,
    "gtr_build|gemini-flash-latest": 1,
-   "kino_pool_refresh|gemini-flash-lite-latest": 23,
+   "kino_pool_refresh|gemini-flash-lite-latest": 24,
    "gtr_build|gemini-flash-lite-latest": 3,
    "quiz_refresh|gemini-flash-lite-latest": 3,
    "gtr_build|gemini-4-hydrogen": 2,
