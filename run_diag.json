@@ -1,42 +1,6 @@
 {
  "runs": [
   {
-   "t": "28.12 01:13",
-   "run": "52186131867",
-   "ev": "workflow_dispatch",
-   "sec": 128,
-   "ok": true,
-   "heavy": [],
-   "hot": {
-    "pl_build": 116,
-    "_fetch_deadline": 20,
-    "http_json": 18,
-    "_dz": 10
-   },
-   "self": {
-    "pl_build": 104,
-    "_fetch_deadline": 20
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     125
-    ],
-    [
-     "tail",
-     125
-    ],
-    [
-     "save",
-     125
-    ]
-   ]
-  },
-  {
    "t": "28.12 01:27",
    "run": "52187296068",
    "ev": "workflow_dispatch",
@@ -1871,6 +1835,60 @@
     [
      "save",
      95
+    ]
+   ]
+  },
+  {
+   "t": "28.12 04:39",
+   "run": "52210611659",
+   "ev": "workflow_dispatch",
+   "sec": 181,
+   "ok": true,
+   "heavy": [
+    [
+     "youtube канали",
+     15
+    ],
+    [
+     "живий english",
+     146
+    ]
+   ],
+   "hot": {
+    "_fetch_deadline": 178,
+    "http_json": 174,
+    "en_live_fill": 146,
+    "_gemini_core": 144,
+    "gemini": 144,
+    "yt_channels": 14
+   },
+   "self": {
+    "_fetch_deadline": 178
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     17
+    ],
+    [
+     "heavy:youtube канали",
+     17
+    ],
+    [
+     "heavy:живий english",
+     31
+    ],
+    [
+     "tail",
+     178
+    ],
+    [
+     "save",
+     178
     ]
    ]
   }
