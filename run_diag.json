@@ -1,51 +1,6 @@
 {
  "runs": [
   {
-   "t": "28.12 00:11",
-   "run": "52178516012",
-   "ev": "workflow_dispatch",
-   "sec": 308,
-   "ok": true,
-   "heavy": [],
-   "hot": {
-    "_fetch_deadline": 198,
-    "http_json": 182,
-    "toys_news": 156,
-    "_gemini_core": 136,
-    "gemini": 136,
-    "pl_build": 116,
-    "yt_fit_build": 18,
-    "http_text": 16,
-    "_ytapi": 16,
-    "_dz": 12,
-    "_gnews_days": 12,
-    "net_status": 8
-   },
-   "self": {
-    "_fetch_deadline": 198,
-    "pl_build": 100,
-    "net_status": 8
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     305
-    ],
-    [
-     "tail",
-     305
-    ],
-    [
-     "save",
-     305
-    ]
-   ]
-  },
-  {
    "t": "28.12 00:14",
    "run": "52179128865",
    "ev": "workflow_dispatch",
@@ -1492,6 +1447,46 @@
     [
      "save",
      110
+    ]
+   ]
+  },
+  {
+   "t": "28.12 03:38",
+   "run": "52203308398",
+   "ev": "workflow_dispatch",
+   "sec": 149,
+   "ok": true,
+   "heavy": [],
+   "hot": {
+    "pl_build": 92,
+    "_fetch_deadline": 68,
+    "http_json": 40,
+    "jobs_build": 38,
+    "http_text": 28,
+    "_job_rss": 24,
+    "jobs_dirs_build": 22,
+    "_dz": 8
+   },
+   "self": {
+    "pl_build": 80,
+    "_fetch_deadline": 68
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     146
+    ],
+    [
+     "tail",
+     146
+    ],
+    [
+     "save",
+     146
     ]
    ]
   }
