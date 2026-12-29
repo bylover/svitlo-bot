@@ -792,7 +792,7 @@
   "t250670",
   "t61662"
  ],
- "gh_beat": "2026-12-29T08:06:00.420449+02:00",
+ "gh_beat": "2026-12-29T08:11:15.060918+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3154,8 +3154,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "29.12 08:07",
-   "ts": 1798524444,
+   "at": "29.12 08:12",
+   "ts": 1798524763,
    "ok": true,
    "note": ""
   },
@@ -3256,44 +3256,44 @@
    "note": ""
   },
   "живий english": {
-   "at": "29.12 08:06",
-   "ts": 1798524365,
+   "at": "29.12 08:11",
+   "ts": 1798524684,
    "ok": true,
    "note": ""
   },
   "кіно-категорії": {
-   "at": "29.12 08:06",
-   "ts": 1798524365,
+   "at": "29.12 08:11",
+   "ts": 1798524684,
    "ok": true,
    "note": ""
   },
   "youtube для вас": {
-   "at": "29.12 08:06",
-   "ts": 1798524365,
+   "at": "29.12 08:11",
+   "ts": 1798524684,
    "ok": true,
    "note": ""
   },
   "режисери": {
-   "at": "29.12 08:06",
-   "ts": 1798524365,
+   "at": "29.12 08:11",
+   "ts": 1798524684,
    "ok": true,
    "note": ""
   },
   "smm-інструменти": {
-   "at": "29.12 08:06",
-   "ts": 1798524365,
+   "at": "29.12 08:11",
+   "ts": 1798524684,
    "ok": true,
    "note": ""
   },
   "найкращі аромати й догляд": {
-   "at": "29.12 08:06",
-   "ts": 1798524366,
+   "at": "29.12 08:11",
+   "ts": 1798524686,
    "ok": true,
    "note": ""
   },
   "аромати": {
-   "at": "29.12 08:06",
-   "ts": 1798524365,
+   "at": "29.12 08:11",
+   "ts": 1798524684,
    "ok": true,
    "note": ""
   },
@@ -30983,7 +30983,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "acceeedceca0",
+  "gs": "c80611d25361",
   "quiz_pool.json": "a2de4df47a53",
   "fact.png": "6d39cc0b437b",
   "sexed.json": "2a99b7ebadad",
@@ -59209,6 +59209,21 @@
    ],
    "ov": "Амбітний карнавальний фокусник має талант маніпулювати людьми кількома добре підібраними словами, та одного дня знайомиться з жінкою-психіатром навіть небезпечнішою за нього самого.",
    "poster": "https://image.tmdb.org/t/p/w500/7wwTVKNoJGuC6LzbgQCqshpihmO.jpg"
+  },
+  "t46234": {
+   "title": "リーガル・ハイ",
+   "year": "2012",
+   "rating": 8.4,
+   "genres": [
+    "Комедія",
+    "Драма"
+   ],
+   "g": [
+    35,
+    18
+   ],
+   "ov": "A lawyer with a big personality works with an straightlaced recent law graduate on various law cases in Japan.",
+   "poster": "https://image.tmdb.org/t/p/w500/2fmB1XXHiQCgnk8R0QLP8FoBVwF.jpg"
   }
  },
  "cofid_pushed": "07.12.2026",
@@ -59353,7 +59368,7 @@
  "silpo_snap": "2026-12-23",
  "live_day": "2026-12-29",
  "silpo_week": "2026-52",
- "sbm_at": 1798524363.3576632,
+ "sbm_at": 1798524679.7763755,
  "sbm_hist": [
   [
    "12:30",
@@ -63126,14 +63141,14 @@
    ]
   },
   "🍿 Кіно: пули": {
-   "t": "29.12 08:07",
-   "ts": 1798524444,
+   "t": "29.12 08:12",
+   "ts": 1798524763,
    "ok": true,
-   "d": 77.9,
+   "d": 77.2,
    "l": [
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_2349'}",
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_2338'}",
-    "Кіно: пул «ser_crime» — 25 кандидатів"
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_2032'}",
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_2021'}",
+    "Кіно: пул «ser_comedy» — 25 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
@@ -63805,7 +63820,7 @@
   "ser_hot": "2026-12-29T07:56:20.072675+02:00",
   "ser_new": "2026-12-29T08:00:59.615114+02:00",
   "ser_crime": "2026-12-29T08:06:00.471024+02:00",
-  "ser_comedy": "2026-12-28T20:06:07.700421+02:00",
+  "ser_comedy": "2026-12-29T08:11:15.186439+02:00",
   "ser_drama": "2026-12-28T20:11:02.428507+02:00",
   "ser_scifi": "2026-12-28T20:15:58.337777+02:00",
   "ser_mystery": "2026-12-28T20:21:08.811299+02:00"
@@ -63823,7 +63838,7 @@
    "ideas_build": 12,
    "gtr_build": 23,
    "quiz_refresh": 3,
-   "kino_pool_refresh": 75,
+   "kino_pool_refresh": 76,
    "en_live_fill": 12,
    "sexed_refresh": 1
   },
@@ -63832,7 +63847,7 @@
    "gtr_build|gemini-4-hydrogen": 3,
    "gtr_build|gemini-flash-lite-latest": 4,
    "quiz_refresh|gemini-flash-lite-latest": 3,
-   "kino_pool_refresh|gemini-flash-lite-latest": 34,
+   "kino_pool_refresh|gemini-flash-lite-latest": 35,
    "en_live_fill|gemini-flash-lite-latest": 2,
    "sexed_refresh|gemini-4-hydrogen": 1
   },
