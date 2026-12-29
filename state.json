@@ -794,7 +794,7 @@
   "t250670",
   "t61662"
  ],
- "gh_beat": "2026-12-30T00:55:53.855079+02:00",
+ "gh_beat": "2026-12-30T01:01:19.029318+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3186,8 +3186,8 @@
    "note": ""
   },
   "prom.ua": {
-   "at": "30.12 00:57",
-   "ts": 1798585046,
+   "at": "30.12 01:01",
+   "ts": 1798585288,
    "ok": true,
    "note": ""
   },
@@ -3210,14 +3210,14 @@
    "note": ""
   },
   "youtube канали": {
-   "at": "29.12 23:56",
-   "ts": 1798581389,
+   "at": "30.12 01:01",
+   "ts": 1798585288,
    "ok": true,
    "note": ""
   },
   "живий english": {
-   "at": "29.12 23:56",
-   "ts": 1798581384,
+   "at": "30.12 01:04",
+   "ts": 1798585458,
    "ok": true,
    "note": ""
   },
@@ -16123,7 +16123,9 @@
   }
  },
  "subs": "iIja4nHufWu7m7s8iWBH5/nde81WrjQxl3xI+4YkXgowwmdQTz4ecF5Asb6X+ZmTwjjnsktRoz/OP53BRxHgFuAyp9aJs9ZVpHlVPZ4v3sdfCeOLPcUY6Ff6R4wwAWY7Em+ILVlvIP9aBLnWQZRuUhJPk7ngU7huCRT2FvztPo4a5MWkOzK8xe+P6oEwrxIu601ChyFX84K7O8hRcnKgpYE1GxSo3JUYpwQl1tU=",
- "gem_block": {},
+ "gem_block": {
+  "Nz9lkQ:gemini-3.8-flash": "2026-12-30T10:05:00+02:00"
+ },
  "omdb_cache": {
   "tt14138650": [
    6.6,
@@ -30803,7 +30805,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "760775999ac4",
+  "gs": "acbb0896b7c7",
   "quiz_pool.json": "f8f0050f863b",
   "fact.png": "d672452efdf7",
   "sexed.json": "2a99b7ebadad",
@@ -59272,9 +59274,9 @@
   "src": "Medium"
  },
  "silpo_snap": "2026-12-23",
- "live_day": "2026-12-29",
+ "live_day": "2026-12-30",
  "silpo_week": "2026-52",
- "sbm_at": 1798584957.1666036,
+ "sbm_at": 1798585283.3181024,
  "sbm_hist": [
   [
    "12:30",
@@ -63380,14 +63382,14 @@
    ]
   },
   "🇬🇧 English": {
-   "t": "29.12 01:03",
-   "ts": 1798499026,
+   "t": "30.12 01:04",
+   "ts": 1798585458,
    "ok": true,
-   "d": 158.3,
+   "d": 170.1,
    "l": [
     "Gemini gemini-4-hydrogen: The read operation timed out",
-    "Gemini gemini-flash-latest: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
-    "Живий English: +2 фраз · idiom 185, phr 200, slang 188, prov 176"
+    "Gemini gemini-flash-latest: The read operation timed out",
+    "Живий English: +1 фраз · idiom 185, phr 200, slang 189, prov 176"
    ]
   },
   "🛍 Знижки в ТЦ": {
@@ -63435,10 +63437,10 @@
    ]
   },
   "🎾 Теніс": {
-   "t": "30.12 00:06",
-   "ts": 1798581991,
+   "t": "30.12 01:01",
+   "ts": 1798585288,
    "ok": true,
-   "d": 6.1,
+   "d": 2.4,
    "l": [
     "🎾 Теніс: матчів наших 0, рейтинги wta,atp"
    ]
@@ -63772,7 +63774,8 @@
   "req": {
    "gtr_build": 22,
    "kino_pool_refresh": 59,
-   "quiz_refresh": 16
+   "quiz_refresh": 16,
+   "en_live_fill": 14
   },
   "ok": {
    "gtr_build|gemini-4-hydrogen": 2,
@@ -63780,18 +63783,20 @@
    "kino_pool_refresh|gemma-4-26b-a4b-it": 1,
    "kino_pool_refresh|gemini-flash-lite-latest": 17,
    "quiz_refresh|gemini-flash-lite-latest": 2,
-   "gtr_build|gemini-flash-lite-latest": 2
+   "gtr_build|gemini-flash-lite-latest": 2,
+   "en_live_fill|gemini-flash-lite-latest": 2,
+   "en_live_fill|gemini-4-hydrogen": 1
   },
   "err": [
-   "gtr_build|gemini-3.8-flash: The read operation timed out",
-   "gtr_build|gemini-4-hydrogen: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "gtr_build|gemini-4-hydrogen: The read operation timed out",
-   "gtr_build|gemini-flash-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "gtr_build|gemini-flash-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "gtr_build|gemini-3.8-flash: The read operation timed out"
+   "en_live_fill|gemini-flash-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "en_live_fill|gemini-3.8-flash: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "en_live_fill|gemini-3.8-flash: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "en_live_fill|gemini-3.8-flash: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "en_live_fill|gemini-4-hydrogen: The read operation timed out",
+   "en_live_fill|gemini-flash-latest: The read operation timed out"
   ],
   "q429": {
-   "Nz9lkQ:gemini-3.8-flash": 0,
+   "Nz9lkQ:gemini-3.8-flash": 1,
    "Nz9lkQ:gemini-4-hydrogen": 0,
    "Nz9lkQ:gemini-flash-lite-latest": 0,
    "Nz9lkQ:gemma-4-31b-it": 0,
@@ -63802,7 +63807,10 @@
   },
   "t": {
    "quiz_refresh": 2
-  }
+  },
+  "e429": [
+   "gemini-3.8-flash: GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  ]
  },
  "thr_note": "2026-12",
  "ps_fail": 9,
@@ -63830,7 +63838,7 @@
  "gem_block_v": 3,
  "sbm_off_pushed": 1,
  "tn": {
-  "t": 1798581985.8399656,
+  "t": 1798585285.886215,
   "lk": {
    "d": "2026-12-30",
    "ok": {
