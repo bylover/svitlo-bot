@@ -794,7 +794,7 @@
   "t250670",
   "t61662"
  ],
- "gh_beat": "2026-12-29T15:26:10.717963+02:00",
+ "gh_beat": "2026-12-29T15:31:09.761460+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3305,8 +3305,8 @@
    "note": ""
   },
   "🔥 Тренди Google": {
-   "at": "29.12 12:31",
-   "ts": 1798540294,
+   "at": "29.12 15:33",
+   "ts": 1798551192,
    "ok": true,
    "note": "10 у RSS"
   },
@@ -31188,7 +31188,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "7c407b874000",
+  "gs": "da38e4a1d96d",
   "quiz_pool.json": "a2de4df47a53",
   "fact.png": "61484594848b",
   "sexed.json": "2a99b7ebadad",
@@ -59573,7 +59573,7 @@
  "silpo_snap": "2026-12-23",
  "live_day": "2026-12-29",
  "silpo_week": "2026-52",
- "sbm_at": 1798550776.8223052,
+ "sbm_at": 1798551072.5692096,
  "sbm_hist": [
   [
    "12:30",
@@ -63255,7 +63255,7 @@
   "UCN-ayQFoafqrEEc884ucqfQ": "2026-12-28"
  },
  "fest_fail": 1798512369.2079804,
- "gtr_at": 1798540268.3335147,
+ "gtr_at": 1798551072.569255,
  "gq_at": 1798476065.8535066,
  "ideas_at": {
   "wife": 1798288902.2689142,
@@ -63571,14 +63571,14 @@
    ]
   },
   "🔎 Тренди Google": {
-   "t": "29.12 12:31",
-   "ts": 1798540294,
+   "t": "29.12 15:33",
+   "ts": 1798551192,
    "ok": true,
-   "d": 26.3,
+   "d": 120.2,
    "l": [
-    "Gemini gemini-3.8-flash: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"",
-    "Gemini gemini-4-hydrogen: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE",
-    "🔥 Тренди Google: у RSS 10, нових 3 · за тиждень 423 · в архіві 1376 · сфера від ШІ 1376, за словами 0"
+    "Gemini gemini-3.8-flash: The read operation timed out",
+    "Gemini gemini-4-hydrogen: The read operation timed out",
+    "🔥 Тренди Google: у RSS 10, нових 10 · за тиждень 424 · в архіві 1386 · сфера від ШІ 1386, за словами 0"
    ]
   },
   "🧵 Threads UA": {
@@ -63732,10 +63732,10 @@
    ]
   },
   "🎾 Теніс": {
-   "t": "29.12 14:31",
-   "ts": 1798547487,
+   "t": "29.12 15:33",
+   "ts": 1798551195,
    "ok": true,
-   "d": 1.8,
+   "d": 1.2,
    "l": [
     "🎾 Теніс: матчів наших 0, рейтинги wta,atp"
    ]
@@ -64040,15 +64040,18 @@
   "day": "2026-12-29",
   "n": {},
   "req": {
-   "gtr_build": 4
+   "gtr_build": 7
   },
   "ok": {
-   "gtr_build|gemini-4-hydrogen": 1
+   "gtr_build|gemini-4-hydrogen": 1,
+   "gtr_build|gemini-flash-latest": 1
   },
   "err": [
    "gtr_build|gemini-3.8-flash: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "gtr_build|gemini-3.8-flash: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "gtr_build|gemini-4-hydrogen: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a"
+   "gtr_build|gemini-4-hydrogen: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "gtr_build|gemini-3.8-flash: The read operation timed out",
+   "gtr_build|gemini-4-hydrogen: The read operation timed out"
   ],
   "q429": {
    "Nz9lkQ:gemini-3.8-flash": 0,
@@ -64081,7 +64084,7 @@
  "gem_block_v": 3,
  "sbm_off_pushed": 1,
  "tn": {
-  "t": 1798547486.0131183,
+  "t": 1798551194.027771,
   "lk": {
    "d": "2026-12-29",
    "ok": {
