@@ -1,43 +1,6 @@
 {
  "runs": [
   {
-   "t": "29.12 13:50",
-   "run": "52513647913",
-   "ev": "workflow_dispatch",
-   "sec": 262,
-   "ok": true,
-   "heavy": [],
-   "hot": {
-    "collect_content": 244,
-    "_fetch_deadline": 190,
-    "http_text": 176,
-    "http_json": 20
-   },
-   "self": {
-    "_fetch_deadline": 190,
-    "collect_content": 66,
-    "http_text": 6
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     258
-    ],
-    [
-     "tail",
-     258
-    ],
-    [
-     "save",
-     258
-    ]
-   ]
-  },
-  {
    "t": "29.12 13:51",
    "run": "52514438544",
    "ev": "workflow_dispatch",
@@ -7341,6 +7304,100 @@
     [
      "save",
      177
+    ]
+   ]
+  },
+  {
+   "t": "29.12 17:07",
+   "run": "52548261245",
+   "ev": "workflow_dispatch",
+   "sec": 69,
+   "ok": true,
+   "heavy": [
+    [
+     "youtube для вас",
+     0
+    ],
+    [
+     "режисери",
+     0
+    ],
+    [
+     "smm-інструменти",
+     0
+    ],
+    [
+     "аромати",
+     0
+    ],
+    [
+     "найкращі аромати й догляд",
+     1
+    ],
+    [
+     "кіно, пули",
+     53
+    ]
+   ],
+   "hot": {
+    "kino_pool_refresh": 54,
+    "_fetch_deadline": 38,
+    "http_json": 36,
+    "kino_page": 28,
+    "_telegraph_core": 28,
+    "telegraph_page": 28,
+    "_gemini_core": 16,
+    "gemini": 16,
+    "review_summaries": 16,
+    "kino_candidates": 6,
+    "fill": 6,
+    "pick_titles": 6
+   },
+   "self": {
+    "_fetch_deadline": 38,
+    "_telegraph_core": 20,
+    "pick_titles": 6
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     13
+    ],
+    [
+     "heavy:youtube для вас",
+     13
+    ],
+    [
+     "heavy:режисери",
+     13
+    ],
+    [
+     "heavy:smm-інструменти",
+     13
+    ],
+    [
+     "heavy:аромати",
+     13
+    ],
+    [
+     "heavy:найкращі аромати й догляд",
+     13
+    ],
+    [
+     "heavy:кіно, пули",
+     14
+    ],
+    [
+     "tail",
+     66
+    ],
+    [
+     "save",
+     66
     ]
    ]
   }
