@@ -794,7 +794,7 @@
   "t250670",
   "t61662"
  ],
- "gh_beat": "2026-12-29T17:06:12.884283+02:00",
+ "gh_beat": "2026-12-29T17:11:04.606804+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3161,8 +3161,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "29.12 17:07",
-   "ts": 1798556835,
+   "at": "29.12 17:13",
+   "ts": 1798557186,
    "ok": true,
    "note": ""
   },
@@ -3281,26 +3281,26 @@
    "note": ""
   },
   "режисери": {
-   "at": "29.12 17:06",
-   "ts": 1798556781,
+   "at": "29.12 17:11",
+   "ts": 1798557071,
    "ok": true,
    "note": ""
   },
   "smm-інструменти": {
-   "at": "29.12 17:06",
-   "ts": 1798556781,
+   "at": "29.12 17:11",
+   "ts": 1798557071,
    "ok": true,
    "note": ""
   },
   "найкращі аромати й догляд": {
-   "at": "29.12 17:06",
-   "ts": 1798556782,
+   "at": "29.12 17:11",
+   "ts": 1798557071,
    "ok": true,
    "note": ""
   },
   "аромати": {
-   "at": "29.12 17:06",
-   "ts": 1798556781,
+   "at": "29.12 17:11",
+   "ts": 1798557071,
    "ok": true,
    "note": ""
   },
@@ -16172,7 +16172,10 @@
   }
  },
  "subs": "iIja4nHufWu7m7s8iWBH5/nde81WrjQxl3xI+4YkXgowwmdQTz4ecF5Asb6X+ZmTwjjnsktRoz/OP53BRxHgFuAyp9aJs9ZVpHlVPZ4v3sdfCeOLPcUY6Ff6R4wwAWY7Em+ILVlvIP9aBLnWQZRuUhJPk7ngU7huCRT2FvztPo4a5MWkOzK8xe+P6oEwrxIu601ChyFX84K7O8hRcnKgpYE1GxSo3JUYpwQl1tU=",
- "gem_block": {},
+ "gem_block": {
+  "Nz9lkQ:gemma-4-31b-it": "2026-12-29T17:13:41.865336+02:00",
+  "Nz9lkQ:gemma-4-26b-a4b-it": "2026-12-29T17:13:45.731189+02:00"
+ },
  "omdb_cache": {
   "tt8108202": [
    7.5,
@@ -31257,10 +31260,16 @@
    null,
    null,
    "2026-12-29"
+  ],
+  "tt5140878": [
+   6.5,
+   71,
+   62,
+   "2026-12-29"
   ]
  },
  "pushed_h": {
-  "gs": "5157695bc3d6",
+  "gs": "99f20bd83dda",
   "quiz_pool.json": "a2de4df47a53",
   "fact.png": "84ebea26612d",
   "sexed.json": "2a99b7ebadad",
@@ -59518,6 +59527,23 @@
    ],
    "ov": "У місті, де вулиці поділені між наркоторговцями, поліція намагається відбити кожен метр у дилерів. 24 години з життя новачка Джека Хойса виявилися не найпростішими. Під керівництвом Харріса, досвідченого поліцейського, ч",
    "poster": "https://image.tmdb.org/t/p/w500/rYeK3RPsJAfUFwmaIcmUk4EuP30.jpg"
+  },
+  "m833339": {
+   "title": "Не говори зі злом",
+   "year": "2022",
+   "rating": 6.7,
+   "genres": [
+    "Жахи",
+    "Трилер",
+    "Драма"
+   ],
+   "g": [
+    27,
+    53,
+    18
+   ],
+   "ov": "Під час відпустки в Італії молода сім'я знайомиться із приємною парою з німою дитиною. Через кілька місяців вони отримують несподіване запрошення відвідати заміський будинок. Вихідні перетворюються на справжній кошмар, к",
+   "poster": "https://image.tmdb.org/t/p/w500/yFADpdrAgasgYht2hcNnETdkZ52.jpg"
   }
  },
  "cofid_pushed": "07.12.2026",
@@ -59662,7 +59688,7 @@
  "silpo_snap": "2026-12-23",
  "live_day": "2026-12-29",
  "silpo_week": "2026-52",
- "sbm_at": 1798556775.947964,
+ "sbm_at": 1798557068.529775,
  "sbm_hist": [
   [
    "12:30",
@@ -63435,14 +63461,14 @@
    ]
   },
   "🍿 Кіно: пули": {
-   "t": "29.12 17:07",
-   "ts": 1798556835,
+   "t": "29.12 17:13",
+   "ts": 1798557186,
    "ok": true,
-   "d": 52.6,
+   "d": 114.6,
    "l": [
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
-    "Кіно: пул «comedy» — 25 кандидатів"
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_2231'}",
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_2220'}",
+    "Кіно: пул «horror» — 25 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
@@ -64104,7 +64130,7 @@
   "drama": "2026-12-29T16:56:01.262827+02:00",
   "thriller": "2026-12-29T17:00:59.895878+02:00",
   "comedy": "2026-12-29T17:06:12.935205+02:00",
-  "horror": "2026-12-29T05:06:02.829215+02:00",
+  "horror": "2026-12-29T17:11:04.839784+02:00",
   "scifi": "2026-12-29T05:31:03.368144+02:00",
   "romance": "2026-12-29T05:51:07.255051+02:00",
   "series": "2026-12-29T06:26:00.011834+02:00",
@@ -64130,21 +64156,21 @@
   "n": {},
   "req": {
    "gtr_build": 7,
-   "kino_pool_refresh": 29
+   "kino_pool_refresh": 36
   },
   "ok": {
    "gtr_build|gemini-4-hydrogen": 1,
    "gtr_build|gemini-flash-latest": 1,
    "kino_pool_refresh|gemma-4-26b-a4b-it": 1,
-   "kino_pool_refresh|gemini-flash-lite-latest": 1
+   "kino_pool_refresh|gemini-flash-lite-latest": 2
   },
   "err": [
-   "kino_pool_refresh|gemma-4-26b-a4b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "kino_pool_refresh|gemma-4-31b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "kino_pool_refresh|gemma-4-31b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "kino_pool_refresh|gemma-4-31b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a"
+   "kino_pool_refresh|gemma-4-26b-a4b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a"
   ],
   "q429": {
    "Nz9lkQ:gemini-3.8-flash": 0,
