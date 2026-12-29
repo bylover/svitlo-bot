@@ -792,7 +792,7 @@
   "t250670",
   "t61662"
  ],
- "gh_beat": "2026-12-29T04:56:13.739443+02:00",
+ "gh_beat": "2026-12-29T05:01:19.752103+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -866,7 +866,7 @@
    ]
   ]
  },
- "fact_png": "2026-12-29 04|10|2026-12-28T00:01:11+02:00",
+ "fact_png": "2026-12-29 05|10|2026-12-28T00:01:11+02:00",
  "fact_day": {
   "total": "0 хв",
   "list": []
@@ -3154,8 +3154,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "29.12 04:57",
-   "ts": 1798513029,
+   "at": "29.12 05:02",
+   "ts": 1798513323,
    "ok": true,
    "note": ""
   },
@@ -3280,20 +3280,20 @@
    "note": ""
   },
   "smm-інструменти": {
-   "at": "29.12 04:56",
-   "ts": 1798512987,
+   "at": "29.12 05:01",
+   "ts": 1798513285,
    "ok": true,
    "note": ""
   },
   "найкращі аромати й догляд": {
-   "at": "29.12 04:56",
-   "ts": 1798512988,
+   "at": "29.12 05:01",
+   "ts": 1798513286,
    "ok": true,
    "note": ""
   },
   "аромати": {
-   "at": "29.12 04:56",
-   "ts": 1798512987,
+   "at": "29.12 05:01",
+   "ts": 1798513285,
    "ok": true,
    "note": ""
   },
@@ -30384,12 +30384,42 @@
    71,
    null,
    "2026-12-29"
+  ],
+  "tt7362036": [
+   7.8,
+   86,
+   63,
+   "2026-12-29"
+  ],
+  "tt1440292": [
+   7.3,
+   88,
+   76,
+   "2026-12-29"
+  ],
+  "tt1232831": [
+   7.2,
+   null,
+   null,
+   "2026-12-29"
+  ],
+  "tt1560139": [
+   7.5,
+   88,
+   70,
+   "2026-12-29"
+  ],
+  "tt0237539": [
+   7.3,
+   70,
+   68,
+   "2026-12-29"
   ]
  },
  "pushed_h": {
-  "gs": "72415232f180",
+  "gs": "ceb23635e919",
   "quiz_pool.json": "ae0343842675",
-  "fact.png": "a542caa3f406",
+  "fact.png": "673169e4032c",
   "sexed.json": "2a99b7ebadad",
   "health.json": "f5a0682627fd",
   "silpo/1ed43e73-051b-6842-a111-a5ad042eb496@dl.json": "36054c4df575",
@@ -38984,7 +39014,7 @@
     14
    ],
    "ov": "In the early 70s, aspiring actor Om Prakash Makhija, and a famous starlet Shantipriya, are murdered. Thirty years later, his reincarnation Om Kapoor sets out to discover the mystery of their demise.",
-   "poster": "https://image.tmdb.org/t/p/w500/lANy9BSU5ZkUkJdMZMJkZceX2Ux.jpg"
+   "poster": "https://image.tmdb.org/t/p/w500/zWqSdmDaWWfkcIXb4KcTdPFh1R.jpg"
   },
   "m1290418": {
    "title": "Цикл",
@@ -58578,6 +58608,23 @@
    ],
    "ov": "Провівши майже все життя за гратами, гангстер Ґел Доув вирішив відійти від справ і разом з улюбленою дружиною оселився в Іспанії. Але одного дня, коли Ґел сидів на сонечку і потягував пиво, до нього з’явився незваний гіс",
    "poster": "https://image.tmdb.org/t/p/w500/xTfCZTzhgHNAR1pf5D49WH4buI5.jpg"
+  },
+  "m13318": {
+   "title": "Клопітливий чоловік",
+   "year": "2006",
+   "rating": 7.2,
+   "genres": [
+    "Комедія",
+    "Драма",
+    "Фентезі"
+   ],
+   "g": [
+    35,
+    18,
+    14
+   ],
+   "ov": "оловний герой, молодий кучерявий самогубець з непристойно витріщеними очима, потрапляє з-під коліс електрички прямо в інший затишний світ. Чистий і охайний рай відрізняється від життя ось чим - в офісах тут пригощають пе",
+   "poster": "https://image.tmdb.org/t/p/w500/d5AMxN0rka9de4rlqul4KhCYjzU.jpg"
   }
  },
  "cofid_pushed": "07.12.2026",
@@ -58722,7 +58769,7 @@
  "silpo_snap": "2026-12-23",
  "live_day": "2026-12-29",
  "silpo_week": "2026-52",
- "sbm_at": 1798512978.6476321,
+ "sbm_at": 1798513282.482135,
  "sbm_hist": [
   [
    "12:30",
@@ -62262,7 +62309,7 @@
  "nmt_last": 1798512067.1863604,
  "kino_v": 2,
  "yt_v": 4,
- "toycat_last": 1798511919.6500392,
+ "toycat_last": 1798513284.1840112,
  "toy_la": {
   "dildo": 1796981966.4757893,
   "kegel": 1796880357.7562332,
@@ -62495,12 +62542,14 @@
    ]
   },
   "🍿 Кіно: пули": {
-   "t": "29.12 04:57",
-   "ts": 1798513029,
+   "t": "29.12 05:02",
+   "ts": 1798513323,
    "ok": true,
-   "d": 40.6,
+   "d": 37.5,
    "l": [
-    "Кіно: пул «thriller» — 25 кандидатів"
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
+    "Кіно: пул «comedy» — 25 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
@@ -63160,7 +63209,7 @@
   "mix": "2026-12-29T04:46:01.840633+02:00",
   "drama": "2026-12-29T04:51:20.071371+02:00",
   "thriller": "2026-12-29T04:56:13.799713+02:00",
-  "comedy": "2026-12-28T16:56:09.120472+02:00",
+  "comedy": "2026-12-29T05:01:19.824103+02:00",
   "horror": "2026-12-28T17:01:35.876938+02:00",
   "scifi": "2026-12-28T17:26:03.769945+02:00",
   "romance": "2026-12-28T17:46:00.112803+02:00",
@@ -63191,7 +63240,7 @@
    "ideas_build": 12,
    "gtr_build": 20,
    "quiz_refresh": 3,
-   "kino_pool_refresh": 37,
+   "kino_pool_refresh": 38,
    "en_live_fill": 12,
    "sexed_refresh": 1
   },
@@ -63200,7 +63249,7 @@
    "gtr_build|gemini-4-hydrogen": 3,
    "gtr_build|gemini-flash-lite-latest": 3,
    "quiz_refresh|gemini-flash-lite-latest": 3,
-   "kino_pool_refresh|gemini-flash-lite-latest": 22,
+   "kino_pool_refresh|gemini-flash-lite-latest": 23,
    "en_live_fill|gemini-flash-lite-latest": 2,
    "sexed_refresh|gemini-4-hydrogen": 1
   },
