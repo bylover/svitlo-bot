@@ -6506,6 +6506,97 @@
      57
     ]
    ]
+  },
+  {
+   "t": "29.12 06:38",
+   "run": "52449866824",
+   "ev": "workflow_dispatch",
+   "sec": 142,
+   "ok": true,
+   "heavy": [
+    [
+     "youtube для вас",
+     0
+    ],
+    [
+     "режисери",
+     0
+    ],
+    [
+     "smm-інструменти",
+     0
+    ],
+    [
+     "аромати",
+     0
+    ],
+    [
+     "найкращі аромати й догляд",
+     1
+    ],
+    [
+     "кіно, пули",
+     130
+    ]
+   ],
+   "hot": {
+    "kino_pool_refresh": 128,
+    "_fetch_deadline": 124,
+    "http_json": 122,
+    "_gemini_core": 108,
+    "review_summaries": 108,
+    "gemini": 108,
+    "kino_page": 16,
+    "telegraph_page": 16,
+    "_telegraph_core": 16
+   },
+   "self": {
+    "_fetch_deadline": 124,
+    "_gemini_core": 8,
+    "_telegraph_core": 8
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     10
+    ],
+    [
+     "heavy:youtube для вас",
+     10
+    ],
+    [
+     "heavy:режисери",
+     10
+    ],
+    [
+     "heavy:smm-інструменти",
+     10
+    ],
+    [
+     "heavy:аромати",
+     10
+    ],
+    [
+     "heavy:найкращі аромати й догляд",
+     10
+    ],
+    [
+     "heavy:кіно, пули",
+     10
+    ],
+    [
+     "tail",
+     140
+    ],
+    [
+     "save",
+     140
+    ]
+   ]
   }
  ],
  "hangs": [
