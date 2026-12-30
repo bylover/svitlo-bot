@@ -794,7 +794,7 @@
   "t250670",
   "t61662"
  ],
- "gh_beat": "2026-12-30T05:05:57.047303+02:00",
+ "gh_beat": "2026-12-30T05:10:58.646311+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3134,8 +3134,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "30.12 05:06",
-   "ts": 1798599968,
+   "at": "30.12 05:11",
+   "ts": 1798600308,
    "ok": true,
    "note": ""
   },
@@ -3266,8 +3266,8 @@
    "note": ""
   },
   "найкращі аромати й догляд": {
-   "at": "30.12 05:06",
-   "ts": 1798599968,
+   "at": "30.12 05:11",
+   "ts": 1798600267,
    "ok": true,
    "note": ""
   },
@@ -30876,10 +30876,22 @@
    null,
    null,
    "2026-12-30"
+  ],
+  "tt8108202": [
+   7.5,
+   75,
+   null,
+   "2026-12-30"
+  ],
+  "tt0248845": [
+   7.7,
+   93,
+   85,
+   "2026-12-30"
   ]
  },
  "pushed_h": {
-  "gs": "fb489ea98f9b",
+  "gs": "73dac5d1dc55",
   "quiz_pool.json": "f8f0050f863b",
   "fact.png": "ff851b649ef7",
   "sexed.json": "e01d87c390ac",
@@ -59218,6 +59230,23 @@
    ],
    "ov": "Яскрава і навіжена вдова Діана забирає з інтернату сина-підлітка і повна рішучості почати нове життя.",
    "poster": "https://image.tmdb.org/t/p/w500/60nOETzezKygjJpWmXCgBLE0aCy.jpg"
+  },
+  "m13403": {
+   "title": "Hedwig and the Angry Inch",
+   "year": "2001",
+   "rating": 7.7,
+   "genres": [
+    "Комедія",
+    "Музика",
+    "Драма"
+   ],
+   "g": [
+    35,
+    10402,
+    18
+   ],
+   "ov": "Гендерно-квір-панк-рок співачка зі Східного Берліну, яка подорожує США зі своїм гуртом, розповідає історію свого життя та переслідує колишнього коханця/товариша по групі, який вкрав її пісні.",
+   "poster": "https://image.tmdb.org/t/p/w500/jafIFAW8sHQkzWPGoMDR4892dFI.jpg"
   }
  },
  "cofid_pushed": "07.12.2026",
@@ -59363,7 +59392,7 @@
  "silpo_snap": "2026-12-23",
  "live_day": "2026-12-30",
  "silpo_week": "2026-52",
- "sbm_at": 1798599961.230234,
+ "sbm_at": 1798600262.4883215,
  "sbm_hist": [
   [
    "12:30",
@@ -62900,10 +62929,10 @@
  "aro_sub_s": 5,
  "aro_sub_k": 4,
  "jobs_last": 1798594887.5401657,
- "nmt_last": 1798598480.2838788,
+ "nmt_last": 1798600263.0038695,
  "kino_v": 2,
  "yt_v": 4,
- "toycat_last": 1798598771.2199101,
+ "toycat_last": 1798600266.4228506,
  "toy_la": {
   "dildo": 1796981966.4757893,
   "kegel": 1796880357.7562332,
@@ -63136,12 +63165,14 @@
    ]
   },
   "🍿 Кіно: пули": {
-   "t": "30.12 05:01",
-   "ts": 1798599713,
+   "t": "30.12 05:11",
+   "ts": 1798600308,
    "ok": true,
-   "d": 41.9,
+   "d": 40.1,
    "l": [
-    "Кіно: пул «thriller» — 25 кандидатів"
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
+    "Кіно: пул «comedy» — 25 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
@@ -63830,7 +63861,7 @@
   "mix": "2026-12-30T04:51:01.518097+02:00",
   "drama": "2026-12-30T04:56:10.314281+02:00",
   "thriller": "2026-12-30T05:01:02.204218+02:00",
-  "comedy": "2026-12-29T17:06:12.935205+02:00",
+  "comedy": "2026-12-30T05:10:58.825124+02:00",
   "horror": "2026-12-29T17:11:04.839784+02:00",
   "scifi": "2026-12-29T17:41:13.337721+02:00",
   "romance": "2026-12-29T17:55:57.774473+02:00",
@@ -63857,7 +63888,7 @@
   "n": {},
   "req": {
    "gtr_build": 23,
-   "kino_pool_refresh": 63,
+   "kino_pool_refresh": 64,
    "quiz_refresh": 16,
    "en_live_fill": 14,
    "sexed_refresh": 3
@@ -63866,7 +63897,7 @@
    "gtr_build|gemini-4-hydrogen": 3,
    "gtr_build|gemini-flash-latest": 1,
    "kino_pool_refresh|gemma-4-26b-a4b-it": 1,
-   "kino_pool_refresh|gemini-flash-lite-latest": 20,
+   "kino_pool_refresh|gemini-flash-lite-latest": 21,
    "quiz_refresh|gemini-flash-lite-latest": 2,
    "gtr_build|gemini-flash-lite-latest": 2,
    "en_live_fill|gemini-flash-lite-latest": 2,
