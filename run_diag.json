@@ -1,93 +1,6 @@
 {
  "runs": [
   {
-   "t": "30.12 17:12",
-   "run": "52777634082",
-   "ev": "workflow_dispatch",
-   "sec": 71,
-   "ok": true,
-   "heavy": [
-    [
-     "режисери",
-     0
-    ],
-    [
-     "smm-інструменти",
-     0
-    ],
-    [
-     "аромати",
-     0
-    ],
-    [
-     "найкращі аромати й догляд",
-     1
-    ],
-    [
-     "кіно, пули",
-     53
-    ]
-   ],
-   "hot": {
-    "kino_pool_refresh": 54,
-    "_fetch_deadline": 50,
-    "http_json": 44,
-    "_telegraph_core": 24,
-    "telegraph_page": 24,
-    "kino_page": 24,
-    "_gemini_core": 18,
-    "gemini": 18,
-    "review_summaries": 18,
-    "http_text": 6,
-    "channel_posts": 6,
-    "fill": 6,
-    "pick_titles": 6,
-    "kino_candidates": 6
-   },
-   "self": {
-    "_fetch_deadline": 50,
-    "_telegraph_core": 12
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     14
-    ],
-    [
-     "heavy:режисери",
-     14
-    ],
-    [
-     "heavy:smm-інструменти",
-     14
-    ],
-    [
-     "heavy:аромати",
-     15
-    ],
-    [
-     "heavy:найкращі аромати й догляд",
-     15
-    ],
-    [
-     "heavy:кіно, пули",
-     16
-    ],
-    [
-     "tail",
-     69
-    ],
-    [
-     "save",
-     69
-    ]
-   ]
-  },
-  {
    "t": "30.12 17:16",
    "run": "52778558266",
    "ev": "workflow_dispatch",
@@ -5388,6 +5301,80 @@
     [
      "save",
      101
+    ]
+   ]
+  },
+  {
+   "t": "30.12 20:47",
+   "run": "52816196654",
+   "ev": "workflow_dispatch",
+   "sec": 97,
+   "ok": true,
+   "heavy": [
+    [
+     "smm-інструменти",
+     0
+    ],
+    [
+     "аромати",
+     0
+    ],
+    [
+     "найкращі аромати й догляд",
+     1
+    ],
+    [
+     "кіно, пули",
+     81
+    ]
+   ],
+   "hot": {
+    "kino_pool_refresh": 80,
+    "kino_page": 64,
+    "_telegraph_core": 64,
+    "telegraph_page": 64,
+    "_fetch_deadline": 36,
+    "http_json": 34,
+    "_gemini_core": 10,
+    "review_summaries": 10,
+    "gemini": 10
+   },
+   "self": {
+    "_telegraph_core": 58,
+    "_fetch_deadline": 36
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     12
+    ],
+    [
+     "heavy:smm-інструменти",
+     12
+    ],
+    [
+     "heavy:аромати",
+     12
+    ],
+    [
+     "heavy:найкращі аромати й догляд",
+     12
+    ],
+    [
+     "heavy:кіно, пули",
+     12
+    ],
+    [
+     "tail",
+     94
+    ],
+    [
+     "save",
+     94
     ]
    ]
   }
