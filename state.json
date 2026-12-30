@@ -794,7 +794,7 @@
   "t250670",
   "t61662"
  ],
- "gh_beat": "2026-12-30T06:46:00.245747+02:00",
+ "gh_beat": "2026-12-30T06:51:10.932468+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3134,8 +3134,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "30.12 06:46",
-   "ts": 1798606008,
+   "at": "30.12 06:51",
+   "ts": 1798606313,
    "ok": true,
    "note": ""
   },
@@ -3266,14 +3266,14 @@
    "note": ""
   },
   "найкращі аромати й догляд": {
-   "at": "30.12 06:46",
-   "ts": 1798605970,
+   "at": "30.12 06:51",
+   "ts": 1798606282,
    "ok": true,
    "note": ""
   },
   "аромати": {
-   "at": "30.12 06:46",
-   "ts": 1798605968,
+   "at": "30.12 06:51",
+   "ts": 1798606280,
    "ok": true,
    "note": ""
   },
@@ -31014,10 +31014,22 @@
    83,
    null,
    "2026-12-30"
+  ],
+  "tt39219651": [
+   null,
+   null,
+   null,
+   "2026-12-30"
+  ],
+  "tt32243339": [
+   null,
+   null,
+   null,
+   "2026-12-30"
   ]
  },
  "pushed_h": {
-  "gs": "1bb9c09142be",
+  "gs": "d51d0fd9604c",
   "quiz_pool.json": "bf2f2918ca91",
   "fact.png": "76568309aeea",
   "sexed.json": "e01d87c390ac",
@@ -35014,11 +35026,13 @@
    "rating": 7.0,
    "genres": [
     "Бойовик",
-    "Комедія"
+    "Комедія",
+    "Фентезі"
    ],
    "g": [
     28,
-    35
+    35,
+    14
    ],
    "ov": "Коли Санта забуває про справжній дух Різдва, він опиняється в самому центрі жвавого торговельного центру, мешканці якого відчайдушно потребують його допомоги. Позбавлений своєї магії, він змушений шукати інший спосіб про",
    "poster": "https://image.tmdb.org/t/p/w500/lqA4eKr8IGW3EXhCDqOGcJAPD58.jpg"
@@ -57147,7 +57161,7 @@
   "m1260649": {
    "title": "Джуманджі: Велика втеча",
    "year": "2026",
-   "rating": 6.8,
+   "rating": 6.9,
    "genres": [
     "Пригоди",
     "Комедія",
@@ -57165,7 +57179,7 @@
   "m1300926": {
    "title": "Angry Birds у кіно 3",
    "year": "2026",
-   "rating": 7.1,
+   "rating": 6.9,
    "genres": [
     "Пригоди",
     "Мультфільм",
@@ -59384,6 +59398,39 @@
    ],
    "ov": "Після випадкової зустрічі в театрі двоє чоловіків, Беніньйо і Марко, зустрічаються у приватній клініці, де працює Беніньйо. Лідія, дівчина Марка, тореадор за професією, впала в кому після нещасного випадку на кориді. Бен",
    "poster": "https://image.tmdb.org/t/p/w500/7E0ZukUMnSVHvGwHVBF1iOP86RE.jpg"
+  },
+  "m1600653": {
+   "title": "12 побачень до Різдва",
+   "year": "2026",
+   "rating": 5.2,
+   "genres": [
+    "Комедія",
+    "Мелодрама"
+   ],
+   "g": [
+    35,
+    10749
+   ],
+   "ov": "Крістін - успішна власниця магазину, котра присвятила бізнесу усю свою енергію, пожертвував особистим життям. За 12 тижнів до Різдва, вона вирішує сходити на марафон з 12-ти побачень, сподіваючись нарешті відшукати своє ",
+   "poster": "https://image.tmdb.org/t/p/w500/mKUaW7nn7EhK1EIjdR0UdrMVGyc.jpg"
+  },
+  "m1084728": {
+   "title": "Астерікс у Королівстві Нубії",
+   "year": "2026",
+   "rating": 6.0,
+   "genres": [
+    "Мультфільм",
+    "Пригоди",
+    "Комедія"
+   ],
+   "g": [
+    16,
+    12,
+    35,
+    10751
+   ],
+   "ov": "Астерікс і Обелікс вирушають до Африки в пошуках легендарного насіння баобаба. Тільки їм під силу врятувати гальське село від страшного прокляття, що перетворює могутніх воїнів на неслухняних дітей.",
+   "poster": "https://image.tmdb.org/t/p/w500/ht0UWdKQ4S3NhPSf4lJUzdGr53S.jpg"
   }
  },
  "cofid_pushed": "07.12.2026",
@@ -59529,7 +59576,7 @@
  "silpo_snap": "2026-12-23",
  "live_day": "2026-12-30",
  "silpo_week": "2026-52",
- "sbm_at": 1798605964.8038235,
+ "sbm_at": 1798606274.2249384,
  "sbm_hist": [
   [
    "12:30",
@@ -60117,7 +60164,7 @@
   }
  },
  "sbm_grp": {},
- "net_at": 1798605363.303723,
+ "net_at": 1798606274.2249498,
  "net_asn": {
   "triolan": [
    "13188",
@@ -63271,10 +63318,10 @@
    ]
   },
   "🌐 Мережі провайдерів": {
-   "t": "30.12 06:36",
-   "ts": 1798605365,
+   "t": "30.12 06:51",
+   "ts": 1798606276,
    "ok": true,
-   "d": 2.0,
+   "d": 2.5,
    "l": [
     "Мережі: Triolan down (AS13188), SunNet ok (AS47889), Київстар ok (AS15895), Воля ok (AS25229), Ланет ok (AS39608), Датагруп ok (AS3326), Укртелеком ok (AS6849), Vodafone ok (AS21497), lifecell ok (AS34058)"
    ]
@@ -63302,12 +63349,14 @@
    ]
   },
   "🍿 Кіно: пули": {
-   "t": "30.12 06:46",
-   "ts": 1798606008,
+   "t": "30.12 06:51",
+   "ts": 1798606313,
    "ok": true,
-   "d": 38.8,
+   "d": 31.1,
    "l": [
-    "Кіно: пул «ua» — 25 кандидатів"
+    "Gemini gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAV",
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
+    "Кіно: пул «now» — 20 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
@@ -63688,10 +63737,10 @@
    ]
   },
   "🎾 Теніс": {
-   "t": "30.12 05:51",
-   "ts": 1798602674,
+   "t": "30.12 06:51",
+   "ts": 1798606280,
    "ok": true,
-   "d": 2.0,
+   "d": 1.6,
    "l": [
     "🎾 Теніс: матчів наших 0, рейтинги wta,atp"
    ]
@@ -63733,39 +63782,39 @@
  "net_good": {
   "Triolan": {
    "st": "down",
-   "at": "30.12 06:36"
+   "at": "30.12 06:51"
   },
   "SunNet": {
    "st": "ok",
-   "at": "30.12 06:36"
+   "at": "30.12 06:51"
   },
   "Київстар": {
    "st": "ok",
-   "at": "30.12 06:36"
+   "at": "30.12 06:51"
   },
   "Воля": {
    "st": "ok",
-   "at": "30.12 06:36"
+   "at": "30.12 06:51"
   },
   "Ланет": {
    "st": "ok",
-   "at": "30.12 06:36"
+   "at": "30.12 06:51"
   },
   "Датагруп": {
    "st": "ok",
-   "at": "30.12 06:36"
+   "at": "30.12 06:51"
   },
   "Укртелеком": {
    "st": "ok",
-   "at": "30.12 06:36"
+   "at": "30.12 06:51"
   },
   "Vodafone": {
    "st": "ok",
-   "at": "30.12 06:36"
+   "at": "30.12 06:51"
   },
   "lifecell": {
    "st": "ok",
-   "at": "30.12 06:36"
+   "at": "30.12 06:51"
   }
  },
  "gq_tr_off": 1797091640.4635541,
@@ -64003,7 +64052,7 @@
   "romance": "2026-12-30T05:56:00.442162+02:00",
   "series": "2026-12-30T06:31:13.311680+02:00",
   "ua": "2026-12-30T06:46:00.632639+02:00",
-  "now": "2026-12-29T18:45:58.444078+02:00",
+  "now": "2026-12-30T06:51:11.012154+02:00",
   "gems": "2026-12-29T18:51:07.976513+02:00",
   "ser_best": "2026-12-29T19:46:00.397969+02:00",
   "ser_gems": "2026-12-29T19:56:03.310331+02:00",
@@ -64026,7 +64075,7 @@
   },
   "req": {
    "gtr_build": 26,
-   "kino_pool_refresh": 80,
+   "kino_pool_refresh": 82,
    "quiz_refresh": 18,
    "en_live_fill": 14,
    "sexed_refresh": 3
@@ -64035,7 +64084,7 @@
    "gtr_build|gemini-4-hydrogen": 3,
    "gtr_build|gemini-flash-latest": 1,
    "kino_pool_refresh|gemma-4-26b-a4b-it": 2,
-   "kino_pool_refresh|gemini-flash-lite-latest": 25,
+   "kino_pool_refresh|gemini-flash-lite-latest": 26,
    "quiz_refresh|gemini-flash-lite-latest": 3,
    "gtr_build|gemini-flash-lite-latest": 3,
    "en_live_fill|gemini-flash-lite-latest": 2,
@@ -64043,12 +64092,12 @@
    "sexed_refresh|gemini-flash-lite-latest": 1
   },
   "err": [
-   "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "kino_pool_refresh|gemma-4-31b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "quiz_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "gtr_build|gemini-4-hydrogen: The read operation timed out",
-   "gtr_build|gemini-flash-latest: The read operation timed out"
+   "gtr_build|gemini-flash-latest: The read operation timed out",
+   "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a"
   ],
   "q429": {
    "Nz9lkQ:gemini-3.8-flash": 1,
@@ -64094,7 +64143,7 @@
  "gem_block_v": 3,
  "sbm_off_pushed": 1,
  "tn": {
-  "t": 1798602672.624443,
+  "t": 1798606279.1232016,
   "lk": {
    "d": "2026-12-30",
    "ok": {
