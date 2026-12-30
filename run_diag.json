@@ -1,93 +1,6 @@
 {
  "runs": [
   {
-   "t": "30.12 04:51",
-   "run": "52666065681",
-   "ev": "workflow_dispatch",
-   "sec": 42,
-   "ok": true,
-   "heavy": [
-    [
-     "youtube для вас",
-     0
-    ],
-    [
-     "режисери",
-     0
-    ],
-    [
-     "smm-інструменти",
-     0
-    ],
-    [
-     "аромати",
-     0
-    ],
-    [
-     "найкращі аромати й догляд",
-     1
-    ],
-    [
-     "кіно, пули",
-     27
-    ]
-   ],
-   "hot": {
-    "_fetch_deadline": 28,
-    "http_json": 26,
-    "kino_pool_refresh": 26,
-    "kino_page": 14,
-    "telegraph_page": 14,
-    "_telegraph_core": 14
-   },
-   "self": {
-    "_fetch_deadline": 28,
-    "_telegraph_core": 8
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     12
-    ],
-    [
-     "heavy:youtube для вас",
-     12
-    ],
-    [
-     "heavy:режисери",
-     12
-    ],
-    [
-     "heavy:smm-інструменти",
-     12
-    ],
-    [
-     "heavy:аромати",
-     12
-    ],
-    [
-     "heavy:найкращі аромати й догляд",
-     12
-    ],
-    [
-     "heavy:кіно, пули",
-     13
-    ],
-    [
-     "tail",
-     40
-    ],
-    [
-     "save",
-     40
-    ]
-   ]
-  },
-  {
    "t": "30.12 04:57",
    "run": "52666719491",
    "ev": "workflow_dispatch",
@@ -5949,6 +5862,112 @@
     [
      "save",
      41
+    ]
+   ]
+  },
+  {
+   "t": "30.12 08:11",
+   "run": "52692469154",
+   "ev": "workflow_dispatch",
+   "sec": 64,
+   "ok": true,
+   "heavy": [
+    [
+     "живий english",
+     0
+    ],
+    [
+     "кіно-категорії",
+     0
+    ],
+    [
+     "youtube для вас",
+     0
+    ],
+    [
+     "режисери",
+     0
+    ],
+    [
+     "smm-інструменти",
+     0
+    ],
+    [
+     "аромати",
+     0
+    ],
+    [
+     "найкращі аромати й догляд",
+     1
+    ],
+    [
+     "кіно, пули",
+     50
+    ]
+   ],
+   "hot": {
+    "kino_pool_refresh": 50,
+    "_fetch_deadline": 44,
+    "http_json": 42,
+    "kino_page": 28,
+    "_telegraph_core": 28,
+    "telegraph_page": 28,
+    "review_summaries": 14,
+    "_gemini_core": 14,
+    "gemini": 14
+   },
+   "self": {
+    "_fetch_deadline": 44,
+    "_telegraph_core": 16
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     11
+    ],
+    [
+     "heavy:живий english",
+     11
+    ],
+    [
+     "heavy:кіно-категорії",
+     11
+    ],
+    [
+     "heavy:youtube для вас",
+     11
+    ],
+    [
+     "heavy:режисери",
+     11
+    ],
+    [
+     "heavy:smm-інструменти",
+     11
+    ],
+    [
+     "heavy:аромати",
+     11
+    ],
+    [
+     "heavy:найкращі аромати й догляд",
+     11
+    ],
+    [
+     "heavy:кіно, пули",
+     11
+    ],
+    [
+     "tail",
+     61
+    ],
+    [
+     "save",
+     61
     ]
    ]
   }
