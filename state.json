@@ -794,7 +794,7 @@
   "t250670",
   "t61662"
  ],
- "gh_beat": "2026-12-30T18:56:19.846570+02:00",
+ "gh_beat": "2026-12-30T19:01:01.661931+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -823,7 +823,7 @@
   "сайт ДТЕК": false
  },
  "fact": {
-  "last": 3191,
+  "last": 3192,
   "events": [
    [
     "2026-12-30T02:47:08+02:00",
@@ -860,18 +860,22 @@
    [
     "2026-12-30T18:40:44+02:00",
     "off"
+   ],
+   [
+    "2026-12-30T18:57:28+02:00",
+    "on"
    ]
   ]
  },
- "fact_png": "2026-12-30 18|9|2026-12-30T18:40:44+02:00",
+ "fact_png": "2026-12-30 19|10|2026-12-30T18:57:28+02:00",
  "fact_day": {
-  "total": "1 год 6 хв",
+  "total": "1 год 17 хв",
   "list": [
    "02:47–02:47 · 0 хв",
    "02:51–02:52 · 1 хв",
    "16:28–17:27 · 59 хв",
    "18:11–18:12 · 1 хв",
-   "18:40–18:46 · 5 хв"
+   "18:40–18:57 · 17 хв"
   ]
  },
  "mo_sent": {
@@ -3163,8 +3167,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "30.12 18:51",
-   "ts": 1798649469,
+   "at": "30.12 19:01",
+   "ts": 1798650110,
    "ok": true,
    "note": ""
   },
@@ -3289,20 +3293,20 @@
    "note": ""
   },
   "smm-інструменти": {
-   "at": "30.12 18:51",
-   "ts": 1798649468,
+   "at": "30.12 19:01",
+   "ts": 1798650069,
    "ok": true,
    "note": ""
   },
   "найкращі аромати й догляд": {
-   "at": "30.12 18:51",
-   "ts": 1798649469,
+   "at": "30.12 19:01",
+   "ts": 1798650071,
    "ok": true,
    "note": ""
   },
   "аромати": {
-   "at": "30.12 18:51",
-   "ts": 1798649468,
+   "at": "30.12 19:01",
+   "ts": 1798650069,
    "ok": true,
    "note": ""
   },
@@ -31300,9 +31304,9 @@
   ]
  },
  "pushed_h": {
-  "gs": "3c3816a68f04",
+  "gs": "0b9048024eb9",
   "quiz_pool.json": "8a329a49abc2",
-  "fact.png": "f2c9d807a960",
+  "fact.png": "d9f0441177cb",
   "sexed.json": "e01d87c390ac",
   "health.json": "f5a0682627fd",
   "silpo/1ed43e73-051b-6842-a111-a5ad042eb496@dl.json": "36054c4df575",
@@ -35297,13 +35301,11 @@
    "rating": 7.0,
    "genres": [
     "Бойовик",
-    "Комедія",
-    "Фентезі"
+    "Комедія"
    ],
    "g": [
     28,
-    35,
-    14
+    35
    ],
    "ov": "Коли Санта забуває про справжній дух Різдва, він опиняється в самому центрі жвавого торговельного центру, мешканці якого відчайдушно потребують його допомоги. Позбавлений своєї магії, він змушений шукати інший спосіб про",
    "poster": "https://image.tmdb.org/t/p/w500/lqA4eKr8IGW3EXhCDqOGcJAPD58.jpg"
@@ -42565,7 +42567,7 @@
   "m1400336": {
    "title": "Знайомство з Факерами 3",
    "year": "2026",
-   "rating": 6.9,
+   "rating": 6.8,
    "genres": [
     "Комедія",
     "Мелодрама"
@@ -49648,7 +49650,7 @@
   "m1391239": {
    "title": "Дебют",
    "year": "2026",
-   "rating": 7.2,
+   "rating": 7.3,
    "genres": [
     "Музика",
     "Комедія",
@@ -59673,7 +59675,7 @@
   "m1600653": {
    "title": "12 побачень до Різдва",
    "year": "2026",
-   "rating": 5.2,
+   "rating": 5.4,
    "genres": [
     "Комедія",
     "Мелодрама"
@@ -59930,7 +59932,7 @@
  "silpo_snap": "2026-12-23",
  "live_day": "2026-12-30",
  "silpo_week": "2026-52",
- "sbm_at": 1798649784.896578,
+ "sbm_at": 1798650065.626254,
  "sbm_hist": [
   [
    "12:30",
@@ -63705,12 +63707,14 @@
    ]
   },
   "🍿 Кіно: пули": {
-   "t": "30.12 18:47",
-   "ts": 1798649221,
+   "t": "30.12 19:01",
+   "ts": 1798650110,
    "ok": true,
-   "d": 36.7,
+   "d": 39.6,
    "l": [
-    "Кіно: пул «ua» — 25 кандидатів"
+    "Gemini gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAV",
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
+    "Кіно: пул «now» — 20 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
@@ -64407,7 +64411,7 @@
   "romance": "2026-12-30T17:56:16.431684+02:00",
   "series": "2026-12-30T18:36:00.421875+02:00",
   "ua": "2026-12-30T18:46:09.896326+02:00",
-  "now": "2026-12-30T06:51:11.012154+02:00",
+  "now": "2026-12-30T19:01:01.835369+02:00",
   "gems": "2026-12-30T06:55:59.625981+02:00",
   "ser_best": "2026-12-30T07:51:03.192636+02:00",
   "ser_gems": "2026-12-30T08:01:14.771572+02:00",
@@ -64428,23 +64432,23 @@
   "n": {},
   "req": {
    "gtr_build": 15,
-   "kino_pool_refresh": 23,
+   "kino_pool_refresh": 25,
    "quiz_refresh": 11,
    "?": 10
   },
   "ok": {
    "gtr_build|gemini-4-hydrogen": 1,
    "gtr_build|gemini-flash-lite-latest": 1,
-   "kino_pool_refresh|gemini-flash-lite-latest": 8,
+   "kino_pool_refresh|gemini-flash-lite-latest": 9,
    "?|gemini-flash-lite-latest": 1
   },
   "err": [
-   "gtr_build|gemini-4-hydrogen: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "gtr_build|gemini-4-hydrogen: The read operation timed out",
    "gtr_build|gemini-flash-latest: The read operation timed out",
    "gtr_build|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "gtr_build|gemini-flash-lite-latest: The read operation timed out",
-   "gtr_build|gemma-4-31b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a"
+   "gtr_build|gemma-4-31b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a"
   ],
   "q429": {
    "Nz9lkQ:gemini-3.8-flash": 0,
@@ -64458,7 +64462,7 @@
    "Nz9lkQ:gemini-flash-latest": 0
   },
   "t": {
-   "kino_pool_refresh": 9,
+   "kino_pool_refresh": 10,
    "quiz_refresh": 1
   }
  },
