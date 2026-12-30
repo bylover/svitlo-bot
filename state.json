@@ -794,7 +794,7 @@
   "t250670",
   "t61662"
  ],
- "gh_beat": "2026-12-31T01:01:01.310801+02:00",
+ "gh_beat": "2026-12-31T01:06:14.549482+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3306,8 +3306,8 @@
    "note": ""
   },
   "🔥 Тренди Google": {
-   "at": "30.12 22:03",
-   "ts": 1798661009,
+   "at": "31.12 01:08",
+   "ts": 1798672122,
    "ok": true,
    "note": "10 у RSS"
   },
@@ -30907,7 +30907,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "69c512e3ccd5",
+  "gs": "2eb174650b04",
   "quiz_pool.json": "8a329a49abc2",
   "fact.png": "93a131fe3ff4",
   "sexed.json": "e01d87c390ac",
@@ -59568,7 +59568,7 @@
  "silpo_snap": "2026-12-30",
  "live_day": "2026-12-31",
  "silpo_week": "2026-52",
- "sbm_at": 1798671664.3595498,
+ "sbm_at": 1798671977.3840163,
  "sbm_hist": [
   [
    "12:30",
@@ -60156,7 +60156,7 @@
   }
  },
  "sbm_grp": {},
- "net_at": 1798671080.90572,
+ "net_at": 1798671977.3840268,
  "net_asn": {
   "triolan": [
    "13188",
@@ -63250,7 +63250,7 @@
   "UCN-ayQFoafqrEEc884ucqfQ": "2026-12-28"
  },
  "fest_fail": 1798642272.275847,
- "gtr_at": 1798660871.5593367,
+ "gtr_at": 1798671979.3241096,
  "gq_at": 1798648880.6531942,
  "ideas_at": {
   "wife": 1798288902.2689142,
@@ -63310,10 +63310,10 @@
    ]
   },
   "🌐 Мережі провайдерів": {
-   "t": "31.12 00:51",
-   "ts": 1798671083,
+   "t": "31.12 01:06",
+   "ts": 1798671979,
    "ok": true,
-   "d": 2.4,
+   "d": 1.9,
    "l": [
     "Мережі: Triolan ok (AS13188), SunNet ok (AS47889), Київстар ok (AS15895), Воля ok (AS25229), Ланет ok (AS39608), Датагруп ok (AS3326), Укртелеком ok (AS6849), Vodafone ok (AS21497), lifecell ok (AS34058)"
    ]
@@ -63570,14 +63570,14 @@
    ]
   },
   "🔎 Тренди Google": {
-   "t": "30.12 22:03",
-   "ts": 1798661009,
+   "t": "31.12 01:08",
+   "ts": 1798672122,
    "ok": true,
-   "d": 138.1,
+   "d": 142.8,
    "l": [
-    "Gemini gemini-flash-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILAB",
+    "Gemini gemini-4-hydrogen: The read operation timed out",
     "Gemini gemini-flash-latest: The read operation timed out",
-    "🔥 Тренди Google: у RSS 10, нових 9 · за тиждень 426 · в архіві 1444 · сфера від ШІ 1444, за словами 0"
+    "🔥 Тренди Google: у RSS 10, нових 6 · за тиждень 431 · в архіві 1450 · сфера від ШІ 1444, за словами 6"
    ]
   },
   "🧵 Threads UA": {
@@ -63776,39 +63776,39 @@
  "net_good": {
   "Triolan": {
    "st": "ok",
-   "at": "31.12 00:51"
+   "at": "31.12 01:06"
   },
   "SunNet": {
    "st": "ok",
-   "at": "31.12 00:51"
+   "at": "31.12 01:06"
   },
   "Київстар": {
    "st": "ok",
-   "at": "31.12 00:51"
+   "at": "31.12 01:06"
   },
   "Воля": {
    "st": "ok",
-   "at": "31.12 00:51"
+   "at": "31.12 01:06"
   },
   "Ланет": {
    "st": "ok",
-   "at": "31.12 00:51"
+   "at": "31.12 01:06"
   },
   "Датагруп": {
    "st": "ok",
-   "at": "31.12 00:51"
+   "at": "31.12 01:06"
   },
   "Укртелеком": {
    "st": "ok",
-   "at": "31.12 00:51"
+   "at": "31.12 01:06"
   },
   "Vodafone": {
    "st": "ok",
-   "at": "31.12 00:51"
+   "at": "31.12 01:06"
   },
   "lifecell": {
    "st": "ok",
-   "at": "31.12 00:51"
+   "at": "31.12 01:06"
   }
  },
  "gq_tr_off": 1797091640.4635541,
@@ -64093,7 +64093,7 @@
   "day": "2026-12-30",
   "n": {},
   "req": {
-   "gtr_build": 22,
+   "gtr_build": 26,
    "kino_pool_refresh": 59,
    "quiz_refresh": 11,
    "?": 10,
@@ -64101,19 +64101,19 @@
   },
   "ok": {
    "gtr_build|gemini-4-hydrogen": 1,
-   "gtr_build|gemini-flash-lite-latest": 2,
+   "gtr_build|gemini-flash-lite-latest": 3,
    "kino_pool_refresh|gemini-flash-lite-latest": 18,
    "?|gemini-flash-lite-latest": 1,
    "kino_pool_refresh|gemma-4-26b-a4b-it": 1,
    "en_live_fill|gemini-flash-lite-latest": 1
   },
   "err": [
-   "gtr_build|gemini-4-hydrogen: The read operation timed out",
-   "gtr_build|gemini-flash-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "gtr_build|gemini-flash-latest: The read operation timed out",
    "en_live_fill|gemini-3.8-flash: The read operation timed out",
    "en_live_fill|gemini-4-hydrogen: The read operation timed out",
-   "en_live_fill|gemini-flash-latest: The read operation timed out"
+   "en_live_fill|gemini-flash-latest: The read operation timed out",
+   "gtr_build|gemini-3.8-flash: The read operation timed out",
+   "gtr_build|gemini-4-hydrogen: The read operation timed out",
+   "gtr_build|gemini-flash-latest: The read operation timed out"
   ],
   "q429": {
    "Nz9lkQ:gemini-3.8-flash": 0,
