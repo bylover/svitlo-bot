@@ -794,7 +794,7 @@
   "t250670",
   "t61662"
  ],
- "gh_beat": "2026-12-30T21:55:59.837026+02:00",
+ "gh_beat": "2026-12-30T22:01:08.450126+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -867,7 +867,7 @@
    ]
   ]
  },
- "fact_png": "2026-12-30 21|10|2026-12-30T18:57:28+02:00",
+ "fact_png": "2026-12-30 22|10|2026-12-30T18:57:28+02:00",
  "fact_day": {
   "total": "1 год 17 хв",
   "list": [
@@ -3320,8 +3320,8 @@
    "note": ""
   },
   "🔥 Тренди Google": {
-   "at": "30.12 18:59",
-   "ts": 1798649949,
+   "at": "30.12 22:03",
+   "ts": 1798661009,
    "ok": true,
    "note": "10 у RSS"
   },
@@ -31375,9 +31375,9 @@
   ]
  },
  "pushed_h": {
-  "gs": "9b7a6af29841",
+  "gs": "96d2e2fc20d3",
   "quiz_pool.json": "8a329a49abc2",
-  "fact.png": "9dc1d901ae43",
+  "fact.png": "0af0bd14672b",
   "sexed.json": "e01d87c390ac",
   "health.json": "f5a0682627fd",
   "silpo/1ed43e73-051b-6842-a111-a5ad042eb496@dl.json": "36054c4df575",
@@ -60036,7 +60036,7 @@
  "silpo_snap": "2026-12-30",
  "live_day": "2026-12-30",
  "silpo_week": "2026-52",
- "sbm_at": 1798660562.8769372,
+ "sbm_at": 1798660871.5592942,
  "sbm_hist": [
   [
    "12:30",
@@ -63720,7 +63720,7 @@
   "UCN-ayQFoafqrEEc884ucqfQ": "2026-12-28"
  },
  "fest_fail": 1798642272.275847,
- "gtr_at": 1798649787.4462204,
+ "gtr_at": 1798660871.5593367,
  "gq_at": 1798648880.6531942,
  "ideas_at": {
   "wife": 1798288902.2689142,
@@ -64039,14 +64039,14 @@
    ]
   },
   "🔎 Тренди Google": {
-   "t": "30.12 18:59",
-   "ts": 1798649949,
+   "t": "30.12 22:03",
+   "ts": 1798661009,
    "ok": true,
-   "d": 162.0,
+   "d": 138.1,
    "l": [
-    "Gemini gemini-flash-lite-latest: The read operation timed out",
-    "Gemini gemma-4-31b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n ",
-    "🔥 Тренди Google: у RSS 10, нових 3 · за тиждень 421 · в архіві 1435 · сфера від ШІ 1426, за словами 9"
+    "Gemini gemini-flash-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILAB",
+    "Gemini gemini-flash-latest: The read operation timed out",
+    "🔥 Тренди Google: у RSS 10, нових 9 · за тиждень 426 · в архіві 1444 · сфера від ШІ 1444, за словами 0"
    ]
   },
   "🧵 Threads UA": {
@@ -64535,25 +64535,25 @@
   "day": "2026-12-30",
   "n": {},
   "req": {
-   "gtr_build": 15,
+   "gtr_build": 22,
    "kino_pool_refresh": 59,
    "quiz_refresh": 11,
    "?": 10
   },
   "ok": {
    "gtr_build|gemini-4-hydrogen": 1,
-   "gtr_build|gemini-flash-lite-latest": 1,
+   "gtr_build|gemini-flash-lite-latest": 2,
    "kino_pool_refresh|gemini-flash-lite-latest": 18,
    "?|gemini-flash-lite-latest": 1,
    "kino_pool_refresh|gemma-4-26b-a4b-it": 1
   },
   "err": [
-   "kino_pool_refresh|gemma-4-26b-a4b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "kino_pool_refresh|gemma-4-31b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "kino_pool_refresh|gemma-4-31b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "kino_pool_refresh|gemma-4-26b-a4b-it: The read operation timed out"
+   "gtr_build|gemini-3.8-flash: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "gtr_build|gemini-3.8-flash: The read operation timed out",
+   "gtr_build|gemini-4-hydrogen: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "gtr_build|gemini-4-hydrogen: The read operation timed out",
+   "gtr_build|gemini-flash-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "gtr_build|gemini-flash-latest: The read operation timed out"
   ],
   "q429": {
    "Nz9lkQ:gemini-3.8-flash": 0,
