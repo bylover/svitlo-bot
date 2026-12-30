@@ -794,7 +794,7 @@
   "t250670",
   "t61662"
  ],
- "gh_beat": "2026-12-30T19:01:01.661931+02:00",
+ "gh_beat": "2026-12-30T19:06:16.778246+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3167,8 +3167,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "30.12 19:01",
-   "ts": 1798650110,
+   "at": "30.12 19:09",
+   "ts": 1798650568,
    "ok": true,
    "note": ""
   },
@@ -3299,14 +3299,14 @@
    "note": ""
   },
   "найкращі аромати й догляд": {
-   "at": "30.12 19:01",
-   "ts": 1798650071,
+   "at": "30.12 19:06",
+   "ts": 1798650388,
    "ok": true,
    "note": ""
   },
   "аромати": {
-   "at": "30.12 19:01",
-   "ts": 1798650069,
+   "at": "30.12 19:06",
+   "ts": 1798650387,
    "ok": true,
    "note": ""
   },
@@ -31304,7 +31304,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "0b9048024eb9",
+  "gs": "fd9a0c209787",
   "quiz_pool.json": "8a329a49abc2",
   "fact.png": "d9f0441177cb",
   "sexed.json": "e01d87c390ac",
@@ -59932,7 +59932,7 @@
  "silpo_snap": "2026-12-23",
  "live_day": "2026-12-30",
  "silpo_week": "2026-52",
- "sbm_at": 1798650065.626254,
+ "sbm_at": 1798650381.1241257,
  "sbm_hist": [
   [
    "12:30",
@@ -63472,7 +63472,7 @@
  "nmt_last": 1798649175.5755284,
  "kino_v": 2,
  "yt_v": 4,
- "toycat_last": 1798648929.1919248,
+ "toycat_last": 1798650383.2799268,
  "toy_la": {
   "dildo": 1796981966.4757893,
   "kegel": 1796880357.7562332,
@@ -63707,14 +63707,14 @@
    ]
   },
   "🍿 Кіно: пули": {
-   "t": "30.12 19:01",
-   "ts": 1798650110,
+   "t": "30.12 19:09",
+   "ts": 1798650568,
    "ok": true,
-   "d": 39.6,
+   "d": 180.5,
    "l": [
-    "Gemini gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAV",
     "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
-    "Кіно: пул «now» — 20 кандидатів"
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
+    "Кіно: пул «gems» — 25 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
@@ -64412,7 +64412,7 @@
   "series": "2026-12-30T18:36:00.421875+02:00",
   "ua": "2026-12-30T18:46:09.896326+02:00",
   "now": "2026-12-30T19:01:01.835369+02:00",
-  "gems": "2026-12-30T06:55:59.625981+02:00",
+  "gems": "2026-12-30T19:06:17.185309+02:00",
   "ser_best": "2026-12-30T07:51:03.192636+02:00",
   "ser_gems": "2026-12-30T08:01:14.771572+02:00",
   "ser_hot": "2026-12-30T08:05:57.647296+02:00",
@@ -64432,23 +64432,23 @@
   "n": {},
   "req": {
    "gtr_build": 15,
-   "kino_pool_refresh": 25,
+   "kino_pool_refresh": 30,
    "quiz_refresh": 11,
    "?": 10
   },
   "ok": {
    "gtr_build|gemini-4-hydrogen": 1,
    "gtr_build|gemini-flash-lite-latest": 1,
-   "kino_pool_refresh|gemini-flash-lite-latest": 9,
+   "kino_pool_refresh|gemini-flash-lite-latest": 10,
    "?|gemini-flash-lite-latest": 1
   },
   "err": [
-   "gtr_build|gemini-4-hydrogen: The read operation timed out",
-   "gtr_build|gemini-flash-latest: The read operation timed out",
-   "gtr_build|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "gtr_build|gemini-flash-lite-latest: The read operation timed out",
    "gtr_build|gemma-4-31b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a"
+   "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "kino_pool_refresh|gemma-4-31b-it: The read operation timed out",
+   "kino_pool_refresh|gemma-4-26b-a4b-it: The read operation timed out"
   ],
   "q429": {
    "Nz9lkQ:gemini-3.8-flash": 0,
@@ -64462,7 +64462,7 @@
    "Nz9lkQ:gemini-flash-latest": 0
   },
   "t": {
-   "kino_pool_refresh": 10,
+   "kino_pool_refresh": 11,
    "quiz_refresh": 1
   }
  },
