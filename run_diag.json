@@ -1,64 +1,6 @@
 {
  "runs": [
   {
-   "t": "30.12 20:07",
-   "run": "52808250179",
-   "ev": "workflow_dispatch",
-   "sec": 353,
-   "ok": true,
-   "heavy": [],
-   "hot": {
-    "silpo_snapshot": 174,
-    "silpo_products": 174,
-    "silpo_get": 174,
-    "collect_content": 152,
-    "_fetch_deadline": 110,
-    "http_text": 92,
-    "http_json": 20,
-    "send_safe": 6
-   },
-   "self": {
-    "silpo_get": 174,
-    "_fetch_deadline": 110,
-    "collect_content": 58
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     166
-    ],
-    [
-     "tail",
-     166
-    ],
-    [
-     "save",
-     350
-    ]
-   ],
-   "hang": {
-    "t": "30.12 19:56",
-    "task": "фільми 18+",
-    "sec": 300,
-    "stack": [
-     "check.py:13265 <module> | main()",
-     "check.py:12749 main | fn_()",
-     "check.py:12715 <lambda> | heavy = [(\"кіно, пули\", lambda: kino_pool_refresh(st, now)), (\"фільми 18+\", lambda: x18_refresh(st, now)),",
-     "check.py:13199 run | return fn(*a, **k)",
-     "check.py:3323 x18_refresh | X18_CACHE[\"x18_new\"] = [s_ for pg in (1, 2) for s_ in stash_scenes(\"DATE\", pg)]",
-     "check.py:3267 stash_scenes | d = stash_gql(STASH_Q % date_f, {\"input\": {\"page\": page, \"per_page\": per, \"sort\": sort, \"direction\": \"DESC\"}})",
-     "check.py:3254 stash_gql | r = http_json(\"https://stashdb.org/graphql\", {\"query\": query, \"variables\": variables}, headers={\"ApiKey\": STAS",
-     "check.py:467 http_json | body = _fetch_deadline(req, timeout)",
-     "check.py:437 _fetch_deadline | t.join(timeout + 15)",
-     "threading.py:1133 join | self._os_thread_handle.join(timeout)"
-    ]
-   }
-  },
-  {
    "t": "30.12 20:15",
    "run": "52809149396",
    "ev": "workflow_dispatch",
@@ -6382,6 +6324,200 @@
     [
      "save",
      26
+    ]
+   ]
+  },
+  {
+   "t": "30.12 23:26",
+   "run": "52843137566",
+   "ev": "workflow_dispatch",
+   "sec": 17,
+   "ok": true,
+   "heavy": [
+    [
+     "аудіокниги",
+     0
+    ],
+    [
+     "кіномэтч",
+     0
+    ],
+    [
+     "пп-страви",
+     0
+    ],
+    [
+     "фантазія тижня",
+     0
+    ],
+    [
+     "prom.ua",
+     0
+    ],
+    [
+     "youtube канали",
+     0
+    ],
+    [
+     "живий english",
+     0
+    ],
+    [
+     "кіно-категорії",
+     0
+    ],
+    [
+     "youtube для вас",
+     0
+    ],
+    [
+     "режисери",
+     0
+    ],
+    [
+     "smm-інструменти",
+     0
+    ],
+    [
+     "аромати",
+     0
+    ],
+    [
+     "найкращі аромати й догляд",
+     1
+    ],
+    [
+     "кіно, пули",
+     0
+    ],
+    [
+     "секс-освіта",
+     0
+    ],
+    [
+     "вікторина",
+     0
+    ],
+    [
+     "ранковий імпульс",
+     0
+    ],
+    [
+     "музика",
+     2
+    ],
+    [
+     "здоров'я",
+     0
+    ],
+    [
+     "ігри PS5",
+     0
+    ]
+   ],
+   "hot": {
+    "_fetch_deadline": 14,
+    "http_json": 10
+   },
+   "self": {
+    "_fetch_deadline": 14
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     10
+    ],
+    [
+     "heavy:аудіокниги",
+     10
+    ],
+    [
+     "heavy:кіномэтч",
+     10
+    ],
+    [
+     "heavy:пп-страви",
+     10
+    ],
+    [
+     "heavy:фантазія тижня",
+     10
+    ],
+    [
+     "heavy:prom.ua",
+     10
+    ],
+    [
+     "heavy:youtube канали",
+     10
+    ],
+    [
+     "heavy:живий english",
+     10
+    ],
+    [
+     "heavy:кіно-категорії",
+     10
+    ],
+    [
+     "heavy:youtube для вас",
+     10
+    ],
+    [
+     "heavy:режисери",
+     10
+    ],
+    [
+     "heavy:smm-інструменти",
+     10
+    ],
+    [
+     "heavy:аромати",
+     10
+    ],
+    [
+     "heavy:найкращі аромати й догляд",
+     10
+    ],
+    [
+     "heavy:кіно, пули",
+     11
+    ],
+    [
+     "heavy:секс-освіта",
+     11
+    ],
+    [
+     "heavy:вікторина",
+     11
+    ],
+    [
+     "heavy:ранковий імпульс",
+     11
+    ],
+    [
+     "heavy:музика",
+     11
+    ],
+    [
+     "heavy:здоров'я",
+     14
+    ],
+    [
+     "heavy:ігри PS5",
+     14
+    ],
+    [
+     "tail",
+     14
+    ],
+    [
+     "save",
+     14
     ]
    ]
   }
