@@ -794,7 +794,7 @@
   "t250670",
   "t61662"
  ],
- "gh_beat": "2026-12-30T17:30:57.800076+02:00",
+ "gh_beat": "2026-12-30T17:35:59.096464+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3179,14 +3179,14 @@
    "note": ""
   },
   "🎓 Секс-освіта": {
-   "at": "30.12 17:31",
-   "ts": 1798644666,
+   "at": "30.12 17:36",
+   "ts": 1798644969,
    "ok": true,
    "note": ""
   },
   "🎯 Вікторини": {
-   "at": "30.12 17:31",
-   "ts": 1798644666,
+   "at": "30.12 17:39",
+   "ts": 1798645140,
    "ok": true,
    "note": ""
   },
@@ -3209,8 +3209,8 @@
    "note": ""
   },
   "🔥 Фільми 18+": {
-   "at": "30.12 17:31",
-   "ts": 1798644666,
+   "at": "30.12 17:36",
+   "ts": 1798644969,
    "ok": true,
    "note": ""
   },
@@ -31226,8 +31226,8 @@
   ]
  },
  "pushed_h": {
-  "gs": "56b993454a36",
-  "quiz_pool.json": "bf2f2918ca91",
+  "gs": "2712723636d1",
+  "quiz_pool.json": "8a329a49abc2",
   "fact.png": "954db532e083",
   "sexed.json": "e01d87c390ac",
   "health.json": "f5a0682627fd",
@@ -59855,7 +59855,7 @@
  "silpo_snap": "2026-12-23",
  "live_day": "2026-12-30",
  "silpo_week": "2026-52",
- "sbm_at": 1798644661.8407066,
+ "sbm_at": 1798644963.3573434,
  "sbm_hist": [
   [
    "12:30",
@@ -60443,7 +60443,7 @@
   }
  },
  "sbm_grp": {},
- "net_at": 1798644066.8923724,
+ "net_at": 1798644963.3573713,
  "net_asn": {
   "triolan": [
    "13188",
@@ -63597,10 +63597,10 @@
    ]
   },
   "🌐 Мережі провайдерів": {
-   "t": "30.12 17:21",
-   "ts": 1798644069,
+   "t": "30.12 17:36",
+   "ts": 1798644965,
    "ok": true,
-   "d": 3.0,
+   "d": 2.5,
    "l": [
     "Мережі: Triolan down (AS13188), SunNet ok (AS47889), Київстар ok (AS15895), Воля warn (AS25229), Ланет ok (AS39608), Датагруп ok (AS3326), Укртелеком ok (AS6849), Vodafone ok (AS21497), lifecell ok (AS34058)"
    ]
@@ -63796,12 +63796,13 @@
    ]
   },
   "🎯 Вікторини": {
-   "t": "30.12 05:31",
-   "ts": 1798601468,
+   "t": "30.12 17:39",
+   "ts": 1798645140,
    "ok": true,
-   "d": 0.0,
+   "d": 171.4,
    "l": [
-    "🧮 Gemini: бюджет «quiz_refresh» на добу (3) вичерпано — решта ліміту для 18+, освіти й інших",
+    "Gemini gemma-4-26b-a4b-it: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL",
+    "Запасна модель: The read operation timed out",
     "Вікторина: тема «🔥 Техніка сексу» — замало питань (0), наступна спроба через 12 год"
    ]
   },
@@ -64061,39 +64062,39 @@
  "net_good": {
   "Triolan": {
    "st": "down",
-   "at": "30.12 17:21"
+   "at": "30.12 17:35"
   },
   "SunNet": {
    "st": "ok",
-   "at": "30.12 17:21"
+   "at": "30.12 17:35"
   },
   "Київстар": {
    "st": "ok",
-   "at": "30.12 17:21"
+   "at": "30.12 17:35"
   },
   "Воля": {
    "st": "warn",
-   "at": "30.12 17:21"
+   "at": "30.12 17:35"
   },
   "Ланет": {
    "st": "ok",
-   "at": "30.12 17:21"
+   "at": "30.12 17:35"
   },
   "Датагруп": {
    "st": "ok",
-   "at": "30.12 17:21"
+   "at": "30.12 17:35"
   },
   "Укртелеком": {
    "st": "ok",
-   "at": "30.12 17:21"
+   "at": "30.12 17:35"
   },
   "Vodafone": {
    "st": "ok",
-   "at": "30.12 17:21"
+   "at": "30.12 17:35"
   },
   "lifecell": {
    "st": "ok",
-   "at": "30.12 17:21"
+   "at": "30.12 17:35"
   }
  },
  "gq_tr_off": 1797091640.4635541,
@@ -64352,7 +64353,8 @@
   "n": {},
   "req": {
    "gtr_build": 7,
-   "kino_pool_refresh": 18
+   "kino_pool_refresh": 18,
+   "quiz_refresh": 11
   },
   "ok": {
    "gtr_build|gemini-4-hydrogen": 1,
@@ -64360,12 +64362,12 @@
    "kino_pool_refresh|gemini-flash-lite-latest": 4
   },
   "err": [
-   "kino_pool_refresh|gemma-4-31b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "kino_pool_refresh|gemma-4-31b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "kino_pool_refresh|gemma-4-26b-a4b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "kino_pool_refresh|gemma-4-26b-a4b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a"
+   "quiz_refresh|gemma-4-26b-a4b-it: The read operation timed out",
+   "quiz_refresh|gemini-flash-lite-latest: The read operation timed out",
+   "quiz_refresh|gemma-4-31b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "quiz_refresh|gemma-4-31b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "quiz_refresh|gemma-4-26b-a4b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "quiz_refresh|gemma-4-26b-a4b-it: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a"
   ],
   "q429": {
    "Nz9lkQ:gemini-3.8-flash": 0,
@@ -64377,7 +64379,8 @@
    "iDpywg:gemma-4-26b-a4b-it": 0
   },
   "t": {
-   "kino_pool_refresh": 5
+   "kino_pool_refresh": 5,
+   "quiz_refresh": 1
   }
  },
  "thr_note": "2026-12",
