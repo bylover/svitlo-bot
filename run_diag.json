@@ -5826,16 +5826,12 @@
    ]
   },
   {
-   "t": "30.12 19:51",
-   "run": "52805629282",
+   "t": "30.12 19:54",
+   "run": "52806515052",
    "ev": "workflow_dispatch",
-   "sec": 292,
+   "sec": 156,
    "ok": true,
    "heavy": [
-    [
-     "здоров'я",
-     0
-    ],
     [
      "ігри PS5",
      0
@@ -5894,22 +5890,24 @@
     ],
     [
      "кіно, пули",
-     0
-    ],
-    [
-     "фільми 18+",
-     271
+     135
     ]
    ],
    "hot": {
-    "_fetch_deadline": 292,
-    "http_json": 288,
-    "x18_refresh": 270,
-    "stash_scenes": 268,
-    "stash_gql": 268
+    "kino_pool_refresh": 136,
+    "_fetch_deadline": 132,
+    "http_json": 128,
+    "review_summaries": 100,
+    "_gemini_core": 100,
+    "gemini": 100,
+    "kino_page": 26,
+    "_telegraph_core": 26,
+    "telegraph_page": 26
    },
    "self": {
-    "_fetch_deadline": 292
+    "_fetch_deadline": 132,
+    "_telegraph_core": 12,
+    "_gemini_core": 8
    },
    "ph": [
     [
@@ -5918,10 +5916,6 @@
     ],
     [
      "pre-heavy",
-     17
-    ],
-    [
-     "heavy:здоров'я",
      17
     ],
     [
@@ -5982,19 +5976,15 @@
     ],
     [
      "heavy:кіно, пули",
-     19
-    ],
-    [
-     "heavy:фільми 18+",
-     19
+     18
     ],
     [
      "tail",
-     289
+     153
     ],
     [
      "save",
-     289
+     153
     ]
    ]
   }
