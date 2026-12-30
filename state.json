@@ -794,7 +794,7 @@
   "t250670",
   "t61662"
  ],
- "gh_beat": "2026-12-30T20:35:59.645594+02:00",
+ "gh_beat": "2026-12-30T20:41:19.141927+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3175,8 +3175,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "30.12 20:38",
-   "ts": 1798655903,
+   "at": "30.12 20:42",
+   "ts": 1798656174,
    "ok": true,
    "note": ""
   },
@@ -3295,26 +3295,26 @@
    "note": ""
   },
   "режисери": {
-   "at": "30.12 20:36",
-   "ts": 1798655769,
+   "at": "30.12 20:41",
+   "ts": 1798656088,
    "ok": true,
    "note": ""
   },
   "smm-інструменти": {
-   "at": "30.12 20:36",
-   "ts": 1798655769,
+   "at": "30.12 20:41",
+   "ts": 1798656088,
    "ok": true,
    "note": ""
   },
   "найкращі аромати й догляд": {
-   "at": "30.12 20:36",
-   "ts": 1798655770,
+   "at": "30.12 20:41",
+   "ts": 1798656090,
    "ok": true,
    "note": ""
   },
   "аромати": {
-   "at": "30.12 20:36",
-   "ts": 1798655769,
+   "at": "30.12 20:41",
+   "ts": 1798656088,
    "ok": true,
    "note": ""
   },
@@ -31356,7 +31356,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "ff93fa0449a6",
+  "gs": "23052968ca9b",
   "quiz_pool.json": "8a329a49abc2",
   "fact.png": "60bad5f05407",
   "sexed.json": "e01d87c390ac",
@@ -60017,7 +60017,7 @@
  "silpo_snap": "2026-12-30",
  "live_day": "2026-12-30",
  "silpo_week": "2026-52",
- "sbm_at": 1798655763.1041918,
+ "sbm_at": 1798656084.1987286,
  "sbm_hist": [
   [
    "12:30",
@@ -63557,7 +63557,7 @@
  "nmt_last": 1798654863.2084405,
  "kino_v": 2,
  "yt_v": 4,
- "toycat_last": 1798654654.288429,
+ "toycat_last": 1798656085.669034,
  "toy_la": {
   "dildo": 1796981966.4757893,
   "kegel": 1796880357.7562332,
@@ -63792,14 +63792,14 @@
    ]
   },
   "🍿 Кіно: пули": {
-   "t": "30.12 20:38",
-   "ts": 1798655903,
+   "t": "30.12 20:42",
+   "ts": 1798656174,
    "ok": true,
-   "d": 132.2,
+   "d": 83.7,
    "l": [
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_2284'}",
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_2273'}",
-    "Кіно: пул «ser_comedy» — 25 кандидатів"
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_2014'}",
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_2003'}",
+    "Кіно: пул «ser_drama» — 25 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
@@ -64504,7 +64504,7 @@
   "ser_new": "2026-12-30T20:26:01.087681+02:00",
   "ser_crime": "2026-12-30T20:31:01.044101+02:00",
   "ser_comedy": "2026-12-30T20:35:59.852577+02:00",
-  "ser_drama": "2026-12-30T08:26:01.606864+02:00",
+  "ser_drama": "2026-12-30T20:41:19.304949+02:00",
   "ser_scifi": "2026-12-30T08:31:19.465516+02:00",
   "ser_mystery": "2026-12-30T08:36:02.035377+02:00"
  },
@@ -64517,14 +64517,14 @@
   "n": {},
   "req": {
    "gtr_build": 15,
-   "kino_pool_refresh": 51,
+   "kino_pool_refresh": 52,
    "quiz_refresh": 11,
    "?": 10
   },
   "ok": {
    "gtr_build|gemini-4-hydrogen": 1,
    "gtr_build|gemini-flash-lite-latest": 1,
-   "kino_pool_refresh|gemini-flash-lite-latest": 15,
+   "kino_pool_refresh|gemini-flash-lite-latest": 16,
    "?|gemini-flash-lite-latest": 1,
    "kino_pool_refresh|gemma-4-26b-a4b-it": 1
   },
@@ -64548,7 +64548,7 @@
    "Nz9lkQ:gemini-flash-latest": 0
   },
   "t": {
-   "kino_pool_refresh": 17,
+   "kino_pool_refresh": 18,
    "quiz_refresh": 1
   }
  },
