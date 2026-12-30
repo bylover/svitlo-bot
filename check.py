@@ -480,13 +480,84 @@ def http_json(url: str, payload: dict | None = None, headers: dict | None = None
         return {"_text": body.decode("utf-8", "replace")[:200]}
 
 
+# запасні публічні дзеркала сайту ДТЕК (формат outage-data-ua) — коли основне застрягло (31.12: його сервер заблокував ДТЕК)
+DTEK_BACKUPS = ["https://raw.githubusercontent.com/hasshowl/outage-schedules-ua/data/kyiv.json",
+                "https://raw.githubusercontent.com/uapowerguardkit/outage-data-ua/main/data/kyiv.json"]
+
+
+def dtek_upd_key(u) -> int:
+    """«31.12.2026 00:16» або «00:16 31.12.2026» → 202612310016 (для порівняння свіжості)."""
+    m = re.search(r"(\d{2})\.(\d{2})\.(\d{4})\s+(\d{1,2}):(\d{2})", str(u or "")) or None
+    if m:
+        return int(f"{m[3]}{m[2]}{m[1]}{int(m[4]):02d}{m[5]}")
+    m = re.search(r"(\d{1,2}):(\d{2})\s+(\d{2})\.(\d{2})\.(\d{4})", str(u or ""))
+    return int(f"{m[5]}{m[4]}{m[3]}{int(m[1]):02d}{m[2]}") if m else 0
+
+
+def dtek_from_oda(d: dict, src: str) -> dict:
+    """outage-data-ua (fact.data[день][GPVx.y][год 1..24] = yes/no/first/second/maybe…) → формат основного дзеркала."""
+    fact = d.get("fact") or {}
+    sch = {}
+    for ts, grp in (fact.get("data") or {}).items():
+        if not str(ts).isdigit():
+            continue
+        day0 = datetime.fromtimestamp(int(ts), TZ)
+        for gk, hours in (grp or {}).items():
+            g = re.sub(r"^GPV", "", gk)
+            ivs = sch.setdefault(g, {"group": g.split(".")[0], "subgroup": (g.split(".") + [""])[1], "name": f"Черга {g}", "intervals": []})["intervals"]
+            for h in range(1, 25):
+                v = str((hours or {}).get(str(h)) or "")
+                a, b = (h - 1) * 60, h * 60
+                if v in ("first", "mfirst"):
+                    b -= 30
+                elif v in ("second", "msecond"):
+                    a += 30
+                elif v not in ("no", "maybe"):
+                    continue
+                kind = "possible" if v.startswith("m") else "off"
+                st_, en_ = (day0 + timedelta(minutes=a)).isoformat(), (day0 + timedelta(minutes=b)).isoformat()
+                if ivs and ivs[-1]["end"] == st_ and ivs[-1]["kind"] == kind:
+                    ivs[-1]["end"] = en_                       # склеюємо сусідні години
+                else:
+                    ivs.append({"start": st_, "end": en_, "kind": kind, "type": "planned" if kind == "off" else "possible", "origin": "fact"})
+    att = d.get("attention")
+    return {"schemaVersion": "oda", "source": src, "updatedAt": d.get("lastUpdated"),
+            "status": {"ok": True, "sourceUpdatedAt": fact.get("update") or ""},
+            "notice": {"text": att if isinstance(att, str) else (att or {}).get("text", "")} if att else None,
+            "groups": sorted(sch, key=lambda x: [int(p) for p in x.split(".") if p.isdigit()]), "schedules": sch,
+            "raw": {"preset": d.get("preset") or {}, "fact": fact}}
+
+
+def dtek_best(main: dict | None) -> dict | None:
+    """Найсвіжіше з основного й запасних дзеркал (за часом оновлення на сайті ДТЕК)."""
+    best, bk = main, dtek_upd_key((((main or {}).get("raw") or {}).get("fact") or {}).get("update")) if main else 0
+    if main and (main.get("status") or {}).get("ok", True) is False:
+        bk -= 1                                           # основне саме каже, що застрягло — запасне з тим самим часом краще
+    for u in DTEK_BACKUPS:
+        try:
+            d = http_json(u)
+            k = dtek_upd_key((d.get("fact") or {}).get("update"))
+            if k > bk:
+                best, bk = dtek_from_oda(d, u), k
+        except Exception as e:
+            print(f"ДТЕК запасне дзеркало: {err_text(e)[:80]}")
+    if best is not main:
+        print(f"ДТЕК: беремо запасне дзеркало {best['source'].split('/')[3]} (оновлено {best['status']['sourceUpdatedAt']})")
+    return best
+
+
 def fetch_dtek() -> dict:
+    main_ = None
     for attempt in range(1, 4):
         try:
-            return http_json(DTEK_URL)
+            main_ = http_json(DTEK_URL)
+            break
         except Exception as e:
             print(f"ДТЕК спроба {attempt}: {e}")
             _time.sleep(5)
+    best_ = dtek_best(main_)
+    if best_:
+        return best_
     # недоступність ДТЕК (503 тощо) — не збій бота: зелений запуск (state.json зберігається), повтор через 5 хв; після години — одне сповіщення в Telegram
     st_ = load_state()
     now_ = datetime.now(ZoneInfo("Europe/Kyiv"))
