@@ -1523,7 +1523,7 @@ PARA_FALLBACK = [
 GEMINI_BLOCK: dict = {}                               # {модель: до якого часу не використовувати}
 # 🧮 Бюджет Gemini на добу для «ненажерливих» збірок: щоб іграшки й подібне не з'їдали денний ліміт до того,
 #    як свої матеріали зберуть 18+ (статті, каталог поз), Секс-освіта, English тощо. Доба — від скидання ліміту (~10:00 Київ).
-GEM_CAP = {"toys_build": 5, "toys_news": 3, "toy_catalog_build": 3, "toys_verify": 2, "aroma_monthly": 5, "sizes_build": 3, "ideas_build": 6, "quiz_refresh": 3}   # 12.12: безкоштовний ліміт малий — лишаємо запас освіті 18+ і перекладам
+GEM_CAP = {"toys_build": 5, "toys_news": 3, "toy_catalog_build": 3, "toys_verify": 2, "aroma_monthly": 5, "sizes_build": 3, "ideas_build": 6, "quiz_refresh": 3, "kino_pool_refresh": 30}   # 12.12: безкоштовний ліміт малий — лишаємо запас освіті 18+ і перекладам   # 30.12: пули кіно — до 30 вдалих і 90 спроб за добу (29.12 було 103 спроби, 33 вдалі)
 GEM_LITE = {"gemini-flash-lite-latest"}               # легкі моделі: більша квота, ніж 20 запитів/добу в основних
 GEM_MID = {"ideas_build"}
 GEM_LOW = {"kino_pool_refresh", "sizes_build", "quiz_refresh", "toys_build", "toys_news", "toy_catalog_build",
