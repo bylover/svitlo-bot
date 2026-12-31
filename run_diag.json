@@ -1,83 +1,6 @@
 {
  "runs": [
   {
-   "t": "31.12 00:53",
-   "run": "52856493483",
-   "ev": "workflow_dispatch",
-   "sec": 167,
-   "ok": true,
-   "heavy": [
-    [
-     "пп-страви",
-     0
-    ],
-    [
-     "фантазія тижня",
-     0
-    ],
-    [
-     "prom.ua",
-     0
-    ],
-    [
-     "youtube канали",
-     0
-    ],
-    [
-     "живий english",
-     143
-    ]
-   ],
-   "hot": {
-    "_fetch_deadline": 164,
-    "http_json": 160,
-    "en_live_fill": 142,
-    "gemini": 142,
-    "_gemini_core": 142
-   },
-   "self": {
-    "_fetch_deadline": 164
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     21
-    ],
-    [
-     "heavy:пп-страви",
-     21
-    ],
-    [
-     "heavy:фантазія тижня",
-     21
-    ],
-    [
-     "heavy:prom.ua",
-     21
-    ],
-    [
-     "heavy:youtube канали",
-     21
-    ],
-    [
-     "heavy:живий english",
-     21
-    ],
-    [
-     "tail",
-     163
-    ],
-    [
-     "save",
-     164
-    ]
-   ]
-  },
-  {
    "t": "31.12 00:56",
    "run": "52857234676",
    "ev": "workflow_dispatch",
@@ -7109,6 +7032,42 @@
     [
      "save",
      17
+    ]
+   ]
+  },
+  {
+   "t": "31.12 04:12",
+   "run": "52884225602",
+   "ev": "workflow_dispatch",
+   "sec": 113,
+   "ok": true,
+   "heavy": [],
+   "hot": {
+    "_fetch_deadline": 108,
+    "http_json": 106,
+    "gtr_build": 100,
+    "gemini": 96,
+    "_gemini_core": 96
+   },
+   "self": {
+    "_fetch_deadline": 108
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     111
+    ],
+    [
+     "tail",
+     111
+    ],
+    [
+     "save",
+     111
     ]
    ]
   }

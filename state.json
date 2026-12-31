@@ -794,7 +794,7 @@
   "t250670",
   "t61662"
  ],
- "gh_beat": "2026-12-31T04:06:02.556950+02:00",
+ "gh_beat": "2026-12-31T04:11:01.170673+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3304,8 +3304,8 @@
    "note": ""
   },
   "🔥 Тренди Google": {
-   "at": "31.12 01:08",
-   "ts": 1798672122,
+   "at": "31.12 04:12",
+   "ts": 1798683164,
    "ok": true,
    "note": "10 у RSS"
   },
@@ -16147,7 +16147,9 @@
   }
  },
  "subs": "iIja4nHufWu7m7s8iWBH5/nde81WrjQxl3xI+4YkXgowwmdQTz4ecF5Asb6X+ZmTwjjnsktRoz/OP53BRxHgFuAyp9aJs9ZVpHlVPZ4v3sdfCeOLPcUY6Ff6R4wwAWY7Em+ILVlvIP9aBLnWQZRuUhJPk7ngU7huCRT2FvztPo4a5MWkOzK8xe+P6oEwrxIu601ChyFX84K7O8hRcnKgpYE1GxSo3JUYpwQl1tU=",
- "gem_block": {},
+ "gem_block": {
+  "Nz9lkQ:gemini-3.8-flash": "2026-12-31T10:05:00+02:00"
+ },
  "omdb_cache": {
   "tt10384744": [
    7.2,
@@ -30905,7 +30907,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "810ef035d9d7",
+  "gs": "56b948c9a43c",
   "quiz_pool.json": "8a329a49abc2",
   "fact.png": "274aee9c62bc",
   "sexed.json": "fba95d2326a3",
@@ -59566,7 +59568,7 @@
  "silpo_snap": "2026-12-30",
  "live_day": "2026-12-31",
  "silpo_week": "2026-52",
- "sbm_at": 1798682765.8540974,
+ "sbm_at": 1798683064.047362,
  "sbm_hist": [
   [
    "12:30",
@@ -63248,7 +63250,7 @@
   "UCN-ayQFoafqrEEc884ucqfQ": "2026-12-28"
  },
  "fest_fail": 1798642272.275847,
- "gtr_at": 1798671979.3241096,
+ "gtr_at": 1798683064.0474176,
  "gq_at": 1798648880.6531942,
  "ideas_at": {
   "wife": 1798288902.2689142,
@@ -63566,14 +63568,14 @@
    ]
   },
   "🔎 Тренди Google": {
-   "t": "31.12 01:08",
-   "ts": 1798672122,
+   "t": "31.12 04:12",
+   "ts": 1798683164,
    "ok": true,
-   "d": 142.8,
+   "d": 100.2,
    "l": [
     "Gemini gemini-4-hydrogen: The read operation timed out",
     "Gemini gemini-flash-latest: The read operation timed out",
-    "🔥 Тренди Google: у RSS 10, нових 6 · за тиждень 431 · в архіві 1450 · сфера від ШІ 1444, за словами 6"
+    "🔥 Тренди Google: у RSS 10, нових 4 · за тиждень 428 · в архіві 1454 · сфера від ШІ 1444, за словами 10"
    ]
   },
   "🧵 Threads UA": {
@@ -63727,10 +63729,10 @@
    ]
   },
   "🎾 Теніс": {
-   "t": "31.12 03:16",
-   "ts": 1798679764,
+   "t": "31.12 04:12",
+   "ts": 1798683167,
    "ok": true,
-   "d": 1.4,
+   "d": 2.0,
    "l": [
     "🎾 Теніс: матчів наших 0, рейтинги wta,atp"
    ]
@@ -64089,7 +64091,7 @@
   "day": "2026-12-30",
   "n": {},
   "req": {
-   "gtr_build": 26,
+   "gtr_build": 31,
    "kino_pool_refresh": 59,
    "quiz_refresh": 11,
    "?": 10,
@@ -64098,7 +64100,7 @@
   },
   "ok": {
    "gtr_build|gemini-4-hydrogen": 1,
-   "gtr_build|gemini-flash-lite-latest": 3,
+   "gtr_build|gemini-flash-lite-latest": 4,
    "kino_pool_refresh|gemini-flash-lite-latest": 18,
    "?|gemini-flash-lite-latest": 1,
    "kino_pool_refresh|gemma-4-26b-a4b-it": 1,
@@ -64106,15 +64108,15 @@
    "sexed_refresh|gemini-4-hydrogen": 1
   },
   "err": [
-   "en_live_fill|gemini-4-hydrogen: The read operation timed out",
-   "en_live_fill|gemini-flash-latest: The read operation timed out",
-   "gtr_build|gemini-3.8-flash: The read operation timed out",
    "gtr_build|gemini-4-hydrogen: The read operation timed out",
    "gtr_build|gemini-flash-latest: The read operation timed out",
-   "sexed_refresh|gemini-3.8-flash: The read operation timed out"
+   "sexed_refresh|gemini-3.8-flash: The read operation timed out",
+   "gtr_build|gemini-4-hydrogen: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "gtr_build|gemini-4-hydrogen: The read operation timed out",
+   "gtr_build|gemini-flash-latest: The read operation timed out"
   ],
   "q429": {
-   "Nz9lkQ:gemini-3.8-flash": 0,
+   "Nz9lkQ:gemini-3.8-flash": 1,
    "Nz9lkQ:gemini-flash-lite-latest": 0,
    "Nz9lkQ:gemma-4-31b-it": 0,
    "Nz9lkQ:gemma-4-26b-a4b-it": 0,
@@ -64127,7 +64129,10 @@
   "t": {
    "kino_pool_refresh": 20,
    "quiz_refresh": 1
-  }
+  },
+  "e429": [
+   "gemini-3.8-flash: GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  ]
  },
  "thr_note": "2026-12",
  "ps_fail": 9,
@@ -64155,7 +64160,7 @@
  "gem_block_v": 3,
  "sbm_off_pushed": 1,
  "tn": {
-  "t": 1798679763.2711356,
+  "t": 1798683165.8266416,
   "lk": {
    "d": "2026-12-31",
    "ok": {
