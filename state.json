@@ -796,7 +796,7 @@
   "t250670",
   "t61662"
  ],
- "gh_beat": "2027-01-01T01:25:51.535249+02:00",
+ "gh_beat": "2027-01-01T01:31:05.850029+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3157,8 +3157,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "01.01 01:25",
-   "ts": 1798759557,
+   "at": "01.01 01:31",
+   "ts": 1798759882,
    "ok": true,
    "note": ""
   },
@@ -3187,8 +3187,8 @@
    "note": ""
   },
   "🎓 Секс-освіта": {
-   "at": "01.01 01:28",
-   "ts": 1798759711,
+   "at": "01.01 01:32",
+   "ts": 1798759927,
    "ok": true,
    "note": ""
   },
@@ -3217,8 +3217,8 @@
    "note": ""
   },
   "🔥 Фільми 18+": {
-   "at": "01.01 01:25",
-   "ts": 1798759557,
+   "at": "01.01 01:31",
+   "ts": 1798759883,
    "ok": true,
    "note": ""
   },
@@ -3283,26 +3283,26 @@
    "note": ""
   },
   "smm-інструменти": {
-   "at": "01.01 01:25",
-   "ts": 1798759556,
+   "at": "01.01 01:31",
+   "ts": 1798759881,
    "ok": true,
    "note": ""
   },
   "найкращі аромати й догляд": {
-   "at": "01.01 01:25",
-   "ts": 1798759557,
+   "at": "01.01 01:31",
+   "ts": 1798759882,
    "ok": true,
    "note": ""
   },
   "аромати": {
-   "at": "01.01 01:25",
-   "ts": 1798759556,
+   "at": "01.01 01:31",
+   "ts": 1798759881,
    "ok": true,
    "note": ""
   },
   "🔥 Тренди Google": {
-   "at": "31.12 22:32",
-   "ts": 1798749165,
+   "at": "01.01 01:31",
+   "ts": 1798759879,
    "ok": true,
    "note": "10 у RSS"
   },
@@ -31206,10 +31206,10 @@
   ]
  },
  "pushed_h": {
-  "gs": "f3232dee98e1",
+  "gs": "b4d75f880cba",
   "quiz_pool.json": "d6a0b85b4b2e",
   "fact.png": "eca2749bc106",
-  "sexed.json": "1d7f9ceebb1c",
+  "sexed.json": "19f2754ee93f",
   "health.json": "f5a0682627fd",
   "silpo/1ed43e73-051b-6842-a111-a5ad042eb496@dl.json": "36054c4df575",
   "silpo/1edb6b29-bf5c-6046-b60c-c3cf7b8c82cf.json": "b99a8f257f4c",
@@ -31351,7 +31351,10 @@
   "sx/41689817.png": "14051b921041",
   "sx/42142760.png": "1d7850bfa970",
   "sx/42660214.png": "9d12b078c283",
-  "sx/42893791.png": "9a1e93c491c0"
+  "sx/42893791.png": "9a1e93c491c0",
+  "sx/43049184.png": "a48f8aa08875",
+  "sx/43050089.png": "b6c5ce89f9f3",
+  "sx/43102185.png": "38cde557c57c"
  },
  "force_heavy": [],
  "rc_need": false,
@@ -41092,7 +41095,7 @@
  "silpo_snap": "2026-12-30",
  "live_day": "2027-01-01",
  "silpo_week": "2026-53",
- "sbm_at": 1798759554.8087773,
+ "sbm_at": 1798759871.1382415,
  "sbm_hist": [
   [
    "12:30",
@@ -44623,7 +44626,7 @@
  "nmt_last": 1798758381.5035892,
  "kino_v": 2,
  "yt_v": 4,
- "toycat_last": 1798758386.1805182,
+ "toycat_last": 1798759881.0054889,
  "toy_la": {
   "dildo": 1796981966.4757893,
   "kegel": 1796880357.7562332,
@@ -44765,7 +44768,7 @@
   "UCN-ayQFoafqrEEc884ucqfQ": "2026-12-28"
  },
  "fest_fail": 1798729037.1878343,
- "gtr_at": 1798749062.6982396,
+ "gtr_at": 1798759871.1382842,
  "gq_at": 1798648880.6531942,
  "ideas_at": {
   "wife": 1798288902.2689142,
@@ -44996,14 +44999,12 @@
    ]
   },
   "🎓 Секс-освіта": {
-   "t": "01.01 01:28",
-   "ts": 1798759711,
+   "t": "01.01 01:32",
+   "ts": 1798759927,
    "ok": true,
-   "d": 153.7,
+   "d": 44.7,
    "l": [
-    "Gemini gemini-4-hydrogen: The read operation timed out",
-    "Gemini gemini-4-hydrogen: The read operation timed out",
-    "Секс-освіта: досліджень 286, опитувань 130, ілюстрацій 7"
+    "Секс-освіта: досліджень 291, опитувань 130, ілюстрацій 7"
    ]
   },
   "🔥 Фантазія тижня": {
@@ -45086,14 +45087,12 @@
    ]
   },
   "🔎 Тренди Google": {
-   "t": "31.12 22:32",
-   "ts": 1798749165,
+   "t": "01.01 01:31",
+   "ts": 1798759879,
    "ok": true,
-   "d": 103.2,
+   "d": 8.0,
    "l": [
-    "Gemini gemini-3.8-flash: The read operation timed out",
-    "Gemini gemini-4-hydrogen: The read operation timed out",
-    "🔥 Тренди Google: у RSS 10, нових 7 · за тиждень 438 · в архіві 1494 · сфера від ШІ 1494, за словами 0"
+    "🔥 Тренди Google: у RSS 10, нових 8 · за тиждень 446 · в архіві 1502 · сфера від ШІ 1502, за словами 0"
    ]
   },
   "🧵 Threads UA": {
@@ -45612,10 +45611,10 @@
    "aroma_monthly": 1
   },
   "req": {
-   "gtr_build": 20,
+   "gtr_build": 21,
    "kino_pool_refresh": 24,
    "quiz_refresh": 2,
-   "sexed_refresh": 26,
+   "sexed_refresh": 29,
    "thr_build": 8,
    "recipes_refresh": 1,
    "en_live_fill": 4,
@@ -45626,14 +45625,15 @@
    "gtr_build|gemini-flash-latest": 3,
    "kino_pool_refresh|gemini-flash-lite-latest": 20,
    "quiz_refresh|gemini-flash-lite-latest": 2,
-   "sexed_refresh|gemini-4-hydrogen": 8,
+   "sexed_refresh|gemini-4-hydrogen": 11,
    "sexed_refresh|gemini-flash-lite-latest": 4,
    "thr_build|gemini-3.8-flash": 2,
    "thr_build|gemini-4-hydrogen": 1,
    "thr_build|gemini-flash-lite-latest": 1,
    "recipes_refresh|gemini-flash-lite-latest": 1,
    "en_live_fill|gemini-3.8-flash": 3,
-   "aroma_monthly|gemini-flash-lite-latest": 5
+   "aroma_monthly|gemini-flash-lite-latest": 5,
+   "gtr_build|gemini-4-hydrogen": 1
   },
   "err": [
    "thr_build|gemini-3.8-flash: The read operation timed out",
