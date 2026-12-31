@@ -1,88 +1,6 @@
 {
  "runs": [
   {
-   "t": "31.12 20:41",
-   "run": "53018787441",
-   "ev": "workflow_dispatch",
-   "sec": 50,
-   "ok": true,
-   "heavy": [
-    [
-     "режисери",
-     0
-    ],
-    [
-     "smm-інструменти",
-     0
-    ],
-    [
-     "аромати",
-     0
-    ],
-    [
-     "найкращі аромати й догляд",
-     1
-    ],
-    [
-     "кіно, пули",
-     38
-    ]
-   ],
-   "hot": {
-    "kino_pool_refresh": 38,
-    "_fetch_deadline": 28,
-    "http_json": 26,
-    "kino_page": 26,
-    "telegraph_page": 26,
-    "_telegraph_core": 26,
-    "gemini": 6,
-    "review_summaries": 6,
-    "_gemini_core": 6
-   },
-   "self": {
-    "_fetch_deadline": 28,
-    "_telegraph_core": 18
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     10
-    ],
-    [
-     "heavy:режисери",
-     10
-    ],
-    [
-     "heavy:smm-інструменти",
-     10
-    ],
-    [
-     "heavy:аромати",
-     10
-    ],
-    [
-     "heavy:найкращі аромати й догляд",
-     10
-    ],
-    [
-     "heavy:кіно, пули",
-     11
-    ],
-    [
-     "tail",
-     48
-    ],
-    [
-     "save",
-     48
-    ]
-   ]
-  },
-  {
    "t": "31.12 20:46",
    "run": "53019490436",
    "ev": "workflow_dispatch",
@@ -7198,6 +7116,74 @@
     [
      "save",
      16
+    ]
+   ]
+  },
+  {
+   "t": "01.01 00:04",
+   "run": "53045101132",
+   "ev": "workflow_dispatch",
+   "sec": 218,
+   "ok": true,
+   "heavy": [
+    [
+     "кіно, пули",
+     0
+    ],
+    [
+     "фільми 18+",
+     0
+    ],
+    [
+     "секс-освіта",
+     190
+    ]
+   ],
+   "hot": {
+    "_fetch_deadline": 204,
+    "http_json": 194,
+    "sexed_refresh": 192,
+    "_gemini_core": 176,
+    "gemini": 176,
+    "ncbi_get": 12,
+    "pubmed": 12,
+    "http_text": 10,
+    "_ytapi": 8,
+    "yt_fit_build": 8,
+    "push_to_worker": 6
+   },
+   "self": {
+    "_fetch_deadline": 204,
+    "ncbi_get": 8
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     22
+    ],
+    [
+     "heavy:кіно, пули",
+     22
+    ],
+    [
+     "heavy:фільми 18+",
+     22
+    ],
+    [
+     "heavy:секс-освіта",
+     22
+    ],
+    [
+     "tail",
+     212
+    ],
+    [
+     "save",
+     212
     ]
    ]
   }
