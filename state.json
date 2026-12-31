@@ -796,7 +796,7 @@
   "t250670",
   "t61662"
  ],
- "gh_beat": "2027-01-01T01:35:52.656976+02:00",
+ "gh_beat": "2027-01-01T01:40:54.225641+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3157,8 +3157,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "01.01 01:36",
-   "ts": 1798760171,
+   "at": "01.01 01:41",
+   "ts": 1798760489,
    "ok": true,
    "note": ""
   },
@@ -3187,8 +3187,8 @@
    "note": ""
   },
   "🎓 Секс-освіта": {
-   "at": "01.01 01:38",
-   "ts": 1798760284,
+   "at": "01.01 01:41",
+   "ts": 1798760518,
    "ok": true,
    "note": ""
   },
@@ -3217,8 +3217,8 @@
    "note": ""
   },
   "🔥 Фільми 18+": {
-   "at": "01.01 01:36",
-   "ts": 1798760171,
+   "at": "01.01 01:41",
+   "ts": 1798760489,
    "ok": true,
    "note": ""
   },
@@ -3289,8 +3289,8 @@
    "note": ""
   },
   "найкращі аромати й догляд": {
-   "at": "01.01 01:36",
-   "ts": 1798760171,
+   "at": "01.01 01:41",
+   "ts": 1798760489,
    "ok": true,
    "note": ""
   },
@@ -31207,10 +31207,10 @@
   ]
  },
  "pushed_h": {
-  "gs": "8df5cd37681a",
+  "gs": "39a4e5ca8e20",
   "quiz_pool.json": "d6a0b85b4b2e",
   "fact.png": "eca2749bc106",
-  "sexed.json": "ac7668ada0b9",
+  "sexed.json": "b08bd682be8c",
   "health.json": "f5a0682627fd",
   "silpo/1ed43e73-051b-6842-a111-a5ad042eb496@dl.json": "36054c4df575",
   "silpo/1edb6b29-bf5c-6046-b60c-c3cf7b8c82cf.json": "b99a8f257f4c",
@@ -31359,7 +31359,9 @@
   "sx/28632461.png": "15657dce1338",
   "sx/29706579.png": "be313f7ab5dc",
   "sx/31135743.png": "d5c6d37c8a32",
-  "sx/33660450.png": "98a9615744f4"
+  "sx/33660450.png": "98a9615744f4",
+  "sx/31155389.png": "6c02c8460a5a",
+  "sx/31735611.png": "013955e1be6d"
  },
  "force_heavy": [],
  "rc_need": false,
@@ -41100,7 +41102,7 @@
  "silpo_snap": "2026-12-30",
  "live_day": "2027-01-01",
  "silpo_week": "2026-53",
- "sbm_at": 1798760157.831893,
+ "sbm_at": 1798760457.3731356,
  "sbm_hist": [
   [
    "12:30",
@@ -44627,7 +44629,7 @@
  "arob_v": 2,
  "aro_sub_s": 5,
  "aro_sub_k": 4,
- "jobs_last": 1798753256.6858287,
+ "jobs_last": 1798760457.82844,
  "nmt_last": 1798760162.1575222,
  "kino_v": 2,
  "yt_v": 4,
@@ -45004,14 +45006,12 @@
    ]
   },
   "🎓 Секс-освіта": {
-   "t": "01.01 01:38",
-   "ts": 1798760284,
+   "t": "01.01 01:41",
+   "ts": 1798760518,
    "ok": true,
-   "d": 112.3,
+   "d": 29.2,
    "l": [
-    "Gemini gemini-4-hydrogen: The read operation timed out",
-    "Gemini gemini-4-hydrogen: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.goo",
-    "Секс-освіта: досліджень 303, опитувань 132, ілюстрацій 7"
+    "Секс-освіта: досліджень 309, опитувань 139, ілюстрацій 7"
    ]
   },
   "🔥 Фантазія тижня": {
@@ -45168,10 +45168,10 @@
    ]
   },
   "🧑‍💻 Вакансії": {
-   "t": "31.12 23:41",
-   "ts": 1798753292,
+   "t": "01.01 01:41",
+   "ts": 1798760487,
    "ok": true,
-   "d": 36.1,
+   "d": 29.9,
    "l": [
     "🧑‍💻 Вакансії слово «support»: у стрічках 170, нових 0, у базі 200",
     "🧑‍💻 Вакансії слово «team lead»: у стрічках 145, нових 0, у базі 200",
@@ -45179,10 +45179,10 @@
    ]
   },
   "🧑‍💻 Вакансії: напрями й слова": {
-   "t": "31.12 23:41",
-   "ts": 1798753292,
+   "t": "01.01 01:41",
+   "ts": 1798760487,
    "ok": true,
-   "d": 21.4,
+   "d": 17.6,
    "l": [
     "🧑‍💻 Вакансії слово «support»: у стрічках 170, нових 0, у базі 200",
     "🧑‍💻 Вакансії слово «team lead»: у стрічках 145, нових 0, у базі 200",
@@ -45621,7 +45621,7 @@
    "gtr_build": 21,
    "kino_pool_refresh": 24,
    "quiz_refresh": 2,
-   "sexed_refresh": 38,
+   "sexed_refresh": 43,
    "thr_build": 8,
    "recipes_refresh": 1,
    "en_live_fill": 4,
@@ -45633,7 +45633,7 @@
    "kino_pool_refresh|gemini-flash-lite-latest": 20,
    "quiz_refresh|gemini-flash-lite-latest": 2,
    "sexed_refresh|gemini-4-hydrogen": 11,
-   "sexed_refresh|gemini-flash-lite-latest": 10,
+   "sexed_refresh|gemini-flash-lite-latest": 15,
    "thr_build|gemini-3.8-flash": 2,
    "thr_build|gemini-4-hydrogen": 1,
    "thr_build|gemini-flash-lite-latest": 1,
