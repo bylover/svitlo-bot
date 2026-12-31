@@ -1,117 +1,6 @@
 {
  "runs": [
   {
-   "t": "31.12 16:57",
-   "run": "52985787552",
-   "ev": "workflow_dispatch",
-   "sec": 114,
-   "ok": true,
-   "heavy": [
-    [
-     "живий english",
-     0
-    ],
-    [
-     "кіно-категорії",
-     0
-    ],
-    [
-     "youtube для вас",
-     0
-    ],
-    [
-     "режисери",
-     0
-    ],
-    [
-     "smm-інструменти",
-     0
-    ],
-    [
-     "аромати",
-     0
-    ],
-    [
-     "найкращі аромати й догляд",
-     1
-    ],
-    [
-     "кіно, пули",
-     93
-    ]
-   ],
-   "hot": {
-    "kino_pool_refresh": 94,
-    "kino_candidates": 64,
-    "wd_festivals": 60,
-    "_fetch_deadline": 38,
-    "http_json": 32,
-    "_telegraph_core": 14,
-    "kino_page": 14,
-    "telegraph_page": 14,
-    "review_summaries": 10,
-    "gemini": 10,
-    "_gemini_core": 10,
-    "channel_posts": 6,
-    "http_text": 6
-   },
-   "self": {
-    "wd_festivals": 60,
-    "_fetch_deadline": 38,
-    "_telegraph_core": 6
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     17
-    ],
-    [
-     "heavy:живий english",
-     17
-    ],
-    [
-     "heavy:кіно-категорії",
-     17
-    ],
-    [
-     "heavy:youtube для вас",
-     17
-    ],
-    [
-     "heavy:режисери",
-     17
-    ],
-    [
-     "heavy:smm-інструменти",
-     17
-    ],
-    [
-     "heavy:аромати",
-     17
-    ],
-    [
-     "heavy:найкращі аромати й догляд",
-     17
-    ],
-    [
-     "heavy:кіно, пули",
-     17
-    ],
-    [
-     "tail",
-     110
-    ],
-    [
-     "save",
-     110
-    ]
-   ]
-  },
-  {
    "t": "31.12 17:01",
    "run": "52986500854",
    "ev": "workflow_dispatch",
@@ -6514,6 +6403,42 @@
     [
      "save",
      13
+    ]
+   ]
+  },
+  {
+   "t": "31.12 20:25",
+   "run": "53015960136",
+   "ev": "workflow_dispatch",
+   "sec": 282,
+   "ok": true,
+   "heavy": [],
+   "hot": {
+    "collect_content": 266,
+    "_fetch_deadline": 192,
+    "http_text": 182,
+    "http_json": 14
+   },
+   "self": {
+    "_fetch_deadline": 192,
+    "collect_content": 82
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     279
+    ],
+    [
+     "tail",
+     279
+    ],
+    [
+     "save",
+     279
     ]
    ]
   }
