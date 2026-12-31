@@ -1,80 +1,6 @@
 {
  "runs": [
   {
-   "t": "31.12 05:02",
-   "run": "52890523519",
-   "ev": "workflow_dispatch",
-   "sec": 58,
-   "ok": true,
-   "heavy": [
-    [
-     "smm-інструменти",
-     0
-    ],
-    [
-     "аромати",
-     0
-    ],
-    [
-     "найкращі аромати й догляд",
-     1
-    ],
-    [
-     "кіно, пули",
-     39
-    ]
-   ],
-   "hot": {
-    "_fetch_deadline": 44,
-    "http_json": 40,
-    "kino_pool_refresh": 40,
-    "telegraph_page": 24,
-    "kino_page": 24,
-    "_telegraph_core": 24,
-    "pick_titles": 6,
-    "kino_candidates": 6,
-    "fill": 6
-   },
-   "self": {
-    "_fetch_deadline": 44,
-    "_telegraph_core": 10
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     14
-    ],
-    [
-     "heavy:smm-інструменти",
-     14
-    ],
-    [
-     "heavy:аромати",
-     14
-    ],
-    [
-     "heavy:найкращі аромати й догляд",
-     14
-    ],
-    [
-     "heavy:кіно, пули",
-     16
-    ],
-    [
-     "tail",
-     55
-    ],
-    [
-     "save",
-     55
-    ]
-   ]
-  },
-  {
    "t": "31.12 05:07",
    "run": "52891183949",
    "ev": "workflow_dispatch",
@@ -6656,6 +6582,93 @@
     [
      "save",
      197
+    ]
+   ]
+  },
+  {
+   "t": "31.12 08:21",
+   "run": "52915036614",
+   "ev": "workflow_dispatch",
+   "sec": 56,
+   "ok": true,
+   "heavy": [
+    [
+     "youtube для вас",
+     0
+    ],
+    [
+     "режисери",
+     0
+    ],
+    [
+     "smm-інструменти",
+     0
+    ],
+    [
+     "аромати",
+     0
+    ],
+    [
+     "найкращі аромати й догляд",
+     1
+    ],
+    [
+     "кіно, пули",
+     31
+    ]
+   ],
+   "hot": {
+    "_fetch_deadline": 40,
+    "http_json": 36,
+    "kino_pool_refresh": 32,
+    "_telegraph_core": 22,
+    "telegraph_page": 22,
+    "kino_page": 22
+   },
+   "self": {
+    "_fetch_deadline": 40,
+    "_telegraph_core": 12
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     21
+    ],
+    [
+     "heavy:youtube для вас",
+     21
+    ],
+    [
+     "heavy:режисери",
+     21
+    ],
+    [
+     "heavy:smm-інструменти",
+     21
+    ],
+    [
+     "heavy:аромати",
+     21
+    ],
+    [
+     "heavy:найкращі аромати й догляд",
+     21
+    ],
+    [
+     "heavy:кіно, пули",
+     22
+    ],
+    [
+     "tail",
+     53
+    ],
+    [
+     "save",
+     53
     ]
    ]
   }
