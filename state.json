@@ -796,7 +796,7 @@
   "t250670",
   "t61662"
  ],
- "gh_beat": "2027-01-01T00:06:05.266183+02:00",
+ "gh_beat": "2027-01-01T00:11:03.447444+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3336,6 +3336,12 @@
    "ts": 1798653672,
    "ok": false,
    "note": "зависло понад 300 с — перервано, пауза 6 год"
+  },
+  "🧵 Threads UA": {
+   "at": "01.01 00:13",
+   "ts": 1798755235,
+   "ok": true,
+   "note": "181 постів"
   }
  },
  "kino_ver": 2,
@@ -16212,7 +16218,9 @@
   }
  },
  "subs": "iIja4nHufWu7m7s8iWBH5/nde81WrjQxl3xI+4YkXgowwmdQTz4ecF5Asb6X+ZmTwjjnsktRoz/OP53BRxHgFuAyp9aJs9ZVpHlVPZ4v3sdfCeOLPcUY6Ff6R4wwAWY7Em+ILVlvIP9aBLnWQZRuUhJPk7ngU7huCRT2FvztPo4a5MWkOzK8xe+P6oEwrxIu601ChyFX84K7O8hRcnKgpYE1GxSo3JUYpwQl1tU=",
- "gem_block": {},
+ "gem_block": {
+  "Nz9lkQ:gemini-flash-latest": "2027-01-01T10:05:00+02:00"
+ },
  "omdb_cache": {
   "tt2935564": [
    7.1,
@@ -31162,7 +31170,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "c7cdd1b9af75",
+  "gs": "35c42fa4f000",
   "quiz_pool.json": "d6a0b85b4b2e",
   "fact.png": "2914e5716857",
   "sexed.json": "2c37698609b3",
@@ -60018,7 +60026,7 @@
  "silpo_snap": "2026-12-30",
  "live_day": "2026-12-31",
  "silpo_week": "2026-53",
- "sbm_at": 1798754768.7635453,
+ "sbm_at": 1798755066.1946576,
  "sbm_hist": [
   [
    "12:30",
@@ -64030,12 +64038,14 @@
    ]
   },
   "🧵 Threads UA": {
-   "t": "01.01 00:01",
-   "ts": 1798754464,
+   "t": "01.01 00:13",
+   "ts": 1798755235,
    "ok": true,
-   "d": 1.0,
+   "d": 168.9,
    "l": [
-    "🧵 Threads: запущено збір — 27 слів × 10 постів у 2 запуск(и), ≈$1.08 (за місяць ≈$1.08 з $5)"
+    "Gemini gemini-4-hydrogen: The read operation timed out",
+    "Gemini gemini-flash-latest: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+    "🧵 Threads: постів 181 (від Apify 250) · 🚀 34 · 💬 гарячих 44 · старших за тиждень 99 · перенесено в іншу тему 28, відсіяно 42 · Скандали й плітки 8, Блогери 9, Стосунки й зради 20, Свекрухи й родина 20, Діти й виховання 1"
    ]
   },
   "📈 Запити Google (подарунки)": {
@@ -64544,7 +64554,8 @@
    "gtr_build": 20,
    "kino_pool_refresh": 24,
    "quiz_refresh": 2,
-   "sexed_refresh": 16
+   "sexed_refresh": 16,
+   "thr_build": 8
   },
   "ok": {
    "gtr_build|gemini-flash-lite-latest": 2,
@@ -64552,25 +64563,31 @@
    "kino_pool_refresh|gemini-flash-lite-latest": 20,
    "quiz_refresh|gemini-flash-lite-latest": 2,
    "sexed_refresh|gemini-4-hydrogen": 3,
-   "sexed_refresh|gemini-flash-lite-latest": 2
+   "sexed_refresh|gemini-flash-lite-latest": 2,
+   "thr_build|gemini-3.8-flash": 2,
+   "thr_build|gemini-4-hydrogen": 1,
+   "thr_build|gemini-flash-lite-latest": 1
   },
   "err": [
+   "sexed_refresh|gemini-3.8-flash: The read operation timed out",
    "sexed_refresh|gemini-4-hydrogen: The read operation timed out",
    "sexed_refresh|gemini-flash-latest: The read operation timed out",
-   "sexed_refresh|gemini-3.8-flash: The read operation timed out",
-   "sexed_refresh|gemini-3.8-flash: The read operation timed out",
-   "sexed_refresh|gemini-4-hydrogen: The read operation timed out",
-   "sexed_refresh|gemini-flash-latest: The read operation timed out"
+   "thr_build|gemini-3.8-flash: The read operation timed out",
+   "thr_build|gemini-3.8-flash: The read operation timed out",
+   "thr_build|gemini-4-hydrogen: The read operation timed out"
   ],
   "q429": {
    "Nz9lkQ:gemini-3.8-flash": 0,
-   "Nz9lkQ:gemini-flash-latest": 0,
+   "Nz9lkQ:gemini-flash-latest": 1,
    "Nz9lkQ:gemini-flash-lite-latest": 0
   },
   "t": {
    "kino_pool_refresh": 20,
    "quiz_refresh": 2
-  }
+  },
+  "e429": [
+   "gemini-flash-latest: GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  ]
  },
  "thr_note": "2026-12",
  "ps_fail": 9,
@@ -64637,17 +64654,5 @@
    }
   ],
   "day_sent": "2027-01-01"
- },
- "thr_runs": [
-  {
-   "id": "e1Udfr9zxy8ZYLDL5",
-   "ds": "RU0gCXn1VNED6W9dp",
-   "t": 1798754464.1406987
-  },
-  {
-   "id": "Dduvb8Fv5KvCG0xxP",
-   "ds": "mc0FZ1AHREM8nSHf4",
-   "t": 1798754464.5805748
-  }
- ]
+ }
 }
