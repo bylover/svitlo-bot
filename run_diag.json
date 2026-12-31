@@ -1,122 +1,6 @@
 {
  "runs": [
   {
-   "t": "31.12 00:23",
-   "run": "52851894608",
-   "ev": "workflow_dispatch",
-   "sec": 134,
-   "ok": true,
-   "heavy": [
-    [
-     "ранковий імпульс",
-     0
-    ],
-    [
-     "музика",
-     5
-    ],
-    [
-     "здоров'я",
-     0
-    ],
-    [
-     "ігри PS5",
-     0
-    ],
-    [
-     "аудіокниги",
-     0
-    ],
-    [
-     "кіномэтч",
-     0
-    ],
-    [
-     "пп-страви",
-     0
-    ],
-    [
-     "фантазія тижня",
-     0
-    ],
-    [
-     "prom.ua",
-     87
-    ]
-   ],
-   "hot": {
-    "prom_offers": 86,
-    "prom_top": 86,
-    "prom_page": 72,
-    "_fetch_deadline": 42,
-    "http_json": 36,
-    "_ytapi": 14,
-    "yt_fit_build": 14,
-    "net_status": 6,
-    "tennis_build": 6,
-    "music_refresh": 6
-   },
-   "self": {
-    "prom_page": 72,
-    "_fetch_deadline": 42,
-    "prom_offers": 14
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     39
-    ],
-    [
-     "heavy:ранковий імпульс",
-     39
-    ],
-    [
-     "heavy:музика",
-     39
-    ],
-    [
-     "heavy:здоров'я",
-     44
-    ],
-    [
-     "heavy:ігри PS5",
-     44
-    ],
-    [
-     "heavy:аудіокниги",
-     44
-    ],
-    [
-     "heavy:кіномэтч",
-     44
-    ],
-    [
-     "heavy:пп-страви",
-     44
-    ],
-    [
-     "heavy:фантазія тижня",
-     44
-    ],
-    [
-     "heavy:prom.ua",
-     44
-    ],
-    [
-     "tail",
-     132
-    ],
-    [
-     "save",
-     132
-    ]
-   ]
-  },
-  {
    "t": "31.12 00:27",
    "run": "52852689570",
    "ev": "workflow_dispatch",
@@ -6612,6 +6496,53 @@
     [
      "save",
      18
+    ]
+   ]
+  },
+  {
+   "t": "31.12 03:42",
+   "run": "52880401370",
+   "ev": "workflow_dispatch",
+   "sec": 67,
+   "ok": true,
+   "heavy": [
+    [
+     "секс-освіта",
+     0
+    ]
+   ],
+   "hot": {
+    "_fetch_deadline": 66,
+    "jobs_build": 50,
+    "http_text": 38,
+    "_job_rss": 32,
+    "jobs_dirs_build": 30,
+    "http_json": 28,
+    "channel_posts": 6
+   },
+   "self": {
+    "_fetch_deadline": 66
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     63
+    ],
+    [
+     "heavy:секс-освіта",
+     63
+    ],
+    [
+     "tail",
+     64
+    ],
+    [
+     "save",
+     64
     ]
    ]
   }
