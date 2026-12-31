@@ -1,53 +1,6 @@
 {
  "runs": [
   {
-   "t": "31.12 21:02",
-   "run": "53021545381",
-   "ev": "workflow_dispatch",
-   "sec": 102,
-   "ok": true,
-   "heavy": [
-    [
-     "кіно, пули",
-     79
-    ]
-   ],
-   "hot": {
-    "kino_pool_refresh": 80,
-    "kino_page": 66,
-    "telegraph_page": 66,
-    "_telegraph_core": 66,
-    "_fetch_deadline": 38,
-    "http_json": 34
-   },
-   "self": {
-    "_telegraph_core": 60,
-    "_fetch_deadline": 38
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     16
-    ],
-    [
-     "heavy:кіно, пули",
-     16
-    ],
-    [
-     "tail",
-     95
-    ],
-    [
-     "save",
-     97
-    ]
-   ]
-  },
-  {
    "t": "31.12 21:07",
    "run": "53022277407",
    "ev": "workflow_dispatch",
@@ -7167,6 +7120,88 @@
     [
      "save",
      55
+    ]
+   ]
+  },
+  {
+   "t": "01.01 00:25",
+   "run": "53047596497",
+   "ev": "workflow_dispatch",
+   "sec": 254,
+   "ok": true,
+   "heavy": [
+    [
+     "ранковий імпульс",
+     0
+    ],
+    [
+     "музика",
+     4
+    ],
+    [
+     "здоров'я",
+     0
+    ],
+    [
+     "ігри PS5",
+     0
+    ],
+    [
+     "аудіокниги",
+     206
+    ]
+   ],
+   "hot": {
+    "_fetch_deadline": 222,
+    "audiobooks_refresh": 206,
+    "http_text": 162,
+    "ab_ratings": 154,
+    "ab_livelib": 64,
+    "ab_litres": 62,
+    "http_json": 60,
+    "ab_audio": 50,
+    "net_status": 30
+   },
+   "self": {
+    "_fetch_deadline": 222,
+    "net_status": 30
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     42
+    ],
+    [
+     "heavy:ранковий імпульс",
+     42
+    ],
+    [
+     "heavy:музика",
+     42
+    ],
+    [
+     "heavy:здоров'я",
+     46
+    ],
+    [
+     "heavy:ігри PS5",
+     46
+    ],
+    [
+     "heavy:аудіокниги",
+     46
+    ],
+    [
+     "tail",
+     251
+    ],
+    [
+     "save",
+     251
     ]
    ]
   }
