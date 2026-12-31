@@ -796,7 +796,7 @@
   "t250670",
   "t61662"
  ],
- "gh_beat": "2026-12-31T20:51:02.019705+02:00",
+ "gh_beat": "2026-12-31T20:55:51.210035+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3172,8 +3172,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "31.12 20:52",
-   "ts": 1798743155,
+   "at": "31.12 20:57",
+   "ts": 1798743433,
    "ok": true,
    "note": ""
   },
@@ -3304,8 +3304,8 @@
    "note": ""
   },
   "найкращі аромати й догляд": {
-   "at": "31.12 20:51",
-   "ts": 1798743076,
+   "at": "31.12 20:55",
+   "ts": 1798743357,
    "ok": true,
    "note": ""
   },
@@ -31354,7 +31354,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "179ea5ae6825",
+  "gs": "2fb78a322377",
   "quiz_pool.json": "d6a0b85b4b2e",
   "fact.png": "8d6efe34f39d",
   "sexed.json": "fba95d2326a3",
@@ -60206,7 +60206,7 @@
  "silpo_snap": "2026-12-30",
  "live_day": "2026-12-31",
  "silpo_week": "2026-53",
- "sbm_at": 1798743067.0735154,
+ "sbm_at": 1798743354.175256,
  "sbm_hist": [
   [
    "12:30",
@@ -63979,14 +63979,14 @@
    ]
   },
   "🍿 Кіно: пули": {
-   "t": "31.12 20:52",
-   "ts": 1798743155,
+   "t": "31.12 20:57",
+   "ts": 1798743433,
    "ok": true,
-   "d": 79.5,
+   "d": 76.1,
    "l": [
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_2382'}",
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_2371'}",
-    "Кіно: пул «ser_comedy» — 25 кандидатів"
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_2102'}",
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_2091'}",
+    "Кіно: пул «ser_drama» — 25 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
@@ -64716,7 +64716,7 @@
   "ser_new": "2026-12-31T20:40:52.588555+02:00",
   "ser_crime": "2026-12-31T20:45:59.585509+02:00",
   "ser_comedy": "2026-12-31T20:51:02.664619+02:00",
-  "ser_drama": "2026-12-31T08:45:57.071178+02:00",
+  "ser_drama": "2026-12-31T20:55:51.343317+02:00",
   "ser_scifi": "2026-12-31T08:51:14.610977+02:00",
   "ser_mystery": "2026-12-31T08:56:02.418863+02:00"
  },
@@ -64729,13 +64729,13 @@
   "n": {},
   "req": {
    "gtr_build": 17,
-   "kino_pool_refresh": 21,
+   "kino_pool_refresh": 22,
    "quiz_refresh": 2
   },
   "ok": {
    "gtr_build|gemini-flash-lite-latest": 2,
    "gtr_build|gemini-flash-latest": 2,
-   "kino_pool_refresh|gemini-flash-lite-latest": 17,
+   "kino_pool_refresh|gemini-flash-lite-latest": 18,
    "quiz_refresh|gemini-flash-lite-latest": 2
   },
   "err": [
@@ -64752,7 +64752,7 @@
    "Nz9lkQ:gemini-flash-lite-latest": 0
   },
   "t": {
-   "kino_pool_refresh": 17,
+   "kino_pool_refresh": 18,
    "quiz_refresh": 2
   }
  },
