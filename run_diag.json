@@ -1,51 +1,6 @@
 {
  "runs": [
   {
-   "t": "31.12 14:06",
-   "run": "52961452245",
-   "ev": "workflow_dispatch",
-   "sec": 37,
-   "ok": true,
-   "heavy": [
-    [
-     "фільми 18+",
-     21
-    ]
-   ],
-   "hot": {
-    "_fetch_deadline": 36,
-    "http_json": 32,
-    "x18_refresh": 20,
-    "stash_scenes": 18,
-    "stash_gql": 18
-   },
-   "self": {
-    "_fetch_deadline": 36
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     12
-    ],
-    [
-     "heavy:фільми 18+",
-     12
-    ],
-    [
-     "tail",
-     33
-    ],
-    [
-     "save",
-     33
-    ]
-   ]
-  },
-  {
    "t": "31.12 14:11",
    "run": "52962142208",
    "ev": "workflow_dispatch",
@@ -6858,6 +6813,56 @@
     [
      "save",
      16
+    ]
+   ]
+  },
+  {
+   "t": "31.12 17:32",
+   "run": "52991020561",
+   "ev": "workflow_dispatch",
+   "sec": 111,
+   "ok": true,
+   "heavy": [
+    [
+     "кіно, пули",
+     84
+    ]
+   ],
+   "hot": {
+    "kino_pool_refresh": 84,
+    "_telegraph_core": 70,
+    "telegraph_page": 70,
+    "kino_page": 70,
+    "_fetch_deadline": 44,
+    "http_json": 38,
+    "channel_posts": 6,
+    "http_text": 6,
+    "nmt_build": 6
+   },
+   "self": {
+    "_telegraph_core": 60,
+    "_fetch_deadline": 44
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     23
+    ],
+    [
+     "heavy:кіно, пули",
+     23
+    ],
+    [
+     "tail",
+     107
+    ],
+    [
+     "save",
+     107
     ]
    ]
   }
