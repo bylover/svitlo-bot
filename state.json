@@ -796,7 +796,7 @@
   "t250670",
   "t61662"
  ],
- "gh_beat": "2026-12-31T20:40:52.355641+02:00",
+ "gh_beat": "2026-12-31T20:45:59.107858+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3172,8 +3172,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "31.12 20:41",
-   "ts": 1798742496,
+   "at": "31.12 20:46",
+   "ts": 1798742809,
    "ok": true,
    "note": ""
   },
@@ -3298,20 +3298,20 @@
    "note": ""
   },
   "smm-інструменти": {
-   "at": "31.12 20:40",
-   "ts": 1798742458,
+   "at": "31.12 20:46",
+   "ts": 1798742766,
    "ok": true,
    "note": ""
   },
   "найкращі аромати й догляд": {
-   "at": "31.12 20:40",
-   "ts": 1798742458,
+   "at": "31.12 20:46",
+   "ts": 1798742767,
    "ok": true,
    "note": ""
   },
   "аромати": {
-   "at": "31.12 20:40",
-   "ts": 1798742458,
+   "at": "31.12 20:46",
+   "ts": 1798742766,
    "ok": true,
    "note": ""
   },
@@ -31333,10 +31333,16 @@
    null,
    null,
    "2026-12-31"
+  ],
+  "tt4301160": [
+   8.1,
+   null,
+   null,
+   "2026-12-31"
   ]
  },
  "pushed_h": {
-  "gs": "328ba4d5e35a",
+  "gs": "269ac51ef79f",
   "quiz_pool.json": "d6a0b85b4b2e",
   "fact.png": "8d6efe34f39d",
   "sexed.json": "fba95d2326a3",
@@ -59995,6 +60001,36 @@
    ],
    "ov": "Арараґі Койомі, учень третього року старшої школи, якому вдалося пережити напад вампіра з допомогою Ошіно Меме — дивного чоловіка, який мешкає у покинутій будівлі. Хоча й врятований від вампіризму та ставши знов людиною,",
    "poster": "https://image.tmdb.org/t/p/w500/f7rhm0NuroxwC8OTVgmNJlsoc4W.jpg"
+  },
+  "t155537": {
+   "title": "Чорний птах",
+   "year": "2022",
+   "rating": 8.1,
+   "genres": [
+    "Драма",
+    "Кримінал"
+   ],
+   "g": [
+    18,
+    80
+   ],
+   "ov": "Коли Джиммі Кін починає відбувати 10-річний термін ув’язнення, йому пропонують неймовірне: якщо йому вдасться отримати зізнання від Ларрі Голла, якого підозрюють у вбивствах, Джиммі вийде на свободу. Виконання цього завд",
+   "poster": "https://image.tmdb.org/t/p/w500/5jpbGOSfyIuniT8qx7Wng6ICpfb.jpg"
+  },
+  "t62455": {
+   "title": "Vis a vis",
+   "year": "2015",
+   "rating": 7.8,
+   "genres": [
+    "Драма",
+    "Кримінал"
+   ],
+   "g": [
+    18,
+    80
+   ],
+   "ov": "Set up to take the blame for corporate fraud, young Macarena Ferreiro is locked up in a high-security women's prison surrounded by tough, ruthless criminals in this tense, provocative Spanish thriller.",
+   "poster": "https://image.tmdb.org/t/p/w500/7mfPWKrNInkTbjVwp0EkaFYRHqD.jpg"
   }
  },
  "cofid_pushed": "07.12.2026",
@@ -60143,7 +60179,7 @@
  "silpo_snap": "2026-12-30",
  "live_day": "2026-12-31",
  "silpo_week": "2026-53",
- "sbm_at": 1798742455.9953322,
+ "sbm_at": 1798742763.4691079,
  "sbm_hist": [
   [
    "12:30",
@@ -63683,7 +63719,7 @@
  "nmt_last": 1798742165.9881232,
  "kino_v": 2,
  "yt_v": 4,
- "toycat_last": 1798741266.0248213,
+ "toycat_last": 1798742765.4095047,
  "toy_la": {
   "dildo": 1796981966.4757893,
   "kegel": 1796880357.7562332,
@@ -63916,14 +63952,14 @@
    ]
   },
   "🍿 Кіно: пули": {
-   "t": "31.12 20:41",
-   "ts": 1798742496,
+   "t": "31.12 20:46",
+   "ts": 1798742809,
    "ok": true,
-   "d": 37.9,
+   "d": 41.7,
    "l": [
     "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
     "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
-    "Кіно: пул «ser_new» — 25 кандидатів"
+    "Кіно: пул «ser_crime» — 25 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
@@ -64651,7 +64687,7 @@
   "ser_gems": "2026-12-31T20:31:33.531429+02:00",
   "ser_hot": "2026-12-31T20:35:56.294767+02:00",
   "ser_new": "2026-12-31T20:40:52.588555+02:00",
-  "ser_crime": "2026-12-31T08:36:05.348297+02:00",
+  "ser_crime": "2026-12-31T20:45:59.585509+02:00",
   "ser_comedy": "2026-12-31T08:41:01.814466+02:00",
   "ser_drama": "2026-12-31T08:45:57.071178+02:00",
   "ser_scifi": "2026-12-31T08:51:14.610977+02:00",
@@ -64666,13 +64702,13 @@
   "n": {},
   "req": {
    "gtr_build": 17,
-   "kino_pool_refresh": 19,
+   "kino_pool_refresh": 20,
    "quiz_refresh": 2
   },
   "ok": {
    "gtr_build|gemini-flash-lite-latest": 2,
    "gtr_build|gemini-flash-latest": 2,
-   "kino_pool_refresh|gemini-flash-lite-latest": 15,
+   "kino_pool_refresh|gemini-flash-lite-latest": 16,
    "quiz_refresh|gemini-flash-lite-latest": 2
   },
   "err": [
@@ -64689,7 +64725,7 @@
    "Nz9lkQ:gemini-flash-lite-latest": 0
   },
   "t": {
-   "kino_pool_refresh": 15,
+   "kino_pool_refresh": 16,
    "quiz_refresh": 2
   }
  },
