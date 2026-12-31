@@ -1,42 +1,6 @@
 {
  "runs": [
   {
-   "t": "31.12 14:18",
-   "run": "52962849997",
-   "ev": "workflow_dispatch",
-   "sec": 129,
-   "ok": true,
-   "heavy": [],
-   "hot": {
-    "collect_content": 118,
-    "_fetch_deadline": 96,
-    "http_text": 90,
-    "http_json": 8
-   },
-   "self": {
-    "_fetch_deadline": 96,
-    "collect_content": 30
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     126
-    ],
-    [
-     "tail",
-     126
-    ],
-    [
-     "save",
-     126
-    ]
-   ]
-  },
-  {
    "t": "31.12 14:21",
    "run": "52963550734",
    "ev": "workflow_dispatch",
@@ -6861,6 +6825,52 @@
     [
      "save",
      12
+    ]
+   ]
+  },
+  {
+   "t": "31.12 17:42",
+   "run": "52992517932",
+   "ev": "workflow_dispatch",
+   "sec": 64,
+   "ok": true,
+   "heavy": [
+    [
+     "секс-освіта",
+     0
+    ]
+   ],
+   "hot": {
+    "_fetch_deadline": 64,
+    "jobs_build": 48,
+    "http_text": 38,
+    "_job_rss": 34,
+    "jobs_dirs_build": 28,
+    "http_json": 26
+   },
+   "self": {
+    "_fetch_deadline": 64
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     61
+    ],
+    [
+     "heavy:секс-освіта",
+     61
+    ],
+    [
+     "tail",
+     61
+    ],
+    [
+     "save",
+     61
     ]
    ]
   }
