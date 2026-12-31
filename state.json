@@ -796,7 +796,7 @@
   "t250670",
   "t61662"
  ],
- "gh_beat": "2026-12-31T22:25:56.089983+02:00",
+ "gh_beat": "2026-12-31T22:30:57.974016+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3317,8 +3317,8 @@
    "note": ""
   },
   "🔥 Тренди Google": {
-   "at": "31.12 19:32",
-   "ts": 1798738359,
+   "at": "31.12 22:32",
+   "ts": 1798749165,
    "ok": true,
    "note": "10 у RSS"
   },
@@ -31361,7 +31361,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "3d85d4f5eb9f",
+  "gs": "6bb4a136c424",
   "quiz_pool.json": "d6a0b85b4b2e",
   "fact.png": "0fec1db79b24",
   "sexed.json": "fba95d2326a3",
@@ -60213,7 +60213,7 @@
  "silpo_snap": "2026-12-30",
  "live_day": "2026-12-31",
  "silpo_week": "2026-53",
- "sbm_at": 1798748759.2954762,
+ "sbm_at": 1798749062.6981838,
  "sbm_hist": [
   [
    "12:30",
@@ -63895,7 +63895,7 @@
   "UCN-ayQFoafqrEEc884ucqfQ": "2026-12-28"
  },
  "fest_fail": 1798729037.1878343,
- "gtr_at": 1798738258.544689,
+ "gtr_at": 1798749062.6982396,
  "gq_at": 1798648880.6531942,
  "ideas_at": {
   "wife": 1798288902.2689142,
@@ -64212,14 +64212,14 @@
    ]
   },
   "🔎 Тренди Google": {
-   "t": "31.12 19:32",
-   "ts": 1798738359,
+   "t": "31.12 22:32",
+   "ts": 1798749165,
    "ok": true,
-   "d": 100.7,
+   "d": 103.2,
    "l": [
     "Gemini gemini-3.8-flash: The read operation timed out",
     "Gemini gemini-4-hydrogen: The read operation timed out",
-    "🔥 Тренди Google: у RSS 10, нових 7 · за тиждень 430 · в архіві 1487 · сфера від ШІ 1487, за словами 0"
+    "🔥 Тренди Google: у RSS 10, нових 7 · за тиждень 438 · в архіві 1494 · сфера від ШІ 1494, за словами 0"
    ]
   },
   "🧵 Threads UA": {
@@ -64373,10 +64373,10 @@
    ]
   },
   "🎾 Теніс": {
-   "t": "31.12 22:11",
-   "ts": 1798747866,
+   "t": "31.12 22:32",
+   "ts": 1798749171,
    "ok": true,
-   "d": 2.5,
+   "d": 2.4,
    "l": [
     "🎾 Теніс: матчів наших 2, рейтинги wta,atp"
    ]
@@ -64735,21 +64735,21 @@
   "day": "2026-12-31",
   "n": {},
   "req": {
-   "gtr_build": 17,
+   "gtr_build": 20,
    "kino_pool_refresh": 24,
    "quiz_refresh": 2
   },
   "ok": {
    "gtr_build|gemini-flash-lite-latest": 2,
-   "gtr_build|gemini-flash-latest": 2,
+   "gtr_build|gemini-flash-latest": 3,
    "kino_pool_refresh|gemini-flash-lite-latest": 20,
    "quiz_refresh|gemini-flash-lite-latest": 2
   },
   "err": [
    "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "gtr_build|gemini-3.8-flash: The read operation timed out",
+   "gtr_build|gemini-4-hydrogen: The read operation timed out",
    "gtr_build|gemini-3.8-flash: The read operation timed out",
    "gtr_build|gemini-4-hydrogen: The read operation timed out"
   ],
@@ -64789,7 +64789,7 @@
  "gem_block_v": 3,
  "sbm_off_pushed": 1,
  "tn": {
-  "t": 1798747864.2332015,
+  "t": 1798749169.4357667,
   "lk": {
    "d": "2026-12-31",
    "ok": {
