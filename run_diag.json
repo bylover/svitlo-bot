@@ -1,42 +1,6 @@
 {
  "runs": [
   {
-   "t": "31.12 22:32",
-   "run": "53033684693",
-   "ev": "workflow_dispatch",
-   "sec": 122,
-   "ok": true,
-   "heavy": [],
-   "hot": {
-    "_fetch_deadline": 120,
-    "http_json": 116,
-    "gtr_build": 104,
-    "gemini": 100,
-    "_gemini_core": 100
-   },
-   "self": {
-    "_fetch_deadline": 120
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     119
-    ],
-    [
-     "tail",
-     119
-    ],
-    [
-     "save",
-     119
-    ]
-   ]
-  },
-  {
    "t": "31.12 22:36",
    "run": "53034357372",
    "ev": "workflow_dispatch",
@@ -5068,6 +5032,63 @@
     [
      "save",
      59
+    ]
+   ]
+  },
+  {
+   "t": "01.01 01:51",
+   "run": "53057951762",
+   "ev": "workflow_dispatch",
+   "sec": 50,
+   "ok": true,
+   "heavy": [
+    [
+     "фільми 18+",
+     0
+    ],
+    [
+     "секс-освіта",
+     32
+    ]
+   ],
+   "hot": {
+    "_fetch_deadline": 38,
+    "http_json": 36,
+    "sexed_refresh": 32,
+    "gemini": 20,
+    "_gemini_core": 20,
+    "ncbi_get": 12,
+    "pubmed": 12,
+    "push_to_worker": 6
+   },
+   "self": {
+    "_fetch_deadline": 38,
+    "ncbi_get": 8
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     13
+    ],
+    [
+     "heavy:фільми 18+",
+     13
+    ],
+    [
+     "heavy:секс-освіта",
+     13
+    ],
+    [
+     "tail",
+     44
+    ],
+    [
+     "save",
+     44
     ]
    ]
   }
