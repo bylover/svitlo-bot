@@ -1,77 +1,6 @@
 {
  "runs": [
   {
-   "t": "31.12 20:46",
-   "run": "53019490436",
-   "ev": "workflow_dispatch",
-   "sec": 58,
-   "ok": true,
-   "heavy": [
-    [
-     "smm-інструменти",
-     0
-    ],
-    [
-     "аромати",
-     0
-    ],
-    [
-     "найкращі аромати й догляд",
-     1
-    ],
-    [
-     "кіно, пули",
-     42
-    ]
-   ],
-   "hot": {
-    "kino_pool_refresh": 42,
-    "_fetch_deadline": 38,
-    "http_json": 34,
-    "_telegraph_core": 30,
-    "telegraph_page": 30,
-    "kino_page": 30
-   },
-   "self": {
-    "_fetch_deadline": 38,
-    "_telegraph_core": 16
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     12
-    ],
-    [
-     "heavy:smm-інструменти",
-     12
-    ],
-    [
-     "heavy:аромати",
-     12
-    ],
-    [
-     "heavy:найкращі аромати й догляд",
-     12
-    ],
-    [
-     "heavy:кіно, пули",
-     13
-    ],
-    [
-     "tail",
-     55
-    ],
-    [
-     "save",
-     55
-    ]
-   ]
-  },
-  {
    "t": "31.12 20:52",
    "run": "53020177909",
    "ev": "workflow_dispatch",
@@ -7184,6 +7113,64 @@
     [
      "save",
      212
+    ]
+   ]
+  },
+  {
+   "t": "01.01 00:09",
+   "run": "53045733857",
+   "ev": "workflow_dispatch",
+   "sec": 209,
+   "ok": true,
+   "heavy": [
+    [
+     "фільми 18+",
+     0
+    ],
+    [
+     "секс-освіта",
+     181
+    ]
+   ],
+   "hot": {
+    "_fetch_deadline": 202,
+    "http_json": 190,
+    "sexed_refresh": 182,
+    "_gemini_core": 168,
+    "gemini": 168,
+    "http_text": 12,
+    "ncbi_get": 12,
+    "pubmed": 12,
+    "nmt_build": 6,
+    "push_to_worker": 6
+   },
+   "self": {
+    "_fetch_deadline": 202
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     22
+    ],
+    [
+     "heavy:фільми 18+",
+     22
+    ],
+    [
+     "heavy:секс-освіта",
+     22
+    ],
+    [
+     "tail",
+     203
+    ],
+    [
+     "save",
+     203
     ]
    ]
   }

@@ -796,7 +796,7 @@
   "t250670",
   "t61662"
  ],
- "gh_beat": "2027-01-01T00:00:50.541829+02:00",
+ "gh_beat": "2027-01-01T00:06:05.266183+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3188,8 +3188,8 @@
    "note": ""
   },
   "🎓 Секс-освіта": {
-   "at": "01.01 00:04",
-   "ts": 1798754658,
+   "at": "01.01 00:09",
+   "ts": 1798754964,
    "ok": true,
    "note": ""
   },
@@ -3218,8 +3218,8 @@
    "note": ""
   },
   "🔥 Фільми 18+": {
-   "at": "01.01 00:01",
-   "ts": 1798754467,
+   "at": "01.01 00:06",
+   "ts": 1798754782,
    "ok": true,
    "note": ""
   },
@@ -31162,10 +31162,10 @@
   ]
  },
  "pushed_h": {
-  "gs": "37ca699df209",
+  "gs": "c7cdd1b9af75",
   "quiz_pool.json": "d6a0b85b4b2e",
   "fact.png": "2914e5716857",
-  "sexed.json": "9d1250208164",
+  "sexed.json": "2c37698609b3",
   "health.json": "f5a0682627fd",
   "silpo/1ed43e73-051b-6842-a111-a5ad042eb496@dl.json": "36054c4df575",
   "silpo/1edb6b29-bf5c-6046-b60c-c3cf7b8c82cf.json": "b99a8f257f4c",
@@ -31297,7 +31297,8 @@
   "sx/20697937.png": "5d614de4a004",
   "sx/41855531.png": "4e96ee3508d8",
   "sx/42565804.png": "a56384035236",
-  "sx/43167454.png": "8f6e3d6c03dd"
+  "sx/43167454.png": "8f6e3d6c03dd",
+  "sx/42418199.png": "361f63260fd8"
  },
  "force_heavy": [],
  "rc_need": false,
@@ -60017,7 +60018,7 @@
  "silpo_snap": "2026-12-30",
  "live_day": "2026-12-31",
  "silpo_week": "2026-53",
- "sbm_at": 1798754454.5712345,
+ "sbm_at": 1798754768.7635453,
  "sbm_hist": [
   [
    "12:30",
@@ -60605,7 +60606,7 @@
   }
  },
  "sbm_grp": {},
- "net_at": 1798753856.7457097,
+ "net_at": 1798754768.7635558,
  "net_asn": {
   "triolan": [
    "13188",
@@ -63554,7 +63555,7 @@
  "aro_sub_s": 5,
  "aro_sub_k": 4,
  "jobs_last": 1798753256.6858287,
- "nmt_last": 1798752960.6979294,
+ "nmt_last": 1798754773.543347,
  "kino_v": 2,
  "yt_v": 4,
  "toycat_last": 1798754156.3482096,
@@ -63734,7 +63735,7 @@
   "m": "2027-01",
   "usd": 1.68
  },
- "rad_at": 1798754465.3749578,
+ "rad_at": 1798171572.7885904,
  "rad_set": 14,
  "rad_wait": "2026-12-09",
  "bj": {
@@ -63759,10 +63760,10 @@
    ]
   },
   "🌐 Мережі провайдерів": {
-   "t": "31.12 23:50",
-   "ts": 1798753858,
+   "t": "01.01 00:06",
+   "ts": 1798754770,
    "ok": true,
-   "d": 2.2,
+   "d": 2.1,
    "l": [
     "Мережі: Triolan ok (AS13188), SunNet ok (AS47889), Київстар ok (AS15895), Воля ok (AS25229), Ланет ok (AS39608), Датагруп ok (AS3326), Укртелеком ok (AS6849), Vodafone ok (AS21497), lifecell ok (AS34058)"
    ]
@@ -63928,14 +63929,14 @@
    ]
   },
   "🎓 Секс-освіта": {
-   "t": "01.01 00:04",
-   "ts": 1798754658,
+   "t": "01.01 00:09",
+   "ts": 1798754964,
    "ok": true,
-   "d": 190.4,
+   "d": 181.5,
    "l": [
     "Gemini gemini-4-hydrogen: The read operation timed out",
     "Gemini gemini-flash-latest: The read operation timed out",
-    "Секс-освіта: досліджень 273, опитувань 126, ілюстрацій 7"
+    "Секс-освіта: досліджень 275, опитувань 127, ілюстрацій 7"
    ]
   },
   "🔥 Фантазія тижня": {
@@ -64009,12 +64010,12 @@
    ]
   },
   "🎯 Радар болів бʼюті": {
-   "t": "01.01 00:01",
-   "ts": 1798754465,
+   "t": "01.01 00:06",
+   "ts": 1798754772,
    "ok": true,
-   "d": 0.8,
+   "d": 1.5,
    "l": [
-    "🎯 Радар болів: запущено збір (набір 2 з 2) — 15 фраз × 10 постів, ≈$0.60 (за місяць ≈$1.68 з $5)"
+    "🎯 Радар: замало постів (0) — повтор за 6 год"
    ]
   },
   "🔎 Тренди Google": {
@@ -64222,39 +64223,39 @@
  "net_good": {
   "Triolan": {
    "st": "ok",
-   "at": "31.12 23:50"
+   "at": "01.01 00:06"
   },
   "SunNet": {
    "st": "ok",
-   "at": "31.12 23:50"
+   "at": "01.01 00:06"
   },
   "Київстар": {
    "st": "ok",
-   "at": "31.12 23:50"
+   "at": "01.01 00:06"
   },
   "Воля": {
    "st": "ok",
-   "at": "31.12 23:50"
+   "at": "01.01 00:06"
   },
   "Ланет": {
    "st": "ok",
-   "at": "31.12 23:50"
+   "at": "01.01 00:06"
   },
   "Датагруп": {
    "st": "ok",
-   "at": "31.12 23:50"
+   "at": "01.01 00:06"
   },
   "Укртелеком": {
    "st": "ok",
-   "at": "31.12 23:50"
+   "at": "01.01 00:06"
   },
   "Vodafone": {
    "st": "ok",
-   "at": "31.12 23:50"
+   "at": "01.01 00:06"
   },
   "lifecell": {
    "st": "ok",
-   "at": "31.12 23:50"
+   "at": "01.01 00:06"
   }
  },
  "gq_tr_off": 1797091640.4635541,
@@ -64543,20 +64544,20 @@
    "gtr_build": 20,
    "kino_pool_refresh": 24,
    "quiz_refresh": 2,
-   "sexed_refresh": 10
+   "sexed_refresh": 16
   },
   "ok": {
    "gtr_build|gemini-flash-lite-latest": 2,
    "gtr_build|gemini-flash-latest": 3,
    "kino_pool_refresh|gemini-flash-lite-latest": 20,
    "quiz_refresh|gemini-flash-lite-latest": 2,
-   "sexed_refresh|gemini-4-hydrogen": 2,
-   "sexed_refresh|gemini-flash-lite-latest": 1
+   "sexed_refresh|gemini-4-hydrogen": 3,
+   "sexed_refresh|gemini-flash-lite-latest": 2
   },
   "err": [
-   "sexed_refresh|gemini-3.8-flash: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "sexed_refresh|gemini-3.8-flash: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "sexed_refresh|gemini-3.8-flash: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "sexed_refresh|gemini-4-hydrogen: The read operation timed out",
+   "sexed_refresh|gemini-flash-latest: The read operation timed out",
+   "sexed_refresh|gemini-3.8-flash: The read operation timed out",
    "sexed_refresh|gemini-3.8-flash: The read operation timed out",
    "sexed_refresh|gemini-4-hydrogen: The read operation timed out",
    "sexed_refresh|gemini-flash-latest: The read operation timed out"
@@ -64647,13 +64648,6 @@
    "id": "Dduvb8Fv5KvCG0xxP",
    "ds": "mc0FZ1AHREM8nSHf4",
    "t": 1798754464.5805748
-  }
- ],
- "rad_runs": [
-  {
-   "id": "43oNbs6G7KXaYMN3X",
-   "ds": "CTKn51JhMOF9uuwGG",
-   "t": 1798754465.3749566
   }
  ]
 }
