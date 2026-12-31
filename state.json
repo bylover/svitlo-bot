@@ -796,7 +796,7 @@
   "t250670",
   "t61662"
  ],
- "gh_beat": "2027-01-01T01:21:06.549672+02:00",
+ "gh_beat": "2027-01-01T01:25:51.535249+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3157,8 +3157,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "01.01 01:21",
-   "ts": 1798759292,
+   "at": "01.01 01:25",
+   "ts": 1798759557,
    "ok": true,
    "note": ""
   },
@@ -3187,8 +3187,8 @@
    "note": ""
   },
   "🎓 Секс-освіта": {
-   "at": "01.01 01:22",
-   "ts": 1798759343,
+   "at": "01.01 01:28",
+   "ts": 1798759711,
    "ok": true,
    "note": ""
   },
@@ -3217,8 +3217,8 @@
    "note": ""
   },
   "🔥 Фільми 18+": {
-   "at": "01.01 01:21",
-   "ts": 1798759292,
+   "at": "01.01 01:25",
+   "ts": 1798759557,
    "ok": true,
    "note": ""
   },
@@ -3277,26 +3277,26 @@
    "note": ""
   },
   "режисери": {
-   "at": "01.01 01:21",
-   "ts": 1798759273,
+   "at": "01.01 01:25",
+   "ts": 1798759556,
    "ok": true,
    "note": ""
   },
   "smm-інструменти": {
-   "at": "01.01 01:21",
-   "ts": 1798759273,
+   "at": "01.01 01:25",
+   "ts": 1798759556,
    "ok": true,
    "note": ""
   },
   "найкращі аромати й догляд": {
-   "at": "01.01 01:21",
-   "ts": 1798759292,
+   "at": "01.01 01:25",
+   "ts": 1798759557,
    "ok": true,
    "note": ""
   },
   "аромати": {
-   "at": "01.01 01:21",
-   "ts": 1798759292,
+   "at": "01.01 01:25",
+   "ts": 1798759556,
    "ok": true,
    "note": ""
   },
@@ -31206,10 +31206,10 @@
   ]
  },
  "pushed_h": {
-  "gs": "71f185e40f16",
+  "gs": "f3232dee98e1",
   "quiz_pool.json": "d6a0b85b4b2e",
   "fact.png": "eca2749bc106",
-  "sexed.json": "c8871f96bfc8",
+  "sexed.json": "1d7f9ceebb1c",
   "health.json": "f5a0682627fd",
   "silpo/1ed43e73-051b-6842-a111-a5ad042eb496@dl.json": "36054c4df575",
   "silpo/1edb6b29-bf5c-6046-b60c-c3cf7b8c82cf.json": "b99a8f257f4c",
@@ -31345,7 +31345,13 @@
   "sx/42418199.png": "361f63260fd8",
   "sx/41877324.png": "beb466385a5e",
   "sx/42341062.png": "5b215b1251c1",
-  "sx/43076285.png": "1e1f5bf562ba"
+  "sx/43076285.png": "1e1f5bf562ba",
+  "sx/40976740.png": "bede63c2dc2c",
+  "sx/41549038.png": "a72189242e74",
+  "sx/41689817.png": "14051b921041",
+  "sx/42142760.png": "1d7850bfa970",
+  "sx/42660214.png": "9d12b078c283",
+  "sx/42893791.png": "9a1e93c491c0"
  },
  "force_heavy": [],
  "rc_need": false,
@@ -41086,7 +41092,7 @@
  "silpo_snap": "2026-12-30",
  "live_day": "2027-01-01",
  "silpo_week": "2026-53",
- "sbm_at": 1798759269.2963881,
+ "sbm_at": 1798759554.8087773,
  "sbm_hist": [
   [
    "12:30",
@@ -44990,13 +44996,14 @@
    ]
   },
   "🎓 Секс-освіта": {
-   "t": "01.01 01:22",
-   "ts": 1798759343,
+   "t": "01.01 01:28",
+   "ts": 1798759711,
    "ok": true,
-   "d": 50.7,
+   "d": 153.7,
    "l": [
-    "Gemini gemini-3.8-flash: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.goog",
-    "Секс-освіта: досліджень 277, опитувань 129, ілюстрацій 7"
+    "Gemini gemini-4-hydrogen: The read operation timed out",
+    "Gemini gemini-4-hydrogen: The read operation timed out",
+    "Секс-освіта: досліджень 286, опитувань 130, ілюстрацій 7"
    ]
   },
   "🔥 Фантазія тижня": {
@@ -45608,7 +45615,7 @@
    "gtr_build": 20,
    "kino_pool_refresh": 24,
    "quiz_refresh": 2,
-   "sexed_refresh": 20,
+   "sexed_refresh": 26,
    "thr_build": 8,
    "recipes_refresh": 1,
    "en_live_fill": 4,
@@ -45619,8 +45626,8 @@
    "gtr_build|gemini-flash-latest": 3,
    "kino_pool_refresh|gemini-flash-lite-latest": 20,
    "quiz_refresh|gemini-flash-lite-latest": 2,
-   "sexed_refresh|gemini-4-hydrogen": 6,
-   "sexed_refresh|gemini-flash-lite-latest": 2,
+   "sexed_refresh|gemini-4-hydrogen": 8,
+   "sexed_refresh|gemini-flash-lite-latest": 4,
    "thr_build|gemini-3.8-flash": 2,
    "thr_build|gemini-4-hydrogen": 1,
    "thr_build|gemini-flash-lite-latest": 1,
@@ -45629,12 +45636,12 @@
    "aroma_monthly|gemini-flash-lite-latest": 5
   },
   "err": [
-   "sexed_refresh|gemini-4-hydrogen: The read operation timed out",
-   "sexed_refresh|gemini-flash-latest: The read operation timed out",
    "thr_build|gemini-3.8-flash: The read operation timed out",
    "thr_build|gemini-3.8-flash: The read operation timed out",
    "thr_build|gemini-4-hydrogen: The read operation timed out",
-   "en_live_fill|gemini-3.8-flash: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a"
+   "en_live_fill|gemini-3.8-flash: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "sexed_refresh|gemini-4-hydrogen: The read operation timed out",
+   "sexed_refresh|gemini-4-hydrogen: The read operation timed out"
   ],
   "q429": {
    "Nz9lkQ:gemini-3.8-flash": 1,
