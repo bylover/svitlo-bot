@@ -1,61 +1,6 @@
 {
  "runs": [
   {
-   "t": "31.12 20:57",
-   "run": "53020869980",
-   "ev": "workflow_dispatch",
-   "sec": 88,
-   "ok": true,
-   "heavy": [
-    [
-     "найкращі аромати й догляд",
-     1
-    ],
-    [
-     "кіно, пули",
-     76
-    ]
-   ],
-   "hot": {
-    "kino_pool_refresh": 76,
-    "_telegraph_core": 64,
-    "kino_page": 64,
-    "telegraph_page": 64,
-    "_fetch_deadline": 30,
-    "http_json": 26
-   },
-   "self": {
-    "_telegraph_core": 56,
-    "_fetch_deadline": 30
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     9
-    ],
-    [
-     "heavy:найкращі аромати й догляд",
-     9
-    ],
-    [
-     "heavy:кіно, пули",
-     10
-    ],
-    [
-     "tail",
-     86
-    ],
-    [
-     "save",
-     86
-    ]
-   ]
-  },
-  {
    "t": "31.12 21:02",
    "run": "53021545381",
    "ev": "workflow_dispatch",
@@ -7145,6 +7090,83 @@
     [
      "save",
      177
+    ]
+   ]
+  },
+  {
+   "t": "01.01 00:16",
+   "run": "53046985279",
+   "ev": "workflow_dispatch",
+   "sec": 58,
+   "ok": true,
+   "heavy": [
+    [
+     "вікторина",
+     0
+    ],
+    [
+     "ранковий імпульс",
+     0
+    ],
+    [
+     "музика",
+     3
+    ],
+    [
+     "здоров'я",
+     1
+    ],
+    [
+     "ігри PS5",
+     36
+    ]
+   ],
+   "hot": {
+    "_fetch_deadline": 56,
+    "http_json": 48,
+    "rawg": 36,
+    "games_refresh": 36,
+    "tennis_build": 6
+   },
+   "self": {
+    "_fetch_deadline": 56
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     15
+    ],
+    [
+     "heavy:вікторина",
+     15
+    ],
+    [
+     "heavy:ранковий імпульс",
+     15
+    ],
+    [
+     "heavy:музика",
+     15
+    ],
+    [
+     "heavy:здоров'я",
+     18
+    ],
+    [
+     "heavy:ігри PS5",
+     20
+    ],
+    [
+     "tail",
+     55
+    ],
+    [
+     "save",
+     55
     ]
    ]
   }
