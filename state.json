@@ -796,7 +796,7 @@
   "t250670",
   "t61662"
  ],
- "gh_beat": "2026-12-31T20:45:59.107858+02:00",
+ "gh_beat": "2026-12-31T20:51:02.019705+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3172,8 +3172,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "31.12 20:46",
-   "ts": 1798742809,
+   "at": "31.12 20:52",
+   "ts": 1798743155,
    "ok": true,
    "note": ""
   },
@@ -3304,14 +3304,14 @@
    "note": ""
   },
   "найкращі аромати й догляд": {
-   "at": "31.12 20:46",
-   "ts": 1798742767,
+   "at": "31.12 20:51",
+   "ts": 1798743076,
    "ok": true,
    "note": ""
   },
   "аромати": {
-   "at": "31.12 20:46",
-   "ts": 1798742766,
+   "at": "31.12 20:51",
+   "ts": 1798743074,
    "ok": true,
    "note": ""
   },
@@ -31339,10 +31339,22 @@
    null,
    null,
    "2026-12-31"
+  ],
+  "tt2543796": [
+   7.0,
+   null,
+   null,
+   "2026-12-31"
+  ],
+  "tt10101272": [
+   7.3,
+   null,
+   null,
+   "2026-12-31"
   ]
  },
  "pushed_h": {
-  "gs": "269ac51ef79f",
+  "gs": "179ea5ae6825",
   "quiz_pool.json": "d6a0b85b4b2e",
   "fact.png": "8d6efe34f39d",
   "sexed.json": "fba95d2326a3",
@@ -60031,6 +60043,21 @@
    ],
    "ov": "Set up to take the blame for corporate fraud, young Macarena Ferreiro is locked up in a high-security women's prison surrounded by tough, ruthless criminals in this tense, provocative Spanish thriller.",
    "poster": "https://image.tmdb.org/t/p/w500/7mfPWKrNInkTbjVwp0EkaFYRHqD.jpg"
+  },
+  "t88783": {
+   "title": "초면에 사랑합니다",
+   "year": "2019",
+   "rating": 7.3,
+   "genres": [
+    "Драма",
+    "Комедія"
+   ],
+   "g": [
+    18,
+    35
+   ],
+   "ov": "When a telecom executive develops face blindness, he mistakes his secretary for a wealthy heiress -- which she allows to get out of hand.",
+   "poster": "https://image.tmdb.org/t/p/w500/6KxjeD7YO8P3vPtib3IxQJLA6hV.jpg"
   }
  },
  "cofid_pushed": "07.12.2026",
@@ -60179,7 +60206,7 @@
  "silpo_snap": "2026-12-30",
  "live_day": "2026-12-31",
  "silpo_week": "2026-53",
- "sbm_at": 1798742763.4691079,
+ "sbm_at": 1798743067.0735154,
  "sbm_hist": [
   [
    "12:30",
@@ -60767,7 +60794,7 @@
   }
  },
  "sbm_grp": {},
- "net_at": 1798742161.2751493,
+ "net_at": 1798743067.073525,
  "net_asn": {
   "triolan": [
    "13188",
@@ -63921,10 +63948,10 @@
    ]
   },
   "🌐 Мережі провайдерів": {
-   "t": "31.12 20:36",
-   "ts": 1798742165,
+   "t": "31.12 20:51",
+   "ts": 1798743071,
    "ok": true,
-   "d": 3.9,
+   "d": 4.3,
    "l": [
     "Мережі: Triolan ok (AS13188), SunNet ok (AS47889), Київстар ok (AS15895), Воля ok (AS25229), Ланет ok (AS39608), Датагруп ok (AS3326), Укртелеком ok (AS6849), Vodafone ok (AS21497), lifecell ok (AS34058)"
    ]
@@ -63952,14 +63979,14 @@
    ]
   },
   "🍿 Кіно: пули": {
-   "t": "31.12 20:46",
-   "ts": 1798742809,
+   "t": "31.12 20:52",
+   "ts": 1798743155,
    "ok": true,
-   "d": 41.7,
+   "d": 79.5,
    "l": [
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
-    "Кіно: пул «ser_crime» — 25 кандидатів"
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_2382'}",
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_2371'}",
+    "Кіно: пул «ser_comedy» — 25 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
@@ -64384,39 +64411,39 @@
  "net_good": {
   "Triolan": {
    "st": "ok",
-   "at": "31.12 20:35"
+   "at": "31.12 20:51"
   },
   "SunNet": {
    "st": "ok",
-   "at": "31.12 20:35"
+   "at": "31.12 20:51"
   },
   "Київстар": {
    "st": "ok",
-   "at": "31.12 20:35"
+   "at": "31.12 20:51"
   },
   "Воля": {
    "st": "ok",
-   "at": "31.12 20:35"
+   "at": "31.12 20:51"
   },
   "Ланет": {
    "st": "ok",
-   "at": "31.12 20:35"
+   "at": "31.12 20:51"
   },
   "Датагруп": {
    "st": "ok",
-   "at": "31.12 20:35"
+   "at": "31.12 20:51"
   },
   "Укртелеком": {
    "st": "ok",
-   "at": "31.12 20:35"
+   "at": "31.12 20:51"
   },
   "Vodafone": {
    "st": "ok",
-   "at": "31.12 20:35"
+   "at": "31.12 20:51"
   },
   "lifecell": {
    "st": "ok",
-   "at": "31.12 20:35"
+   "at": "31.12 20:51"
   }
  },
  "gq_tr_off": 1797091640.4635541,
@@ -64688,7 +64715,7 @@
   "ser_hot": "2026-12-31T20:35:56.294767+02:00",
   "ser_new": "2026-12-31T20:40:52.588555+02:00",
   "ser_crime": "2026-12-31T20:45:59.585509+02:00",
-  "ser_comedy": "2026-12-31T08:41:01.814466+02:00",
+  "ser_comedy": "2026-12-31T20:51:02.664619+02:00",
   "ser_drama": "2026-12-31T08:45:57.071178+02:00",
   "ser_scifi": "2026-12-31T08:51:14.610977+02:00",
   "ser_mystery": "2026-12-31T08:56:02.418863+02:00"
@@ -64702,13 +64729,13 @@
   "n": {},
   "req": {
    "gtr_build": 17,
-   "kino_pool_refresh": 20,
+   "kino_pool_refresh": 21,
    "quiz_refresh": 2
   },
   "ok": {
    "gtr_build|gemini-flash-lite-latest": 2,
    "gtr_build|gemini-flash-latest": 2,
-   "kino_pool_refresh|gemini-flash-lite-latest": 16,
+   "kino_pool_refresh|gemini-flash-lite-latest": 17,
    "quiz_refresh|gemini-flash-lite-latest": 2
   },
   "err": [
@@ -64725,7 +64752,7 @@
    "Nz9lkQ:gemini-flash-lite-latest": 0
   },
   "t": {
-   "kino_pool_refresh": 16,
+   "kino_pool_refresh": 17,
    "quiz_refresh": 2
   }
  },
