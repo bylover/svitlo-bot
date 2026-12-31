@@ -796,7 +796,7 @@
   "t250670",
   "t61662"
  ],
- "gh_beat": "2026-12-31T20:55:51.210035+02:00",
+ "gh_beat": "2026-12-31T21:00:53.796685+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -870,7 +870,7 @@
    ]
   ]
  },
- "fact_png": "2026-12-31 20|10|2026-12-30T18:57:28+02:00",
+ "fact_png": "2026-12-31 21|10|2026-12-30T18:57:28+02:00",
  "fact_day": {
   "total": "0 хв",
   "list": []
@@ -932,7 +932,8 @@
   "793378623": "2026-12-31",
   "936688574": "2026-12-31",
   "8283670046": "2026-12-31",
-  "5292519944": "2026-12-31"
+  "5292519944": "2026-12-31",
+  "160603556": "2026-12-31"
  },
  "tgph": "8d020e91ef2b6894855e405f8973a51da385fca8e1cfd990c9e41c2a32c2",
  "yt_try": "2026-12-07 13",
@@ -3172,8 +3173,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "31.12 20:57",
-   "ts": 1798743433,
+   "at": "31.12 21:02",
+   "ts": 1798743742,
    "ok": true,
    "note": ""
   },
@@ -31351,12 +31352,18 @@
    null,
    null,
    "2026-12-31"
+  ],
+  "tt27974068": [
+   7.6,
+   null,
+   null,
+   "2026-12-31"
   ]
  },
  "pushed_h": {
-  "gs": "2fb78a322377",
+  "gs": "ab6759c4f842",
   "quiz_pool.json": "d6a0b85b4b2e",
-  "fact.png": "8d6efe34f39d",
+  "fact.png": "2fd725009ff4",
   "sexed.json": "fba95d2326a3",
   "health.json": "f5a0682627fd",
   "silpo/1ed43e73-051b-6842-a111-a5ad042eb496@dl.json": "36054c4df575",
@@ -60206,7 +60213,7 @@
  "silpo_snap": "2026-12-30",
  "live_day": "2026-12-31",
  "silpo_week": "2026-53",
- "sbm_at": 1798743354.175256,
+ "sbm_at": 1798743660.3433564,
  "sbm_hist": [
   [
    "12:30",
@@ -63979,14 +63986,14 @@
    ]
   },
   "🍿 Кіно: пули": {
-   "t": "31.12 20:57",
-   "ts": 1798743433,
+   "t": "31.12 21:02",
+   "ts": 1798743742,
    "ok": true,
-   "d": 76.1,
+   "d": 78.7,
    "l": [
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_2102'}",
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_2091'}",
-    "Кіно: пул «ser_drama» — 25 кандидатів"
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_1795'}",
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_1784'}",
+    "Кіно: пул «ser_scifi» — 25 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
@@ -64717,7 +64724,7 @@
   "ser_crime": "2026-12-31T20:45:59.585509+02:00",
   "ser_comedy": "2026-12-31T20:51:02.664619+02:00",
   "ser_drama": "2026-12-31T20:55:51.343317+02:00",
-  "ser_scifi": "2026-12-31T08:51:14.610977+02:00",
+  "ser_scifi": "2026-12-31T21:00:54.218026+02:00",
   "ser_mystery": "2026-12-31T08:56:02.418863+02:00"
  },
  "kb_probe2": "2026-53",
@@ -64729,13 +64736,13 @@
   "n": {},
   "req": {
    "gtr_build": 17,
-   "kino_pool_refresh": 22,
+   "kino_pool_refresh": 23,
    "quiz_refresh": 2
   },
   "ok": {
    "gtr_build|gemini-flash-lite-latest": 2,
    "gtr_build|gemini-flash-latest": 2,
-   "kino_pool_refresh|gemini-flash-lite-latest": 18,
+   "kino_pool_refresh|gemini-flash-lite-latest": 19,
    "quiz_refresh|gemini-flash-lite-latest": 2
   },
   "err": [
@@ -64752,7 +64759,7 @@
    "Nz9lkQ:gemini-flash-lite-latest": 0
   },
   "t": {
-   "kino_pool_refresh": 18,
+   "kino_pool_refresh": 19,
    "quiz_refresh": 2
   }
  },
