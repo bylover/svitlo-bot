@@ -796,7 +796,7 @@
   "t119769",
   "t32798"
  ],
- "gh_beat": "2027-01-01T16:40:54.538535+02:00",
+ "gh_beat": "2027-01-01T16:45:48.072868+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3287,8 +3287,8 @@
    "note": ""
   },
   "🔥 Тренди Google": {
-   "at": "01.01 13:43",
-   "ts": 1798803805,
+   "at": "01.01 16:48",
+   "ts": 1798814880,
    "ok": true,
    "note": "10 у RSS"
   },
@@ -31145,7 +31145,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "0ee2e408b06d",
+  "gs": "7f0bd6728086",
   "quiz_pool.json": "ed1fa7081692",
   "fact.png": "04a5496c5a79",
   "sexed.json": "0278bdc27970",
@@ -46262,7 +46262,7 @@
  "silpo_snap": "2026-12-30",
  "live_day": "2027-01-01",
  "silpo_week": "2026-53",
- "sbm_at": 1798814459.775152,
+ "sbm_at": 1798814751.055115,
  "sbm_hist": [
   [
    "12:30",
@@ -49935,7 +49935,7 @@
   "UCN-ayQFoafqrEEc884ucqfQ": "2026-12-28"
  },
  "fest_fail": 1798772457.4929013,
- "gtr_at": 1798803667.568765,
+ "gtr_at": 1798814751.055179,
  "gq_at": 1798648880.6531942,
  "ideas_at": {
   "wife": 1798288902.2689142,
@@ -50251,14 +50251,14 @@
    ]
   },
   "🔎 Тренди Google": {
-   "t": "01.01 13:43",
-   "ts": 1798803805,
+   "t": "01.01 16:48",
+   "ts": 1798814880,
    "ok": true,
-   "d": 137.9,
+   "d": 129.0,
    "l": [
-    "Gemini gemini-4-hydrogen: The read operation timed out",
-    "Gemini gemini-flash-latest: The read operation timed out",
-    "🔥 Тренди Google: у RSS 10, нових 4 · за тиждень 448 · в архіві 1525 · сфера від ШІ 1521, за словами 4"
+    "Gemini gemini-flash-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILAB",
+    "Gemini gemini-flash-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILAB",
+    "🔥 Тренди Google: у RSS 10, нових 3 · за тиждень 448 · в архіві 1528 · сфера від ШІ 1521, за словами 7"
    ]
   },
   "🧵 Threads UA": {
@@ -50412,10 +50412,10 @@
    ]
   },
   "🎾 Теніс": {
-   "t": "01.01 15:46",
-   "ts": 1798811192,
+   "t": "01.01 16:48",
+   "ts": 1798814883,
    "ok": true,
-   "d": 1.4,
+   "d": 1.7,
    "l": [
     "🎾 Теніс: матчів наших 7, рейтинги wta,atp"
    ]
@@ -50775,21 +50775,24 @@
   "day": "2027-01-01",
   "n": {},
   "req": {
-   "gtr_build": 7
+   "gtr_build": 13
   },
   "ok": {
    "gtr_build|gemini-4-hydrogen": 1,
-   "gtr_build|gemini-flash-lite-latest": 1
+   "gtr_build|gemini-flash-lite-latest": 2
   },
   "err": [
-   "gtr_build|gemini-3.8-flash: The read operation timed out",
-   "gtr_build|gemini-4-hydrogen: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "gtr_build|gemini-flash-latest: The read operation timed out",
+   "gtr_build|gemini-3.8-flash: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "gtr_build|gemini-3.8-flash: The read operation timed out",
    "gtr_build|gemini-4-hydrogen: The read operation timed out",
-   "gtr_build|gemini-flash-latest: The read operation timed out"
+   "gtr_build|gemini-flash-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
+   "gtr_build|gemini-flash-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a"
   ],
   "q429": {
-   "Nz9lkQ:gemini-4-hydrogen": 0
+   "Nz9lkQ:gemini-4-hydrogen": 0,
+   "Nz9lkQ:gemini-3.8-flash": 0,
+   "Nz9lkQ:gemini-flash-latest": 0
   }
  },
  "thr_note": "2026-12",
@@ -50819,7 +50822,7 @@
  "gem_block_v": 3,
  "sbm_off_pushed": 1,
  "tn": {
-  "t": 1798811191.1052918,
+  "t": 1798814881.989318,
   "lk": {
    "d": "2027-01-01",
    "ok": {
