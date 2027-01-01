@@ -798,7 +798,7 @@
   "t119769",
   "t32798"
  ],
- "gh_beat": "2027-01-02T00:51:12.593154+02:00",
+ "gh_beat": "2027-01-02T00:55:49.712466+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3190,14 +3190,14 @@
    "note": ""
   },
   "prom.ua": {
-   "at": "02.01 00:52",
-   "ts": 1798843973,
+   "at": "02.01 00:55",
+   "ts": 1798844156,
    "ok": true,
    "note": ""
   },
   "фантазія тижня": {
-   "at": "02.01 00:51",
-   "ts": 1798843884,
+   "at": "02.01 00:55",
+   "ts": 1798844156,
    "ok": true,
    "note": ""
   },
@@ -3214,14 +3214,14 @@
    "note": ""
   },
   "youtube канали": {
-   "at": "01.01 23:56",
-   "ts": 1798840600,
+   "at": "02.01 00:55",
+   "ts": 1798844156,
    "ok": true,
    "note": ""
   },
   "живий english": {
-   "at": "01.01 23:56",
-   "ts": 1798840581,
+   "at": "02.01 00:58",
+   "ts": 1798844303,
    "ok": true,
    "note": ""
   },
@@ -15838,7 +15838,10 @@
   }
  },
  "subs": "iIja4nHufWu7m7s8iWBH5/nde81WrjQxl3xI+4YkXgowwmdQTz4ecF5Asb6X+ZmTwjjnsktRoz/OP53BRxHgFuAyp9aJs9ZVpHlVPZ4v3sdfCeOLPcUY6Ff6R4wwAWY7Em+ILVlvIP9aBLnWQZRuUhJPk7ngU7huCRT2FvztPo4a5MWkOzK8xe+P6oEwrxIu601ChyFX84K7O8hRcnKgpYE1GxSo3JUYpwQl1tU=",
- "gem_block": {},
+ "gem_block": {
+  "Nz9lkQ:gemini-3.8-flash": "2027-01-02T10:05:00+02:00",
+  "Nz9lkQ:gemini-flash-latest": "2027-01-02T10:05:00+02:00"
+ },
  "omdb_cache": {
   "tt2972362": [
    7.0,
@@ -30902,7 +30905,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "4b1585ddd625",
+  "gs": "1d3efa492eb7",
   "quiz_pool.json": "a637d4c92e7c",
   "fact.png": "8989631216b5",
   "sexed.json": "16818f98fb67",
@@ -48599,9 +48602,9 @@
   "src": "Mashable"
  },
  "silpo_snap": "2026-12-30",
- "live_day": "2027-01-01",
+ "live_day": "2027-01-02",
  "silpo_week": "2026-53",
- "sbm_at": 1798843880.9500744,
+ "sbm_at": 1798844154.0387454,
  "sbm_hist": [
   [
    "12:30",
@@ -52696,13 +52699,14 @@
    ]
   },
   "🇬🇧 English": {
-   "t": "01.01 01:07",
-   "ts": 1798758438,
+   "t": "02.01 00:58",
+   "ts": 1798844303,
    "ok": true,
-   "d": 50.9,
+   "d": 146.6,
    "l": [
-    "Gemini gemini-3.8-flash: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"",
-    "Живий English: +17 фраз · idiom 190, phr 200, slang 191, prov 186"
+    "Gemini gemini-4-hydrogen: The read operation timed out",
+    "Gemini gemini-4-hydrogen: The read operation timed out",
+    "Живий English: +3 фраз · idiom 190, phr 200, slang 191, prov 189"
    ]
   },
   "🛍 Знижки в ТЦ": {
@@ -53115,7 +53119,8 @@
    "kino_pool_refresh": 22,
    "?": 10,
    "quiz_refresh": 2,
-   "ideas_build": 12
+   "ideas_build": 12,
+   "en_live_fill": 8
   },
   "ok": {
    "gtr_build|gemini-4-hydrogen": 1,
@@ -53125,20 +53130,21 @@
    "quiz_refresh|gemini-flash-lite-latest": 2,
    "gtr_build|gemini-3.8-flash": 2,
    "ideas_build|gemini-flash-latest": 3,
-   "ideas_build|gemini-flash-lite-latest": 3
+   "ideas_build|gemini-flash-lite-latest": 3,
+   "en_live_fill|gemini-flash-lite-latest": 3
   },
   "err": [
-   "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "ideas_build|gemini-flash-latest: The read operation timed out",
    "ideas_build|gemini-flash-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "ideas_build|gemini-flash-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "ideas_build|gemini-flash-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
-   "ideas_build|gemini-flash-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a"
+   "en_live_fill|gemini-4-hydrogen: The read operation timed out",
+   "en_live_fill|gemini-4-hydrogen: The read operation timed out",
+   "en_live_fill|gemini-4-hydrogen: The read operation timed out"
   ],
   "q429": {
    "Nz9lkQ:gemini-4-hydrogen": 0,
-   "Nz9lkQ:gemini-3.8-flash": 0,
-   "Nz9lkQ:gemini-flash-latest": 0,
+   "Nz9lkQ:gemini-3.8-flash": 1,
+   "Nz9lkQ:gemini-flash-latest": 1,
    "Nz9lkQ:gemini-flash-lite-latest": 0
   },
   "t": {
@@ -53146,7 +53152,11 @@
    "quiz_refresh": 2,
    "ideas_build": 6
   },
-  "nosearch": 1
+  "nosearch": 1,
+  "e429": [
+   "gemini-3.8-flash: GenerateRequestsPerDayPerProjectPerModel-FreeTier",
+   "gemini-flash-latest: GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  ]
  },
  "thr_note": "2026-12",
  "ps_fail": 9,
