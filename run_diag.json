@@ -1,82 +1,6 @@
 {
  "runs": [
   {
-   "t": "01.01 01:42",
-   "run": "53056853660",
-   "ev": "workflow_dispatch",
-   "sec": 73,
-   "ok": true,
-   "heavy": [
-    [
-     "найкращі аромати й догляд",
-     1
-    ],
-    [
-     "кіно, пули",
-     0
-    ],
-    [
-     "фільми 18+",
-     0
-    ],
-    [
-     "секс-освіта",
-     29
-    ]
-   ],
-   "hot": {
-    "_fetch_deadline": 66,
-    "http_json": 44,
-    "jobs_build": 30,
-    "sexed_refresh": 30,
-    "http_text": 22,
-    "_job_rss": 18,
-    "jobs_dirs_build": 18,
-    "_gemini_core": 18,
-    "gemini": 18,
-    "pubmed": 12,
-    "ncbi_get": 12
-   },
-   "self": {
-    "_fetch_deadline": 66,
-    "ncbi_get": 6
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     38
-    ],
-    [
-     "heavy:найкращі аромати й догляд",
-     38
-    ],
-    [
-     "heavy:кіно, пули",
-     39
-    ],
-    [
-     "heavy:фільми 18+",
-     39
-    ],
-    [
-     "heavy:секс-освіта",
-     39
-    ],
-    [
-     "tail",
-     68
-    ],
-    [
-     "save",
-     68
-    ]
-   ]
-  },
-  {
    "t": "01.01 01:46",
    "run": "53057402677",
    "ev": "workflow_dispatch",
@@ -6667,6 +6591,81 @@
     [
      "save",
      37
+    ]
+   ]
+  },
+  {
+   "t": "01.01 05:01",
+   "run": "53079334715",
+   "ev": "workflow_dispatch",
+   "sec": 42,
+   "ok": true,
+   "heavy": [
+    [
+     "smm-інструменти",
+     0
+    ],
+    [
+     "аромати",
+     0
+    ],
+    [
+     "найкращі аромати й догляд",
+     1
+    ],
+    [
+     "кіно, пули",
+     29
+    ]
+   ],
+   "hot": {
+    "kino_pool_refresh": 28,
+    "_fetch_deadline": 24,
+    "http_json": 22,
+    "telegraph_page": 14,
+    "kino_page": 14,
+    "_telegraph_core": 14,
+    "fill": 6,
+    "kino_candidates": 6,
+    "pick_titles": 6
+   },
+   "self": {
+    "_fetch_deadline": 24,
+    "_telegraph_core": 10,
+    "pick_titles": 6
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     9
+    ],
+    [
+     "heavy:smm-інструменти",
+     9
+    ],
+    [
+     "heavy:аромати",
+     9
+    ],
+    [
+     "heavy:найкращі аромати й догляд",
+     9
+    ],
+    [
+     "heavy:кіно, пули",
+     10
+    ],
+    [
+     "tail",
+     39
+    ],
+    [
+     "save",
+     39
     ]
    ]
   }
