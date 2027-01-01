@@ -796,7 +796,7 @@
   "t250670",
   "t61662"
  ],
- "gh_beat": "2027-01-01T05:05:50.876782+02:00",
+ "gh_beat": "2027-01-01T05:10:52.247818+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3141,8 +3141,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "01.01 05:05",
-   "ts": 1798772759,
+   "at": "01.01 05:11",
+   "ts": 1798773110,
    "ok": true,
    "note": ""
   },
@@ -3273,8 +3273,8 @@
    "note": ""
   },
   "найкращі аромати й догляд": {
-   "at": "01.01 05:05",
-   "ts": 1798772759,
+   "at": "01.01 05:11",
+   "ts": 1798773066,
    "ok": true,
    "note": ""
   },
@@ -31188,10 +31188,22 @@
    92,
    73,
    "2027-01-01"
+  ],
+  "tt1164999": [
+   7.4,
+   66,
+   58,
+   "2027-01-01"
+  ],
+  "tt0418455": [
+   7.7,
+   69,
+   51,
+   "2027-01-01"
   ]
  },
  "pushed_h": {
-  "gs": "a8cf128c833a",
+  "gs": "16dfa6a91d2b",
   "quiz_pool.json": "d6a0b85b4b2e",
   "fact.png": "ef85fbce115c",
   "sexed.json": "b081e8f3e349",
@@ -41290,6 +41302,265 @@
    ],
    "ov": "Літак з Німеччини, приземлюється в аеропорту Нью-Йорку, з вимкненим світлом і закритими дверима. Епідеміолог Єфраїм Гудвезер та його команда відправляються на розвідку. На борту вони знаходять 206 трупів, та 4 живих. Сит",
    "poster": "https://image.tmdb.org/t/p/w500/ci78sMiUHY1szUTVmCU1blGEl3S.jpg"
+  },
+  "m480530": {
+   "title": "Крід II: Спадок Роккі Бальбоа",
+   "year": "2018",
+   "rating": 7.1,
+   "genres": [
+    "Драма"
+   ],
+   "g": [
+    18
+   ],
+   "ov": "Адоніс Крід живе спокійним життям та готується до великого бою, що обіцяє стати найголовнішим викликом у його житті. Він зустрінеться із супротивником, з яким пов’язане минуле його родини. І це серйозно підсилює напругу.",
+   "poster": "https://image.tmdb.org/t/p/w500/xowvYqb7wZl3lL1GOLUAy2sbJw.jpg"
+  },
+  "m489999": {
+   "title": "Пошук",
+   "year": "2018",
+   "rating": 7.6,
+   "genres": [
+    "Драма",
+    "Детектив",
+    "Трилер"
+   ],
+   "g": [
+    18,
+    9648,
+    53
+   ],
+   "ov": "У світі сучасних технологій ми не маємо приватного простору і не можемо зникнути безслідно. 16-річна донька Девіда Кіма не дає про себе знати протягом доби. Розслідування заходить у глухий кут, де єдиною зачіпкою стає но",
+   "poster": "https://image.tmdb.org/t/p/w500/7aWX7toS8v1h4vieAJGA0Ap7F0K.jpg"
+  },
+  "m1381027": {
+   "title": "На ланцюгу",
+   "year": "2026",
+   "rating": 6.8,
+   "genres": [
+    "Драма",
+    "Детектив",
+    "Жахи"
+   ],
+   "g": [
+    18,
+    9648,
+    27
+   ],
+   "ov": "19-річний Томмі — типовий молодий хуліган, який насолоджується життям, повним наркотиків, вечірок і насильства. Однієї ночі, під час чергового запою з друзями, він відокремлюється від компанії і стає жертвою викрадення. ",
+   "poster": "https://image.tmdb.org/t/p/w500/pDG8tPgw48Fu2oAFAYdfyt2Wd15.jpg"
+  },
+  "m1317149": {
+   "title": "Я лаюсь",
+   "year": "2025",
+   "rating": 8.3,
+   "genres": [
+    "Драма",
+    "Історичний"
+   ],
+   "g": [
+    18,
+    36
+   ],
+   "ov": "Джон Девідсон: у дитинстві йому діагностували синдром Туретта, через що він відчував відчуження від однолітків і змушений був боротися з розладом, який мало хто бачив на власні очі.",
+   "poster": "https://image.tmdb.org/t/p/w500/ovaHNnDV65VvW3y6ttaBZ2nzkwE.jpg"
+  },
+  "m1241983": {
+   "title": "Потяг у снах",
+   "year": "2025",
+   "rating": 7.5,
+   "genres": [
+    "Драма"
+   ],
+   "g": [
+    18
+   ],
+   "ov": "Десь у глушині чоловік веде скромне життя, сповнене коханням і втратами в часи історичних змін в Америці початку XX століття.",
+   "poster": "https://image.tmdb.org/t/p/w500/2oPZeAFr3z9m7HKWex3Ac6A9aLn.jpg"
+  },
+  "m1329016": {
+   "title": "Тоні",
+   "year": "2026",
+   "rating": 7.6,
+   "genres": [
+    "Драма",
+    "Комедія"
+   ],
+   "g": [
+    18,
+    35
+   ],
+   "ov": "Стрічка заснована на біографії відомого шеф-повара, письменника та мандрівного журналіста Ентоні Бурдена та охоплює події одного літа, коли він знайшов своє покликання та своє кохання. Юний Тоні Бурден не отримує письмен",
+   "poster": "https://image.tmdb.org/t/p/w500/9UF0M468fMBq6G8P2xH3ZNEyYUv.jpg"
+  },
+  "m49046": {
+   "title": "На Західному фронті без змін",
+   "year": "2022",
+   "rating": 7.8,
+   "genres": [
+    "Військовий",
+    "Драма"
+   ],
+   "g": [
+    10752,
+    18
+   ],
+   "ov": "Пауль і його товариші на власній шкурі відчувають, як початкова ейфорія війни перетворюється на відчай і страх, коли їм доводиться боротися за власні життя та життя одне одного в траншеях.",
+   "poster": "https://image.tmdb.org/t/p/w500/dCzGwVsIHY4zmY0eX3myixpOnp4.jpg"
+  },
+  "m398978": {
+   "title": "Ірландець",
+   "year": "2019",
+   "rating": 7.8,
+   "genres": [
+    "Кримінал",
+    "Драма",
+    "Історичний"
+   ],
+   "g": [
+    80,
+    18,
+    36
+   ],
+   "ov": "Історія про Френка Ширена на прізвисько Ірландець, якому приписують вбивство 25 гангстерів, включаючи самого Джиммі Гоффу.",
+   "poster": "https://image.tmdb.org/t/p/w500/x5AqIGL9GEgJoV0fe98qr0LMIZj.jpg"
+  },
+  "m726759": {
+   "title": "Тетрис",
+   "year": "2023",
+   "rating": 7.4,
+   "genres": [
+    "Трилер",
+    "Історичний",
+    "Драма"
+   ],
+   "g": [
+    53,
+    36,
+    18
+   ],
+   "ov": "Фільм заснований на реальній історії американця — продавця відеоігор Генка Роджерса, який у 1988 році дізнався про «Тетріс». Він вирішує зробити цю гру відомою в усьому світі й потрапляє в небезпечні тенета брехні й кору",
+   "poster": "https://image.tmdb.org/t/p/w500/wO6fCqDEHLiaieUjdtxm4D6EMyy.jpg"
+  },
+  "m580175": {
+   "title": "Ще по одній",
+   "year": "2020",
+   "rating": 7.7,
+   "genres": [
+    "Драма"
+   ],
+   "g": [
+    18
+   ],
+   "ov": "Всі ж чули жарти про те, як фізрук і вчитель праці разом пиячать? Але п’ють алкоголь вони не маючи жодного наукового підґрунтя. А ось четверо вчителів середньої школи з Данії підійшли до справи серйозно. Вони знають про ",
+   "poster": "https://image.tmdb.org/t/p/w500/aSzksA99NjwACscJDEbqUrcZ4X9.jpg"
+  },
+  "m446354": {
+   "title": "Секретне досьє",
+   "year": "2017",
+   "rating": 7.2,
+   "genres": [
+    "Драма",
+    "Історичний"
+   ],
+   "g": [
+    18,
+    36
+   ],
+   "ov": "До редакції Washington Post потрапляють секретні документи Міністерства оборони США. Газетярі розуміють – уряд приховував від народу достовірну інформацію про війну у В'єтнамі. Та опублікувавши матеріали, вони поставлять",
+   "poster": "https://image.tmdb.org/t/p/w500/3os96yIjJw1bkXimfWKzYv5kXsJ.jpg"
+  },
+  "m1288069": {
+   "title": "Тенцинґ",
+   "year": "2026",
+   "rating": 7.7,
+   "genres": [
+    "Драма",
+    "Історичний",
+    "Пригоди"
+   ],
+   "g": [
+    18,
+    36,
+    12
+   ],
+   "ov": "Цілеспрямований чоловік вирушає у ризиковану подорож, попри, здавалося б, непереборні перешкоди. І все, щоб утілити свою мрію й першим підкорити Еверест.",
+   "poster": "https://image.tmdb.org/t/p/w500/zMaTOmbmP8h4vb6fY6u9snWciUD.jpg"
+  },
+  "m1458300": {
+   "title": "Комариний кубок",
+   "year": "2026",
+   "rating": 7.3,
+   "genres": [
+    "Військовий",
+    "Драма"
+   ],
+   "g": [
+    10752,
+    18
+   ],
+   "ov": "Після нападу на Перл-Гарбор чотири зірки студентського футболу йдуть у морську піхоту США, де дізнаються про силу братерства й ціну війни.",
+   "poster": "https://image.tmdb.org/t/p/w500/wzG4EUcXXhycmHLBzdukwZATwDn.jpg"
+  },
+  "m776503": {
+   "title": "У ритмі серця",
+   "year": "2021",
+   "rating": 8.0,
+   "genres": [
+    "Драма",
+    "Музика",
+    "Мелодрама"
+   ],
+   "g": [
+    18,
+    10402,
+    10749
+   ],
+   "ov": "Рубі – CODA (дитина глухих батьків), вона єдина в сім’ї, хто чує. Коли Рубі відкриває в собі любов до співу, їй доводиться обирати між зобов’язаннями перед сім’єю і мріями.",
+   "poster": "https://image.tmdb.org/t/p/w500/qzfvpzZr5vOQ42zDDaqBGDDyCIZ.jpg"
+  },
+  "m637649": {
+   "title": "Гнів людський",
+   "year": "2021",
+   "rating": 7.1,
+   "genres": [
+    "Трилер",
+    "Кримінал",
+    "Драма"
+   ],
+   "g": [
+    53,
+    80,
+    18
+   ],
+   "ov": "Гілл — загадковий і холодний на вигляд британський джентльмен, але всередині нього палає жага правосуддя. Переслідуючи свої мотиви, він має намір знайти замовника серії багатомільйонних пограбувань, що приголомшили Лос-А",
+   "poster": "https://image.tmdb.org/t/p/w500/2rrU5UFxglvnOOIwYBk8HqgAIMW.jpg"
+  },
+  "m2567": {
+   "title": "Авіатор",
+   "year": "2004",
+   "rating": 7.5,
+   "genres": [
+    "Драма"
+   ],
+   "g": [
+    18
+   ],
+   "ov": "Стрічка розповідає про життя американського мільйонера, винахідника та режисера Говарда Г'юза. Син винахідника і промисловця, Говард присвячує себе авіації, а після смерті батька перебирає управління компанією батька в с",
+   "poster": "https://image.tmdb.org/t/p/w500/xYmh8XUVym7n37ZWujwHxDt2UXv.jpg"
+  },
+  "m45958": {
+   "title": "Бʼютифул",
+   "year": "2010",
+   "rating": 7.4,
+   "genres": [
+    "Драма"
+   ],
+   "g": [
+    18
+   ],
+   "ov": "Розлучений батько двох дітей Уксбаль — своя людина в тіньовому світі Барселони. Для правоохоронних органів він є порушником закону; для нелегальних іммігрантів, яким допомагає отримати роботу, — добрим ангелом. Дізнавшис",
+   "poster": "https://image.tmdb.org/t/p/w500/z1JWJWXILRa2aIr9lcZEQYEyeQK.jpg"
   }
  },
  "cofid_pushed": "01.01.2027",
@@ -41438,7 +41709,7 @@
  "silpo_snap": "2026-12-30",
  "live_day": "2027-01-01",
  "silpo_week": "2026-53",
- "sbm_at": 1798772754.3932498,
+ "sbm_at": 1798773056.5505757,
  "sbm_hist": [
   [
    "12:30",
@@ -42026,7 +42297,7 @@
   }
  },
  "sbm_grp": {},
- "net_at": 1798772156.7184176,
+ "net_at": 1798773056.5505848,
  "net_asn": {
   "triolan": [
    "13188",
@@ -45171,10 +45442,10 @@
    ]
   },
   "🌐 Мережі провайдерів": {
-   "t": "01.01 04:55",
-   "ts": 1798772159,
+   "t": "01.01 05:10",
+   "ts": 1798773058,
    "ok": true,
-   "d": 2.3,
+   "d": 2.4,
    "l": [
     "Мережі: Triolan ok (AS13188), SunNet ok (AS47889), Київстар ok (AS15895), Воля ok (AS25229), Ланет ok (AS39608), Датагруп ok (AS3326), Укртелеком ok (AS6849), Vodafone ok (AS21497), lifecell ok (AS34058)"
    ]
@@ -45202,14 +45473,14 @@
    ]
   },
   "🍿 Кіно: пули": {
-   "t": "01.01 05:01",
-   "ts": 1798772486,
+   "t": "01.01 05:11",
+   "ts": 1798773110,
    "ok": true,
-   "d": 29.1,
+   "d": 43.9,
    "l": [
-    "Wikidata: ліміт запитів (429) — повтор через 6 год, поки минулий пул",
     "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
-    "Кіно: пул «mix» — 20 кандидатів"
+    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
+    "Кіно: пул «drama» — 25 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
@@ -45588,10 +45859,10 @@
    ]
   },
   "🎾 Теніс": {
-   "t": "01.01 04:16",
-   "ts": 1798769761,
+   "t": "01.01 05:11",
+   "ts": 1798773065,
    "ok": true,
-   "d": 2.6,
+   "d": 3.3,
    "l": [
     "🎾 Теніс: матчів наших 6, рейтинги wta,atp"
    ]
@@ -45633,39 +45904,39 @@
  "net_good": {
   "Triolan": {
    "st": "ok",
-   "at": "01.01 04:55"
+   "at": "01.01 05:10"
   },
   "SunNet": {
    "st": "ok",
-   "at": "01.01 04:55"
+   "at": "01.01 05:10"
   },
   "Київстар": {
    "st": "ok",
-   "at": "01.01 04:55"
+   "at": "01.01 05:10"
   },
   "Воля": {
    "st": "ok",
-   "at": "01.01 04:55"
+   "at": "01.01 05:10"
   },
   "Ланет": {
    "st": "ok",
-   "at": "01.01 04:55"
+   "at": "01.01 05:10"
   },
   "Датагруп": {
    "st": "ok",
-   "at": "01.01 04:55"
+   "at": "01.01 05:10"
   },
   "Укртелеком": {
    "st": "ok",
-   "at": "01.01 04:55"
+   "at": "01.01 05:10"
   },
   "Vodafone": {
    "st": "ok",
-   "at": "01.01 04:55"
+   "at": "01.01 05:10"
   },
   "lifecell": {
    "st": "ok",
-   "at": "01.01 04:55"
+   "at": "01.01 05:10"
   }
  },
  "gq_tr_off": 1797091640.4635541,
@@ -45923,7 +46194,7 @@
  "smm_prev": "📈 <b>SMM І ТАРГЕТ · ДАЙДЖЕСТ ЗА ТИЖДЕНЬ</b> · 30.11–07.12\n<blockquote>🆕 <b>1.</b> <a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE9MNlpTX3dxd3JpbURWc0FNbjhyZ183VkJNNXZTT1JZNzFUWTljQVA4MHhWbE5hU0laZjFqcXRzb25HNkpDSTNfVktQRDI4ODJN?oc=5\">Реклама в TikTok у 2027 році: стратегія, витрати та найкращі практики – Shopify</a>\n<i>TikTok Ads in 2027: Strategy, Costs &amp; Best Practices - Shopify</i> · 🔤</blockquote>\n<blockquote>🆕 <b>2.</b> <a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxORkpMOWlIbU1YX25fTktJZENfakZaMWJzOXlkT2JnR1dBazBmanhrYlRZcFlzY3R4MnlodUtjTDZSOXg3T3lQa3ZvS0oySnFFR1hieUZtZTZQakJVNnpPQXFvMDljZUFWdFFXdFJVYVlocFZnVUxSNjhpWU9MeW9KWTFKcGpGRFJRckNod3RRRFIyR0ZRT3ZzS3Z0ZTAyME0tQ2lxa3NNdGFuNlFXMThUdjZScFlKS3FleHlGOGV1TQ?oc=5\">ШІ TikTok розширює формати пошуку, креативів і реклами для продавців 06.10.2026 – MediaPost</a>\n<i>TikTok AI Expands Search, Creative, Merchant Ad Formats 10/06/2026 - MediaPost</i> · 🔤</blockquote>\n<blockquote>🆕 <b>3.</b> <a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE4tU2xhQVVIUHZBTVJ3ZEhBazBPSWY1WFJaSWtGXy1jYW9rY1VVOXVZYWptOXc5blZWMmdfTDFMc09EM0pCeXljMXdOUVI4cVNDbjdTWGxJLUJkWkpR?oc=5\">Маркетинг у TikTok у 2026 році: стратегія, поради та приклади – Shopify</a>\n<i>TikTok Marketing in 2026: Strategy, Tips, and Examples - Shopify</i> · 🔤</blockquote>\n<blockquote>🆕 <b>4.</b> <a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE5hUnhiMklaUkhqTW1tQmpJUDlWVGxLWmk4U2QtTWRlU1JVRDNGT01rR1FXUUM1SUJ4TEJxQmc4SExqTFI4ZThEQS1pSzVrV0VKZmtzZS1qZ0xlM0Nk?oc=5\">TikTok для електронної комерції: посібник, поради та приклади (2026) – Shopify</a>\n<i>TikTok for Ecommerce: Guide, Tips, and Examples (2026) - Shopify</i> · 🔤</blockquote>\n<blockquote>🆕 <b>5.</b> <a href=\"https://about.fb.com/news/2026/12/how-to-make-your-posts-go-further-on-threads/\">Дізнайтеся, як зробити так, щоб ваші дописи в Threads мали більший охоплення</a>\n<i>Learn How to Make Your Posts Go Further on Threads</i> · 🔤</blockquote>\n<blockquote>🆕 <b>6.</b> <a href=\"https://www.marketingdive.com/news/advertisers-undervalued-creator-media-by-50b-in-2026-comscore/876519/\">Рекламодавці недооцінили медіаконтент авторів на 50 млрд дол. США у 2026 році: Comscore</a>\n<i>Advertisers undervalued creator media by $50B in 2026: Comscore</i> · 🔤</blockquote>\n<blockquote>🆕 <b>7.</b> <a href=\"https://www.marketingdive.com/news/why-ro-gave-mindy-kaling-creative-control-on-a-glp-1-ad-campaign/876299/\">Чоми компанія Ro надала Мінді Калінг творчий контроль над рекламною кампанією ГПП-1</a>\n<i>Why Ro gave Mindy Kaling creative control on a GLP-1 ad campaign</i> · 🔤</blockquote>\n<blockquote>🆕 <b>8.</b> <a href=\"https://www.marketingdive.com/news/sociable-snapchat-expands-ai-powered-bot-assistance-to-all-advertisers/876292/\">Sociable: Snapchat розширює допомогу ботів на основі ШІ для всіх рекламодавців</a>\n<i>Sociable: Snapchat expands AI-powered bot assistance to all advertisers</i> · 🔤</blockquote>\n<blockquote>🆕 <b>9.</b> <a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxPSzEtR2dqTG44Z2Y5c3BtTGpMU2dnNHpvSlpGSndFR0Q4Mm5lTnhFNzk2cFZxeFRNczVLeUhIWmthbXNoLVQxOXR2cG5JSk9VRWdSVGZEa1AzTlBEWlBHdF9qcC04Sk1JSF9xeEJlam1jY01KRklsWmRxdEdZVkNtLVR6T2JtdkdWN2dJa0hKRFdlMThkdy1UMmgybTd3MGdqSUNxS2JtWG43MnlrN1RLbjVoNGpBbnk0QW9QVmxrWUNXOHpK?oc=5\">Facebook активніше просуває онлайн-знайомства за допомогою ШІ та оновлень Instagram – Bloomberg.com</a>\n<i>Facebook Pushes Deeper Into Online Dating With AI, Instagram Updates - Bloomberg.com</i> · 🔤</blockquote>\n<blockquote>🆕 <b>10.</b> <a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE44VUY2XzFaVXhURUtGeElia3pUWnFKTnlYMmdRMjdLT3R6VjY4OGV0SDQtMHYzcDFQNm5Ua0Q1WFgxLXpVLXBIX0ttNDZEQTZhYWFKa3d6MkYxMUluRHQ2ZUNZN1JUc3V3?oc=5\">Instagram розширює функції шопінгу, щоб конкурувати з Amazon – Mashable</a>\n<i>Instagram expands shopping features to take on Amazon - Mashable</i> · 🔤</blockquote>\n\n<i>🆕 нова функція · 🎯 реклама · 📊 алгоритми · 👀 тести й чутки</i>\n<i>🔤 ШІ недоступний — заголовки перекладено автоматично (MyMemory / Google), без пояснень; 🇬🇧 — не вдалося перекласти</i>\n§RT:smm:202650\n§§\n💬 <b>ФІШКИ ВІД ПРАКТИКІВ</b> · за тиждень\n<blockquote>💬 <b>1. Не робіть висновків про наміри на основі дій у Meta Ads</b> · Jon Loomer · 🔤 автопереклад\n<a href=\"https://www.jonloomer.com/assume-intent-meta-ads/\">джерело</a></blockquote>\n<blockquote>💬 <b>2. Просувайте до 5 дописів в одному оголошенні</b> · Jon Loomer · 🔤 автопереклад\n<a href=\"https://www.jonloomer.com/qvt/promote-up-to-5-posts/\">джерело</a></blockquote>\n<blockquote>💬 <b>3. Оновлення звітності про атрибуцію кліків, що набуває чинності 5 листопада</b> · Jon Loomer · 🔤 автопереклад\n<a href=\"https://www.jonloomer.com/qvt/click-attribution-reporting-update/\">джерело</a></blockquote>\n<blockquote>💬 <b>4. Як розвивати свій бізнес за допомогою реклами на Facebook та Instagram за 5 доларів на день</b> · Social Media Examiner · 🔤 автопереклад\n<a href=\"https://www.socialmediaexaminer.com/how-to-grow-your-business-with-5-a-day-facebook-and-instagram-ads/\">джерело</a></blockquote>\n<blockquote>💬 <b>5. Управління навичками ШІ, агенти Grok Bot Chief of Staff та новини галузі</b> · Social Media Examiner · 🔤 автопереклад\n<a href=\"https://www.socialmediaexaminer.com/ai-skills-management-grok-bot-chief-of-staff-agents-and-industry-news/\">джерело</a></blockquote>\n<blockquote>💬 <b>6. Як створити мозок ШІ: ніколи не пояснюйте, не повторюйте та не завантажуйте повторно</b> · Social Media Examiner · 🔤 автопереклад\n<a href=\"https://www.socialmediaexaminer.com/how-to-build-an-ai-brain-never-re-explain-repeat-or-re-upload-again/\">джерело</a></blockquote>\n<blockquote>💬 <b>7. Редагування рілсів, функції конвертації для TikTok та новини галузі</b> · Social Media Examiner · 🔤 автопереклад\n<a href=\"https://www.socialmediaexaminer.com/reels-edits-tiktok-conversion-features-and-industry-news/\">джерело</a></blockquote>\n<blockquote>💬 <b>8. Як використовувати нові функції коментування в TikTok для пришвидшення конверсії</b> · Social Media Examiner · 🔤 автопереклад\n<a href=\"https://www.socialmediaexaminer.com/how-to-use-new-tiktok-comment-features-to-speed-up-conversion/\">джерело</a></blockquote>\n<blockquote>💬 <b>9. Виправлення результатів роботи ШІ, централізовані робочі простори ШІ та новини галузі</b> · Social Media Examiner · 🔤 автопереклад\n<a href=\"https://www.socialmediaexaminer.com/fixing-ai-output-centralized-ai-workspaces-and-industry-news/\">джерело</a></blockquote>\n<blockquote>💬 <b>10. Найкращий час для публікації в Instagram [дані за 2027 рік]</b> · Hootsuite · 🔤 автопереклад\n<a href=\"https://blog.hootsuite.com/best-time-to-post-on-instagram/\">джерело</a></blockquote>\n§RT:smm:202650p",
  "kp_at": {
   "mix": "2027-01-01T05:00:51.686511+02:00",
-  "drama": "2026-12-31T17:05:55.864623+02:00",
+  "drama": "2027-01-01T05:10:52.711229+02:00",
   "thriller": "2026-12-31T17:11:06.947964+02:00",
   "comedy": "2026-12-31T17:16:15.941930+02:00",
   "horror": "2026-12-31T17:30:59.267832+02:00",
@@ -45954,7 +46225,7 @@
   },
   "req": {
    "gtr_build": 22,
-   "kino_pool_refresh": 25,
+   "kino_pool_refresh": 26,
    "quiz_refresh": 2,
    "sexed_refresh": 90,
    "thr_build": 8,
@@ -45965,7 +46236,7 @@
   "ok": {
    "gtr_build|gemini-flash-lite-latest": 3,
    "gtr_build|gemini-flash-latest": 3,
-   "kino_pool_refresh|gemini-flash-lite-latest": 21,
+   "kino_pool_refresh|gemini-flash-lite-latest": 22,
    "quiz_refresh|gemini-flash-lite-latest": 2,
    "sexed_refresh|gemini-4-hydrogen": 11,
    "sexed_refresh|gemini-flash-lite-latest": 62,
@@ -45992,7 +46263,7 @@
    "Nz9lkQ:gemini-4-hydrogen": 1
   },
   "t": {
-   "kino_pool_refresh": 21,
+   "kino_pool_refresh": 22,
    "quiz_refresh": 2,
    "aroma_monthly": 7
   },
@@ -46029,7 +46300,7 @@
  "gem_block_v": 3,
  "sbm_off_pushed": 1,
  "tn": {
-  "t": 1798769759.3649118,
+  "t": 1798773061.8743548,
   "lk": {
    "d": "2027-01-01",
    "ok": {
@@ -46055,7 +46326,9 @@
    "q": 1,
    "who": []
   },
-  "res": [],
+  "res": [
+   "188958"
+  ],
   "up": [
    {
     "id": "187960",
