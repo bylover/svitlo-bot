@@ -1,74 +1,6 @@
 {
  "runs": [
   {
-   "t": "01.01 00:04",
-   "run": "53045101132",
-   "ev": "workflow_dispatch",
-   "sec": 218,
-   "ok": true,
-   "heavy": [
-    [
-     "кіно, пули",
-     0
-    ],
-    [
-     "фільми 18+",
-     0
-    ],
-    [
-     "секс-освіта",
-     190
-    ]
-   ],
-   "hot": {
-    "_fetch_deadline": 204,
-    "http_json": 194,
-    "sexed_refresh": 192,
-    "_gemini_core": 176,
-    "gemini": 176,
-    "ncbi_get": 12,
-    "pubmed": 12,
-    "http_text": 10,
-    "_ytapi": 8,
-    "yt_fit_build": 8,
-    "push_to_worker": 6
-   },
-   "self": {
-    "_fetch_deadline": 204,
-    "ncbi_get": 8
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     22
-    ],
-    [
-     "heavy:кіно, пули",
-     22
-    ],
-    [
-     "heavy:фільми 18+",
-     22
-    ],
-    [
-     "heavy:секс-освіта",
-     22
-    ],
-    [
-     "tail",
-     212
-    ],
-    [
-     "save",
-     212
-    ]
-   ]
-  },
-  {
    "t": "01.01 00:09",
    "run": "53045733857",
    "ev": "workflow_dispatch",
@@ -4415,6 +4347,76 @@
     [
      "save",
      40
+    ]
+   ]
+  },
+  {
+   "t": "01.01 03:21",
+   "run": "53068364487",
+   "ev": "workflow_dispatch",
+   "sec": 44,
+   "ok": true,
+   "heavy": [
+    [
+     "аромати",
+     0
+    ],
+    [
+     "найкращі аромати й догляд",
+     1
+    ],
+    [
+     "кіно, пули",
+     0
+    ],
+    [
+     "фільми 18+",
+     23
+    ]
+   ],
+   "hot": {
+    "_fetch_deadline": 42,
+    "http_json": 38,
+    "x18_refresh": 22,
+    "stash_scenes": 14,
+    "stash_gql": 14,
+    "tpdb_enrich": 6
+   },
+   "self": {
+    "_fetch_deadline": 42
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     17
+    ],
+    [
+     "heavy:аромати",
+     17
+    ],
+    [
+     "heavy:найкращі аромати й догляд",
+     17
+    ],
+    [
+     "heavy:кіно, пули",
+     18
+    ],
+    [
+     "heavy:фільми 18+",
+     18
+    ],
+    [
+     "tail",
+     41
+    ],
+    [
+     "save",
+     41
     ]
    ]
   }
