@@ -798,7 +798,7 @@
   "t119769",
   "t32798"
  ],
- "gh_beat": "2027-01-01T22:30:51.016759+02:00",
+ "gh_beat": "2027-01-01T22:35:52.389572+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3133,8 +3133,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "01.01 22:31",
-   "ts": 1798835461,
+   "at": "01.01 22:36",
+   "ts": 1798835795,
    "ok": true,
    "note": ""
   },
@@ -3163,8 +3163,8 @@
    "note": ""
   },
   "🎓 Секс-освіта": {
-   "at": "01.01 22:31",
-   "ts": 1798835473,
+   "at": "01.01 22:36",
+   "ts": 1798835809,
    "ok": true,
    "note": ""
   },
@@ -3193,8 +3193,8 @@
    "note": ""
   },
   "🔥 Фільми 18+": {
-   "at": "01.01 22:31",
-   "ts": 1798835461,
+   "at": "01.01 22:36",
+   "ts": 1798835795,
    "ok": true,
    "note": ""
   },
@@ -3265,14 +3265,14 @@
    "note": ""
   },
   "найкращі аромати й догляд": {
-   "at": "01.01 22:31",
-   "ts": 1798835461,
+   "at": "01.01 22:36",
+   "ts": 1798835795,
    "ok": true,
    "note": ""
   },
   "аромати": {
-   "at": "01.01 22:31",
-   "ts": 1798835460,
+   "at": "01.01 22:36",
+   "ts": 1798835794,
    "ok": true,
    "note": ""
   },
@@ -3301,10 +3301,10 @@
    "note": "зависло понад 300 с — перервано, пауза 6 год"
   },
   "✨ Ідеї": {
-   "at": "01.01 22:11",
-   "ts": 1798834286,
+   "at": "01.01 22:36",
+   "ts": 1798835787,
    "ok": true,
-   "note": "👴 Татові / дідусеві"
+   "note": "👶 Малюку 0–3"
   },
   "фільми 18+": {
    "at": "30.12 20:01",
@@ -31257,10 +31257,10 @@
   ]
  },
  "pushed_h": {
-  "gs": "e8ad8d501997",
+  "gs": "7e3aea4d5438",
   "quiz_pool.json": "a637d4c92e7c",
   "fact.png": "8989631216b5",
-  "sexed.json": "736aecb4d01f",
+  "sexed.json": "8fa702f04334",
   "health.json": "f5a0682627fd",
   "silpo/1ed43e73-051b-6842-a111-a5ad042eb496@dl.json": "36054c4df575",
   "silpo/1edb6b29-bf5c-6046-b60c-c3cf7b8c82cf.json": "b99a8f257f4c",
@@ -48956,7 +48956,7 @@
  "silpo_snap": "2026-12-30",
  "live_day": "2027-01-01",
  "silpo_week": "2026-53",
- "sbm_at": 1798835454.4472213,
+ "sbm_at": 1798835757.7590334,
  "sbm_hist": [
   [
    "12:30",
@@ -52484,10 +52484,10 @@
  "aro_sub_s": 5,
  "aro_sub_k": 4,
  "jobs_last": 1798832812.9637213,
- "nmt_last": 1798833972.392327,
+ "nmt_last": 1798835788.206869,
  "kino_v": 2,
  "yt_v": 4,
- "toycat_last": 1798834287.7162447,
+ "toycat_last": 1798835792.6798644,
  "toy_la": {
   "dildo": 1796981966.4757893,
   "kegel": 1796880357.7562332,
@@ -52638,7 +52638,7 @@
   "husb": 1798831297.0846186,
   "mom": 1798832812.4108233,
   "dad": 1798834286.2677782,
-  "k03": 1798230705.7540984,
+  "k03": 1798835787.634638,
   "k47": 1798232231.8551326,
   "k812": 1798233729.1309326,
   "teen": 1798279392.5091932,
@@ -52657,7 +52657,7 @@
   "souv": 1798275118.0151777,
   "blk": 1798363624.797937
  },
- "ideas_t": 1798834254.8151543,
+ "ideas_t": 1798835757.7591705,
  "rz_off": 1798831260.4799862,
  "content_at": 1798827963.1911333,
  "ideas_lim_note": "2026-12-09",
@@ -52859,10 +52859,10 @@
    ]
   },
   "🎓 Секс-освіта": {
-   "t": "01.01 22:31",
-   "ts": 1798835473,
+   "t": "01.01 22:36",
+   "ts": 1798835809,
    "ok": true,
-   "d": 11.9,
+   "d": 13.9,
    "l": [
     "Секс-освіта: досліджень 428, опитувань 176, ілюстрацій 7"
    ]
@@ -52976,14 +52976,12 @@
    ]
   },
   "✨ Подарунки й покупки": {
-   "t": "01.01 22:11",
-   "ts": 1798834286,
+   "t": "01.01 22:36",
+   "ts": 1798835787,
    "ok": true,
-   "d": 31.5,
+   "d": 29.9,
    "l": [
-    "Gemini gemini-flash-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILAB",
-    "Gemini gemini-flash-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILAB",
-    "✨ Ідеї «👴 Татові / дідусеві»: свіжих 25 (нових 5), в архіві 19 · джерел пошуку 0 · хітів Rozetka 0 · Google-запитів 20 · Gemini (фоновий ключ)"
+    "✨ Ідеї «👶 Малюку 0–3»: свіжих 25 (нових 18), в архіві 28 · джерел пошуку 0 · хітів Rozetka 0 · Google-запитів 18 · Gemini (фоновий ключ)"
    ]
   },
   "📏 Розміри брендів": {
@@ -53473,7 +53471,7 @@
    "kino_pool_refresh": 22,
    "?": 10,
    "quiz_refresh": 2,
-   "ideas_build": 7
+   "ideas_build": 8
   },
   "ok": {
    "gtr_build|gemini-4-hydrogen": 1,
@@ -53482,7 +53480,7 @@
    "?|gemini-flash-lite-latest": 2,
    "quiz_refresh|gemini-flash-lite-latest": 2,
    "gtr_build|gemini-3.8-flash": 1,
-   "ideas_build|gemini-flash-latest": 1,
+   "ideas_build|gemini-flash-latest": 2,
    "ideas_build|gemini-flash-lite-latest": 2
   },
   "err": [
@@ -53502,7 +53500,7 @@
   "t": {
    "kino_pool_refresh": 20,
    "quiz_refresh": 2,
-   "ideas_build": 3
+   "ideas_build": 4
   },
   "nosearch": 1
  },
