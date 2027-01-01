@@ -1,88 +1,6 @@
 {
  "runs": [
   {
-   "t": "01.01 00:25",
-   "run": "53047596497",
-   "ev": "workflow_dispatch",
-   "sec": 254,
-   "ok": true,
-   "heavy": [
-    [
-     "ранковий імпульс",
-     0
-    ],
-    [
-     "музика",
-     4
-    ],
-    [
-     "здоров'я",
-     0
-    ],
-    [
-     "ігри PS5",
-     0
-    ],
-    [
-     "аудіокниги",
-     206
-    ]
-   ],
-   "hot": {
-    "_fetch_deadline": 222,
-    "audiobooks_refresh": 206,
-    "http_text": 162,
-    "ab_ratings": 154,
-    "ab_livelib": 64,
-    "ab_litres": 62,
-    "http_json": 60,
-    "ab_audio": 50,
-    "net_status": 30
-   },
-   "self": {
-    "_fetch_deadline": 222,
-    "net_status": 30
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     42
-    ],
-    [
-     "heavy:ранковий імпульс",
-     42
-    ],
-    [
-     "heavy:музика",
-     42
-    ],
-    [
-     "heavy:здоров'я",
-     46
-    ],
-    [
-     "heavy:ігри PS5",
-     46
-    ],
-    [
-     "heavy:аудіокниги",
-     46
-    ],
-    [
-     "tail",
-     251
-    ],
-    [
-     "save",
-     251
-    ]
-   ]
-  },
-  {
    "t": "01.01 00:28",
    "run": "53048206233",
    "ev": "workflow_dispatch",
@@ -4717,6 +4635,57 @@
     [
      "save",
      59
+    ]
+   ]
+  },
+  {
+   "t": "01.01 03:42",
+   "run": "53070637191",
+   "ev": "workflow_dispatch",
+   "sec": 80,
+   "ok": true,
+   "heavy": [
+    [
+     "секс-освіта",
+     14
+    ]
+   ],
+   "hot": {
+    "_fetch_deadline": 66,
+    "jobs_build": 48,
+    "http_text": 42,
+    "_job_rss": 34,
+    "jobs_dirs_build": 30,
+    "http_json": 24,
+    "ncbi_get": 14,
+    "sexed_refresh": 14,
+    "pubmed": 14,
+    "channel_posts": 6
+   },
+   "self": {
+    "_fetch_deadline": 66,
+    "ncbi_get": 12
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     61
+    ],
+    [
+     "heavy:секс-освіта",
+     61
+    ],
+    [
+     "tail",
+     75
+    ],
+    [
+     "save",
+     75
     ]
    ]
   }
