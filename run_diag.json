@@ -1,56 +1,6 @@
 {
  "runs": [
   {
-   "t": "01.01 01:57",
-   "run": "53058494321",
-   "ev": "workflow_dispatch",
-   "sec": 84,
-   "ok": true,
-   "heavy": [
-    [
-     "секс-освіта",
-     61
-    ]
-   ],
-   "hot": {
-    "_fetch_deadline": 76,
-    "http_json": 70,
-    "sexed_refresh": 62,
-    "gemini": 48,
-    "_gemini_core": 48,
-    "pubmed": 14,
-    "ncbi_get": 14,
-    "push_to_worker": 10,
-    "http_text": 6
-   },
-   "self": {
-    "_fetch_deadline": 76,
-    "ncbi_get": 8
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     13
-    ],
-    [
-     "heavy:секс-освіта",
-     13
-    ],
-    [
-     "tail",
-     74
-    ],
-    [
-     "save",
-     74
-    ]
-   ]
-  },
-  {
    "t": "01.01 02:02",
    "run": "53059019162",
    "ev": "workflow_dispatch",
@@ -6809,6 +6759,53 @@
     [
      "save",
      63
+    ]
+   ]
+  },
+  {
+   "t": "01.01 05:16",
+   "run": "53080937421",
+   "ev": "workflow_dispatch",
+   "sec": 50,
+   "ok": true,
+   "heavy": [
+    [
+     "кіно, пули",
+     38
+    ]
+   ],
+   "hot": {
+    "kino_pool_refresh": 38,
+    "_fetch_deadline": 28,
+    "http_json": 26,
+    "telegraph_page": 26,
+    "kino_page": 26,
+    "_telegraph_core": 26
+   },
+   "self": {
+    "_fetch_deadline": 28,
+    "_telegraph_core": 18
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     10
+    ],
+    [
+     "heavy:кіно, пули",
+     10
+    ],
+    [
+     "tail",
+     48
+    ],
+    [
+     "save",
+     48
     ]
    ]
   }
