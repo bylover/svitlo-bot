@@ -1,57 +1,6 @@
 {
  "runs": [
   {
-   "t": "01.01 03:42",
-   "run": "53070637191",
-   "ev": "workflow_dispatch",
-   "sec": 80,
-   "ok": true,
-   "heavy": [
-    [
-     "секс-освіта",
-     14
-    ]
-   ],
-   "hot": {
-    "_fetch_deadline": 66,
-    "jobs_build": 48,
-    "http_text": 42,
-    "_job_rss": 34,
-    "jobs_dirs_build": 30,
-    "http_json": 24,
-    "ncbi_get": 14,
-    "sexed_refresh": 14,
-    "pubmed": 14,
-    "channel_posts": 6
-   },
-   "self": {
-    "_fetch_deadline": 66,
-    "ncbi_get": 12
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     61
-    ],
-    [
-     "heavy:секс-освіта",
-     61
-    ],
-    [
-     "tail",
-     75
-    ],
-    [
-     "save",
-     75
-    ]
-   ]
-  },
-  {
    "t": "01.01 03:46",
    "run": "53071198122",
    "ev": "workflow_dispatch",
@@ -7271,6 +7220,74 @@
     [
      "save",
      51
+    ]
+   ]
+  },
+  {
+   "t": "01.01 07:02",
+   "run": "53091694979",
+   "ev": "workflow_dispatch",
+   "sec": 132,
+   "ok": true,
+   "heavy": [
+    [
+     "кіно, пули",
+     0
+    ],
+    [
+     "фільми 18+",
+     0
+    ],
+    [
+     "секс-освіта",
+     26
+    ]
+   ],
+   "hot": {
+    "build_silpo": 88,
+    "silpo_get": 84,
+    "silpo_products": 82,
+    "_fetch_deadline": 32,
+    "ncbi_get": 26,
+    "pubmed": 26,
+    "sexed_refresh": 26,
+    "http_json": 22,
+    "http_text": 12,
+    "push_to_worker": 6
+   },
+   "self": {
+    "silpo_get": 84,
+    "_fetch_deadline": 32,
+    "ncbi_get": 8
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     11
+    ],
+    [
+     "heavy:кіно, пули",
+     11
+    ],
+    [
+     "heavy:фільми 18+",
+     11
+    ],
+    [
+     "heavy:секс-освіта",
+     11
+    ],
+    [
+     "tail",
+     36
+    ],
+    [
+     "save",
+     125
     ]
    ]
   }
