@@ -796,7 +796,7 @@
   "t119769",
   "t32798"
  ],
- "gh_beat": "2027-01-01T16:55:55.319600+02:00",
+ "gh_beat": "2027-01-01T17:01:07.534609+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -849,7 +849,7 @@
    ]
   ]
  },
- "fact_png": "2027-01-01 16|5|2026-12-30T18:57:28+02:00",
+ "fact_png": "2027-01-01 17|5|2026-12-30T18:57:28+02:00",
  "fact_day": {
   "total": "0 хв",
   "list": []
@@ -3143,8 +3143,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "01.01 16:56",
-   "ts": 1798815367,
+   "at": "01.01 17:02",
+   "ts": 1798815767,
    "ok": true,
    "note": ""
   },
@@ -3251,38 +3251,38 @@
    "note": ""
   },
   "кіно-категорії": {
-   "at": "01.01 16:56",
-   "ts": 1798815366,
+   "at": "01.01 17:01",
+   "ts": 1798815676,
    "ok": true,
    "note": ""
   },
   "youtube для вас": {
-   "at": "01.01 16:56",
-   "ts": 1798815366,
+   "at": "01.01 17:01",
+   "ts": 1798815676,
    "ok": true,
    "note": ""
   },
   "режисери": {
-   "at": "01.01 16:56",
-   "ts": 1798815366,
+   "at": "01.01 17:01",
+   "ts": 1798815676,
    "ok": true,
    "note": ""
   },
   "smm-інструменти": {
-   "at": "01.01 16:56",
-   "ts": 1798815366,
+   "at": "01.01 17:01",
+   "ts": 1798815676,
    "ok": true,
    "note": ""
   },
   "найкращі аромати й догляд": {
-   "at": "01.01 16:56",
-   "ts": 1798815367,
+   "at": "01.01 17:01",
+   "ts": 1798815677,
    "ok": true,
    "note": ""
   },
   "аромати": {
-   "at": "01.01 16:56",
-   "ts": 1798815366,
+   "at": "01.01 17:01",
+   "ts": 1798815676,
    "ok": true,
    "note": ""
   },
@@ -31142,12 +31142,18 @@
    null,
    null,
    "2027-01-01"
+  ],
+  "tt20869502": [
+   8.5,
+   null,
+   null,
+   "2027-01-01"
   ]
  },
  "pushed_h": {
-  "gs": "d57d27521996",
+  "gs": "081101c2a2a0",
   "quiz_pool.json": "ed1fa7081692",
-  "fact.png": "04a5496c5a79",
+  "fact.png": "c98517257e57",
   "sexed.json": "a29898173d33",
   "health.json": "f5a0682627fd",
   "silpo/1ed43e73-051b-6842-a111-a5ad042eb496@dl.json": "36054c4df575",
@@ -46114,6 +46120,183 @@
    ],
    "ov": "У той час, коли почали поширюватися дивні чутки про хворобу жорстокого короля, тільки принц стає єдиною надією усього народу на порятунок від зарази, яка жадає людської плоті і крові, котра поширюється усім королівством.",
    "poster": "https://image.tmdb.org/t/p/w500/ktupsg3QEhdDFUKCuq34ja8Y8SA.jpg"
+  },
+  "m1340206": {
+   "title": "Тюнер",
+   "year": "2026",
+   "rating": 7.2,
+   "genres": [
+    "Кримінал",
+    "Мелодрама",
+    "Музика"
+   ],
+   "g": [
+    80,
+    10749,
+    10402
+   ],
+   "ov": "Нікі має винятковий слух, завдяки якому бездоганно налаштовує фортепіано. Але одного разу цей самий дар допомагає йому опанувати мистецтво зламу сейфів. Щоб урятувати свого тяжкохворого наставника, Нікі занурюється у зло",
+   "poster": "https://image.tmdb.org/t/p/w500/aquo3CEPn8kAndIyrwYKqfyBat0.jpg"
+  },
+  "m541671": {
+   "title": "Балерина",
+   "year": "2025",
+   "rating": 6.8,
+   "genres": [
+    "Бойовик",
+    "Трилер",
+    "Кримінал"
+   ],
+   "g": [
+    28,
+    53,
+    80
+   ],
+   "ov": "Сюжет розгортається навколо Єви, старанної учениці балетної школи, а також безжальної вбивці з кримінального угрупування Руська Рома. Виконуючи завдання від своєї Директорки, вона дізнається таємницю вбивства свого батьк",
+   "poster": "https://image.tmdb.org/t/p/w500/7SqfAHPhU9DUYFLWIE6Snx2wrvo.jpg"
+  },
+  "m786892": {
+   "title": "Фуріоза: Шалений Макс. Сага",
+   "year": "2024",
+   "rating": 7.4,
+   "genres": [
+    "Бойовик",
+    "Фантастика",
+    "Пригоди"
+   ],
+   "g": [
+    28,
+    878,
+    12
+   ],
+   "ov": "Коли світ занепав, юну Фуріозу викрадають із Зеленого Місця Багатьох Матерів та віддають до рук великої Байкерської Орди на чолі з Дементусом. Пробираючись разом Пусткою, вони натрапляють на Цитадель Несмертела Джо. Поки",
+   "poster": "https://image.tmdb.org/t/p/w500/sFlzEPsNCeApWNPGMzhrF1970Nh.jpg"
+  },
+  "m792307": {
+   "title": "Бідолашні створіння",
+   "year": "2023",
+   "rating": 7.7,
+   "genres": [
+    "Фантастика",
+    "Мелодрама",
+    "Комедія"
+   ],
+   "g": [
+    878,
+    10749,
+    35
+   ],
+   "ov": "Фільм розповідає неймовірну історію про фантастичну еволюцію Белли Бакстер. Геніальний та неординарний вчений Ґодвін Бакстер повертає молоду жінку до життя і стає її наставником. Однак, прагнучи нового досвіду, Белла тік",
+   "poster": "https://image.tmdb.org/t/p/w500/tuUtAUuVMe6u4bwcQoZXtqbIfNd.jpg"
+  },
+  "m1401459": {
+   "title": "Фіорд",
+   "year": "2026",
+   "rating": 7.4,
+   "genres": [
+    "Драма"
+   ],
+   "g": [
+    18
+   ],
+   "ov": "Історія про родину Ґеорґіу, що складається з батька-румуна та матері-норвежки, які переїжджають до рідного села матері в Норвегії. Там вони заводять дружбу із сусідньою родиною Гальберґів. Однак підозри щодо поведінки ба",
+   "poster": "https://image.tmdb.org/t/p/w500/toU4Lqk1wITb1SEBsHuLHnoCMMJ.jpg"
+  },
+  "m146": {
+   "title": "Тигр підкрадається, дракон ховається",
+   "year": "2000",
+   "rating": 7.8,
+   "genres": [
+    "Мелодрама",
+    "Драма",
+    "Бойовик"
+   ],
+   "g": [
+    10749,
+    18,
+    28
+   ],
+   "ov": "Легендарний воїн 19 століття Лі Мубай володів нефритовим мечем «Зелена доля». Він передав його своїй коханій, залученою до секретів бойового мистецтва. Але священна зброя була вкрадена. І підозріння лягло на допитливу кр",
+   "poster": "https://image.tmdb.org/t/p/w500/sLhNWflXzGpR65ThTZDtZYByJK0.jpg"
+  },
+  "m9550": {
+   "title": "Будинок літаючих кинджалів",
+   "year": "2004",
+   "rating": 7.5,
+   "genres": [
+    "Пригоди",
+    "Драма",
+    "Бойовик"
+   ],
+   "g": [
+    12,
+    18,
+    28
+   ],
+   "ov": "Процвітаюча династія Тан приходить у занепад. Уряд насилу відбиває напади повстанських угруповань. Найнебезпечніше з них – \"Дім літаючих кинджалів\". Відважному воїнові на ім’я Цзінь наказано пробратися в секретний осеред",
+   "poster": "https://image.tmdb.org/t/p/w500/6fEFc1tzdU1UimSS5rjeONf5MV4.jpg"
+  },
+  "t301507": {
+   "title": "Запекле суперництво",
+   "year": "2025",
+   "rating": 8.7,
+   "genres": [
+    "Драма"
+   ],
+   "g": [
+    18
+   ],
+   "ov": "Дві конкуруючі хокейні зірки, що перебувають на піку своєї кар’єри, стикаються з несподіваним випробуванням, коли між ними виникають почуття, і це ускладнює їхню кар’єру та очікування, пов’язані зі спортом.",
+   "poster": "https://image.tmdb.org/t/p/w500/o9XsaE269egS5MulvVF5XvYeVKz.jpg"
+  },
+  "t97546": {
+   "title": "Тед Лассо",
+   "year": "2020",
+   "rating": 8.7,
+   "genres": [
+    "Драма",
+    "Комедія"
+   ],
+   "g": [
+    18,
+    35
+   ],
+   "ov": "Тед Лассо, американський тренер з футболу, переїжджає до Англії, коли його найняли керувати футбольною командою — незважаючи на відсутність досвіду. З цинічними гравцями та сумнівним містечком, чи змусить він їх побачити",
+   "poster": "https://image.tmdb.org/t/p/w500/8G5pL6yWDs8jXKBV7K9Unm1vsxd.jpg"
+  },
+  "t129552": {
+   "title": "Нічний агент",
+   "year": "2023",
+   "rating": 7.4,
+   "genres": [
+    "Екшн і Пригоди",
+    "Драма",
+    "Детектив"
+   ],
+   "g": [
+    10759,
+    18,
+    9648
+   ],
+   "ov": "Обʼєднані опівнічним дзвінком агент ФБР і спеціалістка з кібербезпеки намагаються розкрити заплутану політичну змову, яка із часом лише ускладнюється.",
+   "poster": "https://image.tmdb.org/t/p/w500/7uJJBFPThEfU2v0m09ylkXVI35P.jpg"
+  },
+  "t110492": {
+   "title": "Миротворець",
+   "year": "2022",
+   "rating": 8.2,
+   "genres": [
+    "Екшн і Пригоди",
+    "Науково фантастичний",
+    "Комедія"
+   ],
+   "g": [
+    10759,
+    10765,
+    35
+   ],
+   "ov": "Незламний громила, шалений патріот і просто найбільший дурень. Так вийшло, що саме в його руках опиняється національна безпека. Після місії в «Загоні самогубців» Миротворець знову заступає на службу уряду. Йому доручають",
+   "poster": "https://image.tmdb.org/t/p/w500/ld2rrvBP2a4YKDk79vCb948x9Ld.jpg"
   }
  },
  "cofid_pushed": "01.01.2027",
@@ -46262,7 +46445,7 @@
  "silpo_snap": "2026-12-30",
  "live_day": "2027-01-01",
  "silpo_week": "2026-53",
- "sbm_at": 1798815360.6294801,
+ "sbm_at": 1798815672.9149802,
  "sbm_hist": [
   [
    "12:30",
@@ -49934,7 +50117,7 @@
   "UCQP30VjYeZegVheV1kDilGg": "2026-12-28",
   "UCN-ayQFoafqrEEc884ucqfQ": "2026-12-28"
  },
- "fest_fail": 1798772457.4929013,
+ "fest_fail": 1798815737.3942068,
  "gtr_at": 1798814751.055179,
  "gq_at": 1798648880.6531942,
  "ideas_at": {
@@ -50024,14 +50207,13 @@
    ]
   },
   "🍿 Кіно: пули": {
-   "t": "01.01 09:12",
-   "ts": 1798787544,
+   "t": "01.01 17:02",
+   "ts": 1798815767,
    "ok": true,
-   "d": 75.0,
+   "d": 89.7,
    "l": [
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_1464'}",
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_1453'}",
-    "Кіно: пул «ser_mystery» — 25 кандидатів"
+    "Wikidata: The read operation timed out",
+    "Кіно: пул «mix» — 20 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
@@ -50746,7 +50928,7 @@
  },
  "smm_prev": "📈 <b>SMM І ТАРГЕТ · ДАЙДЖЕСТ ЗА ТИЖДЕНЬ</b> · 30.11–07.12\n<blockquote>🆕 <b>1.</b> <a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE9MNlpTX3dxd3JpbURWc0FNbjhyZ183VkJNNXZTT1JZNzFUWTljQVA4MHhWbE5hU0laZjFqcXRzb25HNkpDSTNfVktQRDI4ODJN?oc=5\">Реклама в TikTok у 2027 році: стратегія, витрати та найкращі практики – Shopify</a>\n<i>TikTok Ads in 2027: Strategy, Costs &amp; Best Practices - Shopify</i> · 🔤</blockquote>\n<blockquote>🆕 <b>2.</b> <a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxORkpMOWlIbU1YX25fTktJZENfakZaMWJzOXlkT2JnR1dBazBmanhrYlRZcFlzY3R4MnlodUtjTDZSOXg3T3lQa3ZvS0oySnFFR1hieUZtZTZQakJVNnpPQXFvMDljZUFWdFFXdFJVYVlocFZnVUxSNjhpWU9MeW9KWTFKcGpGRFJRckNod3RRRFIyR0ZRT3ZzS3Z0ZTAyME0tQ2lxa3NNdGFuNlFXMThUdjZScFlKS3FleHlGOGV1TQ?oc=5\">ШІ TikTok розширює формати пошуку, креативів і реклами для продавців 06.10.2026 – MediaPost</a>\n<i>TikTok AI Expands Search, Creative, Merchant Ad Formats 10/06/2026 - MediaPost</i> · 🔤</blockquote>\n<blockquote>🆕 <b>3.</b> <a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE4tU2xhQVVIUHZBTVJ3ZEhBazBPSWY1WFJaSWtGXy1jYW9rY1VVOXVZYWptOXc5blZWMmdfTDFMc09EM0pCeXljMXdOUVI4cVNDbjdTWGxJLUJkWkpR?oc=5\">Маркетинг у TikTok у 2026 році: стратегія, поради та приклади – Shopify</a>\n<i>TikTok Marketing in 2026: Strategy, Tips, and Examples - Shopify</i> · 🔤</blockquote>\n<blockquote>🆕 <b>4.</b> <a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE5hUnhiMklaUkhqTW1tQmpJUDlWVGxLWmk4U2QtTWRlU1JVRDNGT01rR1FXUUM1SUJ4TEJxQmc4SExqTFI4ZThEQS1pSzVrV0VKZmtzZS1qZ0xlM0Nk?oc=5\">TikTok для електронної комерції: посібник, поради та приклади (2026) – Shopify</a>\n<i>TikTok for Ecommerce: Guide, Tips, and Examples (2026) - Shopify</i> · 🔤</blockquote>\n<blockquote>🆕 <b>5.</b> <a href=\"https://about.fb.com/news/2026/12/how-to-make-your-posts-go-further-on-threads/\">Дізнайтеся, як зробити так, щоб ваші дописи в Threads мали більший охоплення</a>\n<i>Learn How to Make Your Posts Go Further on Threads</i> · 🔤</blockquote>\n<blockquote>🆕 <b>6.</b> <a href=\"https://www.marketingdive.com/news/advertisers-undervalued-creator-media-by-50b-in-2026-comscore/876519/\">Рекламодавці недооцінили медіаконтент авторів на 50 млрд дол. США у 2026 році: Comscore</a>\n<i>Advertisers undervalued creator media by $50B in 2026: Comscore</i> · 🔤</blockquote>\n<blockquote>🆕 <b>7.</b> <a href=\"https://www.marketingdive.com/news/why-ro-gave-mindy-kaling-creative-control-on-a-glp-1-ad-campaign/876299/\">Чоми компанія Ro надала Мінді Калінг творчий контроль над рекламною кампанією ГПП-1</a>\n<i>Why Ro gave Mindy Kaling creative control on a GLP-1 ad campaign</i> · 🔤</blockquote>\n<blockquote>🆕 <b>8.</b> <a href=\"https://www.marketingdive.com/news/sociable-snapchat-expands-ai-powered-bot-assistance-to-all-advertisers/876292/\">Sociable: Snapchat розширює допомогу ботів на основі ШІ для всіх рекламодавців</a>\n<i>Sociable: Snapchat expands AI-powered bot assistance to all advertisers</i> · 🔤</blockquote>\n<blockquote>🆕 <b>9.</b> <a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxPSzEtR2dqTG44Z2Y5c3BtTGpMU2dnNHpvSlpGSndFR0Q4Mm5lTnhFNzk2cFZxeFRNczVLeUhIWmthbXNoLVQxOXR2cG5JSk9VRWdSVGZEa1AzTlBEWlBHdF9qcC04Sk1JSF9xeEJlam1jY01KRklsWmRxdEdZVkNtLVR6T2JtdkdWN2dJa0hKRFdlMThkdy1UMmgybTd3MGdqSUNxS2JtWG43MnlrN1RLbjVoNGpBbnk0QW9QVmxrWUNXOHpK?oc=5\">Facebook активніше просуває онлайн-знайомства за допомогою ШІ та оновлень Instagram – Bloomberg.com</a>\n<i>Facebook Pushes Deeper Into Online Dating With AI, Instagram Updates - Bloomberg.com</i> · 🔤</blockquote>\n<blockquote>🆕 <b>10.</b> <a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE44VUY2XzFaVXhURUtGeElia3pUWnFKTnlYMmdRMjdLT3R6VjY4OGV0SDQtMHYzcDFQNm5Ua0Q1WFgxLXpVLXBIX0ttNDZEQTZhYWFKa3d6MkYxMUluRHQ2ZUNZN1JUc3V3?oc=5\">Instagram розширює функції шопінгу, щоб конкурувати з Amazon – Mashable</a>\n<i>Instagram expands shopping features to take on Amazon - Mashable</i> · 🔤</blockquote>\n\n<i>🆕 нова функція · 🎯 реклама · 📊 алгоритми · 👀 тести й чутки</i>\n<i>🔤 ШІ недоступний — заголовки перекладено автоматично (MyMemory / Google), без пояснень; 🇬🇧 — не вдалося перекласти</i>\n§RT:smm:202650\n§§\n💬 <b>ФІШКИ ВІД ПРАКТИКІВ</b> · за тиждень\n<blockquote>💬 <b>1. Не робіть висновків про наміри на основі дій у Meta Ads</b> · Jon Loomer · 🔤 автопереклад\n<a href=\"https://www.jonloomer.com/assume-intent-meta-ads/\">джерело</a></blockquote>\n<blockquote>💬 <b>2. Просувайте до 5 дописів в одному оголошенні</b> · Jon Loomer · 🔤 автопереклад\n<a href=\"https://www.jonloomer.com/qvt/promote-up-to-5-posts/\">джерело</a></blockquote>\n<blockquote>💬 <b>3. Оновлення звітності про атрибуцію кліків, що набуває чинності 5 листопада</b> · Jon Loomer · 🔤 автопереклад\n<a href=\"https://www.jonloomer.com/qvt/click-attribution-reporting-update/\">джерело</a></blockquote>\n<blockquote>💬 <b>4. Як розвивати свій бізнес за допомогою реклами на Facebook та Instagram за 5 доларів на день</b> · Social Media Examiner · 🔤 автопереклад\n<a href=\"https://www.socialmediaexaminer.com/how-to-grow-your-business-with-5-a-day-facebook-and-instagram-ads/\">джерело</a></blockquote>\n<blockquote>💬 <b>5. Управління навичками ШІ, агенти Grok Bot Chief of Staff та новини галузі</b> · Social Media Examiner · 🔤 автопереклад\n<a href=\"https://www.socialmediaexaminer.com/ai-skills-management-grok-bot-chief-of-staff-agents-and-industry-news/\">джерело</a></blockquote>\n<blockquote>💬 <b>6. Як створити мозок ШІ: ніколи не пояснюйте, не повторюйте та не завантажуйте повторно</b> · Social Media Examiner · 🔤 автопереклад\n<a href=\"https://www.socialmediaexaminer.com/how-to-build-an-ai-brain-never-re-explain-repeat-or-re-upload-again/\">джерело</a></blockquote>\n<blockquote>💬 <b>7. Редагування рілсів, функції конвертації для TikTok та новини галузі</b> · Social Media Examiner · 🔤 автопереклад\n<a href=\"https://www.socialmediaexaminer.com/reels-edits-tiktok-conversion-features-and-industry-news/\">джерело</a></blockquote>\n<blockquote>💬 <b>8. Як використовувати нові функції коментування в TikTok для пришвидшення конверсії</b> · Social Media Examiner · 🔤 автопереклад\n<a href=\"https://www.socialmediaexaminer.com/how-to-use-new-tiktok-comment-features-to-speed-up-conversion/\">джерело</a></blockquote>\n<blockquote>💬 <b>9. Виправлення результатів роботи ШІ, централізовані робочі простори ШІ та новини галузі</b> · Social Media Examiner · 🔤 автопереклад\n<a href=\"https://www.socialmediaexaminer.com/fixing-ai-output-centralized-ai-workspaces-and-industry-news/\">джерело</a></blockquote>\n<blockquote>💬 <b>10. Найкращий час для публікації в Instagram [дані за 2027 рік]</b> · Hootsuite · 🔤 автопереклад\n<a href=\"https://blog.hootsuite.com/best-time-to-post-on-instagram/\">джерело</a></blockquote>\n§RT:smm:202650p",
  "kp_at": {
-  "mix": "2027-01-01T05:00:51.686511+02:00",
+  "mix": "2027-01-01T17:01:07.801555+02:00",
   "drama": "2027-01-01T05:10:52.711229+02:00",
   "thriller": "2027-01-01T05:15:55.899692+02:00",
   "comedy": "2027-01-01T05:20:58.274071+02:00",
@@ -50775,11 +50957,13 @@
   "day": "2027-01-01",
   "n": {},
   "req": {
-   "gtr_build": 13
+   "gtr_build": 13,
+   "kino_pool_refresh": 1
   },
   "ok": {
    "gtr_build|gemini-4-hydrogen": 1,
-   "gtr_build|gemini-flash-lite-latest": 2
+   "gtr_build|gemini-flash-lite-latest": 2,
+   "kino_pool_refresh|gemini-flash-lite-latest": 1
   },
   "err": [
    "gtr_build|gemini-flash-latest: The read operation timed out",
@@ -50793,6 +50977,9 @@
    "Nz9lkQ:gemini-4-hydrogen": 0,
    "Nz9lkQ:gemini-3.8-flash": 0,
    "Nz9lkQ:gemini-flash-latest": 0
+  },
+  "t": {
+   "kino_pool_refresh": 1
   }
  },
  "thr_note": "2026-12",
