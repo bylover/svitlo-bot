@@ -797,7 +797,7 @@
   "t119769",
   "t32798"
  ],
- "gh_beat": "2027-01-01T18:55:49.315331+02:00",
+ "gh_beat": "2027-01-01T19:00:54.382409+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -827,12 +827,7 @@
  },
  "fact": {
   "last": 3201,
-  "events": [
-   [
-    "2026-12-30T18:57:28+02:00",
-    "on"
-   ]
-  ]
+  "events": []
  },
  "fact_png": "2027-01-01 18|1|2026-12-30T18:57:28+02:00",
  "fact_day": {
@@ -3128,8 +3123,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "01.01 18:55",
-   "ts": 1798822559,
+   "at": "01.01 19:01",
+   "ts": 1798822908,
    "ok": true,
    "note": ""
   },
@@ -3254,20 +3249,20 @@
    "note": ""
   },
   "smm-інструменти": {
-   "at": "01.01 18:55",
-   "ts": 1798822558,
+   "at": "01.01 19:01",
+   "ts": 1798822866,
    "ok": true,
    "note": ""
   },
   "найкращі аромати й догляд": {
-   "at": "01.01 18:55",
-   "ts": 1798822559,
+   "at": "01.01 19:01",
+   "ts": 1798822866,
    "ok": true,
    "note": ""
   },
   "аромати": {
-   "at": "01.01 18:55",
-   "ts": 1798822558,
+   "at": "01.01 19:01",
+   "ts": 1798822866,
    "ok": true,
    "note": ""
   },
@@ -31232,7 +31227,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "ac0c59b5070e",
+  "gs": "eaac44dcebdc",
   "quiz_pool.json": "a637d4c92e7c",
   "fact.png": "8989631216b5",
   "sexed.json": "be6645f1d169",
@@ -47570,6 +47565,70 @@
    ],
    "ov": "Шон Спенсер - молодий консультант поліції в Санта-Барбарі, чия тонко розвинена спостережливість і неординарні дедуктивні здібності дозволяють йому переконати всіх у тому, що він ясновидець. Батько Шона - співробітник пол",
    "poster": "https://image.tmdb.org/t/p/w500/fkVFAnKA0mtv3CokHdDxkZTd7sX.jpg"
+  },
+  "m511619": {
+   "title": "Крути 1918",
+   "year": "2019",
+   "rating": 5.9,
+   "genres": [
+    "Історичний",
+    "Військовий",
+    "Драма"
+   ],
+   "g": [
+    36,
+    10752,
+    18
+   ],
+   "ov": "Художній фільм за реальною історією бою на залізничній станції Крути взимку 1918-го року. На тлі доленосних подій в країні двоє братів Андрій і Олекса Савицькі закохуються у прекрасну Софію. Більшовики підступають до Киє",
+   "poster": "https://image.tmdb.org/t/p/w500/gh3uuIlNH4hGSETVmZXJlF3yK6D.jpg"
+  },
+  "m1005141": {
+   "title": "Люксембург, Люксембург",
+   "year": "2023",
+   "rating": 7.9,
+   "genres": [
+    "Комедія",
+    "Драма"
+   ],
+   "g": [
+    35,
+    18
+   ],
+   "ov": "Фільм розповідає про братів-близнюків, які намагаються дати раду власному життю, в якому раптово з’являється давно зниклий батько.",
+   "poster": "https://image.tmdb.org/t/p/w500/dNH0rfIuz3XehqUIvGNnVLfATI7.jpg"
+  },
+  "m98581": {
+   "title": "8 перших побачень",
+   "year": "2012",
+   "rating": 6.0,
+   "genres": [
+    "Комедія",
+    "Мелодрама"
+   ],
+   "g": [
+    35,
+    10749
+   ],
+   "ov": "Віра  і Микита нічого не знають один про одного.  Вони навіть ніколи не бачилися. Віра (Оксана Акіньшина) - успішна телеведуча - збирається вийти заміж за Костянтина (Денис Нікіфоров), відомого тенісиста. Микита (Володим",
+   "poster": "https://image.tmdb.org/t/p/w500/9heUbESYl2iWqvnH4TFM3lkwVRc.jpg"
+  },
+  "m618245": {
+   "title": "Атлантида",
+   "year": "2020",
+   "rating": 6.9,
+   "genres": [
+    "Військовий",
+    "Драма",
+    "Фантастика"
+   ],
+   "g": [
+    10752,
+    18,
+    878
+   ],
+   "ov": "Події фільму розгортаються у 2025 році, після майбутньої перемоги України у війні з Росією. Окупований Донбас повернено до складу країни, але його території визнані непридатними для проживання. Проте на тлі спустошення н",
+   "poster": "https://image.tmdb.org/t/p/w500/5MD38G3yTinSn8TqYXqQseKxgc2.jpg"
   }
  },
  "cofid_pushed": "01.01.2027",
@@ -47719,7 +47778,7 @@
  "silpo_snap": "2026-12-30",
  "live_day": "2027-01-01",
  "silpo_week": "2026-53",
- "sbm_at": 1798822286.4828632,
+ "sbm_at": 1798822859.8879101,
  "sbm_hist": [
   [
    "12:30",
@@ -51483,14 +51542,13 @@
    ]
   },
   "🍿 Кіно: пули": {
-   "t": "01.01 18:47",
-   "ts": 1798822036,
+   "t": "01.01 19:01",
+   "ts": 1798822908,
    "ok": true,
-   "d": 38.6,
+   "d": 42.0,
    "l": [
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
-    "Кіно: пул «series» — 25 кандидатів"
+    "Gemini gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAV",
+    "Кіно: пул «ua» — 25 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
@@ -52213,7 +52271,7 @@
   "scifi": "2027-01-01T18:00:52.663462+02:00",
   "romance": "2027-01-01T18:05:51.910739+02:00",
   "series": "2027-01-01T18:46:05.364026+02:00",
-  "ua": "2027-01-01T06:55:50.064870+02:00",
+  "ua": "2027-01-01T19:00:54.705011+02:00",
   "now": "2027-01-01T07:10:56.473154+02:00",
   "gems": "2027-01-01T07:15:54.052111+02:00",
   "ser_best": "2027-01-01T08:05:52.627982+02:00",
@@ -52235,32 +52293,33 @@
   "n": {},
   "req": {
    "gtr_build": 13,
-   "kino_pool_refresh": 8,
+   "kino_pool_refresh": 10,
    "?": 10,
    "quiz_refresh": 2
   },
   "ok": {
    "gtr_build|gemini-4-hydrogen": 1,
    "gtr_build|gemini-flash-lite-latest": 2,
-   "kino_pool_refresh|gemini-flash-lite-latest": 8,
+   "kino_pool_refresh|gemini-flash-lite-latest": 9,
    "?|gemini-flash-lite-latest": 2,
    "quiz_refresh|gemini-flash-lite-latest": 2
   },
   "err": [
-   "|gemini-4-hydrogen: The read operation timed out",
    "|gemini-flash-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "|gemini-flash-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "|gemini-3.8-flash: The read operation timed out",
    "|gemini-4-hydrogen: The read operation timed out",
-   "|gemini-flash-latest: The read operation timed out"
+   "|gemini-flash-latest: The read operation timed out",
+   "kino_pool_refresh|gemini-flash-lite-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a"
   ],
   "q429": {
    "Nz9lkQ:gemini-4-hydrogen": 0,
    "Nz9lkQ:gemini-3.8-flash": 0,
-   "Nz9lkQ:gemini-flash-latest": 0
+   "Nz9lkQ:gemini-flash-latest": 0,
+   "Nz9lkQ:gemini-flash-lite-latest": 0
   },
   "t": {
-   "kino_pool_refresh": 8,
+   "kino_pool_refresh": 9,
    "quiz_refresh": 2
   }
  },
