@@ -1,84 +1,6 @@
 {
  "runs": [
   {
-   "t": "02.01 10:27",
-   "run": "53272011007",
-   "ev": "workflow_dispatch",
-   "sec": 76,
-   "ok": true,
-   "heavy": [
-    [
-     "найкращі аромати й догляд",
-     1
-    ],
-    [
-     "кіно, пули",
-     0
-    ],
-    [
-     "фільми 18+",
-     0
-    ],
-    [
-     "секс-освіта",
-     15
-    ]
-   ],
-   "hot": {
-    "_fetch_deadline": 68,
-    "http_json": 58,
-    "ideas_build": 36,
-    "_gemini_core": 36,
-    "gemini": 36,
-    "pubmed": 16,
-    "ncbi_get": 16,
-    "sexed_refresh": 16,
-    "http_text": 10,
-    "channel_posts": 6,
-    "emergency_channels": 6,
-    "emergency_yasno": 6,
-    "push_to_worker": 6
-   },
-   "self": {
-    "_fetch_deadline": 68,
-    "ncbi_get": 8
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     54
-    ],
-    [
-     "heavy:найкращі аромати й догляд",
-     54
-    ],
-    [
-     "heavy:кіно, пули",
-     55
-    ],
-    [
-     "heavy:фільми 18+",
-     55
-    ],
-    [
-     "heavy:секс-освіта",
-     55
-    ],
-    [
-     "tail",
-     71
-    ],
-    [
-     "save",
-     71
-    ]
-   ]
-  },
-  {
    "t": "02.01 10:31",
    "run": "53272515559",
    "ev": "workflow_dispatch",
@@ -6826,6 +6748,96 @@
     [
      "save",
      27
+    ]
+   ]
+  },
+  {
+   "t": "02.01 13:46",
+   "run": "53292779753",
+   "ev": "workflow_dispatch",
+   "sec": 65,
+   "ok": true,
+   "heavy": [
+    [
+     "smm-інструменти",
+     0
+    ],
+    [
+     "аромати",
+     0
+    ],
+    [
+     "найкращі аромати й догляд",
+     1
+    ],
+    [
+     "кіно, пули",
+     0
+    ],
+    [
+     "фільми 18+",
+     0
+    ],
+    [
+     "секс-освіта",
+     14
+    ]
+   ],
+   "hot": {
+    "_fetch_deadline": 56,
+    "jobs_build": 36,
+    "http_text": 34,
+    "_job_rss": 28,
+    "http_json": 22,
+    "jobs_dirs_build": 22,
+    "pubmed": 14,
+    "ncbi_get": 14,
+    "sexed_refresh": 14
+   },
+   "self": {
+    "_fetch_deadline": 56,
+    "ncbi_get": 8
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     47
+    ],
+    [
+     "heavy:smm-інструменти",
+     47
+    ],
+    [
+     "heavy:аромати",
+     47
+    ],
+    [
+     "heavy:найкращі аромати й догляд",
+     47
+    ],
+    [
+     "heavy:кіно, пули",
+     48
+    ],
+    [
+     "heavy:фільми 18+",
+     48
+    ],
+    [
+     "heavy:секс-освіта",
+     48
+    ],
+    [
+     "tail",
+     61
+    ],
+    [
+     "save",
+     61
     ]
    ]
   }
