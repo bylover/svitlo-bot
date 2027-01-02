@@ -800,7 +800,7 @@
   "t119769",
   "t32798"
  ],
- "gh_beat": "2027-01-02T17:05:51.955726+02:00",
+ "gh_beat": "2027-01-02T17:11:11.024216+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3282,8 +3282,8 @@
    "note": ""
   },
   "🔥 Тренди Google": {
-   "at": "02.01 14:08",
-   "ts": 1798891713,
+   "at": "02.01 17:13",
+   "ts": 1798902814,
    "ok": true,
    "note": "10 у RSS"
   },
@@ -31111,7 +31111,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "0f8c2d51060d",
+  "gs": "2b68c4b3ed35",
   "quiz_pool.json": "0b12fd979cf7",
   "fact.png": "4aa6783baf89",
   "sexed.json": "2e2d0aa5cef5",
@@ -50775,7 +50775,7 @@
  "silpo_snap": "2026-12-30",
  "live_day": "2027-01-02",
  "silpo_week": "2026-53",
- "sbm_at": 1798902356.260474,
+ "sbm_at": 1798902675.9675891,
  "sbm_hist": [
   [
    "12:30",
@@ -54448,7 +54448,7 @@
   "UCN-ayQFoafqrEEc884ucqfQ": "2026-12-28"
  },
  "fest_fail": 1798859171.304436,
- "gtr_at": 1798891576.2932713,
+ "gtr_at": 1798902675.9676545,
  "gq_at": 1798821967.977959,
  "ideas_at": {
   "wife": 1798894014.3746336,
@@ -54763,14 +54763,14 @@
    ]
   },
   "🔎 Тренди Google": {
-   "t": "02.01 14:08",
-   "ts": 1798891713,
+   "t": "02.01 17:13",
+   "ts": 1798902814,
    "ok": true,
-   "d": 137.2,
+   "d": 138.4,
    "l": [
     "Gemini gemini-4-hydrogen: The read operation timed out",
     "Gemini gemini-flash-latest: The read operation timed out",
-    "🔥 Тренди Google: у RSS 10, нових 6 · за тиждень 445 · в архіві 1558 · сфера від ШІ 1558, за словами 0"
+    "🔥 Тренди Google: у RSS 10, нових 8 · за тиждень 445 · в архіві 1566 · сфера від ШІ 1558, за словами 8"
    ]
   },
   "🧵 Threads UA": {
@@ -54923,10 +54923,10 @@
    ]
   },
   "🎾 Теніс": {
-   "t": "02.01 16:11",
-   "ts": 1798899071,
+   "t": "02.01 17:13",
+   "ts": 1798902818,
    "ok": true,
-   "d": 1.6,
+   "d": 1.8,
    "l": [
     "🎾 Теніс: матчів наших 8, рейтинги wta,atp"
    ]
@@ -55287,12 +55287,12 @@
   "n": {},
   "req": {
    "ideas_build": 20,
-   "gtr_build": 9
+   "gtr_build": 13
   },
   "ok": {
    "ideas_build|gemini-flash-latest": 2,
    "ideas_build|gemini-flash-lite-latest": 4,
-   "gtr_build|gemini-flash-lite-latest": 2
+   "gtr_build|gemini-flash-lite-latest": 3
   },
   "t": {
    "ideas_build": 7
@@ -55304,12 +55304,12 @@
    "iDpywg:gemini-flash-latest": 0
   },
   "err": [
-   "ideas_build|gemini-flash-latest: The read operation timed out",
+   "gtr_build|gemini-4-hydrogen: The read operation timed out",
+   "gtr_build|gemini-flash-latest: The read operation timed out",
    "ideas_build|gemini-flash-latest: The read operation timed out",
    "gtr_build|gemini-3.8-flash: The read operation timed out",
    "gtr_build|gemini-4-hydrogen: The read operation timed out",
-   "gtr_build|gemini-flash-latest: The read operation timed out",
-   "ideas_build|gemini-flash-latest: The read operation timed out"
+   "gtr_build|gemini-flash-latest: The read operation timed out"
   ]
  },
  "thr_note": "2026-12",
@@ -55339,7 +55339,7 @@
  "gem_block_v": 3,
  "sbm_off_pushed": 1,
  "tn": {
-  "t": 1798899070.3860977,
+  "t": 1798902817.0943685,
   "lk": {
    "d": "2027-01-02",
    "ok": {
