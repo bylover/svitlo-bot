@@ -800,7 +800,7 @@
   "t119769",
   "t32798"
  ],
- "gh_beat": "2027-01-02T19:10:50.437470+02:00",
+ "gh_beat": "2027-01-02T19:15:52.078919+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3138,8 +3138,8 @@
    "note": ""
   },
   "🍿 Кіно (пули)": {
-   "at": "02.01 19:10",
-   "ts": 1798909856,
+   "at": "02.01 19:16",
+   "ts": 1798910197,
    "ok": true,
    "note": ""
   },
@@ -31231,7 +31231,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "36bf667b2f11",
+  "gs": "1fa834a51f74",
   "quiz_pool.json": "6dd0f6027259",
   "fact.png": "213d0af2aed2",
   "sexed.json": "37a655cdebad",
@@ -38487,7 +38487,7 @@
   "m1300926": {
    "title": "Angry Birds у кіно 3",
    "year": "2026",
-   "rating": 7.0,
+   "rating": 6.6,
    "genres": [
     "Мультфільм",
     "Пригоди",
@@ -51396,7 +51396,7 @@
  "silpo_snap": "2026-12-30",
  "live_day": "2027-01-02",
  "silpo_week": "2026-53",
- "sbm_at": 1798909853.4180083,
+ "sbm_at": 1798910156.9833636,
  "sbm_hist": [
   [
    "12:30",
@@ -54924,7 +54924,7 @@
  "aro_sub_s": 5,
  "aro_sub_k": 4,
  "jobs_last": 1798904760.4650764,
- "nmt_last": 1798908354.584674,
+ "nmt_last": 1798910157.8762155,
  "kino_v": 2,
  "yt_v": 4,
  "toycat_last": 1798908971.187753,
@@ -55158,14 +55158,12 @@
    ]
   },
   "🍿 Кіно: пули": {
-   "t": "02.01 19:06",
-   "ts": 1798909619,
+   "t": "02.01 19:16",
+   "ts": 1798910197,
    "ok": true,
-   "d": 35.9,
+   "d": 33.7,
    "l": [
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
-    "Telegraph: {'ok': False, 'error': 'FLOOD_WAIT_3'}",
-    "Кіно: пул «ua» — 25 кандидатів"
+    "Кіно: пул «now» — 20 кандидатів"
    ]
   },
   "🍿 Кіно: категорії": {
@@ -55887,7 +55885,7 @@
   "romance": "2027-01-02T18:10:53.463093+02:00",
   "series": "2027-01-02T18:50:52.367012+02:00",
   "ua": "2027-01-02T19:06:13.877765+02:00",
-  "now": "2027-01-02T07:11:14.206713+02:00",
+  "now": "2027-01-02T19:15:52.388488+02:00",
   "gems": "2027-01-02T07:16:07.742176+02:00",
   "ser_best": "2027-01-02T08:11:07.538979+02:00",
   "ser_gems": "2027-01-02T08:41:15.080817+02:00",
@@ -55909,19 +55907,19 @@
   "req": {
    "ideas_build": 20,
    "gtr_build": 13,
-   "kino_pool_refresh": 15,
+   "kino_pool_refresh": 16,
    "quiz_refresh": 2
   },
   "ok": {
    "ideas_build|gemini-flash-latest": 2,
    "ideas_build|gemini-flash-lite-latest": 4,
    "gtr_build|gemini-flash-lite-latest": 3,
-   "kino_pool_refresh|gemini-flash-lite-latest": 9,
+   "kino_pool_refresh|gemini-flash-lite-latest": 10,
    "quiz_refresh|gemini-flash-lite-latest": 1
   },
   "t": {
    "ideas_build": 7,
-   "kino_pool_refresh": 9,
+   "kino_pool_refresh": 10,
    "quiz_refresh": 1
   },
   "nosearch": 1,
