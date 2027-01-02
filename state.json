@@ -800,7 +800,7 @@
   "t119769",
   "t32798"
  ],
- "gh_beat": "2027-01-02T14:41:10.211473+02:00",
+ "gh_beat": "2027-01-02T14:45:54.030359+02:00",
  "source": "dtek",
  "addr": {
   "active": false,
@@ -3192,8 +3192,8 @@
    "note": ""
   },
   "кіномэтч": {
-   "at": "02.01 14:41",
-   "ts": 1798893681,
+   "at": "02.01 14:46",
+   "ts": 1798894017,
    "ok": true,
    "note": ""
   },
@@ -3306,10 +3306,10 @@
    "note": "зависло понад 300 с — перервано, пауза 6 год"
   },
   "✨ Ідеї": {
-   "at": "02.01 12:51",
-   "ts": 1798887113,
+   "at": "02.01 14:46",
+   "ts": 1798894014,
    "ok": true,
-   "note": "🤝 Другу"
+   "note": "👩 Дружині / коханій"
   },
   "фільми 18+": {
    "at": "30.12 20:01",
@@ -31066,7 +31066,7 @@
   ]
  },
  "pushed_h": {
-  "gs": "57fb9895d729",
+  "gs": "18b3db2d5a1b",
   "quiz_pool.json": "0b12fd979cf7",
   "fact.png": "e39f20660b57",
   "sexed.json": "279446c0eae8",
@@ -50730,7 +50730,7 @@
  "silpo_snap": "2026-12-30",
  "live_day": "2027-01-02",
  "silpo_week": "2026-53",
- "sbm_at": 1798893675.7178068,
+ "sbm_at": 1798893958.940186,
  "sbm_hist": [
   [
    "12:30",
@@ -54406,7 +54406,7 @@
  "gtr_at": 1798891576.2932713,
  "gq_at": 1798821967.977959,
  "ideas_at": {
-  "wife": 1798288902.2689142,
+  "wife": 1798894014.3746336,
   "husb": 1798831297.0846186,
   "mom": 1798832812.4108233,
   "dad": 1798834286.2677782,
@@ -54429,7 +54429,7 @@
   "souv": 1798880212.5272133,
   "blk": 1798363624.797937
  },
- "ideas_t": 1798887059.149521,
+ "ideas_t": 1798893958.9403036,
  "rz_off": 1798831260.4799862,
  "content_at": 1798893379.9139457,
  "ideas_lim_note": "2026-12-09",
@@ -54749,13 +54749,13 @@
    ]
   },
   "✨ Подарунки й покупки": {
-   "t": "02.01 12:51",
-   "ts": 1798887113,
+   "t": "02.01 14:46",
+   "ts": 1798894014,
    "ok": true,
-   "d": 54.8,
+   "d": 55.4,
    "l": [
     "Gemini gemini-flash-latest: The read operation timed out",
-    "✨ Ідеї «🤝 Другу»: свіжих 25 (нових 19), в архіві 40 · джерел пошуку 0 · хітів Rozetka 0 · Google-запитів 20 · Gemini (фоновий ключ)"
+    "✨ Ідеї «👩 Дружині / коханій»: свіжих 25 (нових 6), в архіві 13 · джерел пошуку 0 · хітів Rozetka 0 · Google-запитів 20 · Gemini (фоновий ключ)"
    ]
   },
   "📏 Розміри брендів": {
@@ -55242,16 +55242,16 @@
   "day": "2027-01-02",
   "n": {},
   "req": {
-   "ideas_build": 17,
+   "ideas_build": 19,
    "gtr_build": 9
   },
   "ok": {
    "ideas_build|gemini-flash-latest": 1,
-   "ideas_build|gemini-flash-lite-latest": 3,
+   "ideas_build|gemini-flash-lite-latest": 4,
    "gtr_build|gemini-flash-lite-latest": 2
   },
   "t": {
-   "ideas_build": 5
+   "ideas_build": 6
   },
   "nosearch": 1,
   "q429": {
@@ -55260,12 +55260,12 @@
    "iDpywg:gemini-flash-latest": 0
   },
   "err": [
-   "ideas_build|gemini-flash-latest: 503 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand a",
    "ideas_build|gemini-flash-latest: The read operation timed out",
    "ideas_build|gemini-flash-latest: The read operation timed out",
    "gtr_build|gemini-3.8-flash: The read operation timed out",
    "gtr_build|gemini-4-hydrogen: The read operation timed out",
-   "gtr_build|gemini-flash-latest: The read operation timed out"
+   "gtr_build|gemini-flash-latest: The read operation timed out",
+   "ideas_build|gemini-flash-latest: The read operation timed out"
   ]
  },
  "thr_note": "2026-12",
