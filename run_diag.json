@@ -1,64 +1,6 @@
 {
  "runs": [
   {
-   "t": "02.01 17:26",
-   "run": "53317273830",
-   "ev": "workflow_dispatch",
-   "sec": 57,
-   "ok": true,
-   "heavy": [
-    [
-     "найкращі аромати й догляд",
-     1
-    ],
-    [
-     "кіно, пули",
-     40
-    ]
-   ],
-   "hot": {
-    "_fetch_deadline": 40,
-    "kino_pool_refresh": 40,
-    "http_json": 36,
-    "kino_page": 24,
-    "telegraph_page": 24,
-    "_telegraph_core": 24,
-    "gemini": 6,
-    "_gemini_core": 6,
-    "review_summaries": 6
-   },
-   "self": {
-    "_fetch_deadline": 40,
-    "_telegraph_core": 12
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     13
-    ],
-    [
-     "heavy:найкращі аромати й догляд",
-     13
-    ],
-    [
-     "heavy:кіно, пули",
-     15
-    ],
-    [
-     "tail",
-     55
-    ],
-    [
-     "save",
-     55
-    ]
-   ]
-  },
-  {
    "t": "02.01 17:31",
    "run": "53317846017",
    "ev": "workflow_dispatch",
@@ -6875,6 +6817,80 @@
     [
      "save",
      184
+    ]
+   ]
+  },
+  {
+   "t": "02.01 20:47",
+   "run": "53341407651",
+   "ev": "workflow_dispatch",
+   "sec": 59,
+   "ok": true,
+   "heavy": [
+    [
+     "smm-інструменти",
+     0
+    ],
+    [
+     "аромати",
+     0
+    ],
+    [
+     "найкращі аромати й догляд",
+     1
+    ],
+    [
+     "кіно, пули",
+     41
+    ]
+   ],
+   "hot": {
+    "_fetch_deadline": 46,
+    "http_json": 42,
+    "kino_pool_refresh": 42,
+    "telegraph_page": 24,
+    "_telegraph_core": 24,
+    "kino_page": 24,
+    "review_summaries": 6,
+    "gemini": 6,
+    "_gemini_core": 6
+   },
+   "self": {
+    "_fetch_deadline": 46,
+    "_telegraph_core": 8
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     14
+    ],
+    [
+     "heavy:smm-інструменти",
+     14
+    ],
+    [
+     "heavy:аромати",
+     14
+    ],
+    [
+     "heavy:найкращі аромати й догляд",
+     14
+    ],
+    [
+     "heavy:кіно, пули",
+     15
+    ],
+    [
+     "tail",
+     56
+    ],
+    [
+     "save",
+     56
     ]
    ]
   }
