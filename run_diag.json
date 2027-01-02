@@ -1,75 +1,6 @@
 {
  "runs": [
   {
-   "t": "02.01 15:46",
-   "run": "53305775974",
-   "ev": "workflow_dispatch",
-   "sec": 66,
-   "ok": true,
-   "heavy": [
-    [
-     "кіно, пули",
-     0
-    ],
-    [
-     "фільми 18+",
-     15
-    ],
-    [
-     "секс-освіта",
-     11
-    ]
-   ],
-   "hot": {
-    "_fetch_deadline": 56,
-    "http_json": 32,
-    "jobs_build": 28,
-    "http_text": 24,
-    "_job_rss": 22,
-    "jobs_dirs_build": 16,
-    "x18_refresh": 16,
-    "stash_gql": 10,
-    "stash_scenes": 10,
-    "ncbi_get": 10,
-    "sexed_refresh": 10,
-    "pubmed": 10
-   },
-   "self": {
-    "_fetch_deadline": 56,
-    "ncbi_get": 8
-   },
-   "ph": [
-    [
-     "start",
-     0
-    ],
-    [
-     "pre-heavy",
-     37
-    ],
-    [
-     "heavy:кіно, пули",
-     37
-    ],
-    [
-     "heavy:фільми 18+",
-     37
-    ],
-    [
-     "heavy:секс-освіта",
-     52
-    ],
-    [
-     "tail",
-     63
-    ],
-    [
-     "save",
-     63
-    ]
-   ]
-  },
-  {
    "t": "02.01 15:51",
    "run": "53306318308",
    "ev": "workflow_dispatch",
@@ -7089,6 +7020,69 @@
     [
      "save",
      34
+    ]
+   ]
+  },
+  {
+   "t": "02.01 19:07",
+   "run": "53329247254",
+   "ev": "workflow_dispatch",
+   "sec": 53,
+   "ok": true,
+   "heavy": [
+    [
+     "аромати",
+     0
+    ],
+    [
+     "найкращі аромати й догляд",
+     1
+    ],
+    [
+     "кіно, пули",
+     36
+    ]
+   ],
+   "hot": {
+    "kino_pool_refresh": 36,
+    "_fetch_deadline": 30,
+    "http_json": 28,
+    "_telegraph_core": 26,
+    "kino_page": 26,
+    "telegraph_page": 26
+   },
+   "self": {
+    "_fetch_deadline": 30,
+    "_telegraph_core": 20
+   },
+   "ph": [
+    [
+     "start",
+     0
+    ],
+    [
+     "pre-heavy",
+     14
+    ],
+    [
+     "heavy:аромати",
+     14
+    ],
+    [
+     "heavy:найкращі аромати й догляд",
+     14
+    ],
+    [
+     "heavy:кіно, пули",
+     14
+    ],
+    [
+     "tail",
+     50
+    ],
+    [
+     "save",
+     50
     ]
    ]
   }
